@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AOD X cho iPhone jailbreak</title>
+<meta name="description" content="Always-On Display cho iPhone màn hình OLED trên iOS 16. Thêm repo vào Sileo để cài.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="CydiaIcon.png">
+<link rel="apple-touch-icon" href="CydiaIcon.png">
+<style>
+/* Đen tuyệt đối vì trên OLED, điểm ảnh đen là điểm ảnh tắt. Ba màu còn lại là màu của điểm ảnh con. */
+:root {
+  --off: #000;
+  --red: #e2382c;
+  --green: #35b65a;
+  --blue: #2f5be7;
+  --text: #f1f3f7;
+  --soft: #9aa3b5;
+  --rule: #232833;
+  --face: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--off); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { color: var(--text); font: 400 17px/1.55 -apple-system, "Segoe UI", system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--soft); }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+/* Màn hình khóa */
+.screen {
+  position: relative; display: block; width: 100%; height: 64vh; height: 64svh; min-height: 430px; overflow: hidden;
+  border: 0; padding: 0; background: var(--off); color: #fff; font: inherit; text-align: center; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.wall, .face { position: absolute; inset: 0; transition: transform .5s ease-in-out, opacity .45s ease-in-out; }
+.wall svg { width: 100%; height: 100%; display: block; }
+.face { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: max(56px, env(safe-area-inset-top)) 24px 34px; }
+.date { display: block; font: 600 20px/1.2 var(--face); }
+.time { display: block; margin-top: 2px; font: 600 clamp(92px, 27vw, 128px)/.98 var(--face); letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
+.widgets { display: flex; align-items: center; gap: 22px; font: 600 15px/1.25 var(--face); text-align: left; }
+.widgets svg { width: 54px; height: 54px; flex: none; }
+.off .wall { transform: scale(1.07); opacity: 0; }
+.off .face { transform: scale(.93); opacity: .74; }
+
+/* Nội dung */
+main { max-width: 620px; margin: 0 auto; padding: 34px 24px calc(56px + env(safe-area-inset-bottom)); }
+h1 { font: 700 40px/1.05 var(--face); letter-spacing: -.02em; }
+h2 { font: 650 21px/1.25 var(--face); margin: 44px 0 12px; }
+.lead { margin: 12px 0 26px; font-size: 19px; line-height: 1.5; max-width: 34ch; }
+.add { display: block; padding: 16px 20px; border-radius: 15px; background: var(--text); color: #000; font: 650 18px/1.3 var(--face); text-align: center; text-decoration: none; }
+.add:active { background: #cdd2dc; }
+.address { display: flex; gap: 8px; align-items: center; margin-top: 14px; padding: 4px 4px 4px 0; border-bottom: 1px solid var(--rule); }
+.address code { flex: 1; min-width: 0; overflow-wrap: anywhere; font: 500 15px/1.4 -apple-system, "Segoe UI", system-ui, sans-serif; user-select: all; -webkit-user-select: all; }
+button.copy { flex: none; min-width: 84px; padding: 11px 0; text-align: right; border: 0; background: none; color: #8fa8ff; font: 600 16px/1.3 var(--face); cursor: pointer; }
+.hint, small { color: var(--soft); font-size: 15px; line-height: 1.5; }
+.hint { margin-top: 12px; }
+ul { padding-left: 20px; }
+li + li { margin-top: 6px; }
+.files a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.files a span:last-child { color: var(--soft); text-align: right; }
+footer { margin-top: 48px; color: var(--soft); font-size: 15px; }
+
+@media (min-width: 900px) {
+  body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, 42vw); min-height: 100vh; }
+  main { order: -1; margin: 0; justify-self: end; padding: 9vh 7vw 9vh 40px; }
+  .screen { position: sticky; top: 0; height: 100vh; }
+  .face { padding: 13vh 24px 9vh; }
+  .time { font-size: 136px; }
+}
+@media (prefers-reduced-motion: reduce) { .wall, .face { transition: opacity .2s linear; } .off .wall, .off .face { transform: none; } }
+</style>
+</head>
+<body>
+
+<button class="screen" id="screen" type="button" aria-label="Khóa hoặc mở thử màn hình">
+  <span class="wall" aria-hidden="true">
+    <svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 390 640">
+      <defs>
+        <!-- Cách xếp điểm ảnh con của màn hình OLED: đỏ và xanh dương xen kẽ, xanh lá nằm ở giữa -->
+        <pattern id="px" width="52" height="52" patternUnits="userSpaceOnUse">
+          <g fill="#e2382c"><path d="M13 4l9 9-9 9-9-9z"/><path d="M39 30l9 9-9 9-9-9z"/></g>
+          <g fill="#2f5be7"><path d="M39 2.5L49.5 13 39 23.5 28.5 13z"/><path d="M13 28.5L23.5 39 13 49.5 2.5 39z"/></g>
+          <g fill="#35b65a"><circle cx="0" cy="0" r="5"/><circle cx="26" cy="0" r="5"/><circle cx="52" cy="0" r="5"/><circle cx="0" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="52" cy="26" r="5"/><circle cx="0" cy="52" r="5"/><circle cx="26" cy="52" r="5"/><circle cx="52" cy="52" r="5"/></g>
+        </pattern>
+        <radialGradient id="glow" cx="58%" cy="66%" r="62%">
+          <stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#8a8a8a"/><stop offset="1" stop-color="#1c1c1c"/>
+        </radialGradient>
+        <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#000" stop-opacity=".62"/><stop offset=".42" stop-color="#000" stop-opacity=".1"/>
+          <stop offset=".7" stop-color="#000" stop-opacity=".12"/><stop offset=".88" stop-color="#000" stop-opacity=".68"/><stop offset="1" stop-color="#000" stop-opacity=".9"/>
+        </linearGradient>
+        <mask id="m"><rect width="390" height="640" fill="url(#glow)"/></mask>
+      </defs>
+      <rect width="390" height="640" fill="#04060c"/>
+      <g mask="url(#m)"><rect width="390" height="640" fill="url(#px)"/></g>
+      <rect width="390" height="640" fill="url(#shade)"/>
+    </svg>
+  </span>
+  <span class="face">
+    <span><span class="date" id="date">Thứ Bảy, 26 tháng 12</span><span class="time" id="time">15:04</span></span>
+    <span class="widgets" aria-hidden="true">
+      <span>Báo thức<br>06:00</span>
+      <svg viewBox="0 0 54 54" fill="none" stroke="#fff" stroke-linecap="round">
+        <circle cx="27" cy="27" r="23" stroke-width="5" stroke-opacity=".28"/>
+        <circle cx="27" cy="27" r="23" stroke-width="5" stroke-dasharray="116 145" transform="rotate(-90 27 27)"/>
+        <path d="M29 16l-9 13h7l-2 9 9-13h-7z" fill="#fff" stroke="none"/>
+      </svg>
+    </span>
+  </span>
+</button>
+
+<main>
+  <h1>AOD X</h1>
+  <p class="lead">Always-On Display cho iPhone jailbreak. Khóa máy, hình nền tắt đi, đồng hồ và widget ở lại.</p>
+
+  <a class="add" href="sileo://source/{{URL}}">Thêm repo vào Sileo</a>
+  <div class="address"><code id="url">{{URL}}</code><button class="copy" id="copy" type="button">Sao chép</button></div>
+  <p class="hint">Nếu nút trên không mở Sileo: vào Sileo, chọn <b>Nguồn</b>, bấm dấu <b>+</b>, dán địa chỉ này rồi tìm “AOD X”.</p>
+
+  <h2>Cần có</h2>
+  <ul>
+    <li>iPhone màn hình OLED, iOS 16, jailbreak RootHide hoặc rootless.</li>
+    <li>ElleKit và PreferenceLoader. Sileo sẽ tự cài nếu thiếu.</li>
+    <li>Không dùng chung với NativeAOD, ForceAOD hoặc tweak AOD khác.</li>
+  </ul>
+  <p class="hint">Mới chạy thật trên iPhone X, iOS 16.7.16, RootHide. Các máy khác chưa có ai thử.</p>
+
+  <h2>Có gì mới trong {{VERSION}}</h2>
+  <ul>
+{{CHANGES}}
+  </ul>
+
+  <h2>Tải file .deb</h2>
+  <div class="files">
+    <a href="{{ROOTHIDE}}"><span>RootHide</span><span>Dopamine bản RootHide</span></a>
+    <a href="{{ROOTLESS}}"><span>Rootless</span><span>Dopamine, palera1n</span></a>
+  </div>
+
+  <footer>Tác giả: Law. Made with Claude. <a href="{{SOURCE}}">Mã nguồn trên GitHub</a></footer>
+</main>
+
+<script>
+(function () {
+  var screen = document.getElementById('screen'), copy = document.getElementById('copy');
+  function tick() {
+    var now = new Date();
+    document.getElementById('time').textContent = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+    document.getElementById('date').textContent = now.toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long' });
+    setTimeout(tick, 60000 - now % 60000);
+  }
+  tick();
+  var first = setTimeout(function () { screen.classList.add('off'); }, 1600);  // tự khóa một lần để xem hiệu ứng
+  screen.addEventListener('click', function () { clearTimeout(first); screen.classList.toggle('off'); });
+  copy.addEventListener('click', function () {
+    var url = document.getElementById('url');
+    function done(text) { copy.textContent = text; setTimeout(function () { copy.textContent = 'Sao chép'; }, 1800); }
+    function select() { getSelection().selectAllChildren(url); done('Đã chọn'); }
+    if (navigator.clipboard) navigator.clipboard.writeText(url.textContent).then(function () { done('Đã chép'); }, select);
+    else select();
+  });
+})();
+</script>
+</body>
+</html>

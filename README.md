@@ -17,6 +17,14 @@ Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ
 
 Cần có: iOS 16 đang jailbreak, **ElleKit** và **PreferenceLoader** cài từ Sileo.
 
+Cách dễ nhất là thêm repo vào Sileo, sau này có bản mới Sileo tự báo:
+
+1. Mở https://lam1209.github.io/Always-X/ trên iPhone, bấm **Thêm repo vào Sileo**. Hoặc trong Sileo, chọn **Nguồn**, bấm dấu **+** rồi dán địa chỉ đó.
+2. Tìm **AOD X** trong Sileo → cài → **Respring**.
+3. Vào **Cài đặt → AOD X** để chỉnh.
+
+Hoặc cài bằng file:
+
 1. Mở **Releases** của repo này và tải đúng một file về ứng dụng Tệp:
    - `AOD-X_..._RootHide.deb`: Dopamine bản RootHide.
    - `AOD-X_..._Rootless.deb`: Dopamine, palera1n rootless.
@@ -59,7 +67,9 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
   Makefile, Info.plist, Root.plist, entry.plist
   AODRootListController.h/.m
   icon*.png
-.github/workflows/build.yml  tự build hai bản trên macOS và đưa lên Releases
+CHANGELOG.md                 thay đổi của từng bản, hiện trong Sileo
+repo/                        repo Sileo: build.py dựng trang, index.html, phần mô tả, biểu tượng
+.github/workflows/build.yml  tự build hai bản trên macOS, đưa lên Releases và repo Sileo
 ```
 
 ## Khi có sự cố
@@ -89,6 +99,6 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 
 **AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper zooms in and fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
 
-Download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
+Add https://lam1209.github.io/Always-X/ to Sileo, or download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
 
 Tested on an iPhone X running iOS 16.7.16 with RootHide. The rootless package and the arm64e slice (iPhone XS and later) build from the same source but have not been tested on a device yet.
