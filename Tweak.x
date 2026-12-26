@@ -1,16 +1,19 @@
 //
 //  AOD X - Always-On Display cho iPhone X (A11, OLED) - iOS 16.x - RootHide
 //
-//  Cách hoạt động
-//    1. Khi bạn khóa máy, iOS tắt màn hình, khóa máy và dừng Face ID đúng như bình thường.
-//    2. iOS tắt xong, tweak đặt một cửa sổ đen tuyệt đối (#000000) có đồng hồ lên trên cùng,
-//       rồi chỉ bật lại TẤM NỀN ở mức sáng thấp. Với iOS, màn hình vẫn đang "tắt".
-//    3. Chạm để đánh thức, nút nguồn, nhấc máy, thông báo, cuộc gọi, báo thức và Face ID đều là
-//       cơ chế gốc của iOS. Khi iOS bật màn hình, tweak gỡ lớp phủ để lộ màn hình khóa gốc.
+//  Kiểu "Giống Apple" (mặc định)
+//    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.
+//    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền zoom
+//       nhẹ rồi chìm vào đen, còn đồng hồ và widget thật được giữ nguyên, kể cả đồng hồ do tweak
+//       khác vẽ.
+//    3. iOS bật màn hình: nền đen tan đi, hình nền hiện lại.
+//  Kiểu "Tối giản": đồng hồ mảnh, ngày và phần trăm pin do tweak tự vẽ trên nền đen.
 //
-//  Mọi API riêng của Apple đều được kiểm tra tồn tại trước khi gọi. Thiếu API nào thì phần đó
-//  tự bỏ qua. Tweak không dùng đường dẫn cố định: cài đặt đọc qua CFPreferences, nhật ký nằm
-//  trong RAM.
+//  Với iOS, màn hình vẫn đang "tắt". Khóa máy, Face ID, chạm để đánh thức, nút nguồn, nhấc máy,
+//  thông báo, cuộc gọi và báo thức đều là cơ chế gốc.
+//
+//  Mọi API riêng của Apple đều được kiểm tra tồn tại trước khi gọi. Thiếu API nào thì phần đó tự
+//  bỏ qua. Tweak không dùng đường dẫn cố định: cài đặt đọc qua CFPreferences, nhật ký nằm trong RAM.
 //
 
 #import <UIKit/UIKit.h>
@@ -18,6 +21,7 @@
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
 #import <notify.h>
+#import <os/lock.h>
 #import <dlfcn.h>
 #import <math.h>
 
@@ -36,6 +40,29 @@
 @interface SBLockScreenManager : NSObject
 + (instancetype)sharedInstance;
 - (BOOL)isUILocked;
+- (UIViewController *)coverSheetViewController;
+- (id)lockScreenEnvironment;
+@end
+
+// Đồng hồ của màn hình khóa: ba lớp này đều có thể được yêu cầu cập nhật giờ.
+@interface SBFLockScreenDateView : UIView
+- (void)setDate:(NSDate *)date;
+@end
+
+@interface SBFLockScreenDateViewController : UIViewController
+- (void)updateTimeNow;
+@end
+
+@interface CSProminentDisplayViewController : UIViewController
+- (void)setDisplayDate:(NSDate *)date;
+@end
+
+@interface SBWallpaperController : NSObject
++ (instancetype)sharedInstance;
+@end
+
+@interface UIWindow (AODPrivate)
++ (NSArray<UIWindow *> *)allWindowsIncludingInternalWindows:(BOOL)internal onlyVisibleWindows:(BOOL)visible;
 @end
 
 @interface TUCallCenter : NSObject
@@ -70,31 +97,49 @@ extern int IOPMAssertionRelease(uint32_t assertionID);
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
 
 static NSMutableArray<NSString *> *gLog;
+static os_unfair_lock gLogLock = OS_UNFAIR_LOCK_INIT;
 
 static void AODLog(NSString *format, ...) NS_FORMAT_FUNCTION(1, 2);
 static void AODLog(NSString *format, ...) {
+	va_list args;
+	va_start(args, format);
+	NSString *line = [[NSString alloc] initWithFormat:format arguments:args];
+	va_end(args);
+
 	static NSDateFormatter *clock;
+	os_unfair_lock_lock(&gLogLock);
 	if (!clock) {
 		clock = [NSDateFormatter new];
 		clock.locale = [NSLocale localeWithLocaleIdentifier:@"en_US_POSIX"];
 		clock.dateFormat = @"HH:mm:ss.SSS";
 		gLog = [NSMutableArray arrayWithCapacity:150];
 	}
-	va_list args;
-	va_start(args, format);
-	NSString *line = [[NSString alloc] initWithFormat:format arguments:args];
-	va_end(args);
 	if (gLog.count >= 150) [gLog removeObjectsInRange:NSMakeRange(0, 50)];
 	[gLog addObject:[NSString stringWithFormat:@"%@  %@", [clock stringFromDate:[NSDate date]], line]];
+	os_unfair_lock_unlock(&gLogLock);
+}
+
+static NSString *AODLogText(void) {
+	os_unfair_lock_lock(&gLogLock);
+	NSString *text = [gLog componentsJoinedByString:@"\n"] ?: @"";
+	os_unfair_lock_unlock(&gLogLock);
+	return text;
 }
 
 #pragma mark - Cài đặt
 
 static NSString *const kDomain = @"com.aodx.tweak";
 
+typedef NS_ENUM(NSInteger, AODStyle) {
+	AODStyleApple = 0,   // giữ đồng hồ và widget thật của màn hình khóa
+	AODStyleMinimal = 1  // đồng hồ do tweak vẽ
+};
+
 static struct {
 	BOOL enabled;
-	NSInteger timeFormat;     // 0 = theo máy, 1 = 24 giờ, 2 = 12 giờ
+	AODStyle style;
+	BOOL notifications;       // kiểu Giống Apple: giữ cả danh sách thông báo và trình phát nhạc
+	NSInteger timeFormat;     // kiểu Tối giản: 0 = theo máy, 1 = 24 giờ, 2 = 12 giờ
 	float brightness;         // 1...40 (% độ sáng hiện tại của máy)
 	NSInteger duration;       // giây, 0 = luôn bật
 	BOOL lowBatteryOff;       // tắt khi pin dưới 20%
@@ -113,6 +158,8 @@ static double AODPreference(NSString *key, double fallback, double min, double m
 static void AODLoadPreferences(void) {
 	CFPreferencesAppSynchronize((__bridge CFStringRef)kDomain);
 	P.enabled       = AODPreference(@"enabled", 1, 0, 1) > 0;
+	P.style         = (AODStyle)AODPreference(@"style", 0, 0, 1);
+	P.notifications = AODPreference(@"notifications", 0, 0, 1) > 0;
 	P.timeFormat    = (NSInteger)AODPreference(@"timeFormat", 0, 0, 2);
 	P.brightness    = (float)AODPreference(@"brightness", 12, 1, 40);
 	P.duration      = (NSInteger)AODPreference(@"duration", 0, 0, 3600);
@@ -140,6 +187,7 @@ static struct {
 	bool (*objectNear)(void);
 	BOOL (*stateIsActive)(long long backlightState);
 	BOOL (*pocketStateIsObscured)(long long pocketState);
+	bool (*gestalt)(CFStringRef question);
 } Sys;
 
 static void AODResolveSymbols(void) {
@@ -152,6 +200,7 @@ static void AODResolveSymbols(void) {
 	Sys.objectNear        = dlsym(RTLD_DEFAULT, "BKSHIDServicesGetObjectWithinProximity");
 	Sys.stateIsActive     = dlsym(RTLD_DEFAULT, "SBBacklightStateIsActive");
 	Sys.pocketStateIsObscured = dlsym(RTLD_DEFAULT, "SBPocketStateIsInPocketOrObscuredScreen");
+	Sys.gestalt           = dlsym(RTLD_DEFAULT, "MGGetBoolAnswer");
 }
 
 static BOOL AODPanelAvailable(void) {
@@ -185,6 +234,42 @@ static BOOL AODPanelIsDim(void) {
 	return Sys.getFactor && Sys.getFactor() < 0.9f;
 }
 
+// Con trỏ tới một biến BOOL riêng của đối tượng; NULL nếu bản iOS này không có hoặc đổi kiểu.
+static BOOL *AODBoolIvar(id object, const char *name) {
+	Ivar ivar = class_getInstanceVariable(object_getClass(object), name);
+	const char *type = ivar ? ivar_getTypeEncoding(ivar) : NULL;
+	if (!type || (type[0] != 'B' && type[0] != 'c')) return NULL;
+	return (BOOL *)((uint8_t *)(__bridge void *)object + ivar_getOffset(ivar));
+}
+
+static id AODObjectIvar(id object, const char *name) {
+	Ivar ivar = object ? class_getInstanceVariable(object_getClass(object), name) : NULL;
+	const char *type = ivar ? ivar_getTypeEncoding(ivar) : NULL;
+	return type && type[0] == '@' ? object_getIvar(object, ivar) : nil;
+}
+
+#pragma mark - Giữ tấm nền sáng trong lúc iOS tắt máy
+
+// Phần này được gọi từ hook ở cuối file, có thể trên luồng khác luồng chính.
+static volatile BOOL gKeepPanelLit = NO;
+static volatile float gPanelFactor = 0.2f;
+
+// iOS vừa ra lệnh làm tối tấm nền: đặt lại mức AOD ngay sau lệnh đó, trước khi tấm nền kịp tối.
+static void AODReclaimPanel(float fade) {
+	if (gKeepPanelLit) AODSetPanelFactor(gPanelFactor, fade);
+}
+
+// iOS muốn ngắt tín hiệu hiển thị. Ghi nhận như đã ngắt để iOS làm tiếp các bước của nó, nhưng không
+// ngắt thật. Trả về NO nếu phải để iOS tự làm.
+static BOOL AODHoldBlank(id provider) {
+	if (!gKeepPanelLit) return NO;
+	BOOL *blanked = AODBoolIvar(provider, "_lock_caBlanked");
+	if (!blanked) return NO;
+	*blanked = YES;
+	AODLog(@"iOS ngắt tấm nền: giữ lại");
+	return YES;
+}
+
 #pragma mark - Trạng thái máy
 
 static SBBacklightController *AODBacklight(void) {
@@ -199,6 +284,16 @@ static BOOL AODScreenIsOn(void) {
 
 static BOOL AODStateIsOn(long long state) {
 	return Sys.stateIsActive ? Sys.stateIsActive(state) : (state == 1 || state == 2);
+}
+
+// AOD gốc của Apple có được mở trên máy này không. iPhone X vốn không có, nhưng các tweak như NativeAOD
+// hay ForceAOD mở được nó.
+static BOOL AODNativeIsSupported(void) {
+	return Sys.gestalt && (Sys.gestalt(CFSTR("DeviceSupportsAlwaysOnTime")) || Sys.gestalt(CFSTR("DeviceSupportsAlwaysOnDisplay")));
+}
+
+static BOOL AODStateIsNativeAOD(long long state) {
+	return state == 3 && AODNativeIsSupported();
 }
 
 static BOOL AODDeviceIsLocked(void) {
@@ -241,7 +336,6 @@ static BOOL AODBatteryIsTooLow(void) {
 
 - (instancetype)initWithFrame:(CGRect)frame {
 	if (!(self = [super initWithFrame:frame])) return nil;
-	self.backgroundColor = [UIColor blackColor];
 	self.userInteractionEnabled = NO;
 
 	NSLocale *locale = [NSLocale autoupdatingCurrentLocale];
@@ -373,17 +467,373 @@ static BOOL AODBatteryIsTooLow(void) {
 - (BOOL)_ignoresHitTest { return YES; }
 @end
 
+#pragma mark - Màn hình khóa thật trên nền đen (kiểu Giống Apple)
+
+static const CGFloat kBlackLevel = 99999.0;   // cửa sổ đen: trên mọi cửa sổ khác của iOS
+static const CGFloat kCoverLevel = 100000.0;  // màn hình khóa: ngay trên cửa sổ đen
+static const CGFloat kWallpaperZoom = 1.07;
+
+static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
+
+static CABasicAnimation *AODAnimation(NSString *keyPath, id from, id to, CFTimeInterval duration) {
+	CABasicAnimation *animation = [CABasicAnimation animationWithKeyPath:keyPath];
+	animation.fromValue = from;
+	animation.toValue = to;
+	animation.duration = MAX(duration, 0.001);
+	animation.timingFunction = [CAMediaTimingFunction functionWithName:kCAMediaTimingFunctionEaseInEaseOut];
+	return animation;
+}
+
+// Ghi đè thứ người dùng nhìn thấy bằng một animation đứng yên, không sửa thuộc tính thật của lớp.
+// iOS vẫn làm việc bình thường, và chỉ cần gỡ animation là lớp đó trở lại đúng như iOS muốn.
+static void AODHold(CALayer *layer, NSString *key, NSString *keyPath, id from, id to, CFTimeInterval duration) {
+	CABasicAnimation *animation = AODAnimation(keyPath, from, to, duration);
+	animation.fillMode = kCAFillModeForwards;
+	animation.removedOnCompletion = NO;
+	[layer addAnimation:animation forKey:key];
+}
+
+static void AODRelease(CALayer *layer, NSString *key, NSString *keyPath, CFTimeInterval duration) {
+	if (![layer animationForKey:key]) return;
+	id from = [(layer.presentationLayer ?: layer) valueForKeyPath:keyPath];
+	[layer removeAnimationForKey:key];
+	if (duration > 0.0) [layer addAnimation:AODAnimation(keyPath, from, nil, duration) forKey:key];
+}
+
+// Lấy một thành phần bằng phương thức; bản iOS không có phương thức đó thì đọc thẳng biến.
+static id AODPart(id owner, SEL getter, const char *ivar, Class expected) {
+	id part = nil;
+	if ([owner respondsToSelector:getter]) part = ((id (*)(id, SEL))[owner methodForSelector:getter])(owner, getter);
+	if (!part) part = AODObjectIvar(owner, ivar);
+	return [part isKindOfClass:expected] ? part : nil;
+}
+
+// Bộ điều khiển màn hình khóa của iOS (CSCoverSheetViewController).
+static UIViewController *AODCoverSheet(void) {
+	Class cls = objc_getClass("SBLockScreenManager");
+	id manager = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+	UIViewController *cover = AODPart(manager, @selector(coverSheetViewController), "_coverSheetViewController", [UIViewController class]);
+	if (cover) return cover;
+	id environment = AODPart(manager, @selector(lockScreenEnvironment), "_lockScreenEnvironment", [NSObject class]);
+	return AODPart(environment, @selector(rootViewController), "_rootViewController", [UIViewController class]);
+}
+
+// Đồng hồ (SBFLockScreenDateView), gồm ngày, giờ, widget dòng trên và cả đồng hồ do tweak khác gắn vào.
+static UIView *AODClockView(void) {
+	UIViewController *cover = AODCoverSheet();
+	UIView *clock = AODPart(cover, @selector(dateView), "_dateView", [UIView class]);
+	return clock ?: AODPart(cover.viewIfLoaded, @selector(dateView), "_dateView", [UIView class]);
+}
+
+static UIViewController *AODClockDisplay(void) {
+	return AODPart(AODClockView(), @selector(prominentDisplayViewController), "_prominentDisplayViewController", [UIViewController class]);
+}
+
+static CALayer *AODWallpaperLayer(void) {
+	Class cls = objc_getClass("SBWallpaperController");
+	id controller = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+	UIView *window = AODObjectIvar(controller, "_wallpaperWindow");
+	return [window isKindOfClass:[UIView class]] ? window.layer : nil;
+}
+
+@interface AODStage : NSObject
+@property (nonatomic, readonly) BOOL raised;
+- (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen;
+- (void)hold;
+- (void)updateClock;
+- (void)shift;
+- (void)lowerForWake;
+- (void)lowerSilently;
+- (void)recordLayout;
+- (NSString *)layoutDescription;
+@end
+
+@implementation AODStage {
+	__weak UIWindow *_coverWindow;
+	CGFloat _originalLevel;
+	NSHashTable<CALayer *> *_hiddenLayers, *_shownLayers;
+	NSHashTable<UIView *> *_unhiddenViews;
+	BOOL _lowering;
+	CADisplayLink *_wakeLink;
+	CFTimeInterval _wakeStart;
+	NSUInteger _generation;
+	NSInteger _dx, _dy;
+	NSString *_lastLayout;
+}
+
+- (instancetype)init {
+	if (!(self = [super init])) return nil;
+	_hiddenLayers = [NSHashTable weakObjectsHashTable];
+	_shownLayers = [NSHashTable weakObjectsHashTable];
+	_unhiddenViews = [NSHashTable weakObjectsHashTable];
+	return self;
+}
+
+#pragma mark Đưa lên
+
+// Trả về NO nếu màn hình khóa chưa sẵn sàng (chưa được dựng xong, hoặc bản iOS này khác cấu trúc).
+- (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen {
+	[self finishLowering];
+	if (_raised) return YES;
+	UIWindow *window = AODCoverSheet().viewIfLoaded.window;
+	if (!window || window.hidden || !self.viewsToKeep.count) return NO;
+
+	_raised = YES;
+	_coverWindow = window;
+	_originalLevel = window.windowLevel;
+	_dx = _dy = 0;
+	[self updateClock];
+	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
+
+	// Từ màn hình khóa: đồng hồ đứng yên. Từ ứng dụng: cả cụm hiện dần trên nền đen.
+	if (fromLockScreen) AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
+	else AODHold(window.layer, kShow, @"opacity", @0, @1, 0.35);
+	window.windowLevel = kCoverLevel;
+
+	CALayer *wallpaper = AODWallpaperLayer();
+	if (wallpaper) AODHold(wallpaper, kZoom, @"transform.scale", @1, @(kWallpaperZoom), fromLockScreen ? 0.5 : 0.0);
+	return YES;
+}
+
+// Đồng hồ, hàng widget, và danh sách thông báo nếu được bật trong Cài đặt.
+- (NSArray<UIView *> *)viewsToKeep {
+	UIViewController *cover = AODCoverSheet();
+	UIWindow *window = cover.viewIfLoaded.window;
+	NSMutableArray<UIView *> *views = [NSMutableArray array];
+	void (^keep)(UIView *) = ^(UIView *view) {
+		if (view && window && view.window == window && ![views containsObject:view]) [views addObject:view];
+	};
+	keep(AODClockView());
+	if (!views.count) return views;
+	UIViewController *widgets = AODPart(cover, @selector(complicationContainerViewController), "_complicationContainerViewController", [UIViewController class]);
+	keep(widgets.viewIfLoaded);
+	if (P.notifications) {
+		UIViewController *list = AODPart(cover, @selector(mainPageContentViewController), "_mainPageContentViewController", [UIViewController class]);
+		keep(list.viewIfLoaded);
+	}
+	return views;
+}
+
+#pragma mark Giữ nguyên
+
+// iOS có thể thêm hoặc ẩn/hiện các phần của màn hình khóa sau khi tắt màn hình, nên hàm này được gọi
+// lại vài lần. Phần nào đã xử lý rồi thì bỏ qua.
+- (void)hold {
+	UIWindow *window = _coverWindow;
+	if (!_raised || !window) return;
+	if (window.windowLevel != kCoverLevel) {
+		AODLog(@"iOS đổi mức cửa sổ màn hình khóa thành %.0f, đưa lên lại", window.windowLevel);
+		_originalLevel = window.windowLevel;
+		window.windowLevel = kCoverLevel;
+	}
+	[self holdWithFade:0.0];
+	[self keepVisible:window.layer];
+}
+
+- (void)holdWithFade:(CFTimeInterval)fade {
+	UIWindow *window = _coverWindow;
+	NSArray<UIView *> *kept = self.viewsToKeep;
+	if (!window || !kept.count) return;
+
+	NSMutableArray<CALayer *> *unwanted = [NSMutableArray array];
+	[self collectBranchesIn:window without:kept into:unwanted];
+	for (CALayer *layer in unwanted) {
+		if ([layer animationForKey:kHide]) continue;
+		CGFloat opacity = (layer.presentationLayer ?: layer).opacity;
+		AODHold(layer, kHide, @"opacity", @(opacity), @0, fade);
+		[_hiddenLayers addObject:layer];
+	}
+	for (UIView *view in kept) {
+		for (UIView *parent = view; parent; parent = parent.superview) {
+			if (parent.hidden) {
+				parent.hidden = NO;
+				[_unhiddenViews addObject:parent];
+			}
+			if (parent != window) [self keepVisible:parent.layer];
+		}
+	}
+
+	// Bên trong đồng hồ, iOS chỉnh độ mờ của riêng phần giờ và phần ngày.
+	UIView *display = AODClockDisplay().viewIfLoaded;
+	UIView *timeView = AODPart(display, @selector(timeView), "_timeView", [UIView class]);
+	if (timeView) [self keepVisible:timeView.layer];
+	// Dòng ngày: bỏ qua nếu iOS đang tạm thay nó bằng dòng khác (ví dụ "80% đã sạc").
+	UIView *dateLine = AODPart(display, @selector(subtitleView), "_subtitleView", [UIView class]);
+	BOOL replaced = AODObjectIvar(display, "_customSubtitleView") || AODObjectIvar(display, "_transientSubtitleView");
+	if (dateLine && !replaced) [self keepVisible:dateLine.layer];
+}
+
+// Duyệt từ cửa sổ xuống: nhánh nào không chứa thứ cần giữ thì ẩn cả nhánh (nút đèn pin, camera, thanh
+// Home, ổ khóa, hình nền phụ...). Cách này không phụ thuộc tên của từng thành phần.
+- (void)collectBranchesIn:(UIView *)parent without:(NSArray<UIView *> *)kept into:(NSMutableArray<CALayer *> *)unwanted {
+	for (UIView *view in parent.subviews) {
+		if ([kept containsObject:view]) continue;
+		BOOL containsKept = NO;
+		for (UIView *wanted in kept) {
+			if ([wanted isDescendantOfView:view]) { containsKept = YES; break; }
+		}
+		if (containsKept) [self collectBranchesIn:view without:kept into:unwanted];
+		else [unwanted addObject:view.layer];
+	}
+}
+
+// Animation thêm sau cùng sẽ quyết định kết quả, nên thêm lại nếu iOS vừa chèn animation của nó.
+- (void)keepVisible:(CALayer *)layer {
+	if ([layer animationForKey:kHide]) {
+		[layer removeAnimationForKey:kHide];
+		[_hiddenLayers removeObject:layer];
+	}
+	if ([layer.animationKeys.lastObject isEqualToString:kShow]) return;
+	AODHold(layer, kShow, @"opacity", @1, @1, 0.0);
+	[_shownLayers addObject:layer];
+}
+
+// iOS ngừng cập nhật đồng hồ khi màn hình tắt, nên tweak nhờ chính đồng hồ đó cập nhật mỗi phút.
+- (void)updateClock {
+	NSDate *now = [NSDate date];
+	id controller = AODPart(AODCoverSheet(), @selector(dateViewController), "_dateViewController", [UIViewController class]);
+	if ([controller respondsToSelector:@selector(updateTimeNow)]) [controller updateTimeNow];
+	id clock = AODClockView();
+	if ([clock respondsToSelector:@selector(setDate:)]) [clock setDate:now];
+	id display = AODClockDisplay();
+	if ([display respondsToSelector:@selector(setDisplayDate:)]) [display setDisplayDate:now];
+}
+
+// Chống lưu ảnh: dịch cả cụm vài pixel. "sublayerTransform" của cửa sổ không được iOS dùng tới.
+- (void)shift {
+	if (!_raised) return;
+	NSInteger range = MAX(1, (NSInteger)lroundf(P.shiftRange));
+	NSInteger dx = 0, dy = 0;
+	do {
+		dx = (NSInteger)arc4random_uniform((uint32_t)(2 * range + 1)) - range;
+		dy = (NSInteger)arc4random_uniform((uint32_t)(2 * range + 1)) - range;
+	} while (dx == _dx && dy == _dy);
+	_dx = dx;
+	_dy = dy;
+	CGFloat scale = [UIScreen mainScreen].scale;
+	_coverWindow.layer.sublayerTransform = CATransform3DMakeTranslation(dx / scale, dy / scale, 0.0);
+}
+
+#pragma mark Trả lại
+
+// iOS đang bật màn hình: các phần đã ẩn hiện dần trở lại.
+- (void)lowerForWake {
+	if (!_raised) return;
+	_raised = NO;
+	_lowering = YES;
+	[self updateClock];
+	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
+	[_hiddenLayers removeAllObjects];
+	AODRelease(AODWallpaperLayer(), kZoom, @"transform.scale", 0.35);
+
+	CALayer *root = _coverWindow.layer;
+	if (_dx || _dy) {
+		id from = [root valueForKeyPath:@"sublayerTransform"];
+		root.sublayerTransform = CATransform3DIdentity;
+		[root addAnimation:AODAnimation(@"sublayerTransform", from, nil, 0.2) forKey:@"aodx.shift"];
+	}
+
+	_wakeStart = CACurrentMediaTime();
+	_wakeLink = [CADisplayLink displayLinkWithTarget:self selector:@selector(wakeTick)];
+	[_wakeLink addToRunLoop:[NSRunLoop mainRunLoop] forMode:NSRunLoopCommonModes];
+	NSUInteger generation = _generation;
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(0.8 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+		if (self->_generation == generation) [self finishLowering];
+	});
+}
+
+// Mỗi lần mở máy, iOS cho đồng hồ mờ dần hiện ra. Đồng hồ đang hiện sẵn, nên giữ nó đứng yên trong lúc
+// đó cho khỏi chớp.
+- (void)wakeTick {
+	CFTimeInterval elapsed = CACurrentMediaTime() - _wakeStart;
+	if (elapsed >= 0.6) return [self finishLowering];
+	if (elapsed >= 0.3) [self restoreLevel];
+	for (CALayer *layer in _shownLayers.allObjects) [self keepVisible:layer];
+}
+
+- (void)finishLowering {
+	if (!_lowering) return;
+	_lowering = NO;
+	_generation++;
+	[self restoreLevel];
+	[self releaseShownLayers];
+	[_unhiddenViews removeAllObjects];
+}
+
+// Kết thúc AOD khi màn hình vẫn tắt: trả mọi thứ về ngay, không cần hiệu ứng.
+- (void)lowerSilently {
+	[self finishLowering];
+	if (!_raised) return;
+	_raised = NO;
+	for (CALayer *layer in _hiddenLayers.allObjects) [layer removeAnimationForKey:kHide];
+	[_hiddenLayers removeAllObjects];
+	[self releaseShownLayers];
+	for (UIView *view in _unhiddenViews.allObjects) view.hidden = YES;
+	[_unhiddenViews removeAllObjects];
+	[AODWallpaperLayer() removeAnimationForKey:kZoom];
+	_coverWindow.layer.sublayerTransform = CATransform3DIdentity;
+	[self restoreLevel];
+}
+
+- (void)releaseShownLayers {
+	[_wakeLink invalidate];
+	_wakeLink = nil;
+	for (CALayer *layer in _shownLayers.allObjects) [layer removeAnimationForKey:kShow];
+	[_shownLayers removeAllObjects];
+	[_coverWindow.layer removeAnimationForKey:kShow];
+}
+
+- (void)restoreLevel {
+	UIWindow *window = _coverWindow;
+	if (window.windowLevel == kCoverLevel) window.windowLevel = _originalLevel;
+}
+
+#pragma mark Chẩn đoán
+
+// Ghi lại cấu trúc màn hình khóa (chỉ tên lớp, độ mờ và vị trí, không có nội dung) để tìm lỗi từ xa.
+- (void)recordLayout {
+	NSMutableArray<NSString *> *lines = [NSMutableArray array];
+	if ([UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) {
+		for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
+			[lines addObject:[NSString stringWithFormat:@"cửa sổ %@ mức %.0f mờ %.2f", [window class], window.windowLevel, window.alpha]];
+		}
+	}
+	if (_coverWindow) [self describe:_coverWindow depth:0 into:lines];
+	_lastLayout = [lines componentsJoinedByString:@"\n"];
+}
+
+- (void)describe:(UIView *)view depth:(NSInteger)depth into:(NSMutableArray<NSString *> *)lines {
+	if (depth > 9 || lines.count >= 110) return;
+	BOOL hiddenByTweak = [view.layer animationForKey:kHide] != nil;
+	BOOL shownByTweak = [view.layer animationForKey:kShow] != nil;
+	CGRect frame = view.frame;
+	NSString *indent = [@"" stringByPaddingToLength:(NSUInteger)depth withString:@" " startingAtIndex:0];
+	[lines addObject:[NSString stringWithFormat:@"%@%@ %.2f%@%@ (%.0f,%.0f %.0fx%.0f)", indent, [view class], view.alpha,
+		view.hidden ? @" hidden" : @"", hiddenByTweak ? @" [ẩn]" : shownByTweak ? @" [giữ]" : @"",
+		frame.origin.x, frame.origin.y, frame.size.width, frame.size.height]];
+	if (hiddenByTweak) return;
+	for (UIView *subview in view.subviews) [self describe:subview depth:depth + 1 into:lines];
+}
+
+- (NSString *)layoutDescription {
+	if (_raised) [self recordLayout];
+	return _lastLayout ?: @"(chưa có)";
+}
+
+@end
+
 #pragma mark - Bộ điều phối
 
 typedef NS_ENUM(NSInteger, AODState) {
 	AODStateIdle = 0,  // không hoạt động
-	AODStatePending,   // iOS vừa tắt màn hình, đang chờ khóa máy xong
+	AODStatePending,   // iOS đang tắt màn hình, chờ khóa máy xong
 	AODStateShowing,   // AOD đang hiển thị
 	AODStateCovered,   // trong túi hoặc úp mặt: tấm nền tắt hẳn
 	AODStateClosing    // đang mờ dần về đen để kết thúc AOD
 };
 
 static BOOL gProximityGuardInstalled = NO;
+static NSString *AODInstallBacklightHooks(void);
 
 @interface AODManager : NSObject
 @property (nonatomic, readonly) AODState state;
@@ -391,23 +841,37 @@ static BOOL gProximityGuardInstalled = NO;
 + (instancetype)shared;
 - (void)start;
 - (void)checkWake;
+- (void)displayModeChanged;
 - (void)preferencesChanged;
 - (void)copyLog;
 @end
 
+// iOS vừa đổi chế độ tấm nền (gọi từ hook ở cuối file, ngay sau khi iOS ra lệnh).
+static void AODDisplayModeChanged(long long mode, double duration) {
+	if (!gKeepPanelLit) return;
+	AODLog(@"iOS đổi chế độ tấm nền -> %lld trong %.2fs: giữ mức AOD", mode, duration);
+	AODReclaimPanel(0.4f);
+	dispatch_async(dispatch_get_main_queue(), ^{
+		[[AODManager shared] displayModeChanged];
+	});
+}
+
 @implementation AODManager {
-	AODWindow *_window;
-	AODFaceView *_face;
+	AODWindow *_window;        // nền đen
+	AODFaceView *_face;        // đồng hồ tối giản, nằm trên nền đen
+	AODStage *_stage;          // màn hình khóa thật, nằm trên nền đen
 	NSTimer *_clockTimer, *_sensorTimer, *_stopTimer, *_napTimer;
 	NSUInteger _session;       // tăng mỗi khi đổi trạng thái, để các khối trễ cũ tự hủy
 	NSUInteger _attempts;
 	NSUInteger _relights;      // số lần phải bật lại tấm nền trong phiên hiện tại
+	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
+	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
 	uint32_t _powerAssertion;
 	BOOL _holdingPower;
 	CFAbsoluteTime _lastShift;
-	float _currentFactor;
-	int _blankToken;
+	CFAbsoluteTime _lockedAt;  // lúc iOS báo đã khóa máy; 0 = đang mở khóa
+	int _blankToken, _lockToken;
 
 	CMMotionManager *_motion;
 	SBPocketStateMonitor *_pocketMonitor;
@@ -439,12 +903,20 @@ static BOOL gProximityGuardInstalled = NO;
 	});
 }
 
+// Trong lúc iOS đang tắt dở, "screenIsOn" của nó vẫn là YES, nên khi đó chưa tính là đang bật.
+- (BOOL)systemIsOn {
+	if (_turningOffSince > 0 && CFAbsoluteTimeGetCurrent() - _turningOffSince < 3.0) return NO;
+	return AODScreenIsOn();
+}
+
 #pragma mark Khởi động
 
 - (void)start {
 	AODResolveSymbols();
 	AODLoadPreferences();
 	[UIDevice currentDevice].batteryMonitoringEnabled = YES;
+	_stage = [AODStage new];
+	NSString *hooks = AODInstallBacklightHooks();
 
 	SBBacklightController *backlight = AODBacklight();
 	BOOL observing = [backlight respondsToSelector:@selector(addObserver:)];
@@ -459,11 +931,16 @@ static BOOL gProximityGuardInstalled = NO;
 		else [weakSelf checkWake];
 	});
 
+	notify_register_dispatch("com.apple.springboard.lockstate", &_lockToken, dispatch_get_main_queue(), ^(int token) {
+		[weakSelf lockStateChanged:token];
+	});
+	[self lockStateChanged:_lockToken];
+
 	NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d", backlight != nil, observing, AODPanelAvailable());
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@", backlight != nil, observing, AODPanelAvailable(), hooks);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -471,15 +948,27 @@ static BOOL gProximityGuardInstalled = NO;
 - (void)backlightController:(id)controller willTransitionToBacklightState:(long long)state source:(long long)source {
 	[self onMain:^{
 		if (AODStateIsOn(state)) [self screenTurnedOn];
+		else if (AODStateIsNativeAOD(state)) [self nativeAODStarted];
+		else [self screenWillTurnOff];
 	}];
 }
 
 - (void)backlightController:(id)controller didTransitionToBacklightState:(long long)state source:(long long)source {
 	[self onMain:^{
 		AODLog(@"iOS: màn hình -> %lld (nguồn %lld)", state, source);
+		self->_turningOffSince = 0;
 		if (AODStateIsOn(state)) [self screenTurnedOn];
+		else if (AODStateIsNativeAOD(state)) [self nativeAODStarted];
 		else [self screenTurnedOff];
 	}];
+}
+
+// AOD gốc của Apple đang chạy vì có tweak khác mở nó: nhường hẳn cho tới lần bật màn hình kế tiếp,
+// không đụng vào tấm nền hay màn hình khóa.
+- (void)nativeAODStarted {
+	if (!_nativeAOD) AODLog(@"AOD gốc của Apple đang chạy: nhường");
+	_nativeAOD = YES;
+	if (_state != AODStateIdle) [self removeOverlay];
 }
 
 // Gọi sau khi iOS yêu cầu bật màn hình, phòng khi không nhận được báo hiệu ở trên.
@@ -490,32 +979,111 @@ static BOOL gProximityGuardInstalled = NO;
 	}];
 }
 
+// iOS vừa ra lệnh cho tấm nền trong lúc AOD đang chạy: giữ mức sáng, xem có phải iOS đang bật màn hình
+// không, rồi giữ lại đồng hồ và widget phòng khi iOS vừa dựng lại màn hình khóa.
+- (void)displayModeChanged {
+	[self reclaimPanelForAWhile];
+	[self after:0.1 run:^{
+		if ([self systemIsOn]) [self screenTurnedOn];
+	}];
+	for (NSNumber *delay in @[@0.5, @1.2]) {
+		[self after:delay.doubleValue run:^{
+			if (self->_state == AODStateShowing) [self->_stage hold];
+		}];
+	}
+}
+
+- (NSString *)reasonToStayOff {
+	if (!P.enabled) return @"đã tắt trong Cài đặt";
+	if (_nativeAOD) return @"AOD gốc của Apple đang lo phần này";
+	if (!AODPanelAvailable()) return @"không điều khiển được tấm nền";
+	if (AODCallIsActive()) return @"đang có cuộc gọi";
+	if (AODBatteryIsTooLow()) return @"pin dưới 20%";
+	return nil;
+}
+
+- (void)lockStateChanged:(int)token {
+	uint64_t locked = 0;
+	notify_get_state(token, &locked);
+	if (!locked) _lockedAt = 0;
+	else if (_lockedAt == 0) _lockedAt = CFAbsoluteTimeGetCurrent();
+}
+
+// Khi khóa máy từ trong ứng dụng, iOS có thể khóa xong ngay trước lúc báo tắt màn hình. Chỉ coi là
+// đang ở màn hình khóa nếu máy đã khóa từ trước đó một lúc.
+- (BOOL)wasOnLockScreen {
+	return AODDeviceIsLocked() && _lockedAt > 0 && CFAbsoluteTimeGetCurrent() - _lockedAt > 0.4;
+}
+
+// iOS bắt đầu tắt màn hình. Vào AOD ngay từ đây để tấm nền không tối đi nhịp nào.
+- (void)screenWillTurnOff {
+	if (_state != AODStateIdle) return;
+	_session++;  // hủy lưới an toàn của lần bật trước nếu nó còn đang chờ
+	if ([self reasonToStayOff]) return;
+	if (Sys.objectNear && Sys.objectNear()) return;  // đang áp máy vào tai: để iOS tắt thật
+	_turningOffSince = CFAbsoluteTimeGetCurrent();
+	[self enterPending];
+	[self keepPanelLit];
+	[self reclaimPanelForAWhile];
+	[self showBlackWindowAnimated:YES];
+
+	// Đang ở màn hình khóa: đồng hồ và widget đứng yên, mọi thứ phía sau chìm vào đen.
+	if (P.style == AODStyleApple && [self wasOnLockScreen]) [_stage raiseFromLockScreen:YES];
+	[self after:0.35 run:^{ [self tryToShow]; }];
+}
+
 - (void)screenTurnedOff {
 	if (_state == AODStateShowing) {
 		// iOS vừa tắt tấm nền thêm lần nữa trong lúc AOD đang hiện.
 		[self lightPanelWithFade:0.3f];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
-		return;
+	} else if (_state == AODStatePending && gKeepPanelLit) {
+		// Đường liền mạch: tấm nền vẫn sáng. Bật lại cho chắc, phòng khi iOS ngắt bằng cách khác.
+		[self lightPanelWithFade:0.2f];
+	} else if (_state == AODStateIdle) {
+		NSString *reason = [self reasonToStayOff];
+		if (reason) {
+			AODLog(@"không hiện AOD: %@", reason);
+			if (Sys.setBlanked && !_nativeAOD && !AODScreenIsOn()) Sys.setBlanked(true);  // chắc chắn là tắt hẳn
+			return;
+		}
+		[self enterPending];
+		[self after:0.35 run:^{ [self tryToShow]; }];
 	}
-	if (_state != AODStateIdle || !P.enabled || !AODPanelAvailable() || AODCallIsActive()) return;
+}
+
+- (void)enterPending {
 	_state = AODStatePending;
 	_session++;
 	_attempts = 0;
+	_relights = 0;
 	[self holdPower];
-	[self after:0.35 run:^{ [self tryToShow]; }];
 }
 
 - (void)screenTurnedOn {
+	_turningOffSince = 0;
+	_nativeAOD = NO;
 	if (_state != AODStateIdle) [self removeOverlay];
 	if (!_touchedPanel) return;
 	_touchedPanel = NO;
 
+	// Nếu sau 0,35 giây tấm nền vẫn nằm yên đúng mức AOD, nghĩa là lệnh nâng sáng của iOS đã bị lệnh
+	// giữ mức AOD đè mất: nâng sáng thay iOS.
+	[self after:0.35 run:^{
+		if (!AODScreenIsOn() || !AODPanelIsDim() || fabsf(Sys.getFactor() - gPanelFactor) > 0.02f) return;
+		AODLog(@"nâng sáng thay iOS");
+		AODPanelOn(1.0f, 0.2f);
+	}];
+
 	// Lưới an toàn: iOS đã bật màn hình thì tấm nền phải sáng bình thường. Chỉ can thiệp khi hai lần
 	// đo cách nhau 0,6 giây đều thấy tối, để không phá hiệu ứng mờ dần của chính iOS.
 	[self after:1.0 run:^{
-		if (!AODScreenIsOn()) return;
-		Sys.setBlanked(false);
-		if (!AODPanelIsDim()) return;
+		if (!AODScreenIsOn()) {
+			// iOS đã tắt lại ngay trong lúc tweak trả màn hình: xử lý như vừa nhận tin tắt màn hình.
+			if (self->_state == AODStateIdle) [self screenTurnedOff];
+			return;
+		}
+		if (!AODPanelIsDim()) return Sys.setBlanked(false);
 		[self after:0.6 run:^{
 			if (!AODScreenIsOn() || !AODPanelIsDim()) return;
 			AODLog(@"cứu hộ: tấm nền mới sáng %.2f, đưa về 1.0", Sys.getFactor());
@@ -528,47 +1096,66 @@ static BOOL gProximityGuardInstalled = NO;
 
 - (void)tryToShow {
 	if (_state != AODStatePending) return;
-	if (AODScreenIsOn()) return [self cancelPending:@"màn hình đã bật lại"];
-	if (!AODDeviceIsLocked()) {
-		if (++_attempts >= 8) return [self cancelPending:@"máy chưa khóa"];
-		return [self after:0.25 run:^{ [self tryToShow]; }];
+	BOOL screenIsOn = AODScreenIsOn();
+	if (screenIsOn && !gKeepPanelLit) return [self cancelPending:@"màn hình đã bật lại"];
+
+	// Chờ iOS tắt màn hình và khóa máy xong, rồi chờ màn hình khóa được dựng xong.
+	BOOL ready = !screenIsOn && AODDeviceIsLocked();
+	if (ready && P.style == AODStyleApple && !_stage.raised && _attempts < 14) ready = [_stage raiseFromLockScreen:NO];
+	if (!ready) {
+		if (++_attempts < 24) return [self after:0.1 run:^{ [self tryToShow]; }];
+		if (screenIsOn) {
+			AODLog(@"iOS không tắt màn hình nữa");
+			return [self screenTurnedOn];
+		}
+		return [self cancelPending:@"máy chưa khóa"];
 	}
-	if (AODCallIsActive()) return [self cancelPending:@"đang có cuộc gọi"];
-	if (AODBatteryIsTooLow()) return [self cancelPending:@"pin dưới 20%"];
+	NSString *reason = [self reasonToStayOff];
+	if (reason) return [self cancelPending:reason];
 	[self show];
 }
 
 - (void)cancelPending:(NSString *)reason {
+	if (gKeepPanelLit) return [self stop:reason];
 	AODLog(@"không hiện AOD: %@", reason);
 	_state = AODStateIdle;
 	_session++;
+	[_stage lowerSilently];
 	[self releasePower];
 }
 
 - (void)show {
+	BOOL panelIsLit = gKeepPanelLit;
 	_state = AODStateShowing;
 	_session++;
 	_relights = 0;
-	[self buildWindow];
-	[_face refresh];
+	if (!_window) [self showBlackWindowAnimated:NO];
+	if (!_stage.raised) [self showFaceAnimated:panelIsLit];
+	[self refreshContent];
 	_lastShift = CFAbsoluteTimeGetCurrent();
-	if (P.pixelShift) [_face shift];
-	_window.hidden = NO;
+	if (P.pixelShift) [self shiftContent];
 	[CATransaction flush];
 
-	// Đợi lớp phủ được vẽ xong rồi mới bật tấm nền, tránh lóe màn hình khóa.
-	[self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];
-	[self after:1.2 run:^{ [self verifyPanel]; }];
+	[self keepPanelLit];
+	if (panelIsLit) AODReclaimPanel(0.3f);
+	else [self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];  // đợi nền đen được vẽ xong rồi mới bật
+	[self after:0.5 run:^{ [self->_stage hold]; }];
+	[self after:1.2 run:^{
+		[self->_stage hold];
+		[self->_stage recordLayout];
+		[self verifyPanel];
+	}];
 
 	[self scheduleClock];
 	[self startSensors];
 	if (P.duration > 0) {
 		_stopTimer = [NSTimer scheduledTimerWithTimeInterval:P.duration target:self selector:@selector(durationElapsed) userInfo:nil repeats:NO];
 	}
-	AODLog(@"hiện AOD: hệ số sáng %.3f, thời lượng %lds", AODPanelFactor(), (long)P.duration);
+	AODLog(@"hiện AOD: %@, %@, hệ số sáng %.3f, thời lượng %lds", _stage.raised ? @"màn hình khóa thật" : @"đồng hồ tối giản",
+		panelIsLit ? @"liền mạch" : @"bật lại sau khi tắt", gPanelFactor, (long)P.duration);
 }
 
-- (void)buildWindow {
+- (void)showBlackWindowAnimated:(BOOL)animated {
 	UIScreen *screen = [UIScreen mainScreen];
 	UIWindowScene *scene = nil;
 	Class systemScene = objc_getClass("SBWindowScene");
@@ -579,20 +1166,47 @@ static BOOL gProximityGuardInstalled = NO;
 	}
 	_window = scene ? [[AODWindow alloc] initWithWindowScene:scene] : [[AODWindow alloc] initWithFrame:screen.bounds];
 	_window.frame = screen.bounds;
-	_window.windowLevel = 100000.0;
+	_window.windowLevel = kBlackLevel;
 	_window.backgroundColor = [UIColor blackColor];
 	_window.userInteractionEnabled = NO;
-
 	AODViewController *controller = [AODViewController new];
-	_face = [[AODFaceView alloc] initWithFrame:screen.bounds];
-	_face.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
-	controller.view = _face;
+	controller.view.backgroundColor = [UIColor blackColor];
 	_window.rootViewController = controller;
+
+	_window.alpha = animated ? 0.0 : 1.0;
+	_window.hidden = NO;
+	AODWindow *window = _window;
+	if (animated) [UIView animateWithDuration:0.45 animations:^{ window.alpha = 1.0; } completion:nil];
 }
 
-// iOS đang bật màn hình: gỡ lớp phủ, không đụng tới tấm nền nữa.
+- (void)showFaceAnimated:(BOOL)animated {
+	if (P.style == AODStyleApple) AODLog(@"chưa lấy được màn hình khóa thật, dùng đồng hồ tối giản");
+	UIView *root = _window.rootViewController.view;
+	AODFaceView *face = [[AODFaceView alloc] initWithFrame:[UIScreen mainScreen].bounds];
+	face.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
+	[root addSubview:face];
+	_face = face;
+	if (!animated) return;
+	face.alpha = 0.0;
+	[UIView animateWithDuration:0.3 animations:^{ face.alpha = 1.0; } completion:nil];
+}
+
+- (void)refreshContent {
+	[_face refresh];
+	if (!_stage.raised) return;
+	[_stage updateClock];
+	[_stage hold];
+}
+
+- (void)shiftContent {
+	[_face shift];
+	[_stage shift];
+}
+
+// iOS đang bật màn hình: gỡ nền đen và trả lại màn hình khóa, không đụng tới tấm nền nữa.
 - (void)removeOverlay {
-	BOOL visible = _state == AODStateShowing || _state == AODStateClosing;
+	BOOL visible = _state != AODStateCovered && gKeepPanelLit;
+	gKeepPanelLit = NO;
 	_state = AODStateIdle;
 	_session++;
 	[self stopTimers];
@@ -601,7 +1215,7 @@ static BOOL gProximityGuardInstalled = NO;
 	_window = nil;
 	_face = nil;
 	if (visible) {
-		[UIView animateWithDuration:0.25 animations:^{
+		[UIView animateWithDuration:0.2 animations:^{
 			window.alpha = 0.0;
 		} completion:^(BOOL finished) {
 			window.hidden = YES;
@@ -609,6 +1223,7 @@ static BOOL gProximityGuardInstalled = NO;
 	} else {
 		window.hidden = YES;
 	}
+	[_stage lowerForWake];
 	[self releasePower];
 	AODLog(@"trả lại màn hình khóa gốc");
 }
@@ -616,8 +1231,8 @@ static BOOL gProximityGuardInstalled = NO;
 // Tắt AOD khi iOS vẫn đang ở trạng thái tắt màn hình (hết giờ, pin yếu, tắt trong Cài đặt).
 - (void)stop:(NSString *)reason {
 	if (_state == AODStateIdle || _state == AODStateClosing) return;
-	if (AODScreenIsOn()) return [self screenTurnedOn];
-	if (_state == AODStatePending) return [self cancelPending:reason];
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (_state == AODStatePending && !gKeepPanelLit) return [self cancelPending:reason];
 	AODLog(@"tắt AOD: %@", reason);
 	_state = AODStateClosing;
 	[self stopTimers];
@@ -628,6 +1243,7 @@ static BOOL gProximityGuardInstalled = NO;
 		self->_window.hidden = YES;
 		self->_window = nil;
 		self->_face = nil;
+		[self->_stage lowerSilently];
 		[self releasePower];
 	}];
 }
@@ -638,20 +1254,37 @@ static BOOL gProximityGuardInstalled = NO;
 
 #pragma mark Tấm nền
 
-- (void)lightPanelWithFade:(float)fade {
-	if (AODScreenIsOn()) return [self screenTurnedOn];
+// Từ đây, mọi lệnh làm tối hoặc ngắt tấm nền của iOS đều được đưa về mức sáng AOD.
+- (void)keepPanelLit {
 	_touchedPanel = YES;
-	_currentFactor = AODPanelFactor();
-	AODPanelOn(_currentFactor, fade);
+	gPanelFactor = AODPanelFactor();
+	gKeepPanelLit = YES;
+}
+
+// Lệnh làm tối của iOS có thể tới nơi trễ hơn lệnh của tweak vài phần trăm giây, nên đặt lại vài lần.
+// Tấm nền đang trên đường giảm từ sáng xuống mức AOD, nên việc này không nhìn thấy được.
+- (void)reclaimPanelForAWhile {
+	for (NSNumber *delay in @[@0.05, @0.15, @0.35]) {
+		dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay.doubleValue * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+			AODReclaimPanel(0.35f);
+		});
+	}
+}
+
+- (void)lightPanelWithFade:(float)fade {
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	[self keepPanelLit];
+	AODPanelOn(gPanelFactor, fade);
 }
 
 // Mờ dần về đen rồi ngắt tín hiệu hiển thị. Nếu iOS bật màn hình trong lúc đó thì tự hủy.
 - (void)darkenPanelThen:(dispatch_block_t)completion {
 	_session++;
 	_touchedPanel = YES;
+	gKeepPanelLit = NO;
 	AODSetPanelFactor(0.0f, 0.3f);
 	[self after:0.45 run:^{
-		if (AODScreenIsOn()) return [self screenTurnedOn];
+		if ([self systemIsOn]) return [self screenTurnedOn];
 		Sys.setBlanked(true);
 		if (completion) completion();
 	}];
@@ -661,11 +1294,11 @@ static BOOL gProximityGuardInstalled = NO;
 // vẫn không được thì đổi sang hàm đặt độ sáng còn lại.
 - (void)verifyPanel {
 	if (_state != AODStateShowing) return;
-	if (AODScreenIsOn()) return [self screenTurnedOn];
+	if ([self systemIsOn]) return [self screenTurnedOn];
 	Sys.setBlanked(false);
 	if (!Sys.getFactor) return;
 	float factor = Sys.getFactor();
-	AODLog(@"tấm nền: hệ số thực tế %.3f (mong muốn %.3f)", factor, _currentFactor);
+	AODLog(@"tấm nền: hệ số thực tế %.3f (mong muốn %.3f)", factor, gPanelFactor);
 	if (factor > 0.0f || _relights >= 3) return;
 	if (++_relights >= 2 && Sys.setFactorSilently) {
 		gUseSilentSetter = !gUseSilentSetter;
@@ -691,17 +1324,17 @@ static BOOL gProximityGuardInstalled = NO;
 
 - (void)clockTick {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if (AODScreenIsOn()) return [self screenTurnedOn];
+	if ([self systemIsOn]) return [self screenTurnedOn];
 	if (_state == AODStateShowing) {
-		[_face refresh];
+		[self refreshContent];
 		CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
 		if (P.pixelShift && now - _lastShift >= P.shiftInterval - 0.5) {
 			_lastShift = now;
-			[_face shift];
+			[self shiftContent];
 		}
 		// Cập nhật theo độ sáng tự động của iOS, và phòng khi tấm nền bị tắt giữa chừng.
 		float wanted = AODPanelFactor();
-		if (fabsf(wanted - _currentFactor) > 0.1f * _currentFactor || (Sys.getFactor && Sys.getFactor() <= 0.0f)) {
+		if (fabsf(wanted - gPanelFactor) > 0.1f * gPanelFactor || (Sys.getFactor && Sys.getFactor() <= 0.0f)) {
 			[self lightPanelWithFade:1.0f];
 		}
 	}
@@ -766,7 +1399,7 @@ static BOOL gProximityGuardInstalled = NO;
 
 - (void)sensorTick {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if (AODScreenIsOn()) return [self screenTurnedOn];
+	if ([self systemIsOn]) return [self screenTurnedOn];
 
 	BOOL pocket = NO, near = NO, faceDown = NO;
 	if (_pocketMonitor) {
@@ -801,7 +1434,7 @@ static BOOL gProximityGuardInstalled = NO;
 	[_napTimer invalidate];
 	_napTimer = nil;
 	[self holdPower];
-	[_face refresh];
+	[self refreshContent];
 	[self lightPanelWithFade:0.4f];
 	[self after:1.0 run:^{ [self verifyPanel]; }];
 	[self scheduleClock];
@@ -830,22 +1463,15 @@ static BOOL gProximityGuardInstalled = NO;
 // Khi màn hình tắt, iOS tạm ngưng cảm biến tiệm cận bằng một cờ trong "assertion" hiện hành.
 // Chỉ đổi đúng cờ đó rồi nhờ iOS tính lại; chế độ chạm để đánh thức giữ nguyên.
 - (void)setProximitySuspended:(BOOL)suspended {
-	SBBacklightController *backlight = AODBacklight();
-	Ivar current = class_getInstanceVariable(object_getClass(backlight), "_currentHIDUISensorModeAssertion");
-	id assertion = current ? object_getIvar(backlight, current) : nil;
+	id assertion = AODObjectIvar(AODBacklight(), "_currentHIDUISensorModeAssertion");
 	Class assertionClass = objc_getClass("SBHIDUISensorModeAssertion");
 	if (!assertionClass || ![assertion isKindOfClass:assertionClass]) return;
 
-	Ivar flag = class_getInstanceVariable(assertionClass, "_suspendProximitySensor");
-	Ivar owner = class_getInstanceVariable(assertionClass, "_sensorModeController");
-	const char *type = flag ? ivar_getTypeEncoding(flag) : NULL;
-	if (!type || (type[0] != 'B' && type[0] != 'c') || !owner) return;
-	SBHIDUISensorModeController *controller = object_getIvar(assertion, owner);
-	if (![controller respondsToSelector:@selector(_reevaluateLockStateForSource:)]) return;
-
-	BOOL *value = (BOOL *)((uint8_t *)(__bridge void *)assertion + ivar_getOffset(flag));
-	if (*value == suspended) return;
-	*value = suspended;
+	BOOL *flag = AODBoolIvar(assertion, "_suspendProximitySensor");
+	SBHIDUISensorModeController *controller = AODObjectIvar(assertion, "_sensorModeController");
+	if (!flag || ![controller respondsToSelector:@selector(_reevaluateLockStateForSource:)]) return;
+	if (*flag == suspended) return;
+	*flag = suspended;
 	[controller _reevaluateLockStateForSource:0];
 }
 
@@ -877,13 +1503,14 @@ static BOOL gProximityGuardInstalled = NO;
 }
 
 - (void)copyLog {
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X 1.0.0 - iOS %@ - trạng thái %ld\n", [UIDevice currentDevice].systemVersion, (long)_state];
-	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d\n",
+	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X 2.0.0 - iOS %@ - trạng thái %ld\n", [UIDevice currentDevice].systemVersion, (long)_state];
+	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
-		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled];
-	[report appendFormat:@"Cài đặt: bật=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d\n\n",
-		P.enabled, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
-	[report appendString:[gLog componentsJoinedByString:@"\n"] ?: @""];
+		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];
+	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d\n\n",
+		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
+	[report appendString:AODLogText()];
+	[report appendFormat:@"\n\nMàn hình khóa lúc hiện AOD gần nhất:\n%@", [_stage layoutDescription]];
 	[UIPasteboard generalPasteboard].string = report;
 }
 
@@ -897,6 +1524,34 @@ static void AODPreferencesNotification(CFNotificationCenterRef center, void *obs
 
 static void AODCopyLogNotification(CFNotificationCenterRef center, void *observer, CFStringRef name, const void *object, CFDictionaryRef info) {
 	[[AODManager shared] copyLog];
+}
+
+// Tấm nền: chỉ giữ sáng khi AOD đang chạy (gKeepPanelLit), còn lại để iOS làm như bình thường.
+%group BacklightBlank
+%hook BLSHBacklightOSInterfaceProvider
+- (void)setCABlanked:(BOOL)blanked {
+	if (blanked && AODHoldBlank(self)) return;
+	%orig;
+}
+%end
+%end
+
+%group BacklightMode
+%hook BLSHBacklightOSInterfaceProvider
+- (void)transitionToDisplayMode:(long long)mode withDuration:(double)duration {
+	%orig;
+	AODDisplayModeChanged(mode, duration);
+}
+%end
+%end
+
+static NSString *AODInstallBacklightHooks(void) {
+	Class provider = objc_getClass("BLSHBacklightOSInterfaceProvider");
+	BOOL blank = provider && class_getInstanceMethod(provider, @selector(setCABlanked:));
+	BOOL mode = provider && class_getInstanceMethod(provider, @selector(transitionToDisplayMode:withDuration:));
+	if (blank) %init(BacklightBlank);
+	if (mode) %init(BacklightMode);
+	return [NSString stringWithFormat:@"%d/%d", blank, mode];
 }
 
 %group Core

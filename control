@@ -1,9 +1,9 @@
 Package: com.aodx.tweak
 Name: AOD X
-Version: 1.0.0
+Version: 2.0.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
-Description: Always-On Display toi gian cho iPhone X (OLED) tren iOS 16, ban RootHide.
+Description: Always-On Display cho iPhone X (OLED) tren iOS 16, ban RootHide. Giu dong ho va widget that cua man hinh khoa tren nen den.
 Maintainer: AOD X
 Author: AOD X
 Depends: mobilesubstrate, preferenceloader

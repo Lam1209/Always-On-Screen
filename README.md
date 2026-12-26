@@ -2,11 +2,16 @@
 
 Mã nguồn tweak **AOD X**: Always-On Display cho iPhone X (OLED, A11) trên iOS 16, bản RootHide.
 
-Khóa máy là hiện giờ, ngày, phần trăm pin trên nền đen tuyệt đối. Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.
+Có hai kiểu, chọn trong **Cài đặt → AOD X**:
+
+- **Giống Apple** (mặc định): khi khóa máy, hình nền zoom nhẹ rồi chìm vào đen, còn đồng hồ và widget thật của màn hình khóa được giữ nguyên. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
+- **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
+
+Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.
 
 ## Cài đặt
 
-Cần có: Dopamine bản RootHide đang jailbreak, **ElleKit** và **PreferenceLoader** cài từ Sileo. Hãy gỡ các tweak AOD khác (ví dụ SimpleAOD) trước, tránh hai tweak cùng điều khiển màn hình.
+Cần có: Dopamine bản RootHide đang jailbreak, **ElleKit** và **PreferenceLoader** cài từ Sileo. Hãy gỡ các tweak AOD khác (NativeAOD, ForceAOD, SimpleAOD...) trước khi dùng. Nếu NativeAOD hoặc ForceAOD vẫn đang bật AOD gốc của Apple, tweak này tự nhường và không hiện gì.
 
 1. Mở **Releases** của repo này, tải file `.deb` mới nhất về ứng dụng Tệp.
 2. Trong Tệp, giữ vào file `.deb` → **Chia sẻ** → chọn **Sileo** → cài → **Respring**.
@@ -52,9 +57,17 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 - **Vẫn không được:** khởi động lại máy. Máy trở về trạng thái chưa jailbreak, không tweak nào chạy. Mở Dopamine, tắt **Tweak Injection**, jailbreak lại rồi gỡ AOD X.
 - **AOD không hiện hoặc chạy sai:** khóa máy cho lỗi xảy ra, mở lại, vào **Cài đặt → AOD X → Sao chép nhật ký chẩn đoán** rồi dán ra ghi chú.
 
+## Bản 2 hoạt động thế nào
+
+1. iOS báo sắp tắt màn hình. Tweak giữ tấm nền sáng ở mức AOD thay vì để nó tối hẳn, nên không có nhịp tối nào.
+2. Một cửa sổ đen hiện dần ngay phía sau cửa sổ màn hình khóa thật. Mọi nhánh giao diện không chứa đồng hồ hay widget được làm mờ về 0.
+3. Phần ẩn/hiện dùng animation đè lên, không sửa thuộc tính của iOS. Khi mở máy chỉ cần gỡ ra là màn hình khóa về đúng như cũ.
+4. Với iOS, màn hình vẫn đang "tắt", nên khóa máy, Face ID và chạm để đánh thức không bị đụng tới.
+
 ## Cần biết
 
-- Độ sáng AOD tính theo phần trăm độ sáng hiện tại của máy, có mức sàn để ban đêm vẫn đọc được.
+- Kiểu Giống Apple: widget giữ nội dung lúc khóa máy và cập nhật lại khi mở màn hình. Thông báo và trình phát nhạc bị ẩn; bật **Hiện cả thông báo và nhạc** nếu muốn giữ.
+- Độ sáng AOD tính theo phần trăm độ sáng hiện tại của máy, có mức sàn để ban đêm vẫn đọc được. Mặc định 12%; muốn dịu như AOD gốc của Apple thì kéo xuống khoảng 4%.
 - iPhone X không có tấm nền tần số quét 1 Hz như các máy có AOD của Apple, nên AOD tốn pin hơn các máy đó.
 - Trong túi quá 1 phút, máy được ngủ hẳn để đỡ tốn pin. Lấy máy ra, AOD hiện lại ở lần máy thức kế tiếp.
 - Tweak không lưu file nào và không dùng đường dẫn cố định. Nhật ký chỉ nằm trong RAM.
