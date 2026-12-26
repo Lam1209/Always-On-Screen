@@ -1,5 +1,9 @@
 # Thay đổi
 
+## 2.2.0
+- Khóa máy từ Màn hình chính hoặc ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên, rồi màn hình mới chìm vào đen.
+- Hình nền không phóng nữa. Đồng hồ, ngày, widget và thông báo chỉ lùi rất nhẹ.
+
 ## 2.1.1
 - Khi khóa máy, hình nền tiến lại gần rồi chìm vào đen, còn đồng hồ, ngày và widget lùi ra xa một chút.
 

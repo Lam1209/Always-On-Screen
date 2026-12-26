@@ -1,4 +1,4 @@
-Lock your iPhone and the wallpaper zooms in, then fades to black. The real Lock Screen clock, date and widgets stay visible, including clocks drawn by other tweaks such as Liquid (Gl)ass.
+Lock your iPhone and the wallpaper fades to black. The real Lock Screen clock, date and widgets stay visible, including clocks drawn by other tweaks such as Liquid (Gl)ass.
 
 ### Features
 - **Apple-like style:** real clock and widgets on true black.

@@ -8,7 +8,7 @@ Tác giả: **Law**. Made with Claude.
 
 Có hai kiểu, chọn trong **Cài đặt → AOD X**:
 
-- **Giống Apple** (mặc định): khi khóa máy, hình nền tiến lại gần rồi chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi ra xa một chút và ở lại. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
+- **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì biểu tượng mờ đi, đồng hồ hiện lên, rồi màn hình mới chìm vào đen. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
 - **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
 
 Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.
@@ -97,7 +97,7 @@ repo/                        repo Sileo: build.py dựng trang, index.html, ph�
 
 ## English
 
-**AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper zooms in and fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
+**AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
 
 Add https://lam1209.github.io/Always-X/ to Sileo, or download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
 

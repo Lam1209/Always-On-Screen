@@ -1,4 +1,4 @@
-Khóa máy, hình nền tiến lại gần rồi chìm vào đen. Đồng hồ, ngày và widget thật của màn hình khóa ở lại, kể cả đồng hồ do tweak khác vẽ như Liquid (Gl)ass.
+Khóa máy, hình nền chìm vào đen. Đồng hồ, ngày và widget thật của màn hình khóa ở lại, kể cả đồng hồ do tweak khác vẽ như Liquid (Gl)ass.
 
 ### Tính năng
 - **Giống Apple:** giữ đồng hồ và widget thật trên nền đen tuyệt đối.

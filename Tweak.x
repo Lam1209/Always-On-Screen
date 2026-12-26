@@ -3,9 +3,9 @@
 //
 //  Kiểu "Giống Apple" (mặc định)
 //    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.
-//    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền
-//       tiến lại gần rồi chìm vào đen, còn đồng hồ, ngày và widget thật lùi ra xa một chút và ở
-//       lại, kể cả đồng hồ do tweak khác vẽ.
+//    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền chìm
+//       vào đen, còn đồng hồ, ngày, widget thật lùi rất nhẹ và ở lại, kể cả đồng hồ do tweak khác
+//       vẽ. Khóa từ Màn hình chính: biểu tượng mờ đi, đồng hồ hiện lên, rồi mới chìm vào đen.
 //    3. iOS bật màn hình: nền đen tan đi, hình nền hiện lại.
 //  Kiểu "Tối giản": đồng hồ mảnh, ngày và phần trăm pin do tweak tự vẽ trên nền đen.
 //
@@ -56,10 +56,6 @@
 
 @interface CSProminentDisplayViewController : UIViewController
 - (void)setDisplayDate:(NSDate *)date;
-@end
-
-@interface SBWallpaperController : NSObject
-+ (instancetype)sharedInstance;
 @end
 
 // Khung chứa hàng widget của màn hình khóa.
@@ -489,10 +485,10 @@ static BOOL AODBatteryIsTooLow(void) {
 
 static const CGFloat kBlackLevel = 99999.0;   // cửa sổ đen: trên mọi cửa sổ khác của iOS
 static const CGFloat kCoverLevel = 100000.0;  // màn hình khóa: ngay trên cửa sổ đen
-// Khi tắt máy: hình nền tiến lại gần rồi mờ đi, còn đồng hồ, ngày, widget và thông báo lùi ra xa một chút.
-static const CGFloat kWallpaperZoom = 1.07;
-static const CGFloat kClockZoom = 0.93;
-static const CFTimeInterval kZoomDuration = 0.5;
+static const CGFloat kClockZoom = 0.97;        // cụm đồng hồ lùi rất nhẹ khi màn hình chìm vào đen
+static const CFTimeInterval kSinkTime = 0.5;   // màn hình khóa chìm vào đen
+static const CFTimeInterval kFrontTime = 0.2;  // khóa từ Màn hình chính: biểu tượng, ứng dụng mờ đi
+static const CFTimeInterval kClockTime = 0.2;  // rồi đồng hồ hiện lên
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
 
@@ -550,13 +546,6 @@ static UIViewController *AODClockDisplay(void) {
 	return AODPart(AODClockView(), @selector(prominentDisplayViewController), "_prominentDisplayViewController", [UIViewController class]);
 }
 
-static CALayer *AODWallpaperLayer(void) {
-	Class cls = objc_getClass("SBWallpaperController");
-	id controller = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
-	UIView *window = AODObjectIvar(controller, "_wallpaperWindow");
-	return [window isKindOfClass:[UIView class]] ? window.layer : nil;
-}
-
 #pragma mark - Widget của màn hình khóa
 
 // Khi màn hình tắt, iOS báo "screenOff" cho khung chứa widget và khung này gỡ nội dung của từng widget.
@@ -608,6 +597,9 @@ static void AODTurnWidgets(BOOL off) {
 - (void)hold;
 - (void)updateClock;
 - (void)shift;
+- (void)hideUntilRaised;
+- (void)stopWaiting;
+- (void)stepBack;
 - (void)lowerForWake;
 - (void)lowerSilently;
 - (void)recordLayout;
@@ -619,7 +611,7 @@ static void AODTurnWidgets(BOOL off) {
 	CGFloat _originalLevel;
 	NSHashTable<CALayer *> *_hiddenLayers, *_shownLayers;
 	NSHashTable<UIView *> *_unhiddenViews;
-	BOOL _lowering;
+	BOOL _lowering, _waiting;
 	CADisplayLink *_wakeLink;
 	CFTimeInterval _wakeStart;
 	NSUInteger _generation;
@@ -651,6 +643,27 @@ static void AODTurnWidgets(BOOL off) {
 
 #pragma mark Đưa lên
 
+// Khóa máy từ Màn hình chính: giấu màn hình khóa cho tới lúc đồng hồ được phép hiện lên.
+- (void)hideUntilRaised {
+	UIWindow *window = AODCoverSheet().viewIfLoaded.window;
+	if (_raised || !window) return;
+	_coverWindow = window;
+	_waiting = YES;
+	AODHold(window.layer, kShow, @"opacity", @0, @0, 0.0);
+}
+
+- (void)stopWaiting {
+	if (!_waiting) return;
+	_waiting = NO;
+	if (!_raised) [_coverWindow.layer removeAnimationForKey:kShow];
+}
+
+// Cả cụm đồng hồ, ngày, widget, thông báo lùi nhẹ ra xa, rồi giữ nguyên cỡ đó tới khi mở máy.
+- (void)stepBack {
+	CALayer *layer = _coverWindow.layer;
+	if (_raised && ![layer animationForKey:kZoom]) AODHold(layer, kZoom, @"transform.scale", @1, @(kClockZoom), kSinkTime);
+}
+
 // Trả về NO nếu màn hình khóa chưa sẵn sàng (chưa được dựng xong, hoặc bản iOS này khác cấu trúc).
 - (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen {
 	[self finishLowering];
@@ -658,6 +671,7 @@ static void AODTurnWidgets(BOOL off) {
 	UIWindow *window = AODCoverSheet().viewIfLoaded.window;
 	if (!window || window.hidden || !self.viewsToKeep.count) return NO;
 
+	[self stopWaiting];
 	_raised = YES;
 	_coverWindow = window;
 	_originalLevel = window.windowLevel;
@@ -666,15 +680,10 @@ static void AODTurnWidgets(BOOL off) {
 	[self updateClock];
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
 
-	// Từ màn hình khóa: đồng hồ luôn sáng rõ. Từ ứng dụng: cả cụm hiện dần trên nền đen.
+	// Từ màn hình khóa: đồng hồ luôn sáng rõ. Từ nơi khác: cả cụm hiện dần.
 	if (fromLockScreen) AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
-	else AODHold(window.layer, kShow, @"opacity", @0, @1, 0.35);
+	else AODHold(window.layer, kShow, @"opacity", @0, @1, kClockTime);
 	window.windowLevel = kCoverLevel;
-
-	// Đồng hồ lùi xa cùng nhịp với hình nền tiến gần, rồi giữ nguyên cỡ đó tới khi mở máy.
-	AODHold(window.layer, kZoom, @"transform.scale", @1, @(kClockZoom), kZoomDuration);
-	CALayer *wallpaper = AODWallpaperLayer();
-	if (wallpaper) AODHold(wallpaper, kZoom, @"transform.scale", @1, @(kWallpaperZoom), fromLockScreen ? kZoomDuration : 0.0);
 	return YES;
 }
 
@@ -815,13 +824,13 @@ static void AODTurnWidgets(BOOL off) {
 // iOS đang bật màn hình: các phần đã ẩn hiện dần trở lại.
 - (void)lowerForWake {
 	gKeepWidgets = NO;  // iOS sắp tự báo cho widget là màn hình đã bật
+	[self stopWaiting];
 	if (!_raised) return;
 	_raised = NO;
 	_lowering = YES;
 	[self updateClock];
 	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
 	[_hiddenLayers removeAllObjects];
-	AODRelease(AODWallpaperLayer(), kZoom, @"transform.scale", 0.35);
 	AODRelease(_coverWindow.layer, kZoom, @"transform.scale", 0.35);
 
 	CALayer *root = _coverWindow.layer;
@@ -861,6 +870,7 @@ static void AODTurnWidgets(BOOL off) {
 // Kết thúc AOD khi màn hình vẫn tắt: trả mọi thứ về ngay, không cần hiệu ứng.
 - (void)lowerSilently {
 	[self finishLowering];
+	[self stopWaiting];
 	[self restWidgets];
 	if (!_raised) return;
 	_raised = NO;
@@ -869,7 +879,6 @@ static void AODTurnWidgets(BOOL off) {
 	[self releaseShownLayers];
 	for (UIView *view in _unhiddenViews.allObjects) view.hidden = YES;
 	[_unhiddenViews removeAllObjects];
-	[AODWallpaperLayer() removeAnimationForKey:kZoom];
 	[_coverWindow.layer removeAnimationForKey:kZoom];
 	_coverWindow.layer.sublayerTransform = CATransform3DIdentity;
 	[self restoreLevel];
@@ -952,7 +961,7 @@ static BOOL AODInstallWidgetHook(void);
 static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!gKeepPanelLit) return;
 	AODLog(@"iOS đổi chế độ tấm nền -> %lld trong %.2fs: giữ mức AOD", mode, duration);
-	AODReclaimPanel(0.4f);
+	AODReclaimPanel(gPanelFactor > 0.5f ? 0.03f : 0.4f);
 	dispatch_async(dispatch_get_main_queue(), ^{
 		[[AODManager shared] displayModeChanged];
 	});
@@ -969,6 +978,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _relitAt;   // lần bật lại gần nhất
 	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
+	BOOL _seamless;            // giữ được tấm nền sáng suốt lúc iOS tắt máy
+	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: đang chờ đồng hồ hiện xong mới chìm vào đen
+	CFAbsoluteTime _clockAt;   // lúc đồng hồ bắt đầu hiện lên
+	AODWindow *_front;         // ảnh Màn hình chính hoặc ứng dụng đang mờ đi
+	NSHashTable<CALayer *> *_frontLayers;
 	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
 	uint32_t _powerAssertion;
 	BOOL _holdingPower;
@@ -1020,6 +1034,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[UIDevice currentDevice].batteryMonitoringEnabled = YES;
 	_stage = [AODStage new];
 	NSString *hooks = AODInstallBacklightHooks();
+	_seamless = [hooks isEqualToString:@"1/1"];
 	BOOL widgets = AODInstallWidgetHook();
 
 	SBBacklightController *backlight = AODBacklight();
@@ -1127,15 +1142,100 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (Sys.objectNear && Sys.objectNear()) return;  // đang áp máy vào tai: để iOS tắt thật
 	_turningOffSince = CFAbsoluteTimeGetCurrent();
 	[self enterPending];
-	[self keepPanelLit];
-	[self reclaimPanelForAWhile];
-	[self showBlackWindowWithFade:0.45];
 	if (P.style == AODStyleApple) [_stage keepWidgets];  // trước khi iOS kịp gỡ nội dung widget
 
-	// Đang ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
-	if (P.style == AODStyleApple && [self wasOnLockScreen]) [_stage raiseFromLockScreen:YES];
+	if (P.style == AODStyleApple && _seamless && ![self wasOnLockScreen]) {
+		// Ở Màn hình chính hoặc trong ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên, rồi mới chìm vào đen.
+		_sinkPending = YES;
+		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  // giữ độ sáng đang có
+		[self keepPanelLit];
+		[self showBlackWindowWithFade:-1.0];
+		[self fadeFrontAway];
+		[_stage hideUntilRaised];
+		[self after:kFrontTime * 0.6 run:^{ [self revealClock]; }];
+		[self after:0.8 run:^{ [self sink]; }];
+	} else {
+		// Ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
+		[self keepPanelLit];
+		[self showBlackWindowWithFade:kSinkTime];
+		if (P.style == AODStyleApple && [self wasOnLockScreen] && [_stage raiseFromLockScreen:YES]) [_stage stepBack];
+	}
+	[self reclaimPanelForAWhile];
 	[self after:0.35 run:^{ [self tryToShow]; }];
 }
+
+#pragma mark Khóa máy từ Màn hình chính hoặc từ trong ứng dụng
+
+- (NSArray<UIWindow *> *)frontWindows {
+	NSMutableArray *front = [NSMutableArray array];
+	if (![UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) return front;
+	UIWindow *lockScreen = AODCoverSheet().viewIfLoaded.window;
+	for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
+		if (window == lockScreen || [window isKindOfClass:[AODWindow class]] || [NSStringFromClass([window class]) containsString:@"Wallpaper"]) continue;
+		[front addObject:window];
+	}
+	return front;
+}
+
+// Biểu tượng, Dock, thanh trạng thái hoặc ứng dụng mờ đi, để lại hình nền. iOS có thể dựng màn hình khóa
+// đè lên ngay lúc đó, nên một ảnh chụp tức thời của màn hình được đặt trên cùng và mờ đi cùng nhịp. Ảnh
+// chỉ nằm trong bộ nhớ và được bỏ ngay sau đó.
+- (void)fadeFrontAway {
+	_frontLayers = [NSHashTable weakObjectsHashTable];
+	CGRect bounds = [UIScreen mainScreen].bounds;
+	UIView *copy = [[UIScreen mainScreen] snapshotViewAfterScreenUpdates:NO];
+	if (copy && fabs(copy.bounds.size.width - bounds.size.width) < 1.0 && fabs(copy.bounds.size.height - bounds.size.height) < 1.0) {
+		AODWindow *front = [self windowWithColor:[UIColor clearColor] level:kBlackLevel - 1.0];
+		copy.frame = bounds;
+		[front.rootViewController.view addSubview:copy];
+		front.hidden = NO;
+		_front = front;
+		[UIView animateWithDuration:kFrontTime animations:^{ copy.alpha = 0.0; } completion:^(BOOL finished) {
+			front.hidden = YES;
+			if (self->_front == front) self->_front = nil;
+		}];
+	}
+	for (UIWindow *window in [self frontWindows]) {
+		AODHold(window.layer, @"aodx.front", @"opacity", @(window.layer.opacity), @0, kFrontTime);
+		[_frontLayers addObject:window.layer];
+	}
+}
+
+// Chỉ gọi khi nền đen đã kín hoặc khi máy được mở lại.
+- (void)restoreFront {
+	for (CALayer *layer in _frontLayers.allObjects) [layer removeAnimationForKey:@"aodx.front"];
+	_frontLayers = nil;
+	_front.hidden = YES;
+	_front = nil;
+	_sinkPending = NO;
+	[_stage stopWaiting];
+}
+
+// iOS khóa máy sau khi bấm nút một nhịp ngắn, nên hỏi liên tục để đồng hồ hiện lên ngay khi có thể.
+- (void)revealClock {
+	if (_state != AODStatePending || _stage.raised) return;
+	if (AODDeviceIsLocked() && [_stage raiseFromLockScreen:NO]) {
+		_clockAt = CFAbsoluteTimeGetCurrent();
+		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", _clockAt - _turningOffSince);
+		return;
+	}
+	[self after:0.03 run:^{ [self revealClock]; }];
+}
+
+// Màn hình khóa chìm vào đen: nền đen hiện dần, tấm nền hạ xuống mức AOD, đồng hồ lùi nhẹ.
+- (void)sink {
+	if (!_sinkPending) return;
+	_sinkPending = NO;
+	[self keepPanelLit];
+	AODReclaimPanel(kSinkTime);
+	[_stage stepBack];
+	AODWindow *window = _window;
+	[UIView animateWithDuration:kSinkTime animations:^{ window.alpha = 1.0; } completion:^(BOOL finished) {
+		if (self->_window == window) [self restoreFront];
+	}];
+}
+
+#pragma mark iOS đã tắt hoặc bật xong
 
 - (void)screenTurnedOff {
 	if (_state == AODStateShowing) {
@@ -1225,6 +1325,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODLog(@"không hiện AOD: %@", reason);
 	_state = AODStateIdle;
 	_session++;
+	[self restoreFront];
 	[_stage lowerSilently];
 	[self releasePower];
 }
@@ -1241,11 +1342,19 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (P.pixelShift) [self shiftContent];
 	[CATransaction flush];
 
+	if (_sinkPending) {
+		// Đồng hồ hiện xong thì chìm. Không có màn hình khóa thật thì đồng hồ nằm trên nền đen, nên chìm ngay.
+		NSTimeInterval left = _stage.raised ? MAX(0.0, _clockAt + kClockTime + 0.08 - CFAbsoluteTimeGetCurrent()) : 0.0;
+		[self after:left run:^{ [self sink]; }];
+	} else {
+		[_stage stepBack];
+	}
 	[self keepPanelLit];
 	if (panelIsLit) AODReclaimPanel(0.3f);
 	else [self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];  // đợi nền đen được vẽ xong rồi mới bật
 	[self after:0.5 run:^{ [self->_stage hold]; }];
 	[self after:1.2 run:^{
+		[self sink];
 		[self->_stage hold];
 		[self->_stage recordLayout];
 		[self verifyPanel];
@@ -1260,7 +1369,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		panelIsLit ? @"liền mạch" : @"bật lại sau khi tắt", gPanelFactor, (long)P.duration);
 }
 
-- (void)showBlackWindowWithFade:(NSTimeInterval)fade {
+- (AODWindow *)windowWithColor:(UIColor *)color level:(CGFloat)level {
 	UIScreen *screen = [UIScreen mainScreen];
 	UIWindowScene *scene = nil;
 	Class systemScene = objc_getClass("SBWindowScene");
@@ -1269,18 +1378,23 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		scene = (UIWindowScene *)candidate;
 		if (systemScene && [candidate isKindOfClass:systemScene]) break;
 	}
-	_window = scene ? [[AODWindow alloc] initWithWindowScene:scene] : [[AODWindow alloc] initWithFrame:screen.bounds];
-	_window.frame = screen.bounds;
-	_window.windowLevel = kBlackLevel;
-	_window.backgroundColor = [UIColor blackColor];
-	_window.userInteractionEnabled = NO;
+	AODWindow *window = scene ? [[AODWindow alloc] initWithWindowScene:scene] : [[AODWindow alloc] initWithFrame:screen.bounds];
+	window.frame = screen.bounds;
+	window.windowLevel = level;
+	window.backgroundColor = color;
+	window.userInteractionEnabled = NO;
 	AODViewController *controller = [AODViewController new];
-	controller.view.backgroundColor = [UIColor blackColor];
-	_window.rootViewController = controller;
+	controller.view.backgroundColor = color;
+	window.rootViewController = controller;
+	return window;
+}
 
-	_window.alpha = fade > 0.0 ? 0.0 : 1.0;
-	_window.hidden = NO;
-	AODWindow *window = _window;
+// fade > 0: hiện dần. 0: hiện ngay. Âm: để trong suốt, chờ -sink.
+- (void)showBlackWindowWithFade:(NSTimeInterval)fade {
+	AODWindow *window = [self windowWithColor:[UIColor blackColor] level:kBlackLevel];
+	_window = window;
+	window.alpha = fade == 0.0 ? 1.0 : 0.0;
+	window.hidden = NO;
 	if (fade > 0.0) [UIView animateWithDuration:fade animations:^{ window.alpha = 1.0; } completion:nil];
 }
 
@@ -1319,6 +1433,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODWindow *window = _window;
 	_window = nil;
 	_face = nil;
+	[self restoreFront];
 	if (visible) {
 		[UIView animateWithDuration:0.2 animations:^{
 			window.alpha = 0.0;
@@ -1348,6 +1463,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		self->_window.hidden = YES;
 		self->_window = nil;
 		self->_face = nil;
+		[self restoreFront];
 		[self->_stage lowerSilently];
 		[self releasePower];
 	}];
@@ -1362,16 +1478,17 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 // Từ đây, mọi lệnh làm tối hoặc ngắt tấm nền của iOS đều được đưa về mức sáng AOD.
 - (void)keepPanelLit {
 	_touchedPanel = YES;
-	gPanelFactor = AODPanelFactor();
+	if (!_sinkPending) gPanelFactor = AODPanelFactor();  // chưa chìm thì giữ nguyên độ sáng đang có
 	gKeepPanelLit = YES;
 }
 
 // Lệnh làm tối của iOS có thể tới nơi trễ hơn lệnh của tweak vài phần trăm giây, nên đặt lại vài lần.
 // Tấm nền đang trên đường giảm từ sáng xuống mức AOD, nên việc này không nhìn thấy được.
 - (void)reclaimPanelForAWhile {
-	for (NSNumber *delay in @[@0.05, @0.15, @0.35]) {
+	NSArray *delays = _sinkPending ? @[@0.0, @0.02, @0.05, @0.1, @0.15, @0.2, @0.3] : @[@0.05, @0.15, @0.35];
+	for (NSNumber *delay in delays) {
 		dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay.doubleValue * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
-			AODReclaimPanel(0.35f);
+			AODReclaimPanel(self->_sinkPending ? 0.03f : 0.35f);  // chưa chìm: kéo lại ngay để không thấy tối đi
 		});
 	}
 }
@@ -1529,6 +1646,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)cover {
 	_state = AODStateCovered;
+	[self sink];
 	[_stage restWidgets];
 	[self darkenPanelThen:nil];
 	// Che quá 1 phút thì cho máy ngủ hẳn để tiết kiệm pin.
