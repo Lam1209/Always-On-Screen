@@ -7,3 +7,4 @@ Description: Always-On Display cho iPhone OLED tren iOS 16. Giu dong ho va widge
 Maintainer: Lam1209
 Author: Lam1209
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Conflicts: com.michaelmelita1.nativeaod, com.shalamand3r.forceaod

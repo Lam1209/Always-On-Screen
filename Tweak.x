@@ -1,5 +1,5 @@
 //
-//  AOD X - Always-On Display cho iPhone X (A11, OLED) - iOS 16.x - RootHide
+//  AOD X - Always-On Display cho iPhone OLED - iOS 16.x - RootHide và rootless
 //
 //  Kiểu "Giống Apple" (mặc định)
 //    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.

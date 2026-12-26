@@ -1,6 +1,8 @@
 # Always X
 
-Mã nguồn tweak **AOD X**: Always-On Display cho iPhone X (OLED, A11) trên iOS 16, bản RootHide.
+Mã nguồn tweak **AOD X**: Always-On Display cho iPhone màn hình OLED trên iOS 16. Có hai bản: **RootHide** và **rootless**.
+
+*English: see [below](#english).*
 
 Có hai kiểu, chọn trong **Cài đặt → AOD X**:
 
@@ -11,12 +13,18 @@ Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ
 
 ## Cài đặt
 
-Cần có: Dopamine bản RootHide đang jailbreak, **ElleKit** và **PreferenceLoader** cài từ Sileo. Hãy gỡ các tweak AOD khác (NativeAOD, ForceAOD, SimpleAOD...) trước khi dùng. Nếu NativeAOD hoặc ForceAOD vẫn đang bật AOD gốc của Apple, tweak này tự nhường và không hiện gì.
+Cần có: iOS 16 đang jailbreak, **ElleKit** và **PreferenceLoader** cài từ Sileo.
 
-1. Mở **Releases** của repo này, tải file `.deb` mới nhất về ứng dụng Tệp.
+1. Mở **Releases** của repo này và tải đúng một file về ứng dụng Tệp:
+   - `AOD-X_..._RootHide.deb`: Dopamine bản RootHide.
+   - `AOD-X_..._Rootless.deb`: Dopamine, palera1n rootless.
 2. Trong Tệp, giữ vào file `.deb` → **Chia sẻ** → chọn **Sileo** → cài → **Respring**.
 3. Vào **Cài đặt → AOD X** để chỉnh.
 4. Vào **Cài đặt → Trợ năng → Cảm ứng** và bật **Chạm để đánh thức**.
+
+Không dùng chung với tweak AOD khác. Sileo sẽ đề nghị gỡ NativeAOD và ForceAOD khi cài; các tweak như SimpleAOD thì bạn tự gỡ. Nếu AOD gốc của Apple vẫn đang bật, AOD X tự nhường và không hiện gì.
+
+**Đã chạy thật trên:** iPhone X, iOS 16.7.16, RootHide. Bản rootless và phần cho iPhone XS trở lên được build từ cùng mã nguồn nhưng chưa có ai thử. iPhone 14 Pro đã có sẵn AOD nên không cần tweak này.
 
 ## Tự build trên GitHub, chỉ dùng iPhone
 
@@ -26,6 +34,8 @@ Mỗi lần sửa một file rồi bấm **Commit changes**, GitHub tự build l
 2. Chọn file cần sửa (ví dụ `Tweak.x`) → biểu tượng bút chì → sửa → **Commit changes**.
 3. Vào thẻ **Actions**, đợi lần chạy mới nhất có dấu tích xanh (vài phút).
 4. Vào **Releases**, tải file `.deb` của lần build đó rồi cài như trên.
+
+Sửa trên nhánh khác `main` thì GitHub chỉ build thử, không đưa lên Releases.
 
 Muốn build lại mà không sửa gì: **Actions → Build AOD X → Run workflow**.
 Không thấy nút: bấm **aA** cạnh thanh địa chỉ → **Yêu cầu trang web cho máy tính**.
@@ -39,15 +49,15 @@ Không thấy nút: bấm **aA** cạnh thanh địa chỉ → **Yêu cầu tran
 ## Cấu trúc
 
 ```
-Makefile                     cấu hình build, THEOS_PACKAGE_SCHEME = roothide
-control                      thông tin gói .deb
+Makefile                     cấu hình build; mặc định là RootHide, thêm THEOS_PACKAGE_SCHEME=rootless cho bản kia
+control                      thông tin gói .deb và số phiên bản
 AOD.plist                    chỉ nạp vào com.apple.springboard
 Tweak.x                      toàn bộ phần AOD
 Prefs/                       mục AOD X trong ứng dụng Cài đặt
   Makefile, Info.plist, Root.plist, entry.plist
   AODRootListController.h/.m
   icon*.png
-.github/workflows/build.yml  tự build và đưa .deb lên Releases
+.github/workflows/build.yml  tự build hai bản trên macOS và đưa lên Releases
 ```
 
 ## Khi có sự cố
@@ -71,3 +81,11 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 - iPhone X không có tấm nền tần số quét 1 Hz như các máy có AOD của Apple, nên AOD tốn pin hơn các máy đó.
 - Trong túi quá 1 phút, máy được ngủ hẳn để đỡ tốn pin. Lấy máy ra, AOD hiện lại ở lần máy thức kế tiếp.
 - Tweak không lưu file nào và không dùng đường dẫn cố định. Nhật ký chỉ nằm trong RAM.
+
+## English
+
+**AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper zooms slightly and fades to black while the real Lock Screen clock and widgets stay in place. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
+
+Download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
+
+Tested on an iPhone X running iOS 16.7.16 with RootHide. The rootless package and the arm64e slice (iPhone XS and later) build from the same source but have not been tested on a device yet.
