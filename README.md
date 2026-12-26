@@ -8,7 +8,7 @@ Tác giả: **Law**. Made with Claude.
 
 Có hai kiểu, chọn trong **Cài đặt → AOD X**:
 
-- **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì biểu tượng mờ đi, đồng hồ hiện lên, rồi màn hình mới chìm vào đen. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
+- **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì mọi thứ mờ đi, đồng hồ hiện lên sáng rõ, rồi mới dịu xuống mức AOD. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
 - **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
 
 Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.

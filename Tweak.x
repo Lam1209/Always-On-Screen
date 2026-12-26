@@ -58,6 +58,12 @@
 - (void)setDisplayDate:(NSDate *)date;
 @end
 
+// Trình phát nhạc.
+@interface MRUNowPlayingViewController : UIViewController
+- (void)setOnScreen:(BOOL)onScreen;
+- (void)setDimmed:(BOOL)dimmed;
+@end
+
 // Khung chứa hàng widget của màn hình khóa.
 @interface CSComplicationContainerViewController : UIViewController
 - (void)setScreenOff:(BOOL)off;
@@ -589,6 +595,72 @@ static void AODTurnWidgets(BOOL off) {
 	gAdjustingWidgets = NO;
 }
 
+#pragma mark - Trình phát nhạc của màn hình khóa
+
+// Khi màn hình tắt, trình phát nhạc cũng ngừng hoạt động (onScreen = NO) hoặc chuyển sang kiểu rút gọn
+// (dimmed = YES): mất phần thời gian, và nếu khóa từ Màn hình chính thì chỉ còn cái khung vì nội dung chưa
+// được nạp. Cách giữ giống hệt phần widget: trong lúc AOD hiện, trình phát được báo là màn hình vẫn bật, còn
+// điều iOS thật sự muốn được ghi lại để trả về đúng như thế.
+static const void *kMusicWantedOff = &kMusicWantedOff;
+static const void *kMusicWantedDim = &kMusicWantedDim;
+
+// Vùng chứa thông báo và trình phát nhạc.
+static UIView *AODMusicArea(void) {
+	if (!P.notifications) return nil;
+	UIViewController *list = AODPart(AODCoverSheet(), @selector(mainPageContentViewController), "_mainPageContentViewController", [UIViewController class]);
+	return list.viewIfLoaded;
+}
+
+// Gọi từ hook của -setOnScreen: và -setDimmed:. asleep là điều iOS muốn, trả về điều sẽ đưa cho trình phát.
+// Chỉ áp dụng cho trình phát trên màn hình khóa, không đụng tới Trung tâm điều khiển.
+static BOOL AODMusicShouldSleep(UIViewController *player, const void *wanted, BOOL asleep) {
+	if (!gAdjustingWidgets) objc_setAssociatedObject(player, wanted, @(asleep), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+	if (!asleep || !gKeepWidgets) return asleep;
+	UIView *area = AODMusicArea();
+	return !(area && [player.viewIfLoaded isDescendantOfView:area]);
+}
+
+static MRUNowPlayingViewController *AODMusicPlayerIn(UIView *view, Class cls, NSInteger depth) {
+	UIResponder *owner = view.nextResponder;
+	if ([owner isKindOfClass:cls]) return (MRUNowPlayingViewController *)owner;
+	if (depth <= 0) return nil;
+	for (UIView *subview in view.subviews) {
+		MRUNowPlayingViewController *player = AODMusicPlayerIn(subview, cls, depth - 1);
+		if (player) return player;
+	}
+	return nil;
+}
+
+static MRUNowPlayingViewController *AODMusicPlayer(void) {
+	Class cls = objc_getClass("MRUNowPlayingViewController");
+	UIView *area = cls ? AODMusicArea() : nil;
+	return area ? AODMusicPlayerIn(area, cls, 24) : nil;
+}
+
+static void AODTurnMusic(BOOL off) {
+	MRUNowPlayingViewController *player = AODMusicPlayer();
+	if (!player) return;
+	const struct { const char *ivar; const void *wanted; SEL setter; BOOL asleep; } flags[] = {
+		{ "_onScreen", kMusicWantedOff, @selector(setOnScreen:), NO },
+		{ "_dimmed", kMusicWantedDim, @selector(setDimmed:), YES },
+	};
+	for (size_t i = 0; i < sizeof(flags) / sizeof(flags[0]); i++) {
+		BOOL *value = AODBoolIvar(player, flags[i].ivar);
+		if (!value || ![player respondsToSelector:flags[i].setter]) continue;
+		BOOL sleeping = (*value == flags[i].asleep);
+		if (sleeping == off) continue;
+		// Lúc tắt: chỉ tắt nếu chính iOS đã muốn thế. Lúc bật: ghi nhớ là iOS đang để tắt.
+		if (off && ![objc_getAssociatedObject(player, flags[i].wanted) boolValue]) continue;
+		if (!off) objc_setAssociatedObject(player, flags[i].wanted, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+		gAdjustingWidgets = YES;
+		BOOL newValue = off ? flags[i].asleep : !flags[i].asleep;
+		if (i == 0) [player setOnScreen:newValue];
+		else [player setDimmed:newValue];
+		gAdjustingWidgets = NO;
+		AODLog(@"trình phát nhạc: %s -> %d", flags[i].ivar, newValue);
+	}
+}
+
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
 - (void)keepWidgets;
@@ -597,8 +669,6 @@ static void AODTurnWidgets(BOOL off) {
 - (void)hold;
 - (void)updateClock;
 - (void)shift;
-- (void)hideUntilRaised;
-- (void)stopWaiting;
 - (void)stepBack;
 - (void)lowerForWake;
 - (void)lowerSilently;
@@ -611,7 +681,7 @@ static void AODTurnWidgets(BOOL off) {
 	CGFloat _originalLevel;
 	NSHashTable<CALayer *> *_hiddenLayers, *_shownLayers;
 	NSHashTable<UIView *> *_unhiddenViews;
-	BOOL _lowering, _waiting;
+	BOOL _lowering;
 	CADisplayLink *_wakeLink;
 	CFTimeInterval _wakeStart;
 	NSUInteger _generation;
@@ -632,6 +702,7 @@ static void AODTurnWidgets(BOOL off) {
 - (void)keepWidgets {
 	gKeepWidgets = YES;
 	AODTurnWidgets(NO);
+	AODTurnMusic(NO);
 }
 
 // Màn hình vẫn tắt nhưng AOD không hiện nữa: để widget nghỉ như iOS muốn.
@@ -639,24 +710,10 @@ static void AODTurnWidgets(BOOL off) {
 	if (!gKeepWidgets) return;
 	gKeepWidgets = NO;
 	AODTurnWidgets(YES);
+	AODTurnMusic(YES);
 }
 
 #pragma mark Đưa lên
-
-// Khóa máy từ Màn hình chính: giấu màn hình khóa cho tới lúc đồng hồ được phép hiện lên.
-- (void)hideUntilRaised {
-	UIWindow *window = AODCoverSheet().viewIfLoaded.window;
-	if (_raised || !window) return;
-	_coverWindow = window;
-	_waiting = YES;
-	AODHold(window.layer, kShow, @"opacity", @0, @0, 0.0);
-}
-
-- (void)stopWaiting {
-	if (!_waiting) return;
-	_waiting = NO;
-	if (!_raised) [_coverWindow.layer removeAnimationForKey:kShow];
-}
 
 // Cả cụm đồng hồ, ngày, widget, thông báo lùi nhẹ ra xa, rồi giữ nguyên cỡ đó tới khi mở máy.
 - (void)stepBack {
@@ -671,7 +728,6 @@ static void AODTurnWidgets(BOOL off) {
 	UIWindow *window = AODCoverSheet().viewIfLoaded.window;
 	if (!window || window.hidden || !self.viewsToKeep.count) return NO;
 
-	[self stopWaiting];
 	_raised = YES;
 	_coverWindow = window;
 	_originalLevel = window.windowLevel;
@@ -725,7 +781,10 @@ static void AODTurnWidgets(BOOL off) {
 - (void)hold {
 	UIWindow *window = _coverWindow;
 	if (!_raised || !window) return;
-	if (gKeepWidgets) AODTurnWidgets(NO);
+	if (gKeepWidgets) {
+		AODTurnWidgets(NO);
+		AODTurnMusic(NO);
+	}
 	if (window.windowLevel != kCoverLevel) {
 		AODLog(@"iOS đổi mức cửa sổ màn hình khóa thành %.0f, đưa lên lại", window.windowLevel);
 		_originalLevel = window.windowLevel;
@@ -824,7 +883,6 @@ static void AODTurnWidgets(BOOL off) {
 // iOS đang bật màn hình: các phần đã ẩn hiện dần trở lại.
 - (void)lowerForWake {
 	gKeepWidgets = NO;  // iOS sắp tự báo cho widget là màn hình đã bật
-	[self stopWaiting];
 	if (!_raised) return;
 	_raised = NO;
 	_lowering = YES;
@@ -870,7 +928,6 @@ static void AODTurnWidgets(BOOL off) {
 // Kết thúc AOD khi màn hình vẫn tắt: trả mọi thứ về ngay, không cần hiệu ứng.
 - (void)lowerSilently {
 	[self finishLowering];
-	[self stopWaiting];
 	[self restWidgets];
 	if (!_raised) return;
 	_raised = NO;
@@ -907,6 +964,9 @@ static void AODTurnWidgets(BOOL off) {
 			[lines addObject:[NSString stringWithFormat:@"cửa sổ %@ mức %.0f mờ %.2f", [window class], window.windowLevel, window.alpha]];
 		}
 	}
+	MRUNowPlayingViewController *player = AODMusicPlayer();
+	BOOL *onScreen = player ? AODBoolIvar(player, "_onScreen") : NULL, *dimmed = player ? AODBoolIvar(player, "_dimmed") : NULL;
+	[lines addObject:[NSString stringWithFormat:@"trình phát nhạc %@ onScreen=%d dimmed=%d", player ? @"có" : @"không có", onScreen ? *onScreen : -1, dimmed ? *dimmed : -1]];
 	if (_coverWindow) [self describe:_coverWindow depth:0 into:lines];
 	_lastLayout = [lines componentsJoinedByString:@"\n"];
 }
@@ -944,6 +1004,7 @@ typedef NS_ENUM(NSInteger, AODState) {
 static BOOL gProximityGuardInstalled = NO;
 static NSString *AODInstallBacklightHooks(void);
 static BOOL AODInstallWidgetHook(void);
+static int AODInstallMusicHook(void);
 
 @interface AODManager : NSObject
 @property (nonatomic, readonly) AODState state;
@@ -979,10 +1040,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
 	BOOL _seamless;            // giữ được tấm nền sáng suốt lúc iOS tắt máy
-	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: đang chờ đồng hồ hiện xong mới chìm vào đen
-	CFAbsoluteTime _clockAt;   // lúc đồng hồ bắt đầu hiện lên
-	AODWindow *_front;         // ảnh Màn hình chính hoặc ứng dụng đang mờ đi
-	NSHashTable<CALayer *> *_frontLayers;
+	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: đang chờ đồng hồ hiện xong mới dịu xuống
 	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
 	uint32_t _powerAssertion;
 	BOOL _holdingPower;
@@ -1036,6 +1094,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSString *hooks = AODInstallBacklightHooks();
 	_seamless = [hooks isEqualToString:@"1/1"];
 	BOOL widgets = AODInstallWidgetHook();
+	int music = AODInstallMusicHook();
 
 	SBBacklightController *backlight = AODBacklight();
 	BOOL observing = [backlight respondsToSelector:@selector(addObserver:)];
@@ -1059,7 +1118,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d", backlight != nil, observing, AODPanelAvailable(), hooks, widgets);
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -1145,15 +1204,13 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (P.style == AODStyleApple) [_stage keepWidgets];  // trước khi iOS kịp gỡ nội dung widget
 
 	if (P.style == AODStyleApple && _seamless && ![self wasOnLockScreen]) {
-		// Ở Màn hình chính hoặc trong ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên, rồi mới chìm vào đen.
+		// Ở Màn hình chính hoặc trong ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên sáng rõ, rồi mới dịu xuống.
+		// Chỉ dùng cửa sổ đen của tweak, không đụng vào cửa sổ nào của iOS và không chen vào lúc iOS đang khóa máy.
 		_sinkPending = YES;
 		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  // giữ độ sáng đang có
 		[self keepPanelLit];
-		[self showBlackWindowWithFade:-1.0];
-		[self fadeFrontAway];
-		[_stage hideUntilRaised];
-		[self after:kFrontTime * 0.6 run:^{ [self revealClock]; }];
-		[self after:0.8 run:^{ [self sink]; }];
+		[self showBlackWindowWithFade:kFrontTime];
+		[self after:0.9 run:^{ [self sink]; }];
 	} else {
 		// Ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
 		[self keepPanelLit];
@@ -1161,78 +1218,17 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		if (P.style == AODStyleApple && [self wasOnLockScreen] && [_stage raiseFromLockScreen:YES]) [_stage stepBack];
 	}
 	[self reclaimPanelForAWhile];
-	[self after:0.35 run:^{ [self tryToShow]; }];
+	[self after:_sinkPending ? kFrontTime : 0.35 run:^{ [self tryToShow]; }];
 }
 
-#pragma mark Khóa máy từ Màn hình chính hoặc từ trong ứng dụng
-
-- (NSArray<UIWindow *> *)frontWindows {
-	NSMutableArray *front = [NSMutableArray array];
-	if (![UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) return front;
-	UIWindow *lockScreen = AODCoverSheet().viewIfLoaded.window;
-	for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
-		if (window == lockScreen || [window isKindOfClass:[AODWindow class]] || [NSStringFromClass([window class]) containsString:@"Wallpaper"]) continue;
-		[front addObject:window];
-	}
-	return front;
-}
-
-// Biểu tượng, Dock, thanh trạng thái hoặc ứng dụng mờ đi, để lại hình nền. iOS có thể dựng màn hình khóa
-// đè lên ngay lúc đó, nên một ảnh chụp tức thời của màn hình được đặt trên cùng và mờ đi cùng nhịp. Ảnh
-// chỉ nằm trong bộ nhớ và được bỏ ngay sau đó.
-- (void)fadeFrontAway {
-	_frontLayers = [NSHashTable weakObjectsHashTable];
-	CGRect bounds = [UIScreen mainScreen].bounds;
-	UIView *copy = [[UIScreen mainScreen] snapshotViewAfterScreenUpdates:NO];
-	if (copy && fabs(copy.bounds.size.width - bounds.size.width) < 1.0 && fabs(copy.bounds.size.height - bounds.size.height) < 1.0) {
-		AODWindow *front = [self windowWithColor:[UIColor clearColor] level:kBlackLevel - 1.0];
-		copy.frame = bounds;
-		[front.rootViewController.view addSubview:copy];
-		front.hidden = NO;
-		_front = front;
-		[UIView animateWithDuration:kFrontTime animations:^{ copy.alpha = 0.0; } completion:^(BOOL finished) {
-			front.hidden = YES;
-			if (self->_front == front) self->_front = nil;
-		}];
-	}
-	for (UIWindow *window in [self frontWindows]) {
-		AODHold(window.layer, @"aodx.front", @"opacity", @(window.layer.opacity), @0, kFrontTime);
-		[_frontLayers addObject:window.layer];
-	}
-}
-
-// Chỉ gọi khi nền đen đã kín hoặc khi máy được mở lại.
-- (void)restoreFront {
-	for (CALayer *layer in _frontLayers.allObjects) [layer removeAnimationForKey:@"aodx.front"];
-	_frontLayers = nil;
-	_front.hidden = YES;
-	_front = nil;
-	_sinkPending = NO;
-	[_stage stopWaiting];
-}
-
-// iOS khóa máy sau khi bấm nút một nhịp ngắn, nên hỏi liên tục để đồng hồ hiện lên ngay khi có thể.
-- (void)revealClock {
-	if (_state != AODStatePending || _stage.raised) return;
-	if (AODDeviceIsLocked() && [_stage raiseFromLockScreen:NO]) {
-		_clockAt = CFAbsoluteTimeGetCurrent();
-		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", _clockAt - _turningOffSince);
-		return;
-	}
-	[self after:0.03 run:^{ [self revealClock]; }];
-}
-
-// Màn hình khóa chìm vào đen: nền đen hiện dần, tấm nền hạ xuống mức AOD, đồng hồ lùi nhẹ.
+// Khóa từ ngoài màn hình khóa: đồng hồ đã hiện xong thì tấm nền hạ xuống mức AOD, cả cụm lùi nhẹ.
 - (void)sink {
 	if (!_sinkPending) return;
 	_sinkPending = NO;
+	if (_state != AODStatePending && _state != AODStateShowing) return;
 	[self keepPanelLit];
 	AODReclaimPanel(kSinkTime);
 	[_stage stepBack];
-	AODWindow *window = _window;
-	[UIView animateWithDuration:kSinkTime animations:^{ window.alpha = 1.0; } completion:^(BOOL finished) {
-		if (self->_window == window) [self restoreFront];
-	}];
 }
 
 #pragma mark iOS đã tắt hoặc bật xong
@@ -1306,9 +1302,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 	// Chờ iOS tắt màn hình và khóa máy xong, rồi chờ màn hình khóa được dựng xong.
 	BOOL ready = !screenIsOn && AODDeviceIsLocked();
-	if (ready && P.style == AODStyleApple && !_stage.raised && _attempts < 14) ready = [_stage raiseFromLockScreen:NO];
+	if (ready && P.style == AODStyleApple && !_stage.raised && _attempts < 28) ready = [_stage raiseFromLockScreen:NO];
 	if (!ready) {
-		if (++_attempts < 24) return [self after:0.1 run:^{ [self tryToShow]; }];
+		if (++_attempts < 48) return [self after:0.05 run:^{ [self tryToShow]; }];
 		if (screenIsOn) {
 			AODLog(@"iOS không tắt màn hình nữa");
 			return [self screenTurnedOn];
@@ -1325,7 +1321,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODLog(@"không hiện AOD: %@", reason);
 	_state = AODStateIdle;
 	_session++;
-	[self restoreFront];
+	_sinkPending = NO;
 	[_stage lowerSilently];
 	[self releasePower];
 }
@@ -1343,9 +1339,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[CATransaction flush];
 
 	if (_sinkPending) {
-		// Đồng hồ hiện xong thì chìm. Không có màn hình khóa thật thì đồng hồ nằm trên nền đen, nên chìm ngay.
-		NSTimeInterval left = _stage.raised ? MAX(0.0, _clockAt + kClockTime + 0.08 - CFAbsoluteTimeGetCurrent()) : 0.0;
-		[self after:left run:^{ [self sink]; }];
+		[self after:kClockTime + 0.08 run:^{ [self sink]; }];
 	} else {
 		[_stage stepBack];
 	}
@@ -1389,11 +1383,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	return window;
 }
 
-// fade > 0: hiện dần. 0: hiện ngay. Âm: để trong suốt, chờ -sink.
 - (void)showBlackWindowWithFade:(NSTimeInterval)fade {
 	AODWindow *window = [self windowWithColor:[UIColor blackColor] level:kBlackLevel];
 	_window = window;
-	window.alpha = fade == 0.0 ? 1.0 : 0.0;
+	window.alpha = fade > 0.0 ? 0.0 : 1.0;
 	window.hidden = NO;
 	if (fade > 0.0) [UIView animateWithDuration:fade animations:^{ window.alpha = 1.0; } completion:nil];
 }
@@ -1433,7 +1426,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODWindow *window = _window;
 	_window = nil;
 	_face = nil;
-	[self restoreFront];
+	_sinkPending = NO;
 	if (visible) {
 		[UIView animateWithDuration:0.2 animations:^{
 			window.alpha = 0.0;
@@ -1463,7 +1456,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		self->_window.hidden = YES;
 		self->_window = nil;
 		self->_face = nil;
-		[self restoreFront];
+		self->_sinkPending = NO;
 		[self->_stage lowerSilently];
 		[self releasePower];
 	}];
@@ -1800,6 +1793,37 @@ static void AODCopyLogNotification(CFNotificationCenterRef center, void *observe
 }
 %end
 %end
+
+%group Music
+%hook MRUNowPlayingViewController
+- (void)setOnScreen:(BOOL)onScreen {
+	%orig(!AODMusicShouldSleep(self, kMusicWantedOff, !onScreen));
+}
+%end
+%end
+
+%group MusicDim
+%hook MRUNowPlayingViewController
+- (void)setDimmed:(BOOL)dimmed {
+	%orig(AODMusicShouldSleep(self, kMusicWantedDim, dimmed));
+}
+%end
+%end
+
+// Trả về số hook đặt được (0 đến 2).
+static int AODInstallMusicHook(void) {
+	Class player = objc_getClass("MRUNowPlayingViewController");
+	int count = 0;
+	if (player && class_getInstanceMethod(player, @selector(setOnScreen:))) {
+		%init(Music);
+		count++;
+	}
+	if (player && class_getInstanceMethod(player, @selector(setDimmed:))) {
+		%init(MusicDim);
+		count++;
+	}
+	return count;
+}
 
 static BOOL AODInstallWidgetHook(void) {
 	Class container = objc_getClass("CSComplicationContainerViewController");

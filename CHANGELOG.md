@@ -1,5 +1,9 @@
 # Thay đổi
 
+## 2.2.1
+- Khóa từ Màn hình chính: làm lại theo cách an toàn hơn để tránh vòng xoay lúc tắt máy.
+- Trình phát nhạc giữ tên bài, tác giả và thời gian khi AOD hiện.
+
 ## 2.2.0
 - Khóa máy từ Màn hình chính hoặc ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên, rồi màn hình mới chìm vào đen.
 - Hình nền không phóng nữa. Đồng hồ, ngày, widget và thông báo chỉ lùi rất nhẹ.
