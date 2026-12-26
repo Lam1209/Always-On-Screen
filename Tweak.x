@@ -3,9 +3,9 @@
 //
 //  Kiểu "Giống Apple" (mặc định)
 //    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.
-//    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Mọi
-//       thứ phóng nhẹ cùng một nhịp: hình nền (hoặc Màn hình chính, ứng dụng đang mở) chìm vào
-//       đen, còn đồng hồ, ngày và widget thật ở lại, kể cả đồng hồ do tweak khác vẽ.
+//    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền
+//       tiến lại gần rồi chìm vào đen, còn đồng hồ, ngày và widget thật lùi ra xa một chút và ở
+//       lại, kể cả đồng hồ do tweak khác vẽ.
 //    3. iOS bật màn hình: nền đen tan đi, hình nền hiện lại.
 //  Kiểu "Tối giản": đồng hồ mảnh, ngày và phần trăm pin do tweak tự vẽ trên nền đen.
 //
@@ -489,9 +489,9 @@ static BOOL AODBatteryIsTooLow(void) {
 
 static const CGFloat kBlackLevel = 99999.0;   // cửa sổ đen: trên mọi cửa sổ khác của iOS
 static const CGFloat kCoverLevel = 100000.0;  // màn hình khóa: ngay trên cửa sổ đen
-// Khi tắt máy, mọi thứ trên màn hình phóng nhẹ: hình nền, đồng hồ, ngày, widget, Màn hình chính, ứng dụng.
-static const CGFloat kScreenZoom = 1.07;
-static const CGFloat kScreenZoomWithList = 1.04;  // có danh sách thông báo: phóng ít hơn để mép thẻ không bị cắt
+// Khi tắt máy: hình nền tiến lại gần rồi mờ đi, còn đồng hồ, ngày, widget và thông báo lùi ra xa một chút.
+static const CGFloat kWallpaperZoom = 1.07;
+static const CGFloat kClockZoom = 0.93;
 static const CFTimeInterval kZoomDuration = 0.5;
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
@@ -600,30 +600,6 @@ static void AODTurnWidgets(BOOL off) {
 	gAdjustingWidgets = NO;
 }
 
-#pragma mark - Tắt máy từ Màn hình chính hoặc từ trong ứng dụng
-
-// Phóng nhẹ mọi thứ đang hiện: hình nền, biểu tượng, Dock hoặc ứng dụng đang mở. Animation tự gỡ khi xong,
-// lúc đó nền đen đã che kín nên không ai thấy nó trở về cỡ cũ.
-static void AODZoomScreen(void) {
-	if (![UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) return;
-	UIWindow *lockScreen = AODCoverSheet().viewIfLoaded.window;  // AODStage lo riêng phần này
-	for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
-		if (window == lockScreen || window.windowLevel >= kBlackLevel) continue;
-		[window.layer addAnimation:AODAnimation(@"transform.scale", @1, @(kScreenZoom), kZoomDuration) forKey:@"aodx.exit"];
-	}
-}
-
-// Ảnh chụp tức thời của cả màn hình. iOS có thể dựng màn hình khóa đè lên trong lúc màn hình đang mờ đi;
-// ảnh này giữ cho Màn hình chính vẫn là thứ được nhìn thấy cho tới khi mờ hẳn. Ảnh chỉ nằm trong bộ nhớ
-// và được bỏ đi ngay sau hiệu ứng.
-static UIView *AODCopyOfScreen(void) {
-	UIScreen *screen = [UIScreen mainScreen];
-	UIView *copy = [screen snapshotViewAfterScreenUpdates:NO];
-	CGSize size = copy.bounds.size, full = screen.bounds.size;
-	if (!copy || fabs(size.width - full.width) > 1.0 || fabs(size.height - full.height) > 1.0) return nil;
-	return copy;
-}
-
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
 - (void)keepWidgets;
@@ -695,10 +671,10 @@ static UIView *AODCopyOfScreen(void) {
 	else AODHold(window.layer, kShow, @"opacity", @0, @1, 0.35);
 	window.windowLevel = kCoverLevel;
 
-	// Cả cụm đồng hồ, ngày, widget và hình nền phóng nhẹ cùng một nhịp, rồi giữ nguyên cỡ đó tới khi mở máy.
-	AODHold(window.layer, kZoom, @"transform.scale", @1, @(P.notifications ? kScreenZoomWithList : kScreenZoom), kZoomDuration);
+	// Đồng hồ lùi xa cùng nhịp với hình nền tiến gần, rồi giữ nguyên cỡ đó tới khi mở máy.
+	AODHold(window.layer, kZoom, @"transform.scale", @1, @(kClockZoom), kZoomDuration);
 	CALayer *wallpaper = AODWallpaperLayer();
-	if (wallpaper) AODHold(wallpaper, kZoom, @"transform.scale", @1, @(kScreenZoom), fromLockScreen ? kZoomDuration : 0.0);
+	if (wallpaper) AODHold(wallpaper, kZoom, @"transform.scale", @1, @(kWallpaperZoom), fromLockScreen ? kZoomDuration : 0.0);
 	return YES;
 }
 
@@ -1153,20 +1129,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[self enterPending];
 	[self keepPanelLit];
 	[self reclaimPanelForAWhile];
-	BOOL onLockScreen = [self wasOnLockScreen];
-	UIView *copy = nil;
-	if (P.style == AODStyleApple && !onLockScreen) {
-		copy = AODCopyOfScreen();
-		AODZoomScreen();
-		AODLog(@"tắt máy từ ngoài màn hình khóa: phóng nhẹ rồi mờ, ảnh chụp=%d, đã khóa=%d", copy != nil, AODDeviceIsLocked());
-	}
-	// Có ảnh chụp thì nền đen kín sớm, để thứ iOS dựng bên dưới không lộ ra qua phần ảnh đang mờ.
-	[self showBlackWindowWithFade:copy ? 0.12 : 0.45];
-	if (copy) [self fadeCopy:copy];
+	[self showBlackWindowWithFade:0.45];
 	if (P.style == AODStyleApple) [_stage keepWidgets];  // trước khi iOS kịp gỡ nội dung widget
 
 	// Đang ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
-	if (P.style == AODStyleApple && onLockScreen) [_stage raiseFromLockScreen:YES];
+	if (P.style == AODStyleApple && [self wasOnLockScreen]) [_stage raiseFromLockScreen:YES];
 	[self after:0.35 run:^{ [self tryToShow]; }];
 }
 
@@ -1315,19 +1282,6 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_window.hidden = NO;
 	AODWindow *window = _window;
 	if (fade > 0.0) [UIView animateWithDuration:fade animations:^{ window.alpha = 1.0; } completion:nil];
-}
-
-// Ảnh chụp màn hình phóng nhẹ và mờ dần, cùng nhịp với hình nền khi tắt máy từ màn hình khóa.
-- (void)fadeCopy:(UIView *)copy {
-	copy.frame = _window.bounds;
-	copy.userInteractionEnabled = NO;
-	[_window.rootViewController.view addSubview:copy];
-	[UIView animateWithDuration:kZoomDuration animations:^{
-		copy.transform = CGAffineTransformMakeScale(kScreenZoom, kScreenZoom);
-		copy.alpha = 0.0;
-	} completion:^(BOOL finished) {
-		[copy removeFromSuperview];
-	}];
 }
 
 - (void)showFaceAnimated:(BOOL)animated {

@@ -8,7 +8,7 @@ Tác giả: **Law**. Made with Claude.
 
 Có hai kiểu, chọn trong **Cài đặt → AOD X**:
 
-- **Giống Apple** (mặc định): khi khóa máy, cả màn hình phóng nhẹ. Hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa ở lại. Khóa máy từ Màn hình chính hay từ trong ứng dụng cũng có hiệu ứng này. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
+- **Giống Apple** (mặc định): khi khóa máy, hình nền tiến lại gần rồi chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi ra xa một chút và ở lại. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
 - **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
 
 Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.
@@ -73,10 +73,9 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 
 1. iOS báo sắp tắt màn hình. Tweak giữ tấm nền sáng ở mức AOD thay vì để nó tối hẳn, nên không có nhịp tối nào.
 2. Một cửa sổ đen hiện dần ngay phía sau cửa sổ màn hình khóa thật. Mọi nhánh giao diện không chứa đồng hồ hay widget được làm mờ về 0.
-3. Khóa máy từ Màn hình chính hoặc ứng dụng: tweak chụp nhanh màn hình, cho ảnh đó phóng nhẹ rồi mờ đi trên nền đen. Ảnh chỉ nằm trong RAM khoảng nửa giây.
-4. Hàng widget được giữ nguyên cả khung hiệu ứng của nó, và iOS được báo là màn hình vẫn bật để không gỡ nội dung widget.
-5. Phần ẩn/hiện và phóng dùng animation đè lên, không sửa thuộc tính của iOS. Khi mở máy chỉ cần gỡ ra là màn hình khóa về đúng như cũ.
-6. Với iOS, màn hình vẫn đang "tắt", nên khóa máy, Face ID và chạm để đánh thức không bị đụng tới.
+3. Hàng widget được giữ nguyên cả khung hiệu ứng của nó, và iOS được báo là màn hình vẫn bật để không gỡ nội dung widget.
+4. Phần ẩn/hiện và phóng dùng animation đè lên, không sửa thuộc tính của iOS. Khi mở máy chỉ cần gỡ ra là màn hình khóa về đúng như cũ.
+5. Với iOS, màn hình vẫn đang "tắt", nên khóa máy, Face ID và chạm để đánh thức không bị đụng tới.
 
 ## Cần biết
 
@@ -88,7 +87,7 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 
 ## English
 
-**AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the whole screen zooms in slightly and fades to black while the real Lock Screen clock, date and widgets stay visible. The same effect plays from the Home Screen or inside an app. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
+**AOD X** is an always-on display tweak for OLED iPhones on iOS 16, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper zooms in and fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. Tap to wake, the side button, Face ID and the passcode stay stock.
 
 Download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
 
