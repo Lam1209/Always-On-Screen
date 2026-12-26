@@ -71,6 +71,13 @@ for title, algorithm in (("MD5Sum", hashlib.md5), ("SHA256", hashlib.sha256)):
 changes = [(v, re.findall(r"^- (.+)$", body, re.M)) for v, body in
            re.findall(r"^## (\S+)\n(.*?)(?=^## |\Z)", (HERE.parent / "CHANGELOG.md").read_text(encoding="utf-8"), re.M | re.S)]
 
+# Bản mới có thể đã ghi trong CHANGELOG.md nhưng chưa build xong: chỉ kể tới bản đang phát hành.
+names = [v for v, _ in changes]
+if version in names:
+    changes = changes[names.index(version):]
+else:
+    print(f"::warning::CHANGELOG.md chưa có mục cho bản {version}")
+
 # --- Trang mô tả trong Sileo
 def text(title, value): return {"class": "DepictionTableTextView", "title": title, "text": value}
 def link(title, action): return {"class": "DepictionTableButtonView", "title": title, "action": action, "openExternal": 1}
@@ -106,6 +113,4 @@ for key, value in {"URL": url, "SOURCE": source, "VERSION": version, "CHANGES": 
 for image, target in (("icon.png", "CydiaIcon.png"), ("banner.png", "banner.png")):
     shutil.copy(HERE / image, site / target)
 
-if changes[0][0] != version:
-    print(f"::warning::CHANGELOG.md chưa có mục cho bản {version}")
 print(f"Đã dựng repo {url} với AOD X {version}")

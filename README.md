@@ -69,7 +69,8 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
   icon*.png
 CHANGELOG.md                 thay đổi của từng bản, hiện trong Sileo
 repo/                        repo Sileo: build.py dựng trang, index.html, phần mô tả, biểu tượng
-.github/workflows/build.yml  tự build hai bản trên macOS, đưa lên Releases và repo Sileo
+.github/workflows/build.yml  tự build hai bản trên macOS và đưa lên Releases
+.github/workflows/sileo.yml  đưa bản phát hành mới nhất lên repo Sileo
 ```
 
 ## Khi có sự cố
