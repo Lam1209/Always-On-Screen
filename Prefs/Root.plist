@@ -292,9 +292,9 @@
 			<key>cell</key>
 			<string>PSButtonCell</string>
 			<key>label</key>
-			<string>Sao chép nhật ký chẩn đoán</string>
+			<string>Xuất nhật ký chẩn đoán (.txt)</string>
 			<key>action</key>
-			<string>copyLog</string>
+			<string>exportLog</string>
 		</dict>
 	</array>
 </dict>

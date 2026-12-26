@@ -65,22 +65,23 @@ Prefs/                       mục AOD X trong ứng dụng Cài đặt
 - **SpringBoard khởi động lại và báo Safe Mode:** tweak đang được tắt tạm. Mở Sileo, gỡ **AOD X**, rồi respring.
 - **Không vào được màn hình chính:** respring trong lúc giữ nút **Tăng âm lượng** để vào Safe Mode, rồi gỡ như trên.
 - **Vẫn không được:** khởi động lại máy. Máy trở về trạng thái chưa jailbreak, không tweak nào chạy. Mở Dopamine, tắt **Tweak Injection**, jailbreak lại rồi gỡ AOD X.
-- **AOD không hiện hoặc chạy sai:** khóa máy cho lỗi xảy ra, mở lại, vào **Cài đặt → AOD X → Sao chép nhật ký chẩn đoán** rồi dán ra ghi chú.
+- **AOD không hiện hoặc chạy sai:** khóa máy cho lỗi xảy ra, mở lại, vào **Cài đặt → AOD X → Xuất nhật ký chẩn đoán (.txt)** rồi lưu hoặc gửi file đó. Nhật ký chỉ có thời điểm, trạng thái và tên lớp giao diện, không có nội dung thông báo.
 
 ## Bản 2 hoạt động thế nào
 
 1. iOS báo sắp tắt màn hình. Tweak giữ tấm nền sáng ở mức AOD thay vì để nó tối hẳn, nên không có nhịp tối nào.
 2. Một cửa sổ đen hiện dần ngay phía sau cửa sổ màn hình khóa thật. Mọi nhánh giao diện không chứa đồng hồ hay widget được làm mờ về 0.
-3. Phần ẩn/hiện dùng animation đè lên, không sửa thuộc tính của iOS. Khi mở máy chỉ cần gỡ ra là màn hình khóa về đúng như cũ.
-4. Với iOS, màn hình vẫn đang "tắt", nên khóa máy, Face ID và chạm để đánh thức không bị đụng tới.
+3. Hàng widget được giữ nguyên cả khung hiệu ứng của nó, và iOS được báo là màn hình vẫn bật để không gỡ nội dung widget.
+4. Phần ẩn/hiện dùng animation đè lên, không sửa thuộc tính của iOS. Khi mở máy chỉ cần gỡ ra là màn hình khóa về đúng như cũ.
+5. Với iOS, màn hình vẫn đang "tắt", nên khóa máy, Face ID và chạm để đánh thức không bị đụng tới.
 
 ## Cần biết
 
-- Kiểu Giống Apple: widget giữ nội dung lúc khóa máy và cập nhật lại khi mở màn hình. Thông báo và trình phát nhạc bị ẩn; bật **Hiện cả thông báo và nhạc** nếu muốn giữ.
+- Kiểu Giống Apple: widget vẫn hoạt động như khi màn hình khóa đang sáng. Thông báo và trình phát nhạc bị ẩn; bật **Hiện cả thông báo và nhạc** nếu muốn giữ.
 - Độ sáng AOD tính theo phần trăm độ sáng hiện tại của máy, có mức sàn để ban đêm vẫn đọc được. Mặc định 12%; muốn dịu như AOD gốc của Apple thì kéo xuống khoảng 4%.
 - iPhone X không có tấm nền tần số quét 1 Hz như các máy có AOD của Apple, nên AOD tốn pin hơn các máy đó.
 - Trong túi quá 1 phút, máy được ngủ hẳn để đỡ tốn pin. Lấy máy ra, AOD hiện lại ở lần máy thức kế tiếp.
-- Tweak không lưu file nào và không dùng đường dẫn cố định. Nhật ký chỉ nằm trong RAM.
+- Tweak không dùng đường dẫn cố định. Nhật ký chỉ nằm trong RAM, và chỉ được ghi ra file `.txt` tạm khi bạn bấm xuất.
 
 ## English
 

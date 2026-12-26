@@ -20,6 +20,7 @@
 #import <CoreMotion/CoreMotion.h>
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
+#import <sys/utsname.h>
 #import <notify.h>
 #import <os/lock.h>
 #import <dlfcn.h>
@@ -61,6 +62,11 @@
 + (instancetype)sharedInstance;
 @end
 
+// Khung chứa hàng widget của màn hình khóa.
+@interface CSComplicationContainerViewController : UIViewController
+- (void)setScreenOff:(BOOL)off;
+@end
+
 @interface UIWindow (AODPrivate)
 + (NSArray<UIWindow *> *)allWindowsIncludingInternalWindows:(BOOL)internal onlyVisibleWindows:(BOOL)visible;
 @end
@@ -98,6 +104,13 @@ extern int IOPMAssertionRelease(uint32_t assertionID);
 
 #ifndef AOD_VERSION
 #define AOD_VERSION "không rõ"
+#endif
+#if defined(THEOS_PACKAGE_SCHEME_ROOTHIDE)
+#define AOD_FLAVOR "RootHide"
+#elif defined(THEOS_PACKAGE_SCHEME_ROOTLESS)
+#define AOD_FLAVOR "rootless"
+#else
+#define AOD_FLAVOR "khác"
 #endif
 
 static NSMutableArray<NSString *> *gLog;
@@ -194,6 +207,10 @@ static struct {
 	bool (*gestalt)(CFStringRef question);
 } Sys;
 
+// iOS có hai hàm đặt hệ số sáng. Đo trên iPhone X chạy 16.7.16: lúc iOS đang tắt màn hình, chỉ hàm
+// "silently" có tác dụng, nên dùng nó trước. Máy nào đo thấy không ăn thì tự đổi sang hàm kia.
+static BOOL gUseSilentSetter = NO;
+
 static void AODResolveSymbols(void) {
 	Sys.willUnblank       = dlsym(RTLD_DEFAULT, "BKSDisplayServicesWillUnblank");
 	Sys.setBlanked        = dlsym(RTLD_DEFAULT, "BKSDisplayServicesSetScreenBlanked");
@@ -205,6 +222,7 @@ static void AODResolveSymbols(void) {
 	Sys.stateIsActive     = dlsym(RTLD_DEFAULT, "SBBacklightStateIsActive");
 	Sys.pocketStateIsObscured = dlsym(RTLD_DEFAULT, "SBPocketStateIsInPocketOrObscuredScreen");
 	Sys.gestalt           = dlsym(RTLD_DEFAULT, "MGGetBoolAnswer");
+	gUseSilentSetter = Sys.setFactorSilently != NULL;
 }
 
 static BOOL AODPanelAvailable(void) {
@@ -218,10 +236,6 @@ static float AODPanelFactor(void) {
 	float floorFactor = powf(300.0f, -MAX(0.0f, MIN(1.0f, level)));
 	return MIN(1.0f, MAX(P.brightness / 100.0f, floorFactor));
 }
-
-// iOS có hai hàm đặt hệ số sáng. Mặc định dùng hàm thường; nếu đo thấy nó không có tác dụng trên
-// máy này thì chuyển hẳn sang hàm "silently".
-static BOOL gUseSilentSetter = NO;
 
 static void AODSetPanelFactor(float factor, float fade) {
 	if (gUseSilentSetter) Sys.setFactorSilently(factor, fade, 1, 1);
@@ -540,8 +554,53 @@ static CALayer *AODWallpaperLayer(void) {
 	return [window isKindOfClass:[UIView class]] ? window.layer : nil;
 }
 
+#pragma mark - Widget của màn hình khóa
+
+// Khi màn hình tắt, iOS báo "screenOff" cho khung chứa widget và khung này gỡ nội dung của từng widget.
+// Trong lúc AOD hiện màn hình khóa thật, khung được báo là màn hình vẫn bật. Điều iOS thật sự muốn được
+// ghi lại để trả về đúng như thế khi AOD kết thúc.
+static BOOL gKeepWidgets = NO;
+static BOOL gAdjustingWidgets = NO;  // lệnh đang chạy là của tweak, không phải của iOS
+static const void *kWidgetsWantedOff = &kWidgetsWantedOff;
+
+// Gọi từ hook của -setScreenOff:. Trả về giá trị sẽ đưa cho iOS.
+static BOOL AODWidgetsShouldTurnOff(id container, BOOL off) {
+	if (!gAdjustingWidgets) objc_setAssociatedObject(container, kWidgetsWantedOff, @(off), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+	return off && !gKeepWidgets;
+}
+
+// Hàng widget dưới đồng hồ, và widget một dòng cạnh ngày (dọc, ngang).
+static NSArray<CSComplicationContainerViewController *> *AODWidgetContainers(void) {
+	Class cls = objc_getClass("CSComplicationContainerViewController");
+	NSMutableArray *containers = [NSMutableArray array];
+	if (!cls || ![cls instancesRespondToSelector:@selector(setScreenOff:)]) return containers;
+	const char *names[] = { "_complicationContainerViewController", "_inlineComplicationContainerViewController", "_landscapeInlineComplicationContainerViewController" };
+	UIViewController *cover = AODCoverSheet();
+	for (size_t i = 0; i < sizeof(names) / sizeof(names[0]); i++) {
+		id container = AODObjectIvar(cover, names[i]);
+		if ([container isKindOfClass:cls]) [containers addObject:container];
+	}
+	return containers;
+}
+
+static void AODTurnWidgets(BOOL off) {
+	gAdjustingWidgets = YES;
+	for (CSComplicationContainerViewController *container in AODWidgetContainers()) {
+		BOOL *isOff = AODBoolIvar(container, "_screenOff");
+		if (!isOff || *isOff == off) continue;
+		// Lúc tắt: chỉ tắt nếu chính iOS đã muốn thế. Lúc bật: ghi nhớ là iOS đang để tắt.
+		if (off && ![objc_getAssociatedObject(container, kWidgetsWantedOff) boolValue]) continue;
+		if (!off) objc_setAssociatedObject(container, kWidgetsWantedOff, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+		[container setScreenOff:off];
+		AODLog(@"widget: %@", off ? @"trả về trạng thái tắt" : @"bật lại nội dung");
+	}
+	gAdjustingWidgets = NO;
+}
+
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
+- (void)keepWidgets;
+- (void)restWidgets;
 - (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen;
 - (void)hold;
 - (void)updateClock;
@@ -573,6 +632,20 @@ static CALayer *AODWallpaperLayer(void) {
 	return self;
 }
 
+#pragma mark Widget
+
+- (void)keepWidgets {
+	gKeepWidgets = YES;
+	AODTurnWidgets(NO);
+}
+
+// Màn hình vẫn tắt nhưng AOD không hiện nữa: để widget nghỉ như iOS muốn.
+- (void)restWidgets {
+	if (!gKeepWidgets) return;
+	gKeepWidgets = NO;
+	AODTurnWidgets(YES);
+}
+
 #pragma mark Đưa lên
 
 // Trả về NO nếu màn hình khóa chưa sẵn sàng (chưa được dựng xong, hoặc bản iOS này khác cấu trúc).
@@ -585,6 +658,7 @@ static CALayer *AODWallpaperLayer(void) {
 	_raised = YES;
 	_coverWindow = window;
 	_originalLevel = window.windowLevel;
+	[self keepWidgets];
 	_dx = _dy = 0;
 	[self updateClock];
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
@@ -599,6 +673,18 @@ static CALayer *AODWallpaperLayer(void) {
 	return YES;
 }
 
+// Khung hiệu ứng của iOS vẽ nội dung qua chính lớp nền của nó: nội dung chỉ là mặt nạ (độ mờ 0), phần
+// nhìn thấy là lớp nền. Vì vậy phải giữ nguyên cả khung, không tách riêng nội dung bên trong ra. Hàng
+// widget nằm trong khung như thế, cả ở vị trí gốc lẫn khi Liquid (Gl)ass đưa nó xuống đáy màn hình.
+- (UIView *)wholeEffectAround:(UIView *)view {
+	Class vibrancy = objc_getClass("BSUIVibrancyEffectView");
+	UIView *stop = AODCoverSheet().viewIfLoaded, *whole = view;
+	for (UIView *parent = view.superview; parent && parent != stop; parent = parent.superview) {
+		if ((vibrancy && [parent isKindOfClass:vibrancy]) || [parent isKindOfClass:[UIVisualEffectView class]]) whole = parent;
+	}
+	return whole;
+}
+
 // Đồng hồ, hàng widget, và danh sách thông báo nếu được bật trong Cài đặt.
 - (NSArray<UIView *> *)viewsToKeep {
 	UIViewController *cover = AODCoverSheet();
@@ -610,7 +696,7 @@ static CALayer *AODWallpaperLayer(void) {
 	keep(AODClockView());
 	if (!views.count) return views;
 	UIViewController *widgets = AODPart(cover, @selector(complicationContainerViewController), "_complicationContainerViewController", [UIViewController class]);
-	keep(widgets.viewIfLoaded);
+	keep([self wholeEffectAround:widgets.viewIfLoaded]);
 	if (P.notifications) {
 		UIViewController *list = AODPart(cover, @selector(mainPageContentViewController), "_mainPageContentViewController", [UIViewController class]);
 		keep(list.viewIfLoaded);
@@ -625,6 +711,7 @@ static CALayer *AODWallpaperLayer(void) {
 - (void)hold {
 	UIWindow *window = _coverWindow;
 	if (!_raised || !window) return;
+	if (gKeepWidgets) AODTurnWidgets(NO);
 	if (window.windowLevel != kCoverLevel) {
 		AODLog(@"iOS đổi mức cửa sổ màn hình khóa thành %.0f, đưa lên lại", window.windowLevel);
 		_originalLevel = window.windowLevel;
@@ -722,6 +809,7 @@ static CALayer *AODWallpaperLayer(void) {
 
 // iOS đang bật màn hình: các phần đã ẩn hiện dần trở lại.
 - (void)lowerForWake {
+	gKeepWidgets = NO;  // iOS sắp tự báo cho widget là màn hình đã bật
 	if (!_raised) return;
 	_raised = NO;
 	_lowering = YES;
@@ -767,6 +855,7 @@ static CALayer *AODWallpaperLayer(void) {
 // Kết thúc AOD khi màn hình vẫn tắt: trả mọi thứ về ngay, không cần hiệu ứng.
 - (void)lowerSilently {
 	[self finishLowering];
+	[self restWidgets];
 	if (!_raised) return;
 	_raised = NO;
 	for (CALayer *layer in _hiddenLayers.allObjects) [layer removeAnimationForKey:kHide];
@@ -807,7 +896,7 @@ static CALayer *AODWallpaperLayer(void) {
 }
 
 - (void)describe:(UIView *)view depth:(NSInteger)depth into:(NSMutableArray<NSString *> *)lines {
-	if (depth > 9 || lines.count >= 110) return;
+	if (depth > 14 || lines.count >= 170) return;
 	BOOL hiddenByTweak = [view.layer animationForKey:kHide] != nil;
 	BOOL shownByTweak = [view.layer animationForKey:kShow] != nil;
 	CGRect frame = view.frame;
@@ -838,6 +927,7 @@ typedef NS_ENUM(NSInteger, AODState) {
 
 static BOOL gProximityGuardInstalled = NO;
 static NSString *AODInstallBacklightHooks(void);
+static BOOL AODInstallWidgetHook(void);
 
 @interface AODManager : NSObject
 @property (nonatomic, readonly) AODState state;
@@ -847,6 +937,7 @@ static NSString *AODInstallBacklightHooks(void);
 - (void)checkWake;
 - (void)displayModeChanged;
 - (void)preferencesChanged;
+- (void)sendReport;
 - (void)copyLog;
 @end
 
@@ -868,6 +959,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSUInteger _session;       // tăng mỗi khi đổi trạng thái, để các khối trễ cũ tự hủy
 	NSUInteger _attempts;
 	NSUInteger _relights;      // số lần phải bật lại tấm nền trong phiên hiện tại
+	CFAbsoluteTime _relitAt;   // lần bật lại gần nhất
 	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
 	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
@@ -921,6 +1013,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[UIDevice currentDevice].batteryMonitoringEnabled = YES;
 	_stage = [AODStage new];
 	NSString *hooks = AODInstallBacklightHooks();
+	BOOL widgets = AODInstallWidgetHook();
 
 	SBBacklightController *backlight = AODBacklight();
 	BOOL observing = [backlight respondsToSelector:@selector(addObserver:)];
@@ -944,7 +1037,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@", backlight != nil, observing, AODPanelAvailable(), hooks);
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d", backlight != nil, observing, AODPanelAvailable(), hooks, widgets);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -1030,6 +1123,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[self keepPanelLit];
 	[self reclaimPanelForAWhile];
 	[self showBlackWindowAnimated:YES];
+	if (P.style == AODStyleApple) [_stage keepWidgets];  // trước khi iOS kịp gỡ nội dung widget
 
 	// Đang ở màn hình khóa: đồng hồ và widget đứng yên, mọi thứ phía sau chìm vào đen.
 	if (P.style == AODStyleApple && [self wasOnLockScreen]) [_stage raiseFromLockScreen:YES];
@@ -1304,6 +1398,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	float factor = Sys.getFactor();
 	AODLog(@"tấm nền: hệ số thực tế %.3f (mong muốn %.3f)", factor, gPanelFactor);
 	if (factor > 0.0f || _relights >= 3) return;
+	if (CFAbsoluteTimeGetCurrent() - _relitAt < 0.4) return;  // lần bật lại trước chưa kịp có tác dụng
+	_relitAt = CFAbsoluteTimeGetCurrent();
 	if (++_relights >= 2 && Sys.setFactorSilently) {
 		gUseSilentSetter = !gUseSilentSetter;
 		AODLog(@"đổi sang hàm đặt độ sáng thứ %d", gUseSilentSetter ? 2 : 1);
@@ -1426,6 +1522,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)cover {
 	_state = AODStateCovered;
+	[_stage restWidgets];
 	[self darkenPanelThen:nil];
 	// Che quá 1 phút thì cho máy ngủ hẳn để tiết kiệm pin.
 	_napTimer = [NSTimer scheduledTimerWithTimeInterval:60.0 target:self selector:@selector(releasePower) userInfo:nil repeats:NO];
@@ -1438,6 +1535,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[_napTimer invalidate];
 	_napTimer = nil;
 	[self holdPower];
+	if (_stage.raised) [_stage keepWidgets];
 	[self refreshContent];
 	[self lightPanelWithFade:0.4f];
 	[self after:1.0 run:^{ [self verifyPanel]; }];
@@ -1506,8 +1604,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!P.enabled) [self stop:@"đã tắt trong Cài đặt"];
 }
 
-- (void)copyLog {
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " - iOS %@ - trạng thái %ld\n", [UIDevice currentDevice].systemVersion, (long)_state];
+- (NSString *)report {
+	struct utsname machine = {0};
+	uname(&machine);
+	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
+		machine.machine, [UIDevice currentDevice].systemVersion, (long)_state];
 	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
 		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];
@@ -1515,7 +1616,20 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
 	[report appendString:AODLogText()];
 	[report appendFormat:@"\n\nMàn hình khóa lúc hiện AOD gần nhất:\n%@", [_stage layoutDescription]];
-	[UIPasteboard generalPasteboard].string = report;
+	return report;
+}
+
+// App Cài đặt không đọc được RAM của SpringBoard, nên nhật ký được chuyển qua CFPreferences. App Cài đặt
+// ghi nó ra file .txt để chia sẻ rồi xóa ngay khỏi phần cài đặt.
+- (void)sendReport {
+	CFStringRef domain = (__bridge CFStringRef)kDomain;
+	CFPreferencesSetAppValue(CFSTR("report"), (__bridge CFStringRef)[self report], domain);
+	CFPreferencesAppSynchronize(domain);
+	notify_post("com.aodx.tweak/reportready");
+}
+
+- (void)copyLog {
+	[UIPasteboard generalPasteboard].string = [self report];
 }
 
 @end
@@ -1524,6 +1638,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 static void AODPreferencesNotification(CFNotificationCenterRef center, void *observer, CFStringRef name, const void *object, CFDictionaryRef info) {
 	[[AODManager shared] preferencesChanged];
+}
+
+static void AODReportNotification(CFNotificationCenterRef center, void *observer, CFStringRef name, const void *object, CFDictionaryRef info) {
+	[[AODManager shared] sendReport];
 }
 
 static void AODCopyLogNotification(CFNotificationCenterRef center, void *observer, CFStringRef name, const void *object, CFDictionaryRef info) {
@@ -1548,6 +1666,22 @@ static void AODCopyLogNotification(CFNotificationCenterRef center, void *observe
 }
 %end
 %end
+
+// Widget: xem phần "Widget của màn hình khóa".
+%group Widgets
+%hook CSComplicationContainerViewController
+- (void)setScreenOff:(BOOL)off {
+	%orig(AODWidgetsShouldTurnOff(self, off));
+}
+%end
+%end
+
+static BOOL AODInstallWidgetHook(void) {
+	Class container = objc_getClass("CSComplicationContainerViewController");
+	if (!container || !class_getInstanceMethod(container, @selector(setScreenOff:))) return NO;
+	%init(Widgets);
+	return YES;
+}
 
 static NSString *AODInstallBacklightHooks(void) {
 	Class provider = objc_getClass("BLSHBacklightOSInterfaceProvider");
@@ -1611,6 +1745,7 @@ static NSString *AODInstallBacklightHooks(void) {
 
 		CFNotificationCenterRef darwin = CFNotificationCenterGetDarwinNotifyCenter();
 		CFNotificationCenterAddObserver(darwin, NULL, AODPreferencesNotification, CFSTR("com.aodx.tweak/reload"), NULL, CFNotificationSuspensionBehaviorCoalesce);
+		CFNotificationCenterAddObserver(darwin, NULL, AODReportNotification, CFSTR("com.aodx.tweak/report"), NULL, CFNotificationSuspensionBehaviorCoalesce);
 		CFNotificationCenterAddObserver(darwin, NULL, AODCopyLogNotification, CFSTR("com.aodx.tweak/copylog"), NULL, CFNotificationSuspensionBehaviorCoalesce);
 	}
 }
