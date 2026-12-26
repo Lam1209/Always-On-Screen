@@ -1,10 +1,10 @@
 Package: com.aodx.tweak
 Name: AOD X
-Version: 2.0.2
+Version: 2.0.3
 Architecture: iphoneos-arm64e
 Section: Tweaks
-Description: Always-On Display cho iPhone OLED tren iOS 16. Giu dong ho va widget that cua man hinh khoa tren nen den.
-Maintainer: Lam1209
-Author: Lam1209
+Description: Always-On Display cho iPhone màn hình OLED trên iOS 16. Khi khóa máy, đồng hồ và widget thật của màn hình khóa được giữ nguyên trên nền đen. Made with Claude.
+Maintainer: Law
+Author: Law
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Conflicts: com.michaelmelita1.nativeaod, com.shalamand3r.forceaod

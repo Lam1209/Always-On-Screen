@@ -2,6 +2,8 @@
 
 Mã nguồn tweak **AOD X**: Always-On Display cho iPhone màn hình OLED trên iOS 16. Có hai bản: **RootHide** và **rootless**.
 
+Tác giả: **Law**. Made with Claude.
+
 *English: see [below](#english).*
 
 Có hai kiểu, chọn trong **Cài đặt → AOD X**:
