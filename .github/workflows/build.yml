@@ -22,8 +22,7 @@ env:
   THEOS_COMMIT: 1907fbdb8173c0b19a68a0037c242be985cc80f0
   SDKS_COMMIT: 4e758fde09452752d94494591eba65624e4aa56e
   SDK_NAME: iPhoneOS16.5.sdk
-  HOMEBREW_NO_AUTO_UPDATE: 1
-  HOMEBREW_NO_INSTALL_CLEANUP: 1
+  LDID_VERSION: v2.1.5-procursus7
 
 jobs:
   deb:
@@ -52,9 +51,19 @@ jobs:
           source_dir=$(dirname "$(find "$RUNNER_TEMP/src" -name Tweak.x -not -path '*/__MACOSX/*' | head -n 1)")
           cp -a "$source_dir/." .
 
-      - name: Cài công cụ
+      - name: Cài công cụ ký ldid
         run: |
-          brew install --quiet make dpkg ldid-procursus
+          arch=$(uname -m)
+          case "$arch" in
+            x86_64) sum=9d46e0feedf96e399edfca09872802ba21e729f79c01927ad25ea2b0a35bca23 ;;
+            arm64)  sum=5dff8e6b8d9dc3ff7226276c81e09930865f15381f54cb55b98b196a94c5ca50 ;;
+          esac
+          mkdir -p "$HOME/bin"
+          curl -fsSL -o "$HOME/bin/ldid" \
+            "https://github.com/ProcursusTeam/ldid/releases/download/$LDID_VERSION/ldid_macosx_$arch"
+          echo "$sum  $HOME/bin/ldid" | shasum -a 256 -c
+          chmod +x "$HOME/bin/ldid"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
           xcodebuild -version
           clang --version | head -n 1
 
@@ -80,7 +89,7 @@ jobs:
       - name: Build hai bản
         run: |
           for scheme in roothide rootless; do
-            gmake clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
+            make clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
           done
           ls -l packages
 
@@ -92,9 +101,9 @@ jobs:
           check() {  # check <kiến trúc gói> <thư mục gốc trong gói> <tên file>
             deb=$(ls packages/*_"$1".deb)
             echo "== $deb"
-            dpkg-deb -I "$deb"
             root="$RUNNER_TEMP/$1"
-            dpkg-deb -x "$deb" "$root"
+            mkdir -p "$root"
+            (cd "$root" && ar x "$GITHUB_WORKSPACE/$deb" && tar -xOf control.tar.* ./control && tar -xf data.tar.*)
             for file in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
                         Library/MobileSubstrate/DynamicLibraries/AOD.plist \
                         Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
