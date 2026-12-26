@@ -96,6 +96,10 @@ extern int IOPMAssertionRelease(uint32_t assertionID);
 
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
 
+#ifndef AOD_VERSION
+#define AOD_VERSION "không rõ"
+#endif
+
 static NSMutableArray<NSString *> *gLog;
 static os_unfair_lock gLogLock = OS_UNFAIR_LOCK_INIT;
 
@@ -1503,7 +1507,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)copyLog {
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X 2.0.0 - iOS %@ - trạng thái %ld\n", [UIDevice currentDevice].systemVersion, (long)_state];
+	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " - iOS %@ - trạng thái %ld\n", [UIDevice currentDevice].systemVersion, (long)_state];
 	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
 		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];

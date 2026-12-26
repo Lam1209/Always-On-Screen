@@ -1,5 +1,9 @@
-# Build AOD X thành file .deb cho RootHide trên máy chủ của GitHub, không cần máy tính.
-# Bộ công cụ được ghim đúng phiên bản đã chạy thử để kết quả không đổi theo thời gian.
+# Build AOD X thành hai file .deb trên máy chủ của GitHub, không cần máy tính:
+#   RootHide  (Dopamine RootHide)
+#   Rootless  (Dopamine, palera1n rootless)
+# Mỗi file chạy được cả trên chip A11 (arm64) lẫn A12 trở lên (arm64e). Phần arm64e của iOS 14+ chỉ
+# trình biên dịch của Apple mới tạo đúng, nên máy build phải là macOS.
+# Bộ công cụ được ghim đúng phiên bản để kết quả không đổi theo thời gian.
 name: Build AOD X
 
 on:
@@ -17,13 +21,13 @@ concurrency:
 env:
   THEOS_COMMIT: 1907fbdb8173c0b19a68a0037c242be985cc80f0
   SDKS_COMMIT: 4e758fde09452752d94494591eba65624e4aa56e
-  LDID_COMMIT: 18255c55405ab1702d8677bf42018eadc76e0b87
   SDK_NAME: iPhoneOS16.5.sdk
-  LLVM: /usr/lib/llvm-18/bin
+  HOMEBREW_NO_AUTO_UPDATE: 1
+  HOMEBREW_NO_INSTALL_CLEANUP: 1
 
 jobs:
   deb:
-    runs-on: ubuntu-24.04
+    runs-on: macos-15
     timeout-minutes: 30
     defaults:
       run:
@@ -48,12 +52,11 @@ jobs:
           source_dir=$(dirname "$(find "$RUNNER_TEMP/src" -name Tweak.x -not -path '*/__MACOSX/*' | head -n 1)")
           cp -a "$source_dir/." .
 
-      - name: Cài trình biên dịch
+      - name: Cài công cụ
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends \
-            clang-18 lld-18 llvm-18 make g++ pkg-config libplist-dev libssl-dev \
-            fakeroot rsync unzip perl git ca-certificates
+          brew install --quiet make dpkg ldid-procursus
+          xcodebuild -version
+          clang --version | head -n 1
 
       - name: Tải Theos bản RootHide và SDK iOS
         run: |
@@ -74,59 +77,61 @@ jobs:
           ln -sfn "$HOME/sdks/$SDK_NAME" "$theos/sdks/$SDK_NAME"
           echo "THEOS=$theos" >> "$GITHUB_ENV"
 
-      - name: Dựng công cụ ký ldid
+      - name: Build hai bản
         run: |
-          git init -q "$HOME/ldid"
-          git -C "$HOME/ldid" fetch -q --depth 1 https://github.com/ProcursusTeam/ldid.git "$LDID_COMMIT"
-          git -C "$HOME/ldid" checkout -q FETCH_HEAD
-          make -s -C "$HOME/ldid"
-
-      - name: Ghép bộ công cụ cho Theos
-        run: |
-          bin="$THEOS/toolchain/linux/iphone/bin"
-          mkdir -p "$bin"
-          for tool in clang clang++ dsymutil ld64.lld; do ln -sf "$LLVM/$tool" "$bin/$tool"; done
-          ln -sf "$LLVM/llvm-lipo" "$bin/lipo"
-          ln -sf "$LLVM/llvm-strip" "$bin/strip"
-          ln -sf "$LLVM/llvm-libtool-darwin" "$bin/libtool"
-          ln -sf "$HOME/ldid/ldid" "$bin/ldid"
-          printf '#!/bin/sh\nexec %s/ld64.lld "$@"\n' "$LLVM" > "$bin/ld"
-          chmod +x "$bin/ld"
-          echo "TARGET_LD=$bin/clang -fuse-ld=lld" >> "$GITHUB_ENV"
-
-      - name: Build
-        run: make clean package FINALPACKAGE=1
-
-      - name: Kiểm tra gói
-        run: |
-          deb=$(ls packages/*.deb)
-          dpkg-deb -I "$deb"
-          dpkg-deb -c "$deb"
-          test "$(dpkg-deb -f "$deb" Architecture)" = iphoneos-arm64e
-          dpkg-deb -x "$deb" "$RUNNER_TEMP/deb"
-          for file in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
-                      Library/MobileSubstrate/DynamicLibraries/AOD.plist \
-                      Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
-                      Library/PreferenceBundles/AODPrefs.bundle/Root.plist \
-                      Library/PreferenceLoader/Preferences/AODPrefs.plist; do
-            test -s "$RUNNER_TEMP/deb/$file" || { echo "::error::Gói thiếu $file"; exit 1; }
+          for scheme in roothide rootless; do
+            gmake clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
           done
-          "$LLVM/llvm-otool" -L "$RUNNER_TEMP/deb/Library/MobileSubstrate/DynamicLibraries/AOD.dylib"
-          echo "DEB=$deb" >> "$GITHUB_ENV"
+          ls -l packages
+
+      - name: Kiểm tra và đặt tên gói
+        run: |
+          version=$(sed -n 's/^Version: *//p' control)
+          mkdir -p out
+
+          check() {  # check <kiến trúc gói> <thư mục gốc trong gói> <tên file>
+            deb=$(ls packages/*_"$1".deb)
+            echo "== $deb"
+            dpkg-deb -I "$deb"
+            root="$RUNNER_TEMP/$1"
+            dpkg-deb -x "$deb" "$root"
+            for file in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
+                        Library/MobileSubstrate/DynamicLibraries/AOD.plist \
+                        Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
+                        Library/PreferenceBundles/AODPrefs.bundle/Root.plist \
+                        Library/PreferenceLoader/Preferences/AODPrefs.plist; do
+              test -s "$root$2/$file" || { echo "::error::Gói thiếu $2/$file"; exit 1; }
+            done
+            for binary in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
+                          Library/PreferenceBundles/AODPrefs.bundle/AODPrefs; do
+              archs=$(lipo -archs "$root$2/$binary")
+              echo "$binary: $archs"
+              test "$archs" = "arm64 arm64e" || { echo "::error::$binary thiếu kiến trúc"; exit 1; }
+            done
+            otool -L "$root$2/Library/MobileSubstrate/DynamicLibraries/AOD.dylib"
+            cp "$deb" "out/$3"
+          }
+          check iphoneos-arm64e ""        "AOD-X_${version}_RootHide.deb"
+          check iphoneos-arm64  "/var/jb" "AOD-X_${version}_Rootless.deb"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
 
       - name: Lưu vào Artifacts
         uses: actions/upload-artifact@v7
         with:
           name: AODX-deb
-          path: packages/*.deb
+          path: out/*.deb
 
       - name: Đưa lên Releases
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="build-$GITHUB_RUN_NUMBER"
-          version=$(dpkg-deb -f "$DEB" Version)
-          gh release create "$tag" "$DEB" --target "$GITHUB_SHA" \
-            --title "AOD X $version (build $GITHUB_RUN_NUMBER)" \
-            --notes "Tải file .deb bên dưới, mở bằng Sileo rồi cài. Dành cho iOS 16, RootHide." \
-            || gh release upload "$tag" "$DEB" --clobber
+          printf '%s\n' \
+            "Chọn đúng một file theo kiểu jailbreak, mở bằng Sileo rồi cài. Cần iOS 16." "" \
+            "- **AOD-X_${VERSION}_RootHide.deb**: Dopamine bản RootHide" \
+            "- **AOD-X_${VERSION}_Rootless.deb**: Dopamine, palera1n rootless" "" \
+            "Mới được dùng trên iPhone X. Các máy khác chưa có ai thử." > notes.md
+          gh release create "$tag" out/*.deb --target "$GITHUB_SHA" \
+            --title "AOD X $VERSION (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
+            || gh release upload "$tag" out/*.deb --clobber
