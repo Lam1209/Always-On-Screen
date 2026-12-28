@@ -1,0 +1,78 @@
+Mon Dec 28 16:15:28 UTC 2026
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+/dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Mon Dec 28 16:15:36 UTC 2026
+Deleting Archive
+Finished
+Mon Dec 28 16:19:27 UTC 2026
+đã biên dịch TweakSim
+=== iphonex-16 566C4E55-3CCE-4B26-80B7-45F01F1E0321
+Mon Dec 28 16:19:40 UTC 2026
+ghi hình: Recording started (nhịp 64)
+Notification sent to 'com.apple.MobileSMS'
+xong iphonex-16: 01-home.jpg 02_khóa_từ_Màn_hình_chính-00000.jpg 02_khóa_từ_Màn_hình_chính-00116.jpg 02_khóa_từ_Màn_hình_chính-00499.jpg 02_khóa_từ_Màn_hình_chính-00930.jpg 02_khóa_từ_Màn_hình_chính-01205.jpg 02_khóa_từ_Màn_hình_chính-01372.jpg 02_khóa_từ_Màn_hình_chính-01542.jpg 02_khóa_từ_Màn_hình_chính-01661.jpg 02_khóa_từ_Màn_hình_chính-01790.jpg 02_khóa_từ_Màn_hình_chính-01907.jpg 02_khóa_từ_Màn_hình_chính-02024.jpg 02_khóa_từ_Màn_hình_chính-02395.jpg 03-aod-tu-home.jpg 04_mở_máy_từ_AOD-00000.jpg 04_mở_máy_từ_AOD-00795.jpg 04_mở_máy_từ_AOD-01431.jpg 05-man-hinh-khoa.jpg 06_tắt_từ_màn_hình_khóa-00000.jpg 06_tắt_từ_màn_hình_khóa-00919.jpg 07-aod-tu-khoa.jpg 08_nút_Home_khi_AOD_đang_hiện-00000.jpg 08_nút_Home_khi_AOD_đang_hiện-01312.jpg 09-sau-nut-home.jpg 10_khóa_từ_Màn_hình_chính_lần_hai-00001.jpg 10_khóa_từ_Màn_hình_chính_lần_hai-00948.jpg 10_khóa_từ_Màn_hình_chính_lần_hai-01579.jpg 10_khóa_từ_Màn_hình_chính_lần_hai-01840.jpg 10_khóa_từ_Màn_hình_chính_lần_hai-02289.jpg 11-aod-lan-hai.jpg 12-thong-bao.jpg 14-aod-thong-bao.jpg 15_mở_máy-00000.jpg 15_mở_máy-00198.jpg 15_mở_máy-00629.jpg 15_mở_máy-01282.jpg 15_mở_máy-01969.jpg 15_mở_máy-02108.jpg 15_mở_máy-02294.jpg 15_mở_máy-02426.jpg 15_mở_máy-02553.jpg dachay done go log.txt nhatky.txt rec.txt trace.txt video.mp4 
+Mon Dec 28 16:37:26 UTC 2026
+MobileCal-2026-12-28-162702.ips
+Retired
+localspeechrecognition-2026-12-15-045058.ips
+Error from getpwuid_r: 25 (Inappropriate ioctl for device)
+Filtering the log data using "process == "SpringBoard" AND subsystem CONTAINS "SpringBoard""
+Timestamp               Ty Process[PID:TID]
+2026-12-28 16:30:25.498 I  SpringBoard[15926:c1aa] [com.apple.SpringBoard:Workspace] Startup orientation: portrait (1) (overlay orientation: unknown (0))
+2026-12-28 16:30:25.504 I  SpringBoard[15926:c1aa] [com.apple.SpringBoard:Workspace] Startup orientation: portrait (1) (overlay orientation: unknown (0))
+2026-12-28 16:30:25.507 Df SpringBoard[15926:c1aa] [com.apple.SpringBoard:Common] Needs to synch-rw-r--r--@ 1 runner  wheel  2000349 Dec 28 16:37 /tmp/aodx-iphonex-16/video.mp4
+Mon Dec 28 16:37:36 UTC 2026
+-rw-r--r--  1 runner  staff  2959 Dec 28 16:37 /Users/runner/work/Always-X/Always-X/out/run.log
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16:
+total 6240
+drwxr-xr-x  49 runner  staff     1568 Dec 28 16:37 .
+drwxr-xr-x   4 runner  staff      128 Dec 28 16:19 ..
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 01-home.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-00000.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-00116.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-00499.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-00930.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01205.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01372.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01542.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01661.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01790.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-01907.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-02024.jpg
+-rw-r--r--   1 runner  staff    35450 Dec 28 16:37 02_khóa_từ_Màn_hình_chính-02395.jpg
+-rw-r--r--   1 runner  staff     9051 Dec 28 16:37 03-aod-tu-home.jpg
+-rw-r--r--   1 runner  staff     8720 Dec 28 16:37 04_mở_máy_từ_AOD-00000.jpg
+-rw-r--r--   1 runner  staff     8720 Dec 28 16:37 04_mở_máy_từ_AOD-00795.jpg
+-rw-r--r--   1 runner  staff     8720 Dec 28 16:37 04_mở_máy_từ_AOD-01431.jpg
+-rw-r--r--   1 runner  staff    25596 Dec 28 16:37 05-man-hinh-khoa.jpg
+-rw-r--r--   1 runner  staff    25613 Dec 28 16:37 06_tắt_từ_màn_hình_khóa-00000.jpg
+-rw-r--r--   1 runner  staff    25300 Dec 28 16:37 06_tắt_từ_màn_hình_khóa-00919.jpg
+-rw-r--r--   1 runner  staff     8555 Dec 28 16:37 07-aod-tu-khoa.jpg
+-rw-r--r--   1 runner  staff     8555 Dec 28 16:37 08_nút_Home_khi_AOD_đang_hiện-00000.jpg
+-rw-r--r--   1 runner  staff    24520 Dec 28 16:37 08_nút_Home_khi_AOD_đang_hiện-01312.jpg
+-rw-r--r--   1 runner  staff    25492 Dec 28 16:37 09-sau-nut-home.jpg
+-rw-r--r--   1 runner  staff    35550 Dec 28 16:37 10_khóa_từ_Màn_hình_chính_lần_hai-00001.jpg
+-rw-r--r--   1 runner  staff     3357 Dec 28 16:37 10_khóa_từ_Màn_hình_chính_lần_hai-00948.jpg
+-rw-r--r--   1 runner  staff     3357 Dec 28 16:37 10_khóa_từ_Màn_hình_chính_lần_hai-01579.jpg
+-rw-r--r--   1 runner  staff     3357 Dec 28 16:37 10_khóa_từ_Màn_hình_chính_lần_hai-01840.jpg
+-rw-r--r--   1 runner  staff     9199 Dec 28 16:37 10_khóa_từ_Màn_hình_chính_lần_hai-02289.jpg
+-rw-r--r--   1 runner  staff     8647 Dec 28 16:37 11-aod-lan-hai.jpg
+-rw-r--r--   1 runner  staff     8647 Dec 28 16:37 12-thong-bao.jpg
+-rw-r--r--   1 runner  staff     8866 Dec 28 16:37 14-aod-thong-bao.jpg
+-rw-r--r--   1 runner  staff     8866 Dec 28 16:37 15_mở_máy-00000.jpg
+-rw-r--r--   1 runner  staff     8866 Dec 28 16:37 15_mở_máy-00198.jpg
+-rw-r--r--   1 runner  staff     8866 Dec 28 16:37 15_mở_máy-00629.jpg
+-rw-r--r--   1 runner  staff    24664 Dec 28 16:37 15_mở_máy-01282.jpg
+-rw-r--r--   1 runner  staff    24657 Dec 28 16:37 15_mở_máy-01969.jpg
+-rw-r--r--   1 runner  staff    24657 Dec 28 16:37 15_mở_máy-02108.jpg
+-rw-r--r--   1 runner  staff    24657 Dec 28 16:37 15_mở_máy-02294.jpg
+-rw-r--r--   1 runner  staff    24657 Dec 28 16:37 15_mở_máy-02426.jpg
+-rw-r--r--   1 runner  staff    24657 Dec 28 16:37 15_mở_máy-02553.jpg
+-rw-------@  1 runner  staff    14796 Dec 28 16:37 localspeechrecognition-2026-12-15-045058.ips
+-rw-r--r--   1 runner  staff   131039 Dec 28 16:37 log.txt
+-rw-------@  1 runner  staff     7717 Dec 28 16:37 MobileCal-2026-12-28-162702.ips
+-rw-r--r--@  1 runner  staff      325 Dec 28 16:37 nhatky.txt
+-rw-r--r--   1 runner  staff    32102 Dec 28 16:37 trace.txt
+-rw-r--r--@  1 runner  staff  2000349 Dec 28 16:37 video.mp4
