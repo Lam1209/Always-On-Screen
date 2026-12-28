@@ -1,0 +1,29 @@
+name: Thử trên iOS Simulator
+on:
+  push:
+    branches: [thu-nghiem]
+permissions:
+  contents: write
+concurrency:
+  group: thu-nghiem
+  cancel-in-progress: true
+jobs:
+  sim:
+    runs-on: macos-15-intel
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+      - name: Chạy
+        run: bash lab/run.sh || true
+      - name: Gửi kết quả
+        if: always()
+        run: |
+          cp -R out /tmp/ketqua && cd /tmp/ketqua
+          git init -q -b ket-qua-thu-nghiem . && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm ${GITHUB_RUN_NUMBER}"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-thu-nghiem
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
