@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-15-intel]
+        os: [macos-15, macos-15-intel, macos-26]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     defaults:
@@ -21,7 +21,14 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Chạy
-        run: bash lab/run.sh || true
+        run: bash lab2/run.sh || true
+        env:
+          RUNTIMES: '15.5 16.4'
+          PREFS: 'notifications=1 enabled=1'
+          PLAN: |
+            run iphone8-15 "iPhone 8" 15.5
+            run iphonex-16 "iPhone X" 16.4
+            run iphonex-16-ban220 "iPhone X" 16.4 Tweak220Sim
       - name: Gửi kết quả
         if: always()
         run: |

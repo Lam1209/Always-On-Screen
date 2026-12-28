@@ -1,0 +1,9 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ x86_64-ios-simulator, arm64-ios-simulator ]
+install-name:    '/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices'
+exports:
+  - targets:         [ x86_64-ios-simulator, arm64-ios-simulator ]
+    symbols:         [ _BKSHIDServicesGetBacklightFactor, _BKSDisplayServicesSetScreenBlanked, _BKSDisplayServicesWillUnblank,
+                       _BKSHIDServicesSetBacklightFactorWithFadeDuration, _BKSHIDServicesSetBacklightFactorWithFadeDurationSilently ]
+...
