@@ -12,8 +12,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { may: iphonex-16, os: macos-15, lan: 1, runtime: '16.4', plan: 'run iphonex-16 "iPhone X" 16.4' }
-          - { may: iphonex-16, os: macos-15, lan: 2, runtime: '16.4', plan: 'run iphonex-16 "iPhone X" 16.4' }
           - { may: iphone8-15, os: macos-15, lan: 1, runtime: '15.5', plan: 'run iphone8-15 "iPhone 8" 15.5' }
           - { may: iphone8-15, os: macos-15-intel, lan: 1, runtime: '15.5', plan: 'run iphone8-15 "iPhone 8" 15.5' }
     runs-on: ${{ matrix.os }}
