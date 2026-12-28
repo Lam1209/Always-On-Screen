@@ -1,0 +1,52 @@
+Mon Dec 28 14:21:29 UTC 2026
+ProductName:		macOS ProductVersion:		26.7.3 BuildVersion:		25G342 arm64
+/dev/disk2s1s1   320Gi    12Gi    96Gi    11%    459k  1.0G    0%   /
+Xcode 26.6 Build version 17F113 === cài iOS 15.5
+Mon Dec 28 14:22:02 UTC 2026
+Deleting Archive
+Finished
+Mon Dec 28 14:31:44 UTC 2026
+=== cài iOS 16.4
+Mon Dec 28 14:31:53 UTC 2026
+Deleting Archive
+Finished
+Mon Dec 28 14:35:05 UTC 2026
+/tmp/Tweak220Sim.dylib: replacing existing signature
+đã biên dịch Tweak220Sim
+/tmp/TweakSim.dylib: replacing existing signature
+đã biên dịch TweakSim
+=== iphone8-15 A3AC2A0D-2E0D-412E-9B9C-C0D4E319B1AB
+Mon Dec 28 14:35:22 UTC 2026
+xong iphone8-15: log.txt 
+Mon Dec 28 14:42:11 UTC 2026
+lab2/run.sh: line 17: 25931 Terminated: 15          xcrun simctl spawn "$udid" log stream --level debug --style compact --predicate 'process == "SpringBoard" AND subsystem CONTAINS "SpringBoard"' > "$dir/log.txt" 2>&1
+=== iphonex-16 2A13AADF-4C83-47ED-A7B3-68280D58B90E
+Mon Dec 28 14:42:12 UTC 2026
+xong iphonex-16: log.txt 
+Mon Dec 28 14:48:52 UTC 2026
+lab2/run.sh: line 17: 40216 Terminated: 15          xcrun simctl spawn "$udid" log stream --level debug --style compact --predicate 'process == "SpringBoard" AND subsystem CONTAINS "SpringBoard"' > "$dir/log.txt" 2>&1
+=== iphonex-16-ban220 28993275-B334-4BA0-AE9B-845B73FDFA8C
+Mon Dec 28 14:48:54 UTC 2026
+xong iphonex-16-ban220: log.txt 
+Mon Dec 28 14:55:41 UTC 2026
+lab2/run.sh: line 17: 54616 Terminated: 15          xcrun simctl spawn "$udid" log stream --level debug --style compact --predicate 'process == "SpringBoard" AND subsystem CONTAINS "SpringBoard"' > "$dir/log.txt" 2>&1
+Mon Dec 28 14:55:42 UTC 2026
+-rw-r--r--  1 runner  staff  1672 Dec 28 14:55 /Users/runner/work/Always-X/Always-X/out/run.log
+
+/Users/runner/work/Always-X/Always-X/out/iphone8-15:
+total 0
+drwxr-xr-x  3 runner  staff   96 Dec 28 14:42 .
+drwxr-xr-x  6 runner  staff  192 Dec 28 14:48 ..
+-rw-r--r--  1 runner  staff    0 Dec 28 14:42 log.txt
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16:
+total 0
+drwxr-xr-x  3 runner  staff   96 Dec 28 14:48 .
+drwxr-xr-x  6 runner  staff  192 Dec 28 14:48 ..
+-rw-r--r--  1 runner  staff    0 Dec 28 14:48 log.txt
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16-ban220:
+total 0
+drwxr-xr-x  3 runner  staff   96 Dec 28 14:55 .
+drwxr-xr-x  6 runner  staff  192 Dec 28 14:48 ..
+-rw-r--r--  1 runner  staff    0 Dec 28 14:55 log.txt
