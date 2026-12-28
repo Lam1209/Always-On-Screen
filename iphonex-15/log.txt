@@ -1,0 +1,900 @@
+2026-12-28 13:17:44.159 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x15702ac00; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x158855600>;\134n    view = <CSMainPageView: 0x156f78da0; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x600001235f80>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x600001ded3b0; ID: <CSMainPageContentViewController: 0x15702ac00>; tr
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:17:44.189 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:17:44.189 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:17:44.193 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:17:44.209 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:17:44.209 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:17:44.209 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:17:44.214 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:17:44.292 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600001d80600; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:17:44.345 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:17:44.347 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:17:44.347 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:17:44.347 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:17:44.347 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:17:44.348 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600001cdd680; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x6000007c7e40; reason: boot>
+2026-12-28 13:17:44.348 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:17:44.349 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000013d7860 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:17:44.349 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:17:44.391 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:17:44.400 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x156dd2e40 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x156f98da0 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x156dd2fa0 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x156f99350 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x1578d25c0 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x156f99500 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x6000023a08c0>)>>
+2026-12-28 13:17:44.401 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x6000007322c0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x6000023a08c0>)",
+        <SBClickGestureRecognizer: 0x156f98da0 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x156d365f0>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x6000023a08c0>)",
+2026-12-28 13:17:44.402 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x156f96e50 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x600003983250>)>>
+2026-12-28 13:17:44.418 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:17:44.418 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:17:44.419 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x6000007322c0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:17:44.420 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x156f97630 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x600003983250>)>; 
+        <SBLongPressGestureRecognizer: 0x156dd2fa0 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x156d365f0>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x6000023a08c0>)",
+2026-12-28 13:17:44.435 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:17:44.467 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard:IdleTimer] desc:0x600001d8d050 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:17:44.470 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+2026-12-28 13:17:44.899 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXSetWantsLockButtonEvents at 0x1c6da92e0
+2026-12-28 13:17:44.900 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Alarm] <SBScheduledAlarmObserver: 0x6000010de8b0> nextAlarmFuture completion block called with alarmID (null), Update status bar: alarm=false
+2026-12-28 13:17:44.904 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXEnableLockScreenBundle at 0x1c6dab9c4
+2026-12-28 13:17:44.905 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXGetScreenLockStatus at 0x1c6dabd70
+2026-12-28 13:17:44.906 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXLockDeviceAndFeatures at 0x1c6dabe1c
+2026-12-28 13:17:44.906 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXGetCurrentBacklightFactor at 0x1c6dac240
+2026-12-28 13:17:44.906 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXGetBatteryAwakeTime at 0x1c6dac650
+2026-12-28 13:17:44.907 Db SpringBoard[41947:1ada9] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXGetRecentSleepsWakes at 0x1c6dac74c
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:17:45.598 Db SpringBoard[41947:1ad5e] [com.apple.SpringBoard:Pointer] Disallowing pointer lock because 0 elements
+2026-12-28 13:17:45.598 I  SpringBoard[41947:1ad5e] [com.apple.SpringBoard:Pointer] Re-evaluating pointer lock state for scene (null)
+2026-12-28 13:17:45.599 I  SpringBoard[41947:1ad5e] [com.apple.SpringBoard:Pointer] currentScenePrefersLock:0 shouldBeLocked:0 isCurrentlyLocked:0
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:17:46.684 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard:IdleTimer] desc:0x600001ef0600 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+2026-12-28 13:18:13.358 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 13:18:13.359 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [UIUnlock] Can UIUnlock from source 17?
+2026-12-28 13:18:13.360 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:DashBoard] [UIUnlock] Returning YES.
+2026-12-28 13:18:13.360 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 13:18:22.063 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Interaction] Registrations for kind:lock (null)
+2026-12-28 13:18:22.063 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 13:18:22.064 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Interaction] _playLockSound is playing the lock sound
+2026-12-28 13:18:22.073 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 13:18:22.073 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 13:18:22.073 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 13:18:22.074 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 13:18:22.074 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 13:18:22.074 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.18 source:3 (lock button)
+2026-12-28 13:18:22.074 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 13:18:22.075 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 13:18:22.075 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600001ee7b10; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x6000007c7e40; reason: backlight>
+2026-12-28 13:18:22.075 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 13:18:22.075 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 13:18:22.076 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000014e3640 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 13:18:22.077 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 13:18:22.080 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 13:18:22.082 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO skipping callback because:(animatingBacklight) (cleanupTarget:NO)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:22.262 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:18:22.262 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x6000014f5c00 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 13:18:22.263 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:TraitsArbiter] Window(0x156df7630)(SBCoverSheetWindow) will attach.
+2026-12-28 13:18:22.263 Db SpringBoard[41947:1ad3d] [com.apple.SpringBoard:TraitsArbiter] Window(0x156df7630) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+2026-12-28 13:18:22.264 I  SpringBoard[41947:1ad3d] [com.apple.SpringBoard:StatusBarish] Updating window for status bar orientation updates to <SBCoverSheetWindow: 0x156df7630; CoverSheet-0x156df7630-18; baseClass = UIWindow; frame = (0 0; 375 812); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600001edcb70>; layer = <UIWindowLayer: 0x600001edcf00>> for layer coversheet.
+2026-12-28 13:18:22.265 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] Suspended under lock = YES
+2026-12-28 13:18:22.265 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:Common] Main workspace suspended under lock = YES
+2026-12-28 13:18:22.267 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 13:18:22.267 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 13:18:22.268 Df SpringBoard[41947:1ad3d] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 13:18:22.889 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600002110c00; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600003a14040; reason: boot>
+2026-12-28 13:18:22.891 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] Using SBNotchedStatusBarProximityBacklightPolicy.
+2026-12-28 13:18:22.979 Db SpringBoard[44485:1c410] [com.apple.SpringBoard.auth:Model] Model using journal @ path: /Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockoutStateJournal.plist
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:18:22.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:18:22.985 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:18:22.990 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000122080; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600001e366c0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x600001e39f40 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:18:23.019 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:18:23.019 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:18:23.019 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:18:23.019 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:18:23.020 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:18:23.020 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:18:23.021 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:18:23.023 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000116a80; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600001e38f00 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x600001e3e260 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:18:23.435 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ZStack] <SBFZStackResolver: 0x600002f008c0> registered participant: <<SBFZStackParticipant: 0x600003a68b80; participantIdentifier: SBFZStackParticipantIdentifierCoverSheet>>
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:18:23.449 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:18:23.449 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:18:23.449 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000102d00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600001e3bd40 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x496947a7a237c90cc5d3ab249102a274d138d57c}; wallpaperOptions: <SBFWallpaperOptions: 0x60000042caf0
+2026-12-28 13:18:23.454 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:18:23.454 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000102b80; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x60000042d1f0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:18:23.455 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:18:23.455 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:18:23.456 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000103b80; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600001e28320 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x60000042c700
+2026-12-28 13:18:23.457 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:18:23.458 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x60000010be00; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600000424a10; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:18:23.460 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:18:23.461 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600000105c00; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600000428bd0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:18:23.496 I  SpringBoard[44485:1c410] [com.apple.SpringBoard.mesa:UnlockBehaviors] Unlock behavior configuration changed - new expected trigger is: SBPearlUnlockTrigger
+2026-12-28 13:18:23.496 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] UILocked: 0
+2026-12-28 13:18:23.496 I  SpringBoard[44485:1c410] [com.apple.SpringBoard.mesa:Coordinator] Added disable wallet pre-arm assertion for reason: UI Unlocked
+2026-12-28 13:18:23.497 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] TTW supported:false
+2026-12-28 13:18:23.498 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Setup]
+2026-12-28 13:18:23.498 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-28 13:18:23.499 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Device blocked]
+2026-12-28 13:18:23.499 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-28 13:18:23.499 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Phone call]
+2026-12-28 13:18:23.499 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-28 13:18:23.500 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet More - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x13f03d140; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewCo
+2026-12-28 13:18:23.501 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x13f03cf40; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewControl
+2026-12-28 13:18:23.501 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 13:18:23.690 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+2026-12-28 13:18:23.691 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:18:23.859 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:ZStack] Can't find zStackRecord for Switcher have: <TransientOverlayPresentation policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>, <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+2026-12-28 13:18:23.859 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 13:18:23.914 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] -[CSHomeAffordanceViewController (0x13f0dc5a0) viewDidLoad] <CSCoverSheetViewBase: 0x13f0dc990>
+2026-12-28 13:18:23.919 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x13f0e2010) initWithNibName:bundle:]
+2026-12-28 13:18:23.920 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x13f0e2010) viewDidLoad] <CSCoverSheetViewBase: 0x13f0de570>
+2026-12-28 13:18:23.923 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:18:23.924 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:18:23.945 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x13e03f200; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x13d84d400>;\134n    view = <CSMainPageView: 0x13f0e3570; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x600002fc6fe0>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x6000020140f0; ID: <CSMainPageContentViewController: 0x13e03f200>; tr
+2026-12-28 13:18:23.982 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:18:23.982 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:18:23.983 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:18:23.983 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:18:23.983 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:18:23.983 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:18:23.983 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:18:23.983 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:18:23.985 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:18:24.002 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:18:24.002 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:18:24.002 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:18:24.007 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:18:24.074 I  SpringBoard[44485:1c410] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x60000206cb10; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:18:24.116 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:24.119 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:18:24.119 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:18:24.119 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:18:24.120 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:18:24.120 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600002110c00; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600003a14040; reason: boot>
+2026-12-28 13:18:24.120 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:18:24.121 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600002e22ba0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:18:24.121 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:18:24.141 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:18:24.146 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x13d79fc70 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x13d7a0290 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x13d7a0840 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x13f7094b0 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x13f708470 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x13f709ee0 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x600001e5cfa0>)>>
+2026-12-28 13:18:24.147 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600003acad80; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x600001e5cfa0>)",
+        <SBClickGestureRecognizer: 0x13d7a0290 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x13d733470>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x600001e5cfa0>)",
+2026-12-28 13:18:24.148 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x13f70a510 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x60000047b410>)>>
+2026-12-28 13:18:24.158 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:18:24.158 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:18:24.158 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600003acad80; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:18:24.159 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x13d79c4b0 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x60000047b410>)>; 
+        <SBLongPressGestureRecognizer: 0x13d7a0840 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x13d733470>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x600001e5cfa0>)",
+2026-12-28 13:18:24.165 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:24.187 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:IdleTimer] desc:0x6000020bd830 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:18:24.190 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:18:25.275 Db SpringBoard[44485:1c50d] [com.apple.SpringBoard:Pointer] Disallowing pointer lock because 0 elements
+2026-12-28 13:18:25.275 I  SpringBoard[44485:1c50d] [com.apple.SpringBoard:Pointer] Re-evaluating pointer lock state for scene (null)
+2026-12-28 13:18:25.275 I  SpringBoard[44485:1c50d] [com.apple.SpringBoard:Pointer] currentScenePrefersLock:0 shouldBeLocked:0 isCurrentlyLocked:0
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:26.345 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:IdleTimer] desc:0x6000023097d0 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:26.454 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:IdleTimer] desc:0x600002368330 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:18:27.074 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:IdleTimer] desc:0x6000023601e0 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+2026-12-28 13:18:53.295 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 13:18:53.296 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [UIUnlock] Can UIUnlock from source 17?
+2026-12-28 13:18:53.298 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:DashBoard] [UIUnlock] Returning YES.
+2026-12-28 13:18:53.298 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 13:19:01.860 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Interaction] Registrations for kind:lock (null)
+2026-12-28 13:19:01.861 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 13:19:01.861 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Interaction] _playLockSound is playing the lock sound
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 13:19:01.869 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.18 source:3 (lock button)
+2026-12-28 13:19:01.869 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 13:19:01.870 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 13:19:01.870 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x60000230f840; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x600003a14040; reason: backlight>
+2026-12-28 13:19:01.870 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 13:19:01.870 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 13:19:01.870 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600002931ae0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 13:19:01.872 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 13:19:01.874 Df SpringBoard[44485:1c410] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 13:19:01.875 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO skipping callback because:(animatingBacklight) (cleanupTarget:NO)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:02.056 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:19:02.057 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x600002933a40 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 13:19:02.057 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:TraitsArbiter] Window(0x13d5ccd70)(SBCoverSheetWindow) will attach.
+2026-12-28 13:19:02.058 Db SpringBoard[44485:1c410] [com.apple.SpringBoard:TraitsArbiter] Window(0x13d5ccd70) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+2026-12-28 13:19:02.058 I  SpringBoard[44485:1c410] [com.apple.SpringBoard:StatusBarish] Updating window for status bar orientation updates to <SBCoverSheetWindow: 0x13d5ccd70; CoverSheet-0x13d5ccd70-18; baseClass = UIWindow; frame = (0 0; 375 812); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x6000023192c0>; layer = <UIWindowLayer: 0x600002319e90>> for layer coversheet.
+2026-12-28 13:19:02.059 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] Suspended under lock = YES
+2026-12-28 13:19:02.060 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:Common] Main workspace suspended under lock = YES
+2026-12-28 13:19:02.061 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 13:19:02.061 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 13:19:02.061 Df SpringBoard[44485:1c410] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 13:19:02.706 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x60000171fc60; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600000c20300; reason: boot>
+2026-12-28 13:19:02.707 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] Using SBNotchedStatusBarProximityBacklightPolicy.
+2026-12-28 13:19:02.774 Db SpringBoard[46570:1d660] [com.apple.SpringBoard.auth:Model] Model using journal @ path: /Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockoutStateJournal.plist
+2026-12-28 13:19:02.780 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:19:02.781 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:19:02.781 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:19:02.781 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:19:02.781 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:19:02.782 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:19:02.782 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:19:02.784 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003728b00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600002805f40 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x600002806080 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:19:02.810 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:19:02.810 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:19:02.810 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:19:02.810 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:19:02.811 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:19:02.812 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:19:02.813 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:19:02.816 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003722980; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600002802e40 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x600002802f80 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:19:03.181 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ZStack] <SBFZStackResolver: 0x600001936ae0> registered participant: <<SBFZStackParticipant: 0x600000c63140; participantIdentifier: SBFZStackParticipantIdentifierCoverSheet>>
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:19:03.202 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:19:03.202 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:19:03.203 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x60000373d900; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x60000280d4a0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x496947a7a237c90cc5d3ab249102a274d138d57c}; wallpaperOptions: <SBFWallpaperOptions: 0x60000320c230
+2026-12-28 13:19:03.208 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:03.209 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003738480; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600003214cb0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:03.211 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:19:03.211 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:19:03.213 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003741380; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600002807ca0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600003210a80
+2026-12-28 13:19:03.217 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:03.219 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x60000373e000; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x60000320e8b0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:03.222 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:03.223 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003741700; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600003214620; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:03.265 I  SpringBoard[46570:1d660] [com.apple.SpringBoard.mesa:UnlockBehaviors] Unlock behavior configuration changed - new expected trigger is: SBPearlUnlockTrigger
+2026-12-28 13:19:03.265 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] UILocked: 0
+2026-12-28 13:19:03.265 I  SpringBoard[46570:1d660] [com.apple.SpringBoard.mesa:Coordinator] Added disable wallet pre-arm assertion for reason: UI Unlocked
+2026-12-28 13:19:03.266 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] TTW supported:false
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Setup]
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Device blocked]
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Phone call]
+2026-12-28 13:19:03.266 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-28 13:19:03.268 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet More - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x15b538630; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewCo
+2026-12-28 13:19:03.270 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x15b537e30; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewControl
+2026-12-28 13:19:03.270 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 13:19:03.446 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+2026-12-28 13:19:03.447 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:19:03.604 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:ZStack] Can't find zStackRecord for Switcher have: <TransientOverlayPresentation policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>, <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+2026-12-28 13:19:03.604 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 13:19:03.668 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] -[CSHomeAffordanceViewController (0x15b5a37b0) viewDidLoad] <CSCoverSheetViewBase: 0x15b5a3ba0>
+2026-12-28 13:19:03.675 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x15d09d0f0) initWithNibName:bundle:]
+2026-12-28 13:19:03.675 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x15d09d0f0) viewDidLoad] <CSCoverSheetViewBase: 0x15d09d4d0>
+2026-12-28 13:19:03.678 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:19:03.678 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:19:03.696 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x15c07c600; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x15c067c00>;\134n    view = <CSMainPageView: 0x15b5a3d10; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x6000019f5100>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x600001630ea0; ID: <CSMainPageContentViewController: 0x15c07c600>; tr
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:19:03.723 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:19:03.723 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:19:03.725 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:19:03.740 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:19:03.740 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:19:03.740 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:19:03.748 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:19:03.830 I  SpringBoard[46570:1d660] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x6000016452c0; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:19:03.864 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:03.865 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:19:03.865 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:19:03.866 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:19:03.866 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:19:03.866 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x60000171fc60; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600000c20300; reason: boot>
+2026-12-28 13:19:03.866 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:19:03.867 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600001821440 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:19:03.867 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:19:03.894 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:19:03.902 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x15d0cc380 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.902 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x15b5cb530 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.903 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x15b5cad30 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.903 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x15d0cc970 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.903 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x15b5cc330 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.904 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x15b5cc6e0 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x600002860780>)>>
+2026-12-28 13:19:03.904 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600000cee2c0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x600002860780>)",
+        <SBClickGestureRecognizer: 0x15b5cb530 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x15d02c530>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x600002860780>)",
+2026-12-28 13:19:03.907 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x15b7a6140 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x600003247d40>)>>
+2026-12-28 13:19:03.923 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:19:03.923 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:19:03.923 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600000cee2c0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:19:03.924 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x15d0c5340 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x600003247d40>)>; 
+        <SBLongPressGestureRecognizer: 0x15b5cad30 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x15d02c530>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x600002860780>)",
+2026-12-28 13:19:03.934 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:03.958 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:IdleTimer] desc:0x60000167f840 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:19:03.960 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+2026-12-28 13:19:04.360 Db SpringBoard[46570:1d72f] [com.apple.SpringBoard:Common] [SBMig] Host caching implementation of _SBXXSetWantsLockButtonEvents at 0x1c6da92e0
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:06.531 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:IdleTimer] desc:0x60000152a400 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:06.539 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:IdleTimer] desc:0x60000152b840 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:06.558 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:IdleTimer] desc:0x6000015326d0 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+2026-12-28 13:19:33.023 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 13:19:33.024 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [UIUnlock] Can UIUnlock from source 17?
+2026-12-28 13:19:33.024 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:DashBoard] [UIUnlock] Returning YES.
+2026-12-28 13:19:33.024 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 13:19:41.366 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Interaction] Registrations for kind:lock (null)
+2026-12-28 13:19:41.366 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 13:19:41.366 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Interaction] _playLockSound is playing the lock sound
+2026-12-28 13:19:41.388 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 13:19:41.388 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 13:19:41.389 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 13:19:41.389 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 13:19:41.389 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 13:19:41.389 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.18 source:3 (lock button)
+2026-12-28 13:19:41.391 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 13:19:41.391 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 13:19:41.391 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x60000151fe10; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x600000c20300; reason: backlight>
+2026-12-28 13:19:41.392 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 13:19:41.392 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 13:19:41.399 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600001f0eac0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 13:19:41.399 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 13:19:41.406 Df SpringBoard[46570:1d660] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 13:19:41.410 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO skipping callback because:(animatingBacklight) (cleanupTarget:NO)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:41.579 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:19:41.580 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x600001f0ed80 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 13:19:41.582 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:TraitsArbiter] Window(0x15d7a9590)(SBCoverSheetWindow) will attach.
+2026-12-28 13:19:41.585 Db SpringBoard[46570:1d660] [com.apple.SpringBoard:TraitsArbiter] Window(0x15d7a9590) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+2026-12-28 13:19:41.586 I  SpringBoard[46570:1d660] [com.apple.SpringBoard:StatusBarish] Updating window for status bar orientation updates to <SBCoverSheetWindow: 0x15d7a9590; CoverSheet-0x15d7a9590-18; baseClass = UIWindow; frame = (0 0; 375 812); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x60000151c570>; layer = <UIWindowLayer: 0x60000151f810>> for layer coversheet.
+2026-12-28 13:19:41.589 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] Suspended under lock = YES
+2026-12-28 13:19:41.590 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:Common] Main workspace suspended under lock = YES
+2026-12-28 13:19:41.594 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 13:19:41.594 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 13:19:41.594 Df SpringBoard[46570:1d660] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 13:19:42.404 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600000d7d3b0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000165a800; reason: boot>
+2026-12-28 13:19:42.405 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] Using SBNotchedStatusBarProximityBacklightPolicy.
+2026-12-28 13:19:42.494 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard.auth:Model] Model using journal @ path: /Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockoutStateJournal.plist
+2026-12-28 13:19:42.498 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:19:42.498 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:19:42.498 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:19:42.498 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:19:42.498 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:19:42.499 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:19:42.499 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:19:42.501 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d6bb00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x60000327e6c0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x6000032721c0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:19:42.522 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:19:42.522 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:19:42.522 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:19:42.522 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:19:42.523 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:19:42.523 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:19:42.523 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:19:42.526 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d58780; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x60000327e800 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x60000327e620 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:19:43.081 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ZStack] <SBFZStackResolver: 0x600000348780> registered participant: <<SBFZStackParticipant: 0x600001627dc0; participantIdentifier: SBFZStackParticipantIdentifierCoverSheet>>
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:19:43.104 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:19:43.104 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:19:43.105 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d4e580; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600003273980 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x496947a7a237c90cc5d3ab249102a274d138d57c}; wallpaperOptions: <SBFWallpaperOptions: 0x60000286c5b0
+2026-12-28 13:19:43.109 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:43.110 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d68300; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000028601c0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:43.111 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:19:43.111 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:19:43.112 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d45d00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600003264140 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600002860070
+2026-12-28 13:19:43.114 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:43.114 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d5b380; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000028605b0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:43.116 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:19:43.117 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600002d49800; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600002866450; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:19:43.168 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard.mesa:UnlockBehaviors] Unlock behavior configuration changed - new expected trigger is: SBPearlUnlockTrigger
+2026-12-28 13:19:43.169 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] UILocked: 0
+2026-12-28 13:19:43.169 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard.mesa:Coordinator] Added disable wallet pre-arm assertion for reason: UI Unlocked
+2026-12-28 13:19:43.169 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] TTW supported:false
+2026-12-28 13:19:43.171 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Setup]
+2026-12-28 13:19:43.171 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-28 13:19:43.171 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Device blocked]
+2026-12-28 13:19:43.171 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-28 13:19:43.171 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Phone call]
+2026-12-28 13:19:43.172 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-28 13:19:43.173 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet More - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x131d3b050; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewCo
+2026-12-28 13:19:43.175 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x131d3ab50; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewControl
+2026-12-28 13:19:43.175 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 13:19:43.432 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+2026-12-28 13:19:43.434 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:19:43.689 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:ZStack] Can't find zStackRecord for Switcher have: <TransientOverlayPresentation policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>, <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+2026-12-28 13:19:43.689 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 13:19:43.777 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] -[CSHomeAffordanceViewController (0x131f6f3c0) viewDidLoad] <CSCoverSheetViewBase: 0x131f6f7b0>
+2026-12-28 13:19:43.784 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x1338cd6d0) initWithNibName:bundle:]
+2026-12-28 13:19:43.784 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x1338cd6d0) viewDidLoad] <CSCoverSheetViewBase: 0x1338cdab0>
+2026-12-28 13:19:43.789 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:19:43.789 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:19:43.809 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x133032c00; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x132058c00>;\134n    view = <CSMainPageView: 0x1338cf5b0; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x600000387f00>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x600000c5db30; ID: <CSMainPageContentViewController: 0x133032c00>; tr
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:19:43.862 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:19:43.862 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:19:43.867 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:19:43.888 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:19:43.888 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:19:43.888 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:19:43.902 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:19:44.020 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600000c4f7e0; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:19:44.080 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:44.084 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:19:44.084 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:19:44.085 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:19:44.085 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:19:44.086 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600000d7d3b0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000165a800; reason: boot>
+2026-12-28 13:19:44.086 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:19:44.086 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x60000026f300 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:19:44.086 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:19:44.112 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x1338dd9a0 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x131f930a0 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x131f93650 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x1338dfd80 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x131f93c10 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x131dc4c90 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x600003214460>)>>
+2026-12-28 13:19:44.119 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600001687ec0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x600003214460>)",
+        <SBClickGestureRecognizer: 0x131f930a0 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x131f302a0>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x600003214460>)",
+2026-12-28 13:19:44.120 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x131dc48b0 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x60000283c460>)>>
+2026-12-28 13:19:44.143 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:19:44.143 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:19:44.143 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600001687ec0; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:19:44.144 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x1338dce50 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x60000283c460>)>; 
+        <SBLongPressGestureRecognizer: 0x131f93650 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x131f302a0>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x600003214460>)",
+2026-12-28 13:19:44.156 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:44.210 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:IdleTimer] desc:0x600000dd1230 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:19:44.213 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:19:45.370 Db SpringBoard[48859:1eb5b] [com.apple.SpringBoard:Pointer] Disallowing pointer lock because 0 elements
+2026-12-28 13:19:45.370 I  SpringBoard[48859:1eb5b] [com.apple.SpringBoard:Pointer] Re-evaluating pointer lock state for scene (null)
+2026-12-28 13:19:45.371 I  SpringBoard[48859:1eb5b] [com.apple.SpringBoard:Pointer] currentScenePrefersLock:0 shouldBeLocked:0 isCurrentlyLocked:0
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:46.965 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:IdleTimer] desc:0x600000f46b50 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:19:47.087 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:IdleTimer] desc:0x600000f223a0 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+2026-12-28 13:20:12.526 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 13:20:12.528 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [UIUnlock] Can UIUnlock from source 17?
+2026-12-28 13:20:12.536 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:DashBoard] [UIUnlock] Returning YES.
+2026-12-28 13:20:12.536 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 13:20:21.137 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Interaction] Registrations for kind:lock (null)
+2026-12-28 13:20:21.137 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 13:20:21.137 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Interaction] _playLockSound is playing the lock sound
+2026-12-28 13:20:21.149 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 13:20:21.149 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 13:20:21.151 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 13:20:21.151 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 13:20:21.151 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 13:20:21.151 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.18 source:3 (lock button)
+2026-12-28 13:20:21.152 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 13:20:21.152 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 13:20:21.152 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600000f3f4b0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x60000165a800; reason: backlight>
+2026-12-28 13:20:21.152 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 13:20:21.152 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 13:20:21.153 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000005748e0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 13:20:21.153 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 13:20:21.162 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 13:20:21.163 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO skipping callback because:(animatingBacklight) (cleanupTarget:NO)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:21.339 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:20:21.341 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x600000288e20 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 13:20:21.342 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:TraitsArbiter] Window(0x131de2040)(SBCoverSheetWindow) will attach.
+2026-12-28 13:20:21.343 Db SpringBoard[48859:1eaee] [com.apple.SpringBoard:TraitsArbiter] Window(0x131de2040) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+2026-12-28 13:20:21.344 I  SpringBoard[48859:1eaee] [com.apple.SpringBoard:StatusBarish] Updating window for status bar orientation updates to <SBCoverSheetWindow: 0x131de2040; CoverSheet-0x131de2040-18; baseClass = UIWindow; frame = (0 0; 375 812); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600000f23d50>; layer = <UIWindowLayer: 0x600000f22a00>> for layer coversheet.
+2026-12-28 13:20:21.346 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] Suspended under lock = YES
+2026-12-28 13:20:21.346 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:Common] Main workspace suspended under lock = YES
+2026-12-28 13:20:21.347 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 13:20:21.349 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 13:20:21.349 Df SpringBoard[48859:1eaee] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 13:20:22.171 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x60000178a4f0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600000cad780; reason: boot>
+2026-12-28 13:20:22.172 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] Using SBNotchedStatusBarProximityBacklightPolicy.
+2026-12-28 13:20:22.261 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard.auth:Model] Model using journal @ path: /Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockoutStateJournal.plist
+2026-12-28 13:20:22.272 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:20:22.272 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:20:22.272 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:20:22.272 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:20:22.272 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:20:22.273 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:20:22.274 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:20:22.278 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003785000; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x6000028aebc0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x6000028aec60 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:20:22.300 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:20:22.300 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:20:22.300 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:20:22.300 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:20:22.300 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:20:22.301 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:20:22.301 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:20:22.305 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x60000378f080; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x6000028a9ae0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x6000028a6580 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:20:22.863 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ZStack] <SBFZStackResolver: 0x6000019eca00> registered participant: <<SBFZStackParticipant: 0x600000cf7600; participantIdentifier: SBFZStackParticipantIdentifierCoverSheet>>
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:20:22.884 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:20:22.884 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:20:22.886 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003795b80; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x6000028a1c20 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x496947a7a237c90cc5d3ab249102a274d138d57c}; wallpaperOptions: <SBFWallpaperOptions: 0x6000032bd180
+2026-12-28 13:20:22.896 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:20:22.897 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003791100; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000032bce70; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:20:22.899 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:20:22.899 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:20:22.901 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600003795c00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x6000028a1d60 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000032a20d0
+2026-12-28 13:20:22.908 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:20:22.909 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x6000037ece80; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000032b93b0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:20:22.916 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:20:22.918 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x6000037ed600; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x6000032b9340; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:20:22.959 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard.mesa:UnlockBehaviors] Unlock behavior configuration changed - new expected trigger is: SBPearlUnlockTrigger
+2026-12-28 13:20:22.959 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] UILocked: 0
+2026-12-28 13:20:22.959 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard.mesa:Coordinator] Added disable wallet pre-arm assertion for reason: UI Unlocked
+2026-12-28 13:20:22.959 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] TTW supported:false
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Setup]
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Device blocked]
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Phone call]
+2026-12-28 13:20:22.960 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-28 13:20:22.961 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet More - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x15a736010; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewCo
+2026-12-28 13:20:22.963 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x15a731ec0; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewControl
+2026-12-28 13:20:22.964 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 13:20:23.208 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+2026-12-28 13:20:23.209 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:20:23.419 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ZStack] Can't find zStackRecord for Switcher have: <TransientOverlayPresentation policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>, <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+2026-12-28 13:20:23.419 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 13:20:23.480 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] -[CSHomeAffordanceViewController (0x15a7b7b20) viewDidLoad] <CSCoverSheetViewBase: 0x15a7b7f10>
+2026-12-28 13:20:23.484 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x15a7da390) initWithNibName:bundle:]
+2026-12-28 13:20:23.484 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x15a7da390) viewDidLoad] <CSCoverSheetViewBase: 0x15a7d6d00>
+2026-12-28 13:20:23.487 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:20:23.487 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:20:23.501 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x15b863200; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x15b86f600>;\134n    view = <CSMainPageView: 0x15a5835c0; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x60000195f9e0>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x60000169f7b0; ID: <CSMainPageContentViewController: 0x15b863200>; tr
+2026-12-28 13:20:23.532 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:20:23.532 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:20:23.532 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:20:23.532 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:20:23.532 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:20:23.532 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:20:23.533 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:20:23.533 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:20:23.537 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:20:23.559 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:20:23.559 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:20:23.559 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:20:23.566 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:20:23.658 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x6000016e6c70; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:20:23.717 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:23.719 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:20:23.719 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:20:23.719 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:20:23.719 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:20:23.720 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x60000178a4f0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x600000cad780; reason: boot>
+2026-12-28 13:20:23.720 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:20:23.720 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000018b1900 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:20:23.720 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:20:23.745 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:20:23.752 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x15c0a1b40 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.752 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x15a5a1e10 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.753 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x15a7fbc20 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.753 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x15a7fc600 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.753 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x15c0a24b0 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.753 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x15a7fc7b0 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x6000028f17c0>)>>
+2026-12-28 13:20:23.753 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600000c58a40; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x6000028f17c0>)",
+        <SBClickGestureRecognizer: 0x15a5a1e10 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x15a534660>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x6000028f17c0>)",
+2026-12-28 13:20:23.755 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x15c0a28d0 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x6000032e9260>)>>
+2026-12-28 13:20:23.781 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:20:23.781 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:20:23.781 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x600000c58a40; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:20:23.781 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x15a59ffb0 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x6000032e9260>)>; 
+        <SBLongPressGestureRecognizer: 0x15a7fbc20 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x15a534660>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x6000028f17c0>)",
+2026-12-28 13:20:23.792 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:23.817 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:IdleTimer] desc:0x600001629980 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:20:23.821 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+    unlockedEnvironmentMode = home-screen;
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:26.854 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:IdleTimer] desc:0x6000015ef150 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:26.855 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:IdleTimer] desc:0x6000015f7180 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:20:26.856 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:IdleTimer] desc:0x6000015ef300 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+2026-12-28 13:20:52.360 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 13:20:52.361 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [UIUnlock] Can UIUnlock from source 17?
+2026-12-28 13:20:52.363 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:DashBoard] [UIUnlock] Returning YES.
+2026-12-28 13:20:52.363 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 13:21:01.174 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Interaction] Registrations for kind:lock (null)
+2026-12-28 13:21:01.174 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 13:21:01.175 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Interaction] _playLockSound is playing the lock sound
+2026-12-28 13:21:01.197 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 13:21:01.197 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 13:21:01.200 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 13:21:01.200 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 13:21:01.201 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 13:21:01.201 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.18 source:3 (lock button)
+2026-12-28 13:21:01.202 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 13:21:01.202 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 13:21:01.202 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x6000015b0600; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x600000cad780; reason: backlight>
+2026-12-28 13:21:01.202 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 13:21:01.202 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 13:21:01.203 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600001f840c0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 13:21:01.205 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 13:21:01.207 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 13:21:01.209 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO skipping callback because:(animatingBacklight) (cleanupTarget:NO)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:21:01.393 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:21:01.394 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x600001f9a2e0 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 13:21:01.395 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:TraitsArbiter] Window(0x15c74fc60)(SBCoverSheetWindow) will attach.
+2026-12-28 13:21:01.397 Db SpringBoard[50966:1fe2a] [com.apple.SpringBoard:TraitsArbiter] Window(0x15c74fc60) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+2026-12-28 13:21:01.398 I  SpringBoard[50966:1fe2a] [com.apple.SpringBoard:StatusBarish] Updating window for status bar orientation updates to <SBCoverSheetWindow: 0x15c74fc60; CoverSheet-0x15c74fc60-18; baseClass = UIWindow; frame = (0 0; 375 812); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x6000015ee040>; layer = <UIWindowLayer: 0x6000015ed530>> for layer coversheet.
+2026-12-28 13:21:01.400 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] Suspended under lock = YES
+2026-12-28 13:21:01.401 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:Common] Main workspace suspended under lock = YES
+2026-12-28 13:21:01.403 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 13:21:01.404 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 13:21:01.404 Df SpringBoard[50966:1fe2a] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 13:21:02.090 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600003b7b1e0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000207b540; reason: boot>
+2026-12-28 13:21:02.091 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:ProximitySensor] Using SBNotchedStatusBarProximityBacklightPolicy.
+2026-12-28 13:21:02.176 Db SpringBoard[52782:20e67] [com.apple.SpringBoard.auth:Model] Model using journal @ path: /Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockoutStateJournal.plist
+2026-12-28 13:21:02.182 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:21:02.182 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:21:02.182 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:21:02.182 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:21:02.182 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:21:02.183 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:21:02.183 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:21:02.189 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b78b00; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600000458aa0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x60000045a1c0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:21:02.222 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Lock wallpaper exists: 1
+2026-12-28 13:21:02.222 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Procedural Lock: 0, Home: 0
+2026-12-28 13:21:02.222 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Color Lock: 0, Home: 0
+2026-12-28 13:21:02.222 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Gradient Lock: 0, Home: 0
+2026-12-28 13:21:02.223 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Migrate wallpaper options for lock
+2026-12-28 13:21:02.223 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, original static image, wallpaper options)
+2026-12-28 13:21:02.224 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:21:02.226 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b77800; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600000455fe0 anonymous {940, 940} renderingMode=automatic>; wallpaperOriginalImage: <_UIMappedBitmapImage:0x6000004563a0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20,
+2026-12-28 13:21:02.714 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:ZStack] <SBFZStackResolver: 0x600003563000> registered participant: <<SBFZStackParticipant: 0x60000200f040; participantIdentifier: SBFZStackParticipantIdentifierCoverSheet>>
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:21:02.732 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:21:02.732 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackgrounddark.cpbitmap
+2026-12-28 13:21:02.733 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b6cc80; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x60000045c820 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x496947a7a237c90cc5d3ab249102a274d138d57c}; wallpaperOptions: <SBFWallpaperOptions: 0x600001e41500
+2026-12-28 13:21:02.739 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:21:02.740 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b73d00; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600001e452d0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:21:02.741 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: static image, wallpaper options, procedural wallpaper instance)
+2026-12-28 13:21:02.741 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Wallpaper file URL: file:///Users/runner/Library/Developer/CoreSimulator/Devices/478006BF-8CF2-4016-9D4D-A2B47D58F734/data/Library/SpringBoard/LockBackground.cpbitmap
+2026-12-28 13:21:02.742 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b61300; wallpaperType: static; wallpaperImage: <SBWallpaperImage:0x600000444aa0 anonymous {940, 940} renderingMode=automatic>; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600001e44d20
+2026-12-28 13:21:02.743 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:21:02.744 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b61280; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600001e45340; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:21:02.746 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Get wallpaper configuration for variant: lock (include: wallpaper options)
+2026-12-28 13:21:02.748 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:Wallpaper] Constructed configuration <SBFWallpaperConfiguration: 0x600001b66080; wallpaperType: static; wallpaperImageHashData: {length = 20, bytes = 0x145cd0b18d5c2fd9486cae64cf81fb1e28c76b10}; wallpaperOptions: <SBFWallpaperOptions: 0x600001e5d9d0; name: 1881.WWDC 2021 Light; cropRect: {{0, 0}, {0, 0}}; rotationAngle: 0.000000; parallaxFacto
+2026-12-28 13:21:02.795 I  SpringBoard[52782:20e67] [com.apple.SpringBoard.mesa:UnlockBehaviors] Unlock behavior configuration changed - new expected trigger is: SBPearlUnlockTrigger
+2026-12-28 13:21:02.796 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] UILocked: 0
+2026-12-28 13:21:02.796 I  SpringBoard[52782:20e67] [com.apple.SpringBoard.mesa:Coordinator] Added disable wallet pre-arm assertion for reason: UI Unlocked
+2026-12-28 13:21:02.796 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:Backlight] TTW supported:false
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Setup]
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Device blocked]
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:Phone call]
+2026-12-28 13:21:02.798 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-28 13:21:02.800 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet More - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x152830c80; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewCo
+2026-12-28 13:21:02.801 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Dismiss Cover Sheet - <SBCoverSheetScreenEdgePanGestureRecognizer: 0x15281be30; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <(null) 0x0>; target= <(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewControl
+2026-12-28 13:21:02.801 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 13:21:03.038 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+2026-12-28 13:21:03.039 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Clock] Found clock icon asset with size({375, 812}) in scale(3.000000)!
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>"
+2026-12-28 13:21:03.265 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:ZStack] Can't find zStackRecord for Switcher have: <TransientOverlayPresentation policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>, <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+2026-12-28 13:21:03.265 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 13:21:03.334 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] -[CSHomeAffordanceViewController (0x150d93020) viewDidLoad] <CSCoverSheetViewBase: 0x150d8ebb0>
+2026-12-28 13:21:03.338 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x150d98af0) initWithNibName:bundle:]
+2026-12-28 13:21:03.338 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] -[CSProudLockViewController (0x150d98af0) viewDidLoad] <CSCoverSheetViewBase: 0x150d94fb0>
+2026-12-28 13:21:03.343 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:21:03.344 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.mesa:Resource] Ignoring request to go from SBUIProudLockIconViewState None to None
+2026-12-28 13:21:03.360 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:StatusBarish] rotationLock is unchanged, still disabled
+    "<CSMainPageContentViewController: 0x15204ec00; presentingContent: NO> {\134n    presenter = <CSCoverSheetViewController: 0x151842c00>;\134n    view = <CSMainPageView: 0x150d9a830; frame = (0 0; 375 812); autoresize = W+H; layer = <CALayer: 0x6000035a6de0>>;\134n    appearState = UIViewControllerDisappeared;\134n    appearance = <CSAppearance: 0x600003a7e160; ID: <CSMainPageContentViewController: 0x15204ec00>; tr
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for beginTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:21:03.386 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 13:21:03.386 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 13:21:03.387 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for endTransition-CSCoverSheetViewController because we have no view.
+2026-12-28 13:21:03.391 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureCoverSheet] _defaultPresentGestureEdgeRegionSize initialized to 37.5
+2026-12-28 13:21:03.406 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.50, 0.50, NO
+2026-12-28 13:21:03.406 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 13:21:03.407 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 13:21:03.412 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:AutoLaunching] Service initialized: already unlocked.
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:21:03.484 I  SpringBoard[52782:20e67] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600003a190e0; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 13:21:03.520 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Backlight] _undimFromSource:(idle timer): ignoring request because (only prox can use _undimFromSource when the screen is off)
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:21:03.522 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.00 source:15 (boot)
+2026-12-28 13:21:03.522 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.000000,permanently,1,silently,0
+2026-12-28 13:21:03.522 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 13:21:03.523 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 13:21:03.523 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600003b7b1e0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000207b540; reason: boot>
+2026-12-28 13:21:03.523 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:boot) to: <none> source:<unspecified>
+2026-12-28 13:21:03.523 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x60000344bd20 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 15;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "-1";
+2026-12-28 13:21:03.523 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 13:21:03.547 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Combo] screenshot configured for lock + volume up
+2026-12-28 13:21:03.557 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (70) - <SBPressGestureRecognizer: 0x150dbb8c0 (LockButton-buttonDown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=buttonDown:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.557 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (71) - <SBClickGestureRecognizer: 0x150fa8610 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=singlePress:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.558 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (72) - <SBLongPressGestureRecognizer: 0x150fa8bc0 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=longPress:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.559 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (73) - <SBClickGestureRecognizer: 0x1528d2ed0 (LockButton-doublePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=doublePress:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.559 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (74) - <SBClickGestureRecognizer: 0x1528d3280 (LockButton-triplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=triplePress:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.559 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (75) - <SBClickGestureRecognizer: 0x150fa9260 (LockButton-quadruplePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=quadruplePress:, target=<SBLockHardwareButton 0x60000040dfe0>)>>
+2026-12-28 13:21:03.559 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x6000020a2100; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+    "(action=screenshotRecognizerDidRecognize:, target=<SBLockHardwareButton 0x60000040dfe0>)",
+        <SBClickGestureRecognizer: 0x150fa8610 (LockButton-singlePress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x150f28b60>; targets= <(
+    "(action=singlePress:, target=<SBLockHardwareButton 0x60000040dfe0>)",
+2026-12-28 13:21:03.560 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (77) - <SBPressGestureRecognizer: 0x150dbdfa0 (LockVolumeButtons-SOS); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=sosGesture:, target=<SBCombinationHardwareButton 0x600001e185b0>)>>
+2026-12-28 13:21:03.576 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Combo] Configuring SOS Gestures for SOS supported device: false, clawShouldTriggerSOS: true, lockButtonSOSTriggerCount: 5
+2026-12-28 13:21:03.576 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Combo] SBSOSLockGestureObserver - Set SOS Lock Gesture Enabled: false
+2026-12-28 13:21:03.576 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Lock] reconfigured lock button: <SBMutableHardwareButtonGestureParameters: 0x6000020a2100; maximumPressCount: 1; longPressTimeInterval: 0.40s; multiplePressTimeInterval: 0.30s>
+2026-12-28 13:21:03.577 Db SpringBoard[52782:20e67] [com.apple.SpringBoard:SystemGestureDetail] (Display - Main) Enabling System Gesture Type: Unknown (78) - <SBLongPressGestureRecognizer: 0x150dba740 (LockVolumeButtons-Shutdown); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <(null) 0x0>; target= <(action=shutdownGesture:, target=<SBCombinationHardwareButton 0x600001e185b0>)>; 
+        <SBLongPressGestureRecognizer: 0x150fa8bc0 (LockButton-longPress); baseClass = UIGestureRecognizer; state = Possible; cancelsTouchesInView = NO; view = <UISystemGestureView 0x150f28b60>; targets= <(
+    "(action=longPress:, target=<SBLockHardwareButton 0x60000040dfe0>)",
+2026-12-28 13:21:03.585 Df SpringBoard[52782:20e67] [com.apple.SpringBoard.buttons:Combo] volume/lock precedence arbitration is disabled on this device
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:21:03.613 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:IdleTimer] desc:0x600003a23540 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+2026-12-28 13:21:03.617 Df SpringBoard[52782:20e67] [com.apple.SpringBoard:StatusBarish] lock is unchanged, still disabled
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 13:21:04.710 Db SpringBoard[52782:20ee4] [com.apple.SpringBoard:Pointer] Disallowing pointer lock because 0 elements
+2026-12-28 13:21:04.710 I  SpringBoard[52782:20ee4] [com.apple.SpringBoard:Pointer] Re-evaluating pointer lock state for scene (null)
+2026-12-28 13:21:04.711 I  SpringBoard[52782:20ee4] [com.apple.SpringBoard:Pointer] currentScenePrefersLock:0 shouldBeLocked:0 isCurrentlyLocked:0
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:21:05.884 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:IdleTimer] desc:0x60000397de90 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60
+    duration = Unlocked;
+    duration = Unlocked;
+2026-12-28 13:21:05.888 I  SpringBoard[52782:20e67] [com.apple.SpringBoard:IdleTimer] desc:0x60000397e400 MCFeatureAutoLockTime (60) is lte MAX_TOTAL_INTERVAL (3600); setting totalInterval  to 60

@@ -1,0 +1,110 @@
+
+## mach_msg2_trap:
+
+## macx_swapon:
+
+## -[SBBacklightController screenIsOn]:
+   gọi SBGetBacklightFactor
+       fcvt d0, s0
+   gọi symbol stub for: SBFloatGreaterThanFloat
+
+## -[SBBacklightController screenIsDim]:
+   gọi SBGetBacklightFactor
+       fcvt d1, s0
+       fmov d0, #1.00000000
+   gọi symbol stub for: SBFloatGreaterThanFloat
+
+## -[SBBacklightController backlightFactor]:
+   gọi SBGetBacklightFactor
+       fcvt d0, s0
+
+## -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]:
+   gọi symbol stub for: objc_retain
+   gọi SBGetBacklightFactor
+       fcmp s0, s8
+       b.eq 0x1c6cbd8b8               ; <+776>
+       fcvt d11, s8
+   gọi symbol stub for: SBFloatEqualsFloat
+       tbnz w0, #0x0, 0x1c6cbd654     ; <+164>
+       fmov d1, #1.00000000
+   gọi symbol stub for: SBFloatEqualsFloat
+       tbnz w0, #0x0, 0x1c6cbd654     ; <+164>
+   gọi symbol stub for: SBFloatEqualsFloat
+       cbz w0, 0x1c6cbdbd8           ; <+1576>
+   gọi symbol stub for: objc_alloc
+   gọi symbol stub for: objc_opt_class
+   gọi symbol stub for: NSStringFromClass
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: SBSDisplayLayoutBacklightTransitionReasonForBacklightChangeSource
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_release
+       fmov s0, w8
+       fcvtzs x2, s0
+   gọi SBLogBacklight
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x1c6cbd78c           ; <+476>
+   gọi SBSBacklightChangeSourceDescription
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+    "Animating backlight to factor %.2f with duration %.2f source:%ld (%{public}@)"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+       cbz w8, 0x1c6cbd820           ; <+624>
+   gọi SBLogBacklight
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x1c6cbd818           ; <+616>
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+    "animateBacklightToFactor bt: %{public}@"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_retain
+   gọi SBAnimateBacklightToFactor
+       fcmp s8, #0.0
+       b.ls 0x1c6cbd8ec               ; <+828>
+       cmp x21, #0xd
+       fcmp d11, d0
+       fcmp s8, #0.0
+       b.le 0x1c6cbd8d8               ; <+808>
+       cbz x19, 0x1c6cbdb90          ; <+1504>
+       cmp x21, #0xd
+       b.ne 0x1c6cbd93c               ; <+908>
+       cbz w23, 0x1c6cbd93c          ; <+908>
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_release
+       tbnz w25, #0x0, 0x1c6cbd9f8    ; <+1096>
+   gọi SBLogBacklight
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x1c6cbd9d8           ; <+1064>
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+    "suspend:%{BOOL}u backlight:%{BOOL}u objectInProximity:%{BOOL}u"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_retainAutoreleasedReturnValue
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+       cmp x21, #0xd
+       b.eq 0x1c6cbdb70               ; <+1472>
+       fcmp s8, #0.0
+       b.ls 0x1c6cbdb58               ; <+1448>
+   gọi symbol stub for: BKSDisplayBrightnessRestoreSystemBrightness
+       fmov s0, #1.00000000
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+   gọi symbol stub for: objc_release
+       cmp x9, x8
+       b.ne 0x1c6cbdbe0               ; <+1584>
+   gọi symbol stub for: __stack_chk_fail
+!! error: Unable to find symbol with name '__86-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]_block_invoke'.

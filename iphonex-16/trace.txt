@@ -1,0 +1,2226 @@
+    0.014   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+   49.209   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+   49.213   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+   49.215   (không có -[SBBacklightController _deferredScreenUnblankDone])
+   49.228   ######## sau khi khởi động
+   49.228   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=0.000 khóa=0
+   49.228   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   49.228   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   49.228   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   49.228   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   49.229   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   49.229   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   49.229   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   49.229   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   49.229   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   49.229   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   49.229   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   49.229   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   49.229   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   49.229   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   49.229   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   49.229     SBUIBackgroundView a=1.00 (0,0 375x812)
+   49.229       UIView a=0.00 HIDDEN (0,0 0x0)
+   49.229       UIView a=0.00 HIDDEN (0,0 0x0)
+   49.229       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   49.229       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   49.229       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   49.229       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   49.229       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   49.229       UIView a=1.00 (0,0 0x0)
+   49.229     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   49.229     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   49.229       UIVisualEffectView a=1.00 (0,0 375x812)
+   49.229       UIView a=1.00 (0,0 0x0)
+   49.229         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   49.229           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   49.229             UIView a=1.00 (0,0 375x812)
+   49.229               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   49.229             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   49.229               UIView a=0.00 (0,0 327x212)
+   49.229                 CSProminentTimeView a=1.00 (0,23 327x119)
+   49.229                   _UIAnimatingLabel a=1.00 (76,0 176x119)
+   49.229                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   49.229                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   49.229                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   49.229                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   49.229               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   49.229               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   49.229       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   49.229       CSScrollView a=1.00 (0,0 375x812)
+   49.229         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   49.229       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   49.229     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   49.229       CSQuickActionsButton a=1.00 (0,0 0x0)
+   49.229         UIView a=1.00 (0,0 0x0)
+   49.229           UIVisualEffectView a=1.00 (0,0 0x0)
+   49.229             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   49.229             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   49.229             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   49.229               UIView a=0.00 (0,0 0x0)
+   49.229           UIImageView a=1.00 (0,0 0x0)
+   49.229     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   49.229     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   49.229       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   49.229         UIView a=0.00 (0,0 0x0)
+   49.229         UIView a=1.00 (0,0 0x0)
+   49.229         UIView a=1.00 (0,0 0x0)
+   49.229           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   49.229             UIView a=1.00 (0,0 0x0)
+   49.229           UIView a=1.00 (0,0 0x0)
+   49.229           UIView a=0.00 (0,0 0x0)
+   49.229             UIImageView a=1.00 (0,0 17x19)
+   49.229         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   49.229           UIView a=1.00 (0,0 0x0)
+   49.229             UIView a=1.00 (0,0 0x0)
+   49.229               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   49.229                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   49.229                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   49.229                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   49.230   --- chụp 0-khoi-dong
+   49.706   > transitionToDisplayMode 3 trong 0.185
+   49.706   < transitionToDisplayMode
+   50.010   > báo ĐÃ đổi sáng 1.000 nguồn 15
+   50.010   < báo ĐÃ xong
+   50.010   > báo ĐÃ trạng thái 1 nguồn 15
+   50.010   < báo ĐÃ trạng thái xong
+   52.316   mở khóa
+   57.479   ######## Màn hình chính
+   57.480   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   57.480   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   57.480   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   57.480   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   57.480   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   57.480   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   57.480   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   57.480   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   57.480     SBUIBackgroundView a=1.00 (0,0 375x812)
+   57.480       UIView a=0.00 HIDDEN (0,0 0x0)
+   57.480       UIView a=0.00 HIDDEN (0,0 0x0)
+   57.480       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   57.480       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   57.480       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   57.480       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   57.480       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   57.480       UIView a=1.00 (0,0 0x0)
+   57.480     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   57.480     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   57.480       UIVisualEffectView a=1.00 (0,0 375x812)
+   57.480       UIView a=1.00 (0,0 0x0)
+   57.480         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   57.480           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   57.480             UIView a=1.00 (0,0 375x812)
+   57.480               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   57.480             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   57.480               UIView a=0.00 (0,0 327x212)
+   57.481                 CSProminentTimeView a=1.00 (0,23 327x119)
+   57.481                   _UIAnimatingLabel a=1.00 (76,0 176x119)
+   57.481                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   57.481                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   57.481                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   57.481                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   57.481               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   57.481               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   57.481       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   57.481       CSScrollView a=1.00 (0,0 375x812)
+   57.481         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   57.481       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   57.481     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   57.481       CSQuickActionsButton a=1.00 (0,0 0x0)
+   57.481         UIView a=1.00 (0,0 0x0)
+   57.481           UIVisualEffectView a=1.00 (0,0 0x0)
+   57.481             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   57.481             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   57.481             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   57.481               UIView a=0.00 (0,0 0x0)
+   57.481           UIImageView a=1.00 (0,0 0x0)
+   57.481     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   57.481     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   57.481       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   57.481         UIView a=0.00 (0,0 0x0)
+   57.481         UIView a=1.00 (0,0 0x0)
+   57.481         UIView a=1.00 (0,0 0x0)
+   57.481           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   57.481             UIView a=1.00 (0,0 0x0)
+   57.481           UIView a=1.00 (0,0 0x0)
+   57.481           UIView a=0.00 (0,0 0x0)
+   57.481             UIImageView a=1.00 (0,0 17x19)
+   57.481         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   57.481           UIView a=1.00 (0,0 0x0)
+   57.481             UIView a=1.00 (0,0 0x0)
+   57.481               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   57.481                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   57.481                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   57.481                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   57.481   --- chụp 1-home
+   60.498   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   60.498   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   60.511   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   60.511   < consumeInitialPressDown = 0
+   60.512   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   60.512   > SBSleepWakeHardwareButtonInteraction _performSleep
+   60.518   > sleepAndLockUIFromSource 1 (null)
+   60.520   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   60.520   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   60.520   < _runCompletionHandler
+   60.520   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x600002f40580>
+   60.520   > báo SẮP đổi sáng 0.000 nguồn 3
+   60.520   < báo SẮP xong
+   60.520   > báo SẮP trạng thái 3 nguồn 3
+   60.520   < báo SẮP trạng thái xong
+   60.522   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   60.522   > transitionToDisplayMode 0 trong 0.185
+   60.522   < transitionToDisplayMode
+   60.522   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   60.523   < _handleBacklightLevelWillChange:
+   60.524   < _startWakeAnimations
+   60.524   < sleepForSource
+   60.524   < sleepAndLockUIFromSource
+   60.524   < _performSleep
+   60.524   < consumeSinglePressUp = 1
+   60.531   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   60.531   < _handleAnimationCompletionIfNecessaryForWaking:
+   60.629   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   60.716   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   60.716   < setCABlanked:
+   60.716   > _setTransitionWindowVisible 0 animated 1
+   60.745   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   60.746   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   60.747   < _handleBacklightDidTurnOff:
+   60.747   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   60.747   < báo ĐÃ xong
+   60.747   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   60.748   > _runCompletionHandlerForWake 0 animation complete
+   60.748   > sleep completion
+    0.007   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    4.522   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    4.523   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    4.524   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    4.610   > transitionToDisplayMode 3 trong 0.185
+    4.610   < transitionToDisplayMode
+    4.873   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    4.874   < báo ĐÃ xong
+    4.874   > báo ĐÃ trạng thái 1 nguồn 15
+    4.874   < báo ĐÃ trạng thái xong
+   25.434   ######## sau khi khởi động
+   25.472   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   25.474   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   25.474   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   25.474   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   25.474   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   25.474   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.474   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.474   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   25.474   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   25.474   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   25.474   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   25.476   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   25.476   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   25.476   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   25.477   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   25.483   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   25.483   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   25.483   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   25.485   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   25.485     SBUIBackgroundView a=1.00 (0,0 375x812)
+   25.485       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.485       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.485       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   25.485       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   25.485       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   25.493       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   25.494       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   25.494       UIView a=1.00 (0,0 0x0)
+   25.494     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   25.494     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.494       UIVisualEffectView a=1.00 (0,0 375x812)
+   25.494       UIView a=1.00 (0,0 0x0)
+   25.494         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   25.499           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   25.499             UIView a=1.00 (0,0 375x812)
+   25.499               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   25.499             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   25.499               UIView a=0.00 (0,0 327x212)
+   25.499                 CSProminentTimeView a=1.00 (0,23 327x119)
+   25.499                   _UIAnimatingLabel a=1.00 (76,0 176x119)
+   25.499                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   25.499                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   25.500                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   25.500                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   25.500               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.500               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.500       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.500       CSScrollView a=1.00 (0,0 375x812)
+   25.500         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   25.500       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   25.500     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   25.500       CSQuickActionsButton a=1.00 (0,0 0x0)
+   25.500         UIView a=1.00 (0,0 0x0)
+   25.500           UIVisualEffectView a=1.00 (0,0 0x0)
+   25.500             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   25.500             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   25.500             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   25.500               UIView a=0.00 (0,0 0x0)
+   25.500           UIImageView a=1.00 (0,0 0x0)
+   25.500     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   25.500     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.500       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   25.500         UIView a=0.00 (0,0 0x0)
+   25.500         UIView a=1.00 (0,0 0x0)
+   25.500         UIView a=1.00 (0,0 0x0)
+   25.500           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   25.500             UIView a=1.00 (0,0 0x0)
+   25.500           UIView a=1.00 (0,0 0x0)
+   25.500           UIView a=0.00 (0,0 0x0)
+   25.500             UIImageView a=1.00 (0,0 17x19)
+   25.500         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   25.500           UIView a=1.00 (0,0 0x0)
+   25.500             UIView a=1.00 (0,0 0x0)
+   25.500               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   25.500                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   25.500                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   25.500                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   25.503   --- chụp 0-khoi-dong
+   28.523   mở khóa
+   33.786   ######## Màn hình chính
+   33.788   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   33.788   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   33.788   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   33.788   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   33.788   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   33.788   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   33.788   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   33.788   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   33.788   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   33.788   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   33.788   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   33.789   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   33.789   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   33.789   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   33.789   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   33.789   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   33.789   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   33.789   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   33.789   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   33.789     SBUIBackgroundView a=1.00 (0,0 375x812)
+   33.789       UIView a=0.00 HIDDEN (0,0 0x0)
+   33.789       UIView a=0.00 HIDDEN (0,0 0x0)
+   33.790       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   33.790       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   33.790       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   33.790       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   33.790       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   33.790       UIView a=1.00 (0,0 0x0)
+   33.790     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   33.790     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.790       UIVisualEffectView a=1.00 (0,0 375x812)
+   33.790       UIView a=1.00 (0,0 0x0)
+   33.790         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   33.790           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   33.790             UIView a=1.00 (0,0 375x812)
+   33.790               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   33.790             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   33.790               UIView a=0.00 (0,0 327x212)
+   33.790                 CSProminentTimeView a=1.00 (0,23 327x119)
+   33.790                   _UIAnimatingLabel a=1.00 (76,0 176x119)
+   33.790                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   33.790                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   33.790                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   33.790                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   33.791               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   33.791               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   33.791       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.791       CSScrollView a=1.00 (0,0 375x812)
+   33.791         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   33.791       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   33.791     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   33.791       CSQuickActionsButton a=1.00 (0,0 0x0)
+   33.791         UIView a=1.00 (0,0 0x0)
+   33.791           UIVisualEffectView a=1.00 (0,0 0x0)
+   33.791             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   33.791             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   33.791             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   33.791               UIView a=0.00 (0,0 0x0)
+   33.791           UIImageView a=1.00 (0,0 0x0)
+   33.791     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   33.791     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.791       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   33.791         UIView a=0.00 (0,0 0x0)
+   33.791         UIView a=1.00 (0,0 0x0)
+   33.791         UIView a=1.00 (0,0 0x0)
+   33.791           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   33.791             UIView a=1.00 (0,0 0x0)
+   33.791           UIView a=1.00 (0,0 0x0)
+   33.791           UIView a=0.00 (0,0 0x0)
+   33.791             UIImageView a=1.00 (0,0 17x19)
+   33.791         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   33.792           UIView a=1.00 (0,0 0x0)
+   33.792             UIView a=1.00 (0,0 0x0)
+   33.792               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   33.792                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   33.792                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   33.792                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   33.793   --- chụp 1-home
+   36.940   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   36.941   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   36.999   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   36.999   < consumeInitialPressDown = 0
+   37.009   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.011   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.147   > sleepAndLockUIFromSource 1 (null)
+   37.147   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.147   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.148   < _runCompletionHandler
+   37.148   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x60000102fa80>
+   37.148   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.149   < báo SẮP xong
+   37.149   > báo SẮP trạng thái 3 nguồn 3
+   37.149   < báo SẮP trạng thái xong
+   37.208   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.209   > transitionToDisplayMode 0 trong 0.185
+   37.209   < transitionToDisplayMode
+   37.210   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.221   < _handleBacklightLevelWillChange:
+   37.238   < _startWakeAnimations
+   37.238   < sleepForSource
+   37.238   < sleepAndLockUIFromSource
+   37.238   < _performSleep
+   37.238   < consumeSinglePressUp = 1
+   37.240   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.240   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.341   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.397   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   37.398   < setCABlanked:
+   37.402   > _setTransitionWindowVisible 0 animated 1
+   37.537   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.570   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   37.572   < _handleBacklightDidTurnOff:
+   37.572   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   37.575   < báo ĐÃ xong
+   37.575   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.575   > _runCompletionHandlerForWake 0 animation complete
+   37.576   > sleep completion
+    0.011   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    4.142   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    4.147   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    4.148   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    4.580   > transitionToDisplayMode 3 trong 0.185
+    4.580   < transitionToDisplayMode
+    5.620   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    5.620   < báo ĐÃ xong
+    5.620   > báo ĐÃ trạng thái 1 nguồn 15
+    5.621   < báo ĐÃ trạng thái xong
+   25.631   ######## sau khi khởi động
+   25.673   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   25.675   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   25.675   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   25.676   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   25.676   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   25.676   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.676   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.676   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   25.676   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   25.676   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   25.676   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   25.677   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   25.677   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   25.677   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   25.678   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   25.680   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   25.680   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   25.681   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   25.682   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   25.682     SBUIBackgroundView a=1.00 (0,0 375x812)
+   25.682       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.682       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.682       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   25.682       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   25.683       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   25.698       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   25.698       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   25.698       UIView a=1.00 (0,0 0x0)
+   25.699     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   25.699     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.699       UIVisualEffectView a=1.00 (0,0 375x812)
+   25.699       UIView a=1.00 (0,0 0x0)
+   25.700         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   25.704           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   25.704             UIView a=1.00 (0,0 375x812)
+   25.704               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   25.704             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   25.705               UIView a=0.00 (0,0 327x212)
+   25.705                 CSProminentTimeView a=1.00 (0,23 327x119)
+   25.705                   _UIAnimatingLabel a=1.00 (75,0 177x119)
+   25.705                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   25.705                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   25.705                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   25.706                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   25.706               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.706               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.706       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.706       CSScrollView a=1.00 (0,0 375x812)
+   25.706         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   25.706       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   25.707     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   25.707       CSQuickActionsButton a=1.00 (0,0 0x0)
+   25.707         UIView a=1.00 (0,0 0x0)
+   25.707           UIVisualEffectView a=1.00 (0,0 0x0)
+   25.707             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   25.707             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   25.708             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   25.708               UIView a=0.00 (0,0 0x0)
+   25.708           UIImageView a=1.00 (0,0 0x0)
+   25.708     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   25.708     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.708       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   25.708         UIView a=0.00 (0,0 0x0)
+   25.708         UIView a=1.00 (0,0 0x0)
+   25.708         UIView a=1.00 (0,0 0x0)
+   25.708           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   25.708             UIView a=1.00 (0,0 0x0)
+   25.708           UIView a=1.00 (0,0 0x0)
+   25.708           UIView a=0.00 (0,0 0x0)
+   25.708             UIImageView a=1.00 (0,0 17x19)
+   25.708         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   25.708           UIView a=1.00 (0,0 0x0)
+   25.708             UIView a=1.00 (0,0 0x0)
+   25.708               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   25.708                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   25.708                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   25.708                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   25.710   --- chụp 0-khoi-dong
+   28.830   mở khóa
+   34.107   ######## Màn hình chính
+   34.114   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.117   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.117   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.118   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.118   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.118   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.118   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.118   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.118   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.118   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.118   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.118   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.118   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.119   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.119   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.119   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.119   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.119   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.121   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.121     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.121       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.121       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.121       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.121       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.121       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.121       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.121       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.121       UIView a=1.00 (0,0 0x0)
+   34.121     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.121     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.121       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.121       UIView a=1.00 (0,0 0x0)
+   34.121         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.121           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.121             UIView a=1.00 (0,0 375x812)
+   34.121               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.121             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.122               UIView a=0.00 (0,0 327x212)
+   34.122                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.122                   _UIAnimatingLabel a=1.00 (75,0 177x119)
+   34.122                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.122                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.122                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.122                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.122               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.122               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.122       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.122       CSScrollView a=1.00 (0,0 375x812)
+   34.122         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.122       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.122     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.122       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.122         UIView a=1.00 (0,0 0x0)
+   34.122           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.122             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.122             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.122             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.122               UIView a=0.00 (0,0 0x0)
+   34.122           UIImageView a=1.00 (0,0 0x0)
+   34.122     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.122     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.122       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.122         UIView a=0.00 (0,0 0x0)
+   34.122         UIView a=1.00 (0,0 0x0)
+   34.122         UIView a=1.00 (0,0 0x0)
+   34.122           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.122             UIView a=1.00 (0,0 0x0)
+   34.122           UIView a=1.00 (0,0 0x0)
+   34.122           UIView a=0.00 (0,0 0x0)
+   34.122             UIImageView a=1.00 (0,0 17x19)
+   34.122         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.122           UIView a=1.00 (0,0 0x0)
+   34.122             UIView a=1.00 (0,0 0x0)
+   34.123               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.123                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.123                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.123                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.123   --- chụp 1-home
+   37.263   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.264   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.370   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.371   < consumeInitialPressDown = 0
+   37.408   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.408   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.593   > sleepAndLockUIFromSource 1 (null)
+   37.593   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.593   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.594   < _runCompletionHandler
+   37.594   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x600002b34380>
+   37.594   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.595   < báo SẮP xong
+   37.595   > báo SẮP trạng thái 3 nguồn 3
+   37.595   < báo SẮP trạng thái xong
+   37.635   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.636   > transitionToDisplayMode 0 trong 0.185
+   37.636   < transitionToDisplayMode
+   37.640   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.680   < _handleBacklightLevelWillChange:
+   37.703   < _startWakeAnimations
+   37.703   < sleepForSource
+   37.703   < sleepAndLockUIFromSource
+   37.703   < _performSleep
+   37.703   < consumeSinglePressUp = 1
+   37.708   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.709   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.808   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.834   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   37.835   < setCABlanked:
+   37.838   > _setTransitionWindowVisible 0 animated 1
+   37.914   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.002   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   38.004   < _handleBacklightDidTurnOff:
+   38.005   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   38.010   < báo ĐÃ xong
+   38.010   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   38.010   > _runCompletionHandlerForWake 0 animation complete
+   38.010   > sleep completion
+    0.008   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    4.750   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    4.752   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    4.753   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    5.067   > transitionToDisplayMode 3 trong 0.185
+    5.067   < transitionToDisplayMode
+    6.104   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    6.104   < báo ĐÃ xong
+    6.104   > báo ĐÃ trạng thái 1 nguồn 15
+    6.104   < báo ĐÃ trạng thái xong
+   25.535   ######## sau khi khởi động
+   25.539   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   25.539   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   25.539   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   25.540   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.540   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.540   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   25.540   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   25.540   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   25.540   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   25.540   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   25.540   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   25.540   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   25.540   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   25.541   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   25.541     SBUIBackgroundView a=1.00 (0,0 375x812)
+   25.541       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.541       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.541       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   25.541       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   25.541       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   25.541       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   25.542       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   25.542       UIView a=1.00 (0,0 0x0)
+   25.542     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   25.542     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.542       UIVisualEffectView a=1.00 (0,0 375x812)
+   25.542       UIView a=1.00 (0,0 0x0)
+   25.542         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   25.542           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   25.542             UIView a=1.00 (0,0 375x812)
+   25.542               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   25.542             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   25.542               UIView a=0.00 (0,0 327x212)
+   25.542                 CSProminentTimeView a=1.00 (0,23 327x119)
+   25.543                   _UIAnimatingLabel a=1.00 (75,0 176x119)
+   25.543                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   25.543                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   25.543                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   25.543                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   25.543               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.543               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.543       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.543       CSScrollView a=1.00 (0,0 375x812)
+   25.543         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   25.543       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   25.543     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   25.543       CSQuickActionsButton a=1.00 (0,0 0x0)
+   25.543         UIView a=1.00 (0,0 0x0)
+   25.543           UIVisualEffectView a=1.00 (0,0 0x0)
+   25.543             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   25.543             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   25.543             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   25.543               UIView a=0.00 (0,0 0x0)
+   25.544           UIImageView a=1.00 (0,0 0x0)
+   25.544     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   25.544     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.544       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   25.544         UIView a=0.00 (0,0 0x0)
+   25.544         UIView a=1.00 (0,0 0x0)
+   25.544         UIView a=1.00 (0,0 0x0)
+   25.544           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   25.544             UIView a=1.00 (0,0 0x0)
+   25.544           UIView a=1.00 (0,0 0x0)
+   25.544           UIView a=0.00 (0,0 0x0)
+   25.544             UIImageView a=1.00 (0,0 17x19)
+   25.544         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   25.544           UIView a=1.00 (0,0 0x0)
+   25.544             UIView a=1.00 (0,0 0x0)
+   25.544               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   25.544                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   25.544                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   25.544                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   25.546   --- chụp 0-khoi-dong
+   28.674   mở khóa
+   33.707   ######## Màn hình chính
+   33.708   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   33.709   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   33.709   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   33.709   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   33.709   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   33.709   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   33.709   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   33.709   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   33.709     SBUIBackgroundView a=1.00 (0,0 375x812)
+   33.709       UIView a=0.00 HIDDEN (0,0 0x0)
+   33.709       UIView a=0.00 HIDDEN (0,0 0x0)
+   33.709       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   33.709       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   33.709       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   33.710       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   33.710       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   33.710       UIView a=1.00 (0,0 0x0)
+   33.710     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   33.710     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.710       UIVisualEffectView a=1.00 (0,0 375x812)
+   33.710       UIView a=1.00 (0,0 0x0)
+   33.710         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   33.710           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   33.710             UIView a=1.00 (0,0 375x812)
+   33.710               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   33.710             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   33.710               UIView a=0.00 (0,0 327x212)
+   33.710                 CSProminentTimeView a=1.00 (0,23 327x119)
+   33.710                   _UIAnimatingLabel a=1.00 (75,0 176x119)
+   33.710                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   33.710                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   33.710                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   33.710                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   33.710               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   33.710               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   33.710       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.710       CSScrollView a=1.00 (0,0 375x812)
+   33.710         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   33.710       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   33.710     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   33.710       CSQuickActionsButton a=1.00 (0,0 0x0)
+   33.710         UIView a=1.00 (0,0 0x0)
+   33.710           UIVisualEffectView a=1.00 (0,0 0x0)
+   33.710             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   33.710             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   33.710             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   33.710               UIView a=0.00 (0,0 0x0)
+   33.710           UIImageView a=1.00 (0,0 0x0)
+   33.710     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   33.710     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   33.710       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   33.710         UIView a=0.00 (0,0 0x0)
+   33.710         UIView a=1.00 (0,0 0x0)
+   33.710         UIView a=1.00 (0,0 0x0)
+   33.710           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   33.710             UIView a=1.00 (0,0 0x0)
+   33.710           UIView a=1.00 (0,0 0x0)
+   33.710           UIView a=0.00 (0,0 0x0)
+   33.710             UIImageView a=1.00 (0,0 17x19)
+   33.710         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   33.710           UIView a=1.00 (0,0 0x0)
+   33.710             UIView a=1.00 (0,0 0x0)
+   33.710               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   33.710                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   33.710                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   33.710                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   33.711   --- chụp 1-home
+   36.841   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   36.841   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   36.902   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   36.902   < consumeInitialPressDown = 0
+   36.917   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   36.919   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.068   > sleepAndLockUIFromSource 1 (null)
+   37.071   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.071   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.075   < _runCompletionHandler
+   37.075   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x60000028e700>
+   37.077   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.079   < báo SẮP xong
+   37.079   > báo SẮP trạng thái 3 nguồn 3
+   37.079   < báo SẮP trạng thái xong
+   37.098   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.098   > transitionToDisplayMode 0 trong 0.185
+   37.098   < transitionToDisplayMode
+   37.100   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.131   < _handleBacklightLevelWillChange:
+   37.151   < _startWakeAnimations
+   37.151   < sleepForSource
+   37.151   < sleepAndLockUIFromSource
+   37.151   < _performSleep
+   37.151   < consumeSinglePressUp = 1
+   37.159   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.159   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.259   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.298   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   37.298   < setCABlanked:
+   37.301   > _setTransitionWindowVisible 0 animated 1
+   37.438   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.473   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   37.475   < _handleBacklightDidTurnOff:
+   37.476   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   37.478   < báo ĐÃ xong
+   37.478   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.478   > _runCompletionHandlerForWake 0 animation complete
+   37.478   > sleep completion
+    0.011   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    5.568   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    5.571   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    5.573   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    5.923   > transitionToDisplayMode 3 trong 0.185
+    5.923   < transitionToDisplayMode
+    6.995   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    6.996   < báo ĐÃ xong
+    6.996   > báo ĐÃ trạng thái 1 nguồn 15
+    6.996   < báo ĐÃ trạng thái xong
+   25.841   ######## sau khi khởi động
+   25.842   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   25.842   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   25.842   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   25.843   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.843   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.843   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   25.843   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   25.843   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   25.843   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   25.843   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   25.843   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   25.843   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   25.843   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   25.843     SBUIBackgroundView a=1.00 (0,0 375x812)
+   25.843       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.843       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.843       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   25.843       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   25.844       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   25.844       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   25.844       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   25.844       UIView a=1.00 (0,0 0x0)
+   25.844     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   25.844     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.844       UIVisualEffectView a=1.00 (0,0 375x812)
+   25.844       UIView a=1.00 (0,0 0x0)
+   25.844         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   25.844           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   25.844             UIView a=1.00 (0,0 375x812)
+   25.844               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   25.844             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   25.844               UIView a=0.00 (0,0 327x212)
+   25.844                 CSProminentTimeView a=1.00 (0,23 327x119)
+   25.845                   _UIAnimatingLabel a=1.00 (75,0 176x119)
+   25.845                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   25.845                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   25.845                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   25.845                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   25.845               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.845               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.845       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.845       CSScrollView a=1.00 (0,0 375x812)
+   25.845         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   25.845       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   25.845     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   25.845       CSQuickActionsButton a=1.00 (0,0 0x0)
+   25.845         UIView a=1.00 (0,0 0x0)
+   25.845           UIVisualEffectView a=1.00 (0,0 0x0)
+   25.846             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   25.846             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   25.846             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   25.846               UIView a=0.00 (0,0 0x0)
+   25.846           UIImageView a=1.00 (0,0 0x0)
+   25.846     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   25.846     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.846       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   25.846         UIView a=0.00 (0,0 0x0)
+   25.846         UIView a=1.00 (0,0 0x0)
+   25.846         UIView a=1.00 (0,0 0x0)
+   25.846           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   25.846             UIView a=1.00 (0,0 0x0)
+   25.846           UIView a=1.00 (0,0 0x0)
+   25.846           UIView a=0.00 (0,0 0x0)
+   25.846             UIImageView a=1.00 (0,0 17x19)
+   25.846         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   25.846           UIView a=1.00 (0,0 0x0)
+   25.846             UIView a=1.00 (0,0 0x0)
+   25.846               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   25.846                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   25.846                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   25.846                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   25.848   --- chụp 0-khoi-dong
+   28.996   mở khóa
+   34.252   ######## Màn hình chính
+   34.252   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.253   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.253   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.253   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.253   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.253   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.253   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.253   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.253     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.253       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.253       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.253       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.253       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.253       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.253       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.253       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.253       UIView a=1.00 (0,0 0x0)
+   34.253     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.253     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.253       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.253       UIView a=1.00 (0,0 0x0)
+   34.253         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.253           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.253             UIView a=1.00 (0,0 375x812)
+   34.253               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.253             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.253               UIView a=0.00 (0,0 327x212)
+   34.253                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.254                   _UIAnimatingLabel a=1.00 (75,0 176x119)
+   34.254                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.254                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.254                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.254                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.254               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.254               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.254       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.254       CSScrollView a=1.00 (0,0 375x812)
+   34.254         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.254       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.254     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.254       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.254         UIView a=1.00 (0,0 0x0)
+   34.254           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.254             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.254             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.254             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.254               UIView a=0.00 (0,0 0x0)
+   34.254           UIImageView a=1.00 (0,0 0x0)
+   34.254     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.254     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.254       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.254         UIView a=0.00 (0,0 0x0)
+   34.254         UIView a=1.00 (0,0 0x0)
+   34.254         UIView a=1.00 (0,0 0x0)
+   34.254           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.254             UIView a=1.00 (0,0 0x0)
+   34.254           UIView a=1.00 (0,0 0x0)
+   34.254           UIView a=0.00 (0,0 0x0)
+   34.254             UIImageView a=1.00 (0,0 17x19)
+   34.254         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.254           UIView a=1.00 (0,0 0x0)
+   34.254             UIView a=1.00 (0,0 0x0)
+   34.254               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.254                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.254                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.254                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.254   --- chụp 1-home
+   37.400   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.401   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.467   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.467   < consumeInitialPressDown = 0
+   37.468   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.468   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.501   > sleepAndLockUIFromSource 1 (null)
+   37.501   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.501   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.501   < _runCompletionHandler
+   37.501   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x6000015b2500>
+   37.502   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.502   < báo SẮP xong
+   37.502   > báo SẮP trạng thái 3 nguồn 3
+   37.502   < báo SẮP trạng thái xong
+   37.509   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.509   > transitionToDisplayMode 0 trong 0.185
+   37.509   < transitionToDisplayMode
+   37.510   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.514   < _handleBacklightLevelWillChange:
+   37.516   < _startWakeAnimations
+   37.516   < sleepForSource
+   37.516   < sleepAndLockUIFromSource
+   37.516   < _performSleep
+   37.516   < consumeSinglePressUp = 1
+   37.519   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.524   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.620   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.703   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   37.704   < setCABlanked:
+   37.708   > _setTransitionWindowVisible 0 animated 1
+   37.779   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.854   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   37.857   < _handleBacklightDidTurnOff:
+   37.858   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   37.859   < báo ĐÃ xong
+   37.859   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.860   > _runCompletionHandlerForWake 0 animation complete
+   37.860   > sleep completion
+    0.006   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    4.188   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    4.193   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    4.195   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    4.516   > transitionToDisplayMode 3 trong 0.185
+    4.516   < transitionToDisplayMode
+    5.552   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    5.554   < báo ĐÃ xong
+    5.554   > báo ĐÃ trạng thái 1 nguồn 15
+    5.555   < báo ĐÃ trạng thái xong
+   26.244   ######## sau khi khởi động
+   26.246   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   26.247   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   26.247   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   26.247   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   26.247   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   26.247   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.247   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.247   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   26.247   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   26.247   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   26.247   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   26.247   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   26.247   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   26.247   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   26.248   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   26.248   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   26.248   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   26.248   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   26.248   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   26.248     SBUIBackgroundView a=1.00 (0,0 375x812)
+   26.248       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.248       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.248       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   26.248       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   26.249       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   26.250       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   26.250       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   26.250       UIView a=1.00 (0,0 0x0)
+   26.250     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   26.250     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.250       UIVisualEffectView a=1.00 (0,0 375x812)
+   26.250       UIView a=1.00 (0,0 0x0)
+   26.250         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   26.250           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   26.250             UIView a=1.00 (0,0 375x812)
+   26.250               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   26.250             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   26.250               UIView a=0.00 (0,0 327x212)
+   26.250                 CSProminentTimeView a=1.00 (0,23 327x119)
+   26.251                   _UIAnimatingLabel a=1.00 (75,0 177x119)
+   26.251                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   26.251                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   26.251                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   26.251                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   26.251               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.251               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.251       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.252       CSScrollView a=1.00 (0,0 375x812)
+   26.252         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   26.252       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   26.252     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   26.253       CSQuickActionsButton a=1.00 (0,0 0x0)
+   26.253         UIView a=1.00 (0,0 0x0)
+   26.253           UIVisualEffectView a=1.00 (0,0 0x0)
+   26.253             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   26.253             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   26.253             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   26.253               UIView a=0.00 (0,0 0x0)
+   26.253           UIImageView a=1.00 (0,0 0x0)
+   26.253     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   26.253     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.253       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   26.253         UIView a=0.00 (0,0 0x0)
+   26.253         UIView a=1.00 (0,0 0x0)
+   26.253         UIView a=1.00 (0,0 0x0)
+   26.253           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   26.253             UIView a=1.00 (0,0 0x0)
+   26.253           UIView a=1.00 (0,0 0x0)
+   26.253           UIView a=0.00 (0,0 0x0)
+   26.253             UIImageView a=1.00 (0,0 17x19)
+   26.253         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   26.253           UIView a=1.00 (0,0 0x0)
+   26.253             UIView a=1.00 (0,0 0x0)
+   26.253               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   26.253                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   26.254                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   26.254                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   26.257   --- chụp 0-khoi-dong
+   29.396   mở khóa
+   34.648   ######## Màn hình chính
+   34.649   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.649   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.649   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.649   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.650   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.650   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.650   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.650   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.650   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.650   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.650   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.650   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.650   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.651     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.651       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.651       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.651       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.651       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.651       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.651       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.651       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.651       UIView a=1.00 (0,0 0x0)
+   34.651     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.651     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.651       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.651       UIView a=1.00 (0,0 0x0)
+   34.651         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.651           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.651             UIView a=1.00 (0,0 375x812)
+   34.651               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.651             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.651               UIView a=0.00 (0,0 327x212)
+   34.651                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.652                   _UIAnimatingLabel a=1.00 (75,0 177x119)
+   34.652                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.652                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.652                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.652                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.652               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.652               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.652       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.652       CSScrollView a=1.00 (0,0 375x812)
+   34.652         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.652       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.652     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.652       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.652         UIView a=1.00 (0,0 0x0)
+   34.652           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.652             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.652             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.652             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.652               UIView a=0.00 (0,0 0x0)
+   34.652           UIImageView a=1.00 (0,0 0x0)
+   34.652     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.652     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.652       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.652         UIView a=0.00 (0,0 0x0)
+   34.652         UIView a=1.00 (0,0 0x0)
+   34.652         UIView a=1.00 (0,0 0x0)
+   34.652           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.652             UIView a=1.00 (0,0 0x0)
+   34.652           UIView a=1.00 (0,0 0x0)
+   34.652           UIView a=0.00 (0,0 0x0)
+   34.652             UIImageView a=1.00 (0,0 17x19)
+   34.652         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.652           UIView a=1.00 (0,0 0x0)
+   34.652             UIView a=1.00 (0,0 0x0)
+   34.652               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.652                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.652                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.652                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.653   --- chụp 1-home
+   37.783   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.783   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.796   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.796   < consumeInitialPressDown = 0
+   37.796   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.796   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.803   > sleepAndLockUIFromSource 1 (null)
+   37.803   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.803   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.803   < _runCompletionHandler
+   37.803   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x600002b96200>
+   37.803   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.804   < báo SẮP xong
+   37.804   > báo SẮP trạng thái 3 nguồn 3
+   37.804   < báo SẮP trạng thái xong
+   37.809   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.809   > transitionToDisplayMode 0 trong 0.185
+   37.810   < transitionToDisplayMode
+   37.810   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.812   < _handleBacklightLevelWillChange:
+   37.815   < _startWakeAnimations
+   37.815   < sleepForSource
+   37.815   < sleepAndLockUIFromSource
+   37.815   < _performSleep
+   37.815   < consumeSinglePressUp = 1
+   37.818   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.819   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.921   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.002   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   38.002   < setCABlanked:
+   38.004   > _setTransitionWindowVisible 0 animated 1
+   38.076   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.111   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   38.113   < _handleBacklightDidTurnOff:
+   38.113   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   38.122   < báo ĐÃ xong
+   38.122   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   38.122   > _runCompletionHandlerForWake 0 animation complete
+   38.122   > sleep completion
+    0.005   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    3.507   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    3.509   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    3.510   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    3.708   > transitionToDisplayMode 3 trong 0.185
+    3.709   < transitionToDisplayMode
+    4.756   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    4.757   < báo ĐÃ xong
+    4.757   > báo ĐÃ trạng thái 1 nguồn 15
+    4.761   < báo ĐÃ trạng thái xong
+   25.736   ######## sau khi khởi động
+   25.756   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   25.763   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   25.763   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   25.763   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   25.763   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   25.763   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.763   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   25.763   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   25.763   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   25.763   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   25.763   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   25.763   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   25.763   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   25.764   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   25.764   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   25.764   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   25.764   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   25.764   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   25.764   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   25.764     SBUIBackgroundView a=1.00 (0,0 375x812)
+   25.764       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.764       UIView a=0.00 HIDDEN (0,0 0x0)
+   25.764       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   25.764       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   25.764       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   25.764       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   25.764       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   25.764       UIView a=1.00 (0,0 0x0)
+   25.765     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   25.765     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.765       UIVisualEffectView a=1.00 (0,0 375x812)
+   25.765       UIView a=1.00 (0,0 0x0)
+   25.765         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   25.767           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   25.767             UIView a=1.00 (0,0 375x812)
+   25.767               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   25.767             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   25.767               UIView a=0.00 (0,0 327x212)
+   25.767                 CSProminentTimeView a=1.00 (0,23 327x119)
+   25.769                   _UIAnimatingLabel a=1.00 (74,0 180x119)
+   25.769                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   25.769                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   25.769                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   25.769                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   25.769               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.770               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   25.770       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.771       CSScrollView a=1.00 (0,0 375x812)
+   25.771         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   25.776       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   25.777     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   25.777       CSQuickActionsButton a=1.00 (0,0 0x0)
+   25.777         UIView a=1.00 (0,0 0x0)
+   25.777           UIVisualEffectView a=1.00 (0,0 0x0)
+   25.778             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   25.778             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   25.778             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   25.778               UIView a=0.00 (0,0 0x0)
+   25.778           UIImageView a=1.00 (0,0 0x0)
+   25.778     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   25.778     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   25.778       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   25.778         UIView a=0.00 (0,0 0x0)
+   25.778         UIView a=1.00 (0,0 0x0)
+   25.778         UIView a=1.00 (0,0 0x0)
+   25.778           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   25.778             UIView a=1.00 (0,0 0x0)
+   25.778           UIView a=1.00 (0,0 0x0)
+   25.778           UIView a=0.00 (0,0 0x0)
+   25.778             UIImageView a=1.00 (0,0 17x19)
+   25.778         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   25.778           UIView a=1.00 (0,0 0x0)
+   25.778             UIView a=1.00 (0,0 0x0)
+   25.778               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   25.778                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   25.778                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   25.778                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   25.788   --- chụp 0-khoi-dong
+   28.924   mở khóa
+   34.179   ######## Màn hình chính
+   34.189   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.194   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.194   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.194   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.194   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.194   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.194   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.194   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.195   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.195     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.195       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.195       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.195       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.195       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.195       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.195       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.195       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.195       UIView a=1.00 (0,0 0x0)
+   34.195     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.195     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.195       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.195       UIView a=1.00 (0,0 0x0)
+   34.196         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.196           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.196             UIView a=1.00 (0,0 375x812)
+   34.196               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.196             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.196               UIView a=0.00 (0,0 327x212)
+   34.196                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.196                   _UIAnimatingLabel a=1.00 (74,0 180x119)
+   34.196                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.196                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.196                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.196                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.196               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.196               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.196       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.196       CSScrollView a=1.00 (0,0 375x812)
+   34.196         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.196       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.196     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.196       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.196         UIView a=1.00 (0,0 0x0)
+   34.196           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.196             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.196             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.196             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.196               UIView a=0.00 (0,0 0x0)
+   34.196           UIImageView a=1.00 (0,0 0x0)
+   34.196     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.196     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.196       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.196         UIView a=0.00 (0,0 0x0)
+   34.196         UIView a=1.00 (0,0 0x0)
+   34.196         UIView a=1.00 (0,0 0x0)
+   34.196           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.196             UIView a=1.00 (0,0 0x0)
+   34.196           UIView a=1.00 (0,0 0x0)
+   34.196           UIView a=0.00 (0,0 0x0)
+   34.196             UIImageView a=1.00 (0,0 17x19)
+   34.196         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.196           UIView a=1.00 (0,0 0x0)
+   34.196             UIView a=1.00 (0,0 0x0)
+   34.196               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.196                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.196                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.196                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.197   --- chụp 1-home
+   37.346   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.346   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.407   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.408   < consumeInitialPressDown = 0
+   37.421   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.422   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.802   > sleepAndLockUIFromSource 1 (null)
+   37.802   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.802   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.807   < _runCompletionHandler
+   37.807   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x600001fdd480>
+   37.809   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.810   < báo SẮP xong
+   37.810   > báo SẮP trạng thái 3 nguồn 3
+   37.810   < báo SẮP trạng thái xong
+   37.822   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.822   > transitionToDisplayMode 0 trong 0.185
+   37.822   < transitionToDisplayMode
+   37.823   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.850   < _handleBacklightLevelWillChange:
+   37.865   < _startWakeAnimations
+   37.865   < sleepForSource
+   37.865   < sleepAndLockUIFromSource
+   37.865   < _performSleep
+   37.865   < consumeSinglePressUp = 1
+   37.868   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.868   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.970   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.011   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   38.011   < setCABlanked:
+   38.013   > _setTransitionWindowVisible 0 animated 1
+   38.138   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.202   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   38.207   < _handleBacklightDidTurnOff:
+   38.209   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   38.211   < báo ĐÃ xong
+   38.211   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   38.212   > _runCompletionHandlerForWake 0 animation complete
+   38.212   > sleep completion
+    0.005   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    4.865   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    4.867   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    4.867   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    5.080   > transitionToDisplayMode 3 trong 0.185
+    5.080   < transitionToDisplayMode
+    6.101   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    6.101   < báo ĐÃ xong
+    6.101   > báo ĐÃ trạng thái 1 nguồn 15
+    6.102   < báo ĐÃ trạng thái xong
+   26.258   ######## sau khi khởi động
+   26.260   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   26.261   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.261   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.261   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   26.261   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   26.261   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   26.261   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   26.261   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   26.262   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   26.262     SBUIBackgroundView a=1.00 (0,0 375x812)
+   26.262       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.262       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.262       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   26.262       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   26.262       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   26.262       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   26.263       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   26.263       UIView a=1.00 (0,0 0x0)
+   26.263     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   26.263     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.263       UIVisualEffectView a=1.00 (0,0 375x812)
+   26.263       UIView a=1.00 (0,0 0x0)
+   26.263         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   26.263           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   26.263             UIView a=1.00 (0,0 375x812)
+   26.263               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   26.263             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   26.263               UIView a=0.00 (0,0 327x212)
+   26.263                 CSProminentTimeView a=1.00 (0,23 327x119)
+   26.264                   _UIAnimatingLabel a=1.00 (78,0 171x119)
+   26.264                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   26.264                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   26.264                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   26.264                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   26.264               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.264               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.264       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.264       CSScrollView a=1.00 (0,0 375x812)
+   26.264         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   26.264       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   26.264     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   26.264       CSQuickActionsButton a=1.00 (0,0 0x0)
+   26.264         UIView a=1.00 (0,0 0x0)
+   26.264           UIVisualEffectView a=1.00 (0,0 0x0)
+   26.264             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   26.264             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   26.264             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   26.264               UIView a=0.00 (0,0 0x0)
+   26.264           UIImageView a=1.00 (0,0 0x0)
+   26.264     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   26.264     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.264       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   26.264         UIView a=0.00 (0,0 0x0)
+   26.264         UIView a=1.00 (0,0 0x0)
+   26.264         UIView a=1.00 (0,0 0x0)
+   26.264           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   26.264             UIView a=1.00 (0,0 0x0)
+   26.264           UIView a=1.00 (0,0 0x0)
+   26.264           UIView a=0.00 (0,0 0x0)
+   26.264             UIImageView a=1.00 (0,0 17x19)
+   26.265         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   26.265           UIView a=1.00 (0,0 0x0)
+   26.265             UIView a=1.00 (0,0 0x0)
+   26.265               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   26.265                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   26.265                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   26.265                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   26.265   --- chụp 0-khoi-dong
+   29.404   mở khóa
+   34.657   ######## Màn hình chính
+   34.659   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.660   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.660   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.660   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.660   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.660   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.660   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.660   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.660   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.661   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.661   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.661   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.661   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.661   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.661   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.662   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.662   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.662   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.667   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.667     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.667       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.667       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.667       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.667       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.667       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.668       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.668       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.668       UIView a=1.00 (0,0 0x0)
+   34.668     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.668     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.669       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.669       UIView a=1.00 (0,0 0x0)
+   34.669         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.669           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.669             UIView a=1.00 (0,0 375x812)
+   34.669               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.670             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.670               UIView a=0.00 (0,0 327x212)
+   34.670                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.670                   _UIAnimatingLabel a=1.00 (78,0 171x119)
+   34.670                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.670                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.670                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.670                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.670               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.670               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.670       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.671       CSScrollView a=1.00 (0,0 375x812)
+   34.671         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.671       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.671     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.671       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.671         UIView a=1.00 (0,0 0x0)
+   34.671           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.671             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.671             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.671             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.671               UIView a=0.00 (0,0 0x0)
+   34.672           UIImageView a=1.00 (0,0 0x0)
+   34.672     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.672     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.672       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.672         UIView a=0.00 (0,0 0x0)
+   34.672         UIView a=1.00 (0,0 0x0)
+   34.672         UIView a=1.00 (0,0 0x0)
+   34.672           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.672             UIView a=1.00 (0,0 0x0)
+   34.672           UIView a=1.00 (0,0 0x0)
+   34.672           UIView a=0.00 (0,0 0x0)
+   34.672             UIImageView a=1.00 (0,0 17x19)
+   34.672         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.672           UIView a=1.00 (0,0 0x0)
+   34.672             UIView a=1.00 (0,0 0x0)
+   34.672               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.672                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.672                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.672                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.673   --- chụp 1-home
+   37.805   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.817   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.838   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.838   < consumeInitialPressDown = 0
+   37.839   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.839   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.853   > sleepAndLockUIFromSource 1 (null)
+   37.853   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.853   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.853   < _runCompletionHandler
+   37.853   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x6000025d4c80>
+   37.854   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.854   < báo SẮP xong
+   37.854   > báo SẮP trạng thái 3 nguồn 3
+   37.855   < báo SẮP trạng thái xong
+   37.860   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.860   > transitionToDisplayMode 0 trong 0.185
+   37.861   < transitionToDisplayMode
+   37.861   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.867   < _handleBacklightLevelWillChange:
+   37.873   < _startWakeAnimations
+   37.873   < sleepForSource
+   37.873   < sleepAndLockUIFromSource
+   37.873   < _performSleep
+   37.873   < consumeSinglePressUp = 1
+   37.876   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.876   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.975   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.052   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   38.052   < setCABlanked:
+   38.056   > _setTransitionWindowVisible 0 animated 1
+   38.122   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.160   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   38.160   < _handleBacklightDidTurnOff:
+   38.160   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   38.161   < báo ĐÃ xong
+   38.161   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   38.161   > _runCompletionHandlerForWake 0 animation complete
+   38.161   > sleep completion
+    0.005   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    3.032   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    3.038   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    3.040   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    3.298   > transitionToDisplayMode 3 trong 0.185
+    3.298   < transitionToDisplayMode
+    4.335   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    4.336   < báo ĐÃ xong
+    4.336   > báo ĐÃ trạng thái 1 nguồn 15
+    4.336   < báo ĐÃ trạng thái xong
+   26.188   ######## sau khi khởi động
+   26.190   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   26.191   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   26.191   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   26.191   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   26.191   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   26.191   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.191   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.193   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   26.193   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   26.193   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   26.193   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   26.193   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   26.193   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   26.194   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   26.194   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   26.194   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   26.194   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   26.194   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   26.194   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   26.194     SBUIBackgroundView a=1.00 (0,0 375x812)
+   26.194       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.194       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.194       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   26.194       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   26.195       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   26.195       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   26.195       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   26.195       UIView a=1.00 (0,0 0x0)
+   26.195     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   26.195     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.195       UIVisualEffectView a=1.00 (0,0 375x812)
+   26.195       UIView a=1.00 (0,0 0x0)
+   26.195         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   26.195           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   26.195             UIView a=1.00 (0,0 375x812)
+   26.195               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   26.195             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   26.195               UIView a=0.00 (0,0 327x212)
+   26.195                 CSProminentTimeView a=1.00 (0,23 327x119)
+   26.195                   _UIAnimatingLabel a=1.00 (78,0 171x119)
+   26.195                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   26.196                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   26.196                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   26.196                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   26.196               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.196               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.196       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.196       CSScrollView a=1.00 (0,0 375x812)
+   26.196         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   26.196       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   26.196     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   26.196       CSQuickActionsButton a=1.00 (0,0 0x0)
+   26.196         UIView a=1.00 (0,0 0x0)
+   26.196           UIVisualEffectView a=1.00 (0,0 0x0)
+   26.196             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   26.196             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   26.196             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   26.196               UIView a=0.00 (0,0 0x0)
+   26.196           UIImageView a=1.00 (0,0 0x0)
+   26.196     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   26.196     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.196       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   26.196         UIView a=0.00 (0,0 0x0)
+   26.196         UIView a=1.00 (0,0 0x0)
+   26.196         UIView a=1.00 (0,0 0x0)
+   26.196           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   26.196             UIView a=1.00 (0,0 0x0)
+   26.196           UIView a=1.00 (0,0 0x0)
+   26.196           UIView a=0.00 (0,0 0x0)
+   26.196             UIImageView a=1.00 (0,0 17x19)
+   26.196         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   26.196           UIView a=1.00 (0,0 0x0)
+   26.196             UIView a=1.00 (0,0 0x0)
+   26.196               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   26.196                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   26.196                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   26.196                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   26.197   --- chụp 0-khoi-dong
+   29.319   mở khóa
+   34.561   ######## Màn hình chính
+   34.562   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.562   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.562   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.562   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.562   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.562   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.562   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.562   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.562   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.562   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.563   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.563   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.563   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.563   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.563   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.563   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.563   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.563   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.563   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.563     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.563       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.563       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.563       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.563       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.563       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.563       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.563       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.563       UIView a=1.00 (0,0 0x0)
+   34.563     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.563     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.563       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.563       UIView a=1.00 (0,0 0x0)
+   34.563         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.564           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.564             UIView a=1.00 (0,0 375x812)
+   34.564               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.564             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.564               UIView a=0.00 (0,0 327x212)
+   34.564                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.564                   _UIAnimatingLabel a=1.00 (78,0 171x119)
+   34.564                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.564                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.564                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.564                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.564               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.564               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.564       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.564       CSScrollView a=1.00 (0,0 375x812)
+   34.564         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.564       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.564     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.564       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.564         UIView a=1.00 (0,0 0x0)
+   34.564           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.564             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.564             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.564             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.564               UIView a=0.00 (0,0 0x0)
+   34.564           UIImageView a=1.00 (0,0 0x0)
+   34.564     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.564     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.564       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.564         UIView a=0.00 (0,0 0x0)
+   34.564         UIView a=1.00 (0,0 0x0)
+   34.564         UIView a=1.00 (0,0 0x0)
+   34.564           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.564             UIView a=1.00 (0,0 0x0)
+   34.564           UIView a=1.00 (0,0 0x0)
+   34.564           UIView a=0.00 (0,0 0x0)
+   34.564             UIImageView a=1.00 (0,0 17x19)
+   34.564         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.564           UIView a=1.00 (0,0 0x0)
+   34.564             UIView a=1.00 (0,0 0x0)
+   34.564               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.564                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.564                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.564                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.565   --- chụp 1-home
+   37.686   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.686   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.693   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.693   < consumeInitialPressDown = 0
+   37.694   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.694   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.700   > sleepAndLockUIFromSource 1 (null)
+   37.700   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.700   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.700   < _runCompletionHandler
+   37.700   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x60000100f000>
+   37.700   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.701   < báo SẮP xong
+   37.701   > báo SẮP trạng thái 3 nguồn 3
+   37.701   < báo SẮP trạng thái xong
+   37.704   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.704   > transitionToDisplayMode 0 trong 0.185
+   37.704   < transitionToDisplayMode
+   37.705   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.706   < _handleBacklightLevelWillChange:
+   37.709   < _startWakeAnimations
+   37.709   < sleepForSource
+   37.709   < sleepAndLockUIFromSource
+   37.709   < _performSleep
+   37.709   < consumeSinglePressUp = 1
+   37.710   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.711   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.812   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.901   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   37.901   < setCABlanked:
+   37.903   > _setTransitionWindowVisible 0 animated 1
+   37.930   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   37.991   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   37.992   < _handleBacklightDidTurnOff:
+   37.992   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   37.992   < báo ĐÃ xong
+   37.992   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.992   > _runCompletionHandlerForWake 0 animation complete
+   37.992   > sleep completion
+    0.004   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    3.065   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    3.066   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    3.067   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    3.193   > transitionToDisplayMode 3 trong 0.185
+    3.193   < transitionToDisplayMode
+    4.212   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    4.213   < báo ĐÃ xong
+    4.213   > báo ĐÃ trạng thái 1 nguồn 15
+    4.213   < báo ĐÃ trạng thái xong
+   26.247   ######## sau khi khởi động
+   26.250   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   26.250   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   26.250   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   26.251   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   26.251   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   26.251   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.251   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   26.251   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   26.251   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   26.251   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   26.251   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   26.251   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   26.251   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   26.251   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   26.251   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   26.252   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   26.252   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   26.252   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   26.252   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   26.252     SBUIBackgroundView a=1.00 (0,0 375x812)
+   26.252       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.252       UIView a=0.00 HIDDEN (0,0 0x0)
+   26.253       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   26.253       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   26.253       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   26.253       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   26.253       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   26.253       UIView a=1.00 (0,0 0x0)
+   26.253     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   26.253     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.253       UIVisualEffectView a=1.00 (0,0 375x812)
+   26.253       UIView a=1.00 (0,0 0x0)
+   26.253         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   26.254           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   26.254             UIView a=1.00 (0,0 375x812)
+   26.254               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   26.254             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   26.254               UIView a=0.00 (0,0 327x212)
+   26.254                 CSProminentTimeView a=1.00 (0,23 327x119)
+   26.254                   _UIAnimatingLabel a=1.00 (74,0 179x119)
+   26.254                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   26.254                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   26.254                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   26.254                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   26.254               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.254               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   26.254       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.254       CSScrollView a=1.00 (0,0 375x812)
+   26.254         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   26.254       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   26.254     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   26.254       CSQuickActionsButton a=1.00 (0,0 0x0)
+   26.254         UIView a=1.00 (0,0 0x0)
+   26.254           UIVisualEffectView a=1.00 (0,0 0x0)
+   26.255             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   26.255             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   26.255             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   26.255               UIView a=0.00 (0,0 0x0)
+   26.255           UIImageView a=1.00 (0,0 0x0)
+   26.255     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   26.255     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   26.255       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   26.255         UIView a=0.00 (0,0 0x0)
+   26.255         UIView a=1.00 (0,0 0x0)
+   26.255         UIView a=1.00 (0,0 0x0)
+   26.255           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   26.255             UIView a=1.00 (0,0 0x0)
+   26.255           UIView a=1.00 (0,0 0x0)
+   26.255           UIView a=0.00 (0,0 0x0)
+   26.255             UIImageView a=1.00 (0,0 17x19)
+   26.255         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   26.255           UIView a=1.00 (0,0 0x0)
+   26.255             UIView a=1.00 (0,0 0x0)
+   26.255               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   26.255                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   26.255                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   26.255                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   26.257   --- chụp 0-khoi-dong
+   29.403   mở khóa
+   34.648   ######## Màn hình chính
+   34.648   == Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   34.648   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.648   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   34.648   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   34.648   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   34.648   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   34.648   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   34.648   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   34.649   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   34.649     SBUIBackgroundView a=1.00 (0,0 375x812)
+   34.649       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.649       UIView a=0.00 HIDDEN (0,0 0x0)
+   34.649       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   34.649       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   34.649       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   34.649       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   34.649       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   34.649       UIView a=1.00 (0,0 0x0)
+   34.649     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   34.649     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.649       UIVisualEffectView a=1.00 (0,0 375x812)
+   34.649       UIView a=1.00 (0,0 0x0)
+   34.649         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   34.649           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   34.649             UIView a=1.00 (0,0 375x812)
+   34.649               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   34.649             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   34.649               UIView a=0.00 (0,0 327x212)
+   34.649                 CSProminentTimeView a=1.00 (0,23 327x119)
+   34.649                   _UIAnimatingLabel a=1.00 (74,0 179x119)
+   34.649                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   34.649                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   34.649                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   34.649                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   34.649               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.649               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   34.649       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.649       CSScrollView a=1.00 (0,0 375x812)
+   34.649         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   34.649       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   34.649     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   34.649       CSQuickActionsButton a=1.00 (0,0 0x0)
+   34.649         UIView a=1.00 (0,0 0x0)
+   34.649           UIVisualEffectView a=1.00 (0,0 0x0)
+   34.649             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   34.649             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   34.649             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   34.649               UIView a=0.00 (0,0 0x0)
+   34.649           UIImageView a=1.00 (0,0 0x0)
+   34.649     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   34.649     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   34.649       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   34.649         UIView a=0.00 (0,0 0x0)
+   34.649         UIView a=1.00 (0,0 0x0)
+   34.649         UIView a=1.00 (0,0 0x0)
+   34.649           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   34.649             UIView a=1.00 (0,0 0x0)
+   34.649           UIView a=1.00 (0,0 0x0)
+   34.649           UIView a=0.00 (0,0 0x0)
+   34.649             UIImageView a=1.00 (0,0 17x19)
+   34.649         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   34.649           UIView a=1.00 (0,0 0x0)
+   34.649             UIView a=1.00 (0,0 0x0)
+   34.649               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   34.649                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   34.649                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   34.649                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   34.649   --- chụp 1-home
+   37.789   == từ Màn hình chính: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.789   @@@@ NHẤN NÚT NGUỒN (từ Màn hình chính)
+   37.811   > SBSleepWakeHardwareButtonInteraction consumeInitialPressDown
+   37.812   < consumeInitialPressDown = 0
+   37.813   > SBSleepWakeHardwareButtonInteraction consumeSinglePressUp
+   37.813   > SBSleepWakeHardwareButtonInteraction _performSleep
+   37.829   > sleepAndLockUIFromSource 1 (null)
+   37.829   > sleepForSource 3 target SBFLegacyWallpaperWakeAnimator
+   37.829   > _runCompletionHandlerForWake 0 sleepForSource cleanup previous handler
+   37.829   < _runCompletionHandler
+   37.829   > _startWakeAnimationsForWaking 0 <SBFWakeAnimationSettings: 0x600001f6ab00>
+   37.829   > báo SẮP đổi sáng 0.000 nguồn 3
+   37.830   < báo SẮP xong
+   37.830   > báo SẮP trạng thái 3 nguồn 3
+   37.830   < báo SẮP trạng thái xong
+   37.843   > SBBacklightPlatformProvider backlightFadeOutDuration = 0.185
+   37.844   > transitionToDisplayMode 0 trong 0.185
+   37.844   < transitionToDisplayMode
+   37.844   > SBLockScreenManager _handleBacklightLevelWillChange: SBBacklightLevelChangedNotification {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+}
+   37.850   < _handleBacklightLevelWillChange:
+   37.854   < _startWakeAnimations
+   37.854   < sleepForSource
+   37.854   < sleepAndLockUIFromSource
+   37.854   < _performSleep
+   37.854   < consumeSinglePressUp = 1
+   37.856   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   37.857   < _handleAnimationCompletionIfNecessaryForWaking:
+   37.955   == +0.1: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.042   > BLSHBacklightOSInterfaceProvider setCABlanked: 1
+   38.045   < setCABlanked:
+   38.048   > _setTransitionWindowVisible 0 animated 1
+   38.070   == +0.2: screenIsOn=0 dim=1 backlightFactor=-1.000 state=4 BKS=0.000 khóa=0
+   38.109   > SBLockScreenManager _handleBacklightDidTurnOff: SBBacklightFadeFinishedNotification {
+    SBBacklightChangeSourceKey = 3;
+}
+   38.112   < _handleBacklightDidTurnOff:
+   38.112   > báo ĐÃ đổi sáng 0.000 nguồn 3
+   38.118   < báo ĐÃ xong
+   38.118   > SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking: 0
+   38.118   > _runCompletionHandlerForWake 0 animation complete
+   38.119   > sleep completion
+    0.004   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16
+    3.478   (không có -[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:])
+    3.480   (không có -[SBBacklightController _suspendProxAndMultitouch:source:])
+    3.481   (không có -[SBBacklightController _deferredScreenUnblankDone])
+    3.711   > transitionToDisplayMode 3 trong 0.185
+    3.711   < transitionToDisplayMode
+    4.746   > báo ĐÃ đổi sáng 1.000 nguồn 15
+    4.747   < báo ĐÃ xong
+    4.747   > báo ĐÃ trạng thái 1 nguồn 15
+    4.747   < báo ĐÃ trạng thái xong
+   36.908   ######## sau khi khởi động
+   36.980   == sau khi khởi động: screenIsOn=1 dim=0 backlightFactor=-1.000 state=1 BKS=1.000 khóa=0
+   37.012   cửa sổ _SBWallpaperSecureWindow mức -3 a=1.00 scene=SBWindowScene
+   37.012   cửa sổ SBHomeScreenWindow mức -2 a=1.00 scene=SBWindowScene
+   37.025   cửa sổ SBWindow mức -1 a=1.00 HIDDEN scene=SBWindowScene
+   37.025   cửa sổ SBStatusBarReusePoolWindow mức 0 a=1.00 HIDDEN scene=SBWindowScene
+   37.026   cửa sổ SBRootSceneWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   37.026   cửa sổ _UISystemGestureWindow mức 0 a=1.00 scene=_UIScreenBasedWindowScene
+   37.026   cửa sổ SBMainSwitcherWindow mức 5 a=1.00 HIDDEN scene=SBWindowScene
+   37.026   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=UIWindowScene
+   37.027   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=SBWindowScene
+   37.027   cửa sổ UITextEffectsWindow mức 10 a=1.00 scene=_UIScreenBasedWindowScene
+   37.027   cửa sổ SBMedusaHostedKeyboardWindow mức 20 a=1.00 HIDDEN scene=SBWindowScene
+   37.027   cửa sổ UIStatusBarWindow mức 999 a=1.00 scene=SBWindowScene
+   37.028   cửa sổ SBCoverSheetWindow mức 1050 a=1.00 HIDDEN scene=SBWindowScene
+   37.031   cửa sổ SBControlCenterWindow mức 1080 a=1.00 HIDDEN scene=SBWindowScene
+   37.036   cửa sổ SSScreenshotsWindow mức 1115 a=1.00 scene=SBWindowScene
+   37.036   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00 scene=SBWindowScene
+   37.036   cửa sổ SBAlertItemWindow mức 2000 a=1.00 HIDDEN scene=SBWindowScene
+   37.063   CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   37.068     SBUIBackgroundView a=1.00 (0,0 375x812)
+   37.068       UIView a=0.00 HIDDEN (0,0 0x0)
+   37.068       UIView a=0.00 HIDDEN (0,0 0x0)
+   37.069       UIView a=1.00 (0,0 0x0) {sourceOver (null)}
+   37.069       UIView a=1.00 (0,0 0x0) {darkenSourceOver (null)}
+   37.074       BSUIBackdropView a=1.00 HIDDEN (0,0 0x0)
+   37.084       MTMaterialView a=0.00 (0,0 0x0) { <null>}
+   37.085       UIView a=0.00 (0,0 375x812) {lightenSourceOver (null)}
+   37.085       UIView a=1.00 (0,0 0x0)
+   37.086     SBFStatusBarLegibilityView a=1.00 (0,0 0x0)
+   37.087     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   37.090       UIVisualEffectView a=1.00 (0,0 375x812)
+   37.090       UIView a=1.00 (0,0 0x0)
+   37.092         SBFLockScreenDateView a=1.00 (188,406 0x0) <SBFLockScreenDateViewController>
+   37.099           CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   37.099             UIView a=1.00 (0,0 375x812)
+   37.100               BSUIVibrancyShadowView a=1.00 (0,0 375x812) { <null>}
+   37.100             BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   37.100               UIView a=0.00 (0,0 327x212)
+   37.100                 CSProminentTimeView a=1.00 (0,23 327x119)
+   37.248                   _UIAnimatingLabel a=1.00 (73,0 180x119)
+   37.248                 CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   37.248                   _UIAnimatingLabel a=1.00 (53,5 221x26)
+   37.248                 CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   37.248                   CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   37.248               BSUIVibrancyBackdropView a=1.00 (0,0 327x212) { <null>,<null>}
+   37.248               BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212) { <null>,<null>}
+   37.248       SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   37.257       CSScrollView a=1.00 (0,0 375x812)
+   37.260         CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   37.261       CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   37.261     CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> { <null>}
+   37.261       CSQuickActionsButton a=1.00 (0,0 0x0)
+   37.261         UIView a=1.00 (0,0 0x0)
+   37.261           UIVisualEffectView a=1.00 (0,0 0x0)
+   37.262             _UIVisualEffectBackdropView a=1.00 (0,0 0x0) { <null>,<null>,<null>,<null>}
+   37.262             _UIVisualEffectSubview a=0.12 (0,0 0x0) {darkenSourceOver (null)}
+   37.262             _UIVisualEffectContentView a=1.00 (0,0 0x0)
+   37.262               UIView a=0.00 (0,0 0x0)
+   37.262           UIImageView a=1.00 (0,0 0x0)
+   37.262     SBFTouchPassThroughView a=1.00 HIDDEN (0,0 0x0)
+   37.262     SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   37.263       CSTeachableMomentsContainerView a=1.00 (0,0 0x0) <CSTeachableMomentsContainerViewController>
+   37.263         UIView a=0.00 (0,0 0x0)
+   37.263         UIView a=1.00 (0,0 0x0)
+   37.263         UIView a=1.00 (0,0 0x0)
+   37.263           CSPropertyAnimatingTouchPassThroughView a=0.50 (0,0 0x0) {plusD <null>}
+   37.263             UIView a=1.00 (0,0 0x0)
+   37.263           UIView a=1.00 (0,0 0x0)
+   37.263           UIView a=0.00 (0,0 0x0)
+   37.263             UIImageView a=1.00 (0,0 17x19)
+   37.263         CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   37.263           UIView a=1.00 (0,0 0x0)
+   37.263             UIView a=1.00 (0,0 0x0)
+   37.263               CSHomeAffordanceView a=1.00 (0,0 134x5)
+   37.263                 MTStaticColorPillView a=0.00 HIDDEN (0,0 134x5)
+   37.263                 MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5) { <null>,<null>,<null>,<null>}
+   37.263                 CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5) { <null>}
+   37.297   --- chụp 0-khoi-dong

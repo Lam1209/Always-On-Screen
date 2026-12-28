@@ -1,0 +1,181 @@
+Mon Dec 28 12:58:35 UTC 2026
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+System Integrity Protection status: disabled.
+3
+7516192768
+/dev/disk2s1s1   320Gi    10Gi    44Gi    20%    426k  466M    0%   /
+/Applications/Xcode_16.0.0.app
+/Applications/Xcode_16.0.app
+/Applications/Xcode_16.1.0.app
+/Applications/Xcode_16.1.app
+/Applications/Xcode_16.2.0.app
+/Applications/Xcode_16.2.app
+/Applications/Xcode_16.3.0.app
+/Applications/Xcode_16.3.app
+/Applications/Xcode_16.4.0.app
+/Applications/Xcode_16.4.app
+/Applications/Xcode_16.app
+/Applications/Xcode_26.0.1.app
+/Applications/Xcode_26.0.app
+/Applications/Xcode_26.1.1.app
+/Applications/Xcode_26.1.app
+/Applications/Xcode_26.2.0.app
+/Applications/Xcode_26.2.app
+/Applications/Xcode_26.3.0.app
+/Applications/Xcode_26.3.app
+/Applications/Xcode.app
+Xcode 16.4
+Build version 16F6
+== Runtimes ==
+iOS 18.5 (18.5 - 22F77) - com.apple.CoreSimulator.SimRuntime.iOS-18-5
+iOS 18.6 (18.6 - 22G86) - com.apple.CoreSimulator.SimRuntime.iOS-18-6
+iOS 26.0 (26.0.1 - 23A8464) - com.apple.CoreSimulator.SimRuntime.iOS-26-0
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+/opt/homebrew/bin/xcodes
+2.2.1
+iOS 15.0
+iOS 15.2
+iOS 15.4
+iOS 15.5
+iOS 16.0
+iOS 16.1
+iOS 16.2
+iOS 16.4
+=== cài iOS 15.5
+Downloading Runtime iOS 15.5
+Mounting DMG
+Installing Runtime
+Deleting Archive
+Finished
+
+real	7m10.663s
+user	1m24.512s
+sys	0m50.368s
+/dev/disk2s1s1   320Gi    10Gi    32Gi    25%    426k  337M    0%   /
+=== cài iOS 16.4
+Downloading Runtime iOS 16.4
+Installing Runtime
+Deleting Archive
+Finished
+
+real	2m41.564s
+user	0m8.009s
+sys	0m21.905s
+/dev/disk2s1s1   320Gi    10Gi    23Gi    32%    426k  245M    0%   /
+== Runtimes ==
+iOS 15.5 (15.5 - 19F70) - com.apple.CoreSimulator.SimRuntime.iOS-15-5
+iOS 16.4 (16.4 - 20E247) - com.apple.CoreSimulator.SimRuntime.iOS-16-4
+iOS 18.5 (18.5 - 22F77) - com.apple.CoreSimulator.SimRuntime.iOS-18-5
+iOS 18.6 (18.6 - 22G86) - com.apple.CoreSimulator.SimRuntime.iOS-18-6
+iOS 26.0 (26.0.1 - 23A8464) - com.apple.CoreSimulator.SimRuntime.iOS-26-0
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+== Disk Images ==
+-- iOS --
+iOS 18.6 (22G86) - 274C7148-5882-4279-ABBE-4CB619179232 (Ready)
+iOS 16.4 (20E247) - 3BD87CFB-05B1-4720-AF74-D96988FB76C7 (Ready)
+iOS 18.5 (22F77) - FE5B0363-93B6-40D7-9A18-44742767EBCD (Ready)
+iOS 26.1 (23B86) - 26E007C4-CA15-42DA-8180-401C66DF64E0 (Ready)
+iOS 15.5 (19F70) - F02D0407-B9A2-4688-8DDE-FAF1B633D3CC (Ready)
+iOS 26.2 (23C54) - 48331E9A-F0E7-42C3-B74D-5B3E4F9F9CF5 (Ready)
+iOS 26.0.1 (23A8464) - 9A848E23-DE59-4517-991F-125D316DAE39 (Ready)
+-- tvOS --
+tvOS 26.2 (23K51) - 00585383-1DFE-415C-A62E-55601CC2DE18 (Ready)
+tvOS 26.1 (23J579) - 3D2E8DBC-504E-4BB0-B996-3B5CF5645E4C (Ready)
+tvOS 18.5 (22L572) - 921AC1B5-F377-4F51-83A0-B580DEFBA9CE (Ready)
+-- watchOS --
+watchOS 11.5 (22T572) - E5B68761-04F8-4F73-B916-8DA76A79F368 (Ready)
+watchOS 26.1 (23S36) - 360926C7-2969-407C-A694-C02EBD269CAF (Ready)
+watchOS 26.2 (23S303) - C1FA8898-9A50-4C42-B8CC-36A57066464C (Ready)
+-- xrOS --
+xrOS 2.5 (22O473) - 6F19A398-7ACA-4F47-82E5-114ACB99517F (Ready)
+xrOS 26.1 (23N47) - DEE9A487-0620-4A68-A608-C8338E985197 (Ready)
+xrOS 2.4 (22O237) - 3000FEBC-1800-4B71-93EC-BB930EB4F24F (Ready)
+xrOS 26.2 (23N301) - A16CB93D-C33F-4100-970B-531765E31089 (Ready)
+xrOS 2.3 (22N895) - 7EA967B4-5158-4C1D-8E12-E654C99AD382 (Ready)
+
+Total Disk Images: 18 (118.5G) [Note: 1 image(s) are of unknown size]
+SDK /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk
+/tmp/probe.dylib: replacing existing signature
+đã biên dịch máy dò
+=== iphone8-15 CE062E81-0AD0-45FF-83C5-43A07F3FDF74
+Mon Dec 28 13:09:08 UTC 2026
+[2026-12-28 13:09:44 +0000] Status=4294967295, isTerminal=YES, Elapsed=00:34.
+	Finished
+
+xong iphone8-15: 0-khoi-dong.png 1-home.png log.txt trace.txt 
+Mon Dec 28 13:15:20 UTC 2026
+    0x1c6cbdbe0 <+1584>: bl     0x1c7305c18               ; symbol stub for: __stack_chk_fail
+(lldb) disassemble -n "__86-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]_block_invoke"
+error: Unable to find symbol with name '__86-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]_block_invoke'.
+=== iphonex-15 478006BF-8CF2-4016-9D4D-A2B47D58F734
+Mon Dec 28 13:15:42 UTC 2026
+[2026-12-28 13:16:11 +0000] Status=4294967295, isTerminal=YES, Elapsed=00:28.
+	Finished
+
+xong iphonex-15: 0-khoi-dong.png 1-home.png log.txt trace.txt 
+Mon Dec 28 13:21:07 UTC 2026
+    0x1c6cbdbe0 <+1584>: bl     0x1c7305c18               ; symbol stub for: __stack_chk_fail
+(lldb) disassemble -n "__86-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]_block_invoke"
+error: Unable to find symbol with name '__86-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]_block_invoke'.
+=== iphonex-16 1897FA26-006E-4B6F-8127-2F86ED222C3B
+Mon Dec 28 13:21:28 UTC 2026
+Monitoring boot status for iphonex-16 (1897FA26-006E-4B6F-8127-2F86ED222C3B).
+Device already booted, nothing to do.
+
+xong iphonex-16: 0-khoi-dong.png 1-home.png log.txt trace.txt 
+Mon Dec 28 13:29:23 UTC 2026
+    0x103cc7694 <+704>: bl     0x1042f925c               ; symbol stub for: __stack_chk_fail
+(lldb) disassemble -n "-[SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking:force:]"
+error: Unable to find symbol with name '-[SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking:force:]'.
+Mon Dec 28 13:29:51 UTC 2026
+iphone8-15
+iphonex-15
+iphonex-16
+run.log
+
+/Users/runner/work/Always-X/Always-X/out/iphone8-15:
+0-khoi-dong.png
+1-home.png
+calls.txt
+log.txt
+trace.txt
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-15:
+0-khoi-dong.png
+1-home.png
+calls.txt
+log.txt
+trace.txt
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16:
+0-khoi-dong.png
+1-home.png
+calls.txt
+log.txt
+trace.txt

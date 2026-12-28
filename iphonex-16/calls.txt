@@ -1,0 +1,181 @@
+
+## mach_msg2_trap:
+
+## macx_swapon:
+
+## -[SBBacklightController screenIsOn]:
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x19
+       cmp x8, #0x2
+
+## -[SBScreenSleepCoordinator sleepAndLockUIFromSource:lockOptions:completion:]:
+   gọi symbol stub for: objc_retain_x4
+   gọi symbol stub for: objc_retain_x21
+   gọi symbol stub for: SBUIConvertLockSourceToBacklightChangeSource
+   gọi SBLogBacklight
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x1041de650           ; <+180>
+   gọi symbol stub for: NSStringFromLockSource
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+    "ScreenSleepCoordinator: beginning sleep for source %@"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release_x25
+   gọi symbol stub for: objc_release_x24
+   gọi symbol stub for: objc_release_x23
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_retain_x20
+   gọi symbol stub for: objc_release_x24
+   gọi symbol stub for: objc_release_x23
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x19
+       cmp x9, x8
+       b.ne 0x1041de728               ; <+396>
+   gọi symbol stub for: __stack_chk_fail
+
+## -[SBScreenSleepCoordinator _performLock]:
+
+## -[SBScreenSleepCoordinator transitionToVisualState:fromVisualState:animated:completion:]:
+   gọi symbol stub for: objc_retain_x2
+   gọi symbol stub for: objc_retain_x20
+   gọi symbol stub for: objc_retain_x21
+   gọi SBLogBacklight
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x1041ded2c           ; <+204>
+    "ScreenSleepCoordinator: request to transition from %@ to %@ (generation %lu)"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release_x22
+       cmp x0, #0x1
+       b.ne 0x1041ded6c               ; <+268>
+       cmp x0, #0x2
+   gọi symbol stub for: objc_opt_class
+   gọi symbol stub for: NSStringFromClass
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+       cbz x24, 0x1041dedac          ; <+332>
+       cbz x25, 0x1041dedb4          ; <+340>
+       cbz w27, 0x1041dedc8          ; <+360>
+       cbz x21, 0x1041df128          ; <+1224>
+       cbnz x24, 0x1041df128          ; <+1224>
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x27
+   gọi symbol stub for: objc_release_x28
+   gọi symbol stub for: objc_initWeak
+   gọi symbol stub for: objc_retain_x24
+   gọi symbol stub for: objc_copyWeak
+   gọi symbol stub for: objc_retain_x22
+   gọi symbol stub for: objc_retain_x21
+   gọi symbol stub for: objc_retainBlock
+   gọi symbol stub for: objc_retainAutorelease
+   gọi symbol stub for: objc_retain_x24
+    __block_descriptor_40_e8_32bs_e40_v16?0"<BSBlockSentinelSignalContext>"8ls32l8 + 8
+   gọi symbol stub for: objc_retain_x27
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+       cmp x8, #0x2
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_retain_x28
+   gọi symbol stub for: objc_retainBlock
+       cmp w24, #0x1
+       b.ne 0x1041df000               ; <+928>
+       tbz w8, #0x0, 0x1041df000     ; <+928>
+       cmp w8, #0x1
+       b.ne 0x1041df048               ; <+1000>
+    @"Inactive transition"
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x23
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_copyWeak
+   gọi symbol stub for: objc_retain_x28
+   gọi symbol stub for: objc_retain_x26
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: objc_release_x26
+   gọi symbol stub for: objc_release_x28
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x22
+   gọi symbol stub for: objc_release_x21
+   gọi symbol stub for: objc_release_x20
+   gọi symbol stub for: objc_release_x19
+       cmp x9, x8
+       b.ne 0x1041df174               ; <+1300>
+   gọi symbol stub for: __stack_chk_fail
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: objc_destroyWeak
+   gọi symbol stub for: _Unwind_Resume
+
+## -[SBScreenSleepCoordinator _setTransitionWindowVisible:animated:completion:]:
+   gọi symbol stub for: objc_retain_x4
+       cbz w20, 0x1041deadc          ; <+224>
+       cbnz x8, 0x1041deadc           ; <+224>
+   gọi symbol stub for: objc_alloc
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x24
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x24
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_retainBlock
+       cbz w22, 0x1041deb94          ; <+408>
+       cmp w20, #0x0
+   gọi symbol stub for: objc_retain_x19
+   gọi symbol stub for: objc_release_x8
+       cbz x19, 0x1041debb4          ; <+440>
+   gọi symbol stub for: objc_release_x23
+   gọi symbol stub for: objc_release_x19
+
+## -[SBBacklightPlatformProvider backlightFadeOutDuration]:
+
+## +[SBScreenWakeAnimationController backlightFadeDurationForSource:isWake:]:
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_opt_class
+       fmov d8, d0
+   gọi symbol stub for: objc_release_x22
+       fmov d0, d8
+
+## -[SBScreenWakeAnimationController _startWakeAnimationsForWaking:animationSettings:]:
+   gọi symbol stub for: objc_retain_x3
+   gọi symbol stub for: SBLogScreenWake
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: os_log_type_enabled
+       cbz w0, 0x103cc7460           ; <+140>
+    "_startWakeAnimationsForWaking: %{bool}d"
+   gọi symbol stub for: _os_log_impl
+   gọi symbol stub for: objc_release_x21
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+       cbz x0, 0x103cc74b0           ; <+220>
+       cmp w23, #0x0
+   gọi symbol stub for: objc_retain_x22
+       tbnz w23, #0x0, 0x103cc7538    ; <+356>
+       cmp x0, #0x3
+       b.ne 0x103cc75fc               ; <+552>
+   gọi SBLogTelemetrySignposts
+   gọi symbol stub for: objc_unsafeClaimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_claimAutoreleasedReturnValue
+   gọi symbol stub for: objc_release_x26
+   gọi symbol stub for: objc_release_x25
+   gọi symbol stub for: objc_release_x23
+   gọi symbol stub for: objc_release_x8
+   gọi symbol stub for: objc_release_x21
+   gọi symbol stub for: objc_release_x22
+   gọi symbol stub for: objc_release_x28
+       cmp x9, x8
+       b.ne 0x103cc7694               ; <+704>
+   gọi symbol stub for: __stack_chk_fail
+!! error: Unable to find symbol with name '-[SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking:force:]'.
