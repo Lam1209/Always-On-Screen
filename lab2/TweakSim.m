@@ -550,11 +550,9 @@ static BOOL AODBatteryIsTooLow(void) {
 
 static const CGFloat kBlackLevel = 99999.0;   
 static const CGFloat kCoverLevel = 100000.0;  
-static const CGFloat kFloorLevel = -9000000.0; 
 static const CGFloat kClockZoom = 0.97;        
 static CFTimeInterval gSinkTime = 0.5;         
 static const CFTimeInterval kFrontTime = 0.3;  
-static const CFTimeInterval kWakeZoomTime = 0.35; 
 static const CFTimeInterval kClockTime = 0.15; 
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
@@ -739,6 +737,7 @@ static void AODTurnMusic(BOOL off) {
 
 @implementation AODStage {
 	__weak UIWindow *_coverWindow;
+	__weak CALayer *_contentLayer;              
 	__weak SBFLockScreenDateView *_whiteClock;  
 	UIColor *_clockColor;                       
 	CGFloat _originalLevel;
@@ -780,8 +779,26 @@ static void AODTurnMusic(BOOL off) {
 
 
 - (void)stepBackWithin:(CFTimeInterval)duration {
-	CALayer *layer = _coverWindow.layer;
-	if (_raised && ![layer animationForKey:kZoom]) AODHold(layer, kZoom, @"transform.scale", @1, @(kClockZoom), duration);
+	CAAnimation *current = [_contentLayer animationForKey:kZoom];
+	if (!_raised || (current && !current.removedOnCompletion)) return;  
+	CALayer *layer = self.contentView.layer;
+	id from = [(layer.presentationLayer ?: layer) valueForKeyPath:@"transform.scale"];
+	_contentLayer = layer;
+	AODHold(layer, kZoom, @"transform.scale", from, @(kClockZoom), duration);
+}
+
+
+
+- (UIView *)contentView {
+	UIWindow *window = _coverWindow;
+	NSArray<UIView *> *kept = self.viewsToKeep;
+	for (UIView *view = kept.firstObject.superview; view && view != window; view = view.superview) {
+		if (!CGSizeEqualToSize(view.bounds.size, window.bounds.size)) continue;
+		BOOL containsAll = YES;
+		for (UIView *wanted in kept) containsAll = containsAll && [wanted isDescendantOfView:view];
+		if (containsAll) return view;
+	}
+	return window;
 }
 
 
@@ -973,22 +990,16 @@ static void AODTurnMusic(BOOL off) {
 	[self restoreClockColor];
 	[self updateClock];
 
-	
-	
-	CALayer *root = _coverWindow.layer;
-	CGFloat zoom = [root animationForKey:kZoom] ? [[(root.presentationLayer ?: root) valueForKeyPath:@"transform.scale"] doubleValue] : 1.0;
-	for (CALayer *layer in _hiddenLayers.allObjects) {
-		AODRelease(layer, kHide, @"opacity", 0.25);
-		if (zoom < 0.5 || zoom >= 1.0 || !CGSizeEqualToSize(layer.bounds.size, root.bounds.size)) continue;
-		[layer addAnimation:AODAnimation(@"transform.scale", @(1.0 / zoom), @1, kWakeZoomTime) forKey:@"aodx.fill"];
-	}
+	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
 	[_hiddenLayers removeAllObjects];
-	AODRelease(root, kZoom, @"transform.scale", kWakeZoomTime);
 
+	
+	CALayer *root = _coverWindow.layer, *content = _contentLayer ?: root;
+	AODRelease(content, kZoom, @"transform.scale", 0.35);
 	if (_dx || _dy) {
 		id from = [root valueForKeyPath:@"sublayerTransform"];
 		root.sublayerTransform = CATransform3DIdentity;
-		[root addAnimation:AODAnimation(@"sublayerTransform", from, nil, 0.2) forKey:@"aodx.shift"];
+		[content addAnimation:AODAnimation(@"sublayerTransform", from, nil, 0.2) forKey:@"aodx.shift"];
 	}
 
 	_wakeStart = CACurrentMediaTime();
@@ -1030,7 +1041,7 @@ static void AODTurnMusic(BOOL off) {
 	[self releaseShownLayers];
 	for (UIView *view in _unhiddenViews.allObjects) view.hidden = YES;
 	[_unhiddenViews removeAllObjects];
-	[_coverWindow.layer removeAnimationForKey:kZoom];
+	[_contentLayer removeAnimationForKey:kZoom];
 	_coverWindow.layer.sublayerTransform = CATransform3DIdentity;
 	[self restoreLevel];
 }
@@ -1125,7 +1136,6 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 @implementation AODManager {
 	AODWindow *_window;        
-	AODWindow *_floor;         
 	AODFaceView *_face;        
 	AODStage *_stage;          
 	NSTimer *_clockTimer, *_sensorTimer, *_stopTimer, *_napTimer;
@@ -1525,11 +1535,6 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)showBlackWindowWithFade:(NSTimeInterval)fade {
-	
-	
-	_floor = [self windowWithColor:[UIColor blackColor] level:kFloorLevel];
-	_floor.hidden = NO;
-
 	AODWindow *window = [self windowWithColor:[UIColor blackColor] level:kBlackLevel];
 	_window = window;
 	window.alpha = fade > 0.0 ? 0.0 : 1.0;
@@ -1569,9 +1574,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	[self stopTimers];
 	[self stopSensors];
-	AODWindow *window = _window, *floor = _floor;
+	AODWindow *window = _window;
 	_window = nil;
-	_floor = nil;
 	_face = nil;
 	_sinkPending = NO;
 	if (visible) {
@@ -1583,7 +1587,6 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	} else {
 		window.hidden = YES;
 	}
-	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, NSEC_PER_SEC / 2), dispatch_get_main_queue(), ^{ floor.hidden = YES; });
 	[_stage lowerForWake];
 	[self releasePower];
 	AODLog(@"trả lại màn hình khóa gốc");
@@ -1603,8 +1606,6 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		self->_state = AODStateIdle;
 		self->_window.hidden = YES;
 		self->_window = nil;
-		self->_floor.hidden = YES;
-		self->_floor = nil;
 		self->_face = nil;
 		self->_sinkPending = NO;
 		[self->_stage lowerSilently];
@@ -1962,10 +1963,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBBacklightPlatformProvider; @class SBBacklightController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; 
+@class MRUNowPlayingViewController; @class SpringBoard; @class SBBacklightController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; 
 
 
-#line 1921 "/home/claude/AODX/Tweak.x"
+#line 1922 "/home/claude/AODX/Tweak.x"
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {
@@ -2124,7 +2125,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_a74bace6(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_61af86eb(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

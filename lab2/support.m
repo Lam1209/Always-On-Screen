@@ -73,7 +73,7 @@ static void hideAll(BOOL hide) { if (hide) { hiddenLayers = [NSMutableArray new]
 static void windows(NSString *why) { L(@"######## cửa sổ: %@", why); SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) L(@"  %@ mức %.2f a=%.2f %@", [w class], w.windowLevel, w.alpha, [w.windowScene class]); }
 static void floorOn(double level) { BOOL on = level < 0; if (on) { UIWindowScene *sc = nil; for (UIScene *c in [UIApplication sharedApplication].connectedScenes) if ([c isKindOfClass:objc_getClass("SBWindowScene")] && ((UIWindowScene *)c).screen == [UIScreen mainScreen]) sc = (UIWindowScene *)c;
 	floorWindow = [[UIWindow alloc] initWithWindowScene:sc]; floorWindow.frame = [UIScreen mainScreen].bounds; floorWindow.windowLevel = level; floorWindow.backgroundColor = [UIColor blackColor]; floorWindow.rootViewController = [UIViewController new]; floorWindow.hidden = NO; } else { floorWindow.hidden = YES; floorWindow = nil; } L(@"lớp lót %.0f %@", level, on ? floorWindow.windowScene : nil); }
-static void openSettings(void) { id w = msg(objc_getClass("LSApplicationWorkspace"), "defaultWorkspace"); BOOL ok = ((BOOL (*)(id, SEL, id))objc_msgSend)(w, sel_registerName("openApplicationWithBundleID:"), @"com.apple.Preferences"); L(@"mở Cài đặt: %d", ok); }
+static void openSettings(void) { dispatch_async(dispatch_get_global_queue(0, 0), ^{ id w = msg(objc_getClass("LSApplicationWorkspace"), "defaultWorkspace"); BOOL ok = ((BOOL (*)(id, SEL, id))objc_msgSend)(w, sel_registerName("openApplicationWithBundleID:"), @"com.apple.Preferences"); L(@"mở Cài đặt: %d", ok); }); }
 static void go(NSArray *steps, NSUInteger i) { if (i >= steps.count) { report(@"nhatky.txt"); [@"" writeToFile:[dir stringByAppendingPathComponent:@"done"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; return; }
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)([steps[i][0] doubleValue] * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{ @try { ((dispatch_block_t)steps[i][1])(); } @catch (id e) { L(@"LỖI %@", e); } go(steps, i + 1); }); }
 static void darkClock(BOOL dark) { UIView *d = msg(msg(shared("SBLockScreenManager"), "coverSheetViewController"), "dateView"); Class s = objc_getClass("_UILegibilitySettings"); if (![d respondsToSelector:sel_registerName("setLegibilitySettings:")]) return;
@@ -112,17 +112,12 @@ __attribute__((constructor)) static void start(void) {
 		@[@4, ^{ say(@"sáng lại"); shot(@"20-sang-lai"); }],
 		@[@1, ^{ unlock(); }],
 		@[@3, ^{ home(@"21 về Màn hình chính"); }],
-		@[@4, ^{ say(@"trước khi thử vòng xoay"); windows(@"Màn hình chính"); shot(@"22-truoc"); floorOn(-3); }],
-		@[@1, ^{ shot(@"23-lot-3"); floorOn(1); floorOn(-1000); }],
-		@[@1, ^{ shot(@"24-lot-1000"); floorOn(1); floorOn(-9000000); }],
-		@[@1, ^{ shot(@"25-lot-9tr"); floorOn(1); hideAll(YES); }],
-		@[@1, ^{ shot(@"26-khong-cua-so"); floorOn(-3); }],
-		@[@1, ^{ shot(@"27-khong-cua-so-lot-3"); floorOn(1); floorOn(-1000); }],
-		@[@1, ^{ shot(@"28-khong-cua-so-lot-1000"); floorOn(1); floorOn(-9000000); }],
-		@[@1, ^{ shot(@"29-khong-cua-so-lot-9tr"); floorOn(1); }],
-		@[@1, ^{ shot(@"30-khong-cua-so"); floorOn(-9000000); }],
-		@[@1, ^{ shot(@"31-khong-cua-so-lot-9tr"); floorOn(1); hideAll(NO); }],
-		@[@2, ^{ shot(@"32-tra-lai"); L(@"hết"); }],
+		@[@4, ^{ windows(@"Màn hình chính"); shot(@"22-home"); press(@"23 khóa từ Màn hình chính lần ba"); }],
+		@[@4, ^{ shot(@"24-aod-lan-ba"); press(@"25 mở máy ngay"); }],
+		@[@0.25, ^{ press(@"26 tắt ngay khi vừa mở"); }],
+		@[@4, ^{ say(@"AOD sau khi bật tắt nhanh"); shot(@"27-aod-sau-bat-tat"); press(@"28 mở máy"); }],
+		@[@3, ^{ shot(@"29-man-hinh-khoa"); unlock(); }],
+		@[@3, ^{ shot(@"30-home"); L(@"hết"); }],
 	];
 	__block int waited = 0; __block void (^wait)(void); wait = ^{ // đợi máy chủ bật ghi hình xong rồi mới bắt đầu
 		if (++waited < 520 && !(waited > 50 && [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"go"]])) return dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 500 * NSEC_PER_MSEC), dispatch_get_main_queue(), wait);
