@@ -9,7 +9,11 @@ concurrency:
   cancel-in-progress: true
 jobs:
   sim:
-    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-15, macos-14, macos-26]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     defaults:
       run:
@@ -22,8 +26,8 @@ jobs:
         if: always()
         run: |
           cp -R out /tmp/ketqua && cd /tmp/ketqua
-          git init -q -b ket-qua-thu-nghiem . && git add -A
+          git init -q -b ket-qua-${{ matrix.os }} . && git add -A
           git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm ${GITHUB_RUN_NUMBER}"
-          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-thu-nghiem
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-${{ matrix.os }}
         env:
           GITHUB_TOKEN: ${{ github.token }}

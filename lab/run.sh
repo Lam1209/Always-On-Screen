@@ -17,7 +17,7 @@ done
 xcrun simctl list runtimes; xcrun simctl runtime list 2>&1 | head -30
 
 SDK=$(xcrun --sdk iphonesimulator --show-sdk-path); echo "SDK $SDK"
-clang -target x86_64-apple-ios15.0-simulator -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics lab/probe.m -o /tmp/probe.dylib && codesign -f -s - /tmp/probe.dylib && echo "đã biên dịch máy dò"
+clang -target "$(uname -m)-apple-ios15.0-simulator" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics lab/probe.m -o /tmp/probe.dylib && codesign -f -s - /tmp/probe.dylib && echo "đã biên dịch máy dò"
 
 run() { # run <tên> <kiểu máy> <iOS>
   local name="$1" type="$2" os="$3" dir="/tmp/aodx-$1"; rm -rf "$dir"; mkdir -p "$dir" "$OUT/$name"

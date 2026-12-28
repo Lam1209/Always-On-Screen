@@ -9,6 +9,6 @@ for l in open(sys.argv[1],encoding='utf-8',errors='replace'):
         continue
     op,rest=m.group(2),m.group(3)
     c=re.search(r';\s*(.*)$',rest)
-    if op.startswith(('call','jmp')) and c and 'objc_msgSend' not in c.group(1) and not re.search(r'<\+\d+>',c.group(1)): print('   gọi',c.group(1)[:150])
+    if (op.startswith(('call','jmp')) or op in ('bl','b','blr','braa','blraa')) and c and 'objc_msgSend' not in c.group(1) and not re.search(r'<\+\d+>',c.group(1)): print('   gọi',c.group(1)[:150])
     elif c and re.search(r'"[^"]*"',c.group(1)): print('   ',c.group(1)[:150])
-    elif op.startswith(('ucomis','cvt','movsd','movss','xorps','cmp','test','j')) : print('      ',op,rest[:90])
+    elif op.startswith(('ucomis','cvt','movsd','movss','xorps','cmp','test','j','fcmp','fcvt','fmov','cb','tb','b.')): print('      ',op,rest[:90])
