@@ -59,7 +59,7 @@ static void watch(double t, NSString *last) {
 	if (now() < t) dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 8 * NSEC_PER_MSEC), dispatch_get_main_queue(), ^{ watch(t, s); });
 }
 static void press(NSString *why) { say(why); burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); L(@"@@@@ NÚT NGUỒN (%@)", why); ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
-static void home(NSString *why) { say(why); burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); L(@"@@@@ NÚT HOME (%@)", why); ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }
+static void home(NSString *why) { if (!msgb(shared("SBBacklightController"), "screenIsOn")) L(@"(màn hình đang tắt)"); say(why); burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); L(@"@@@@ NÚT HOME (%@)", why); ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }
 static void unlock(void) { L(@"@@@@ mở khóa"); ((BOOL (*)(id, SEL, int, id))objc_msgSend)(shared("SBLockScreenManager"), sel_registerName("unlockUIFromSource:withOptions:"), 17, nil); }
 static void report(NSString *name) { id m = msg(objc_getClass("AODManager"), "shared"); NSString *r = msg(m, "report"); [r writeToFile:[dir stringByAppendingPathComponent:name] atomically:YES encoding:NSUTF8StringEncoding error:nil]; }
 static void ask(NSString *what) { [what writeToFile:[dir stringByAppendingPathComponent:@"ask"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; L(@"--- nhờ máy chủ: %@", what); }
@@ -70,8 +70,9 @@ static void dump(NSString *why) { L(@"######## %@", why); say(why); int left = 2
 	SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) L(@"cửa sổ %@ mức %.0f a=%.2f", [w class], w.windowLevel, w.alpha); }
 static NSMutableArray *hiddenLayers; static UIWindow *floorWindow;
 static void hideAll(BOOL hide) { if (hide) { hiddenLayers = [NSMutableArray new]; SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) { w.layer.opacity = 0; [hiddenLayers addObject:w.layer]; } } else { for (CALayer *l in hiddenLayers) l.opacity = 1; hiddenLayers = nil; } L(@"%@ mọi cửa sổ", hide ? @"làm trong suốt" : @"trả lại"); }
-static void floorOn(BOOL on) { if (on) { UIWindowScene *sc = nil; for (UIScene *c in [UIApplication sharedApplication].connectedScenes) if ([c isKindOfClass:[UIWindowScene class]] && ((UIWindowScene *)c).screen == [UIScreen mainScreen]) sc = (UIWindowScene *)c;
-	floorWindow = [[UIWindow alloc] initWithWindowScene:sc]; floorWindow.frame = [UIScreen mainScreen].bounds; floorWindow.windowLevel = -3; floorWindow.backgroundColor = [UIColor blackColor]; floorWindow.rootViewController = [UIViewController new]; floorWindow.hidden = NO; } else { floorWindow.hidden = YES; floorWindow = nil; } L(@"lớp lót %d", on); }
+static void windows(NSString *why) { L(@"######## cửa sổ: %@", why); SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) L(@"  %@ mức %.2f a=%.2f %@", [w class], w.windowLevel, w.alpha, [w.windowScene class]); }
+static void floorOn(double level) { BOOL on = level < 0; if (on) { UIWindowScene *sc = nil; for (UIScene *c in [UIApplication sharedApplication].connectedScenes) if ([c isKindOfClass:objc_getClass("SBWindowScene")] && ((UIWindowScene *)c).screen == [UIScreen mainScreen]) sc = (UIWindowScene *)c;
+	floorWindow = [[UIWindow alloc] initWithWindowScene:sc]; floorWindow.frame = [UIScreen mainScreen].bounds; floorWindow.windowLevel = level; floorWindow.backgroundColor = [UIColor blackColor]; floorWindow.rootViewController = [UIViewController new]; floorWindow.hidden = NO; } else { floorWindow.hidden = YES; floorWindow = nil; } L(@"lớp lót %.0f %@", level, on ? floorWindow.windowScene : nil); }
 static void openSettings(void) { id w = msg(objc_getClass("LSApplicationWorkspace"), "defaultWorkspace"); BOOL ok = ((BOOL (*)(id, SEL, id))objc_msgSend)(w, sel_registerName("openApplicationWithBundleID:"), @"com.apple.Preferences"); L(@"mở Cài đặt: %d", ok); }
 static void go(NSArray *steps, NSUInteger i) { if (i >= steps.count) { report(@"nhatky.txt"); [@"" writeToFile:[dir stringByAppendingPathComponent:@"done"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; return; }
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)([steps[i][0] doubleValue] * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{ @try { ((dispatch_block_t)steps[i][1])(); } @catch (id e) { L(@"LỖI %@", e); } go(steps, i + 1); }); }
@@ -110,13 +111,18 @@ __attribute__((constructor)) static void start(void) {
 		@[@1, ^{ press(@"19 mở máy"); }],
 		@[@4, ^{ say(@"sáng lại"); shot(@"20-sang-lai"); }],
 		@[@1, ^{ unlock(); }],
-		@[@4, ^{ say(@"trước khi thử vòng xoay"); shot(@"21-truoc"); hideAll(YES); }],
-		@[@1.5, ^{ shot(@"22-khong-cua-so"); }],
-		@[@0.5, ^{ shot(@"23-khong-cua-so"); floorOn(YES); }],
-		@[@1.5, ^{ shot(@"24-co-lop-lot"); }],
-		@[@0.5, ^{ floorOn(NO); }],
-		@[@1.5, ^{ shot(@"25-bo-lop-lot"); hideAll(NO); }],
-		@[@2, ^{ shot(@"26-tra-lai"); L(@"hết"); }],
+		@[@3, ^{ home(@"21 về Màn hình chính"); }],
+		@[@4, ^{ say(@"trước khi thử vòng xoay"); windows(@"Màn hình chính"); shot(@"22-truoc"); floorOn(-3); }],
+		@[@1, ^{ shot(@"23-lot-3"); floorOn(1); floorOn(-1000); }],
+		@[@1, ^{ shot(@"24-lot-1000"); floorOn(1); floorOn(-9000000); }],
+		@[@1, ^{ shot(@"25-lot-9tr"); floorOn(1); hideAll(YES); }],
+		@[@1, ^{ shot(@"26-khong-cua-so"); floorOn(-3); }],
+		@[@1, ^{ shot(@"27-khong-cua-so-lot-3"); floorOn(1); floorOn(-1000); }],
+		@[@1, ^{ shot(@"28-khong-cua-so-lot-1000"); floorOn(1); floorOn(-9000000); }],
+		@[@1, ^{ shot(@"29-khong-cua-so-lot-9tr"); floorOn(1); }],
+		@[@1, ^{ shot(@"30-khong-cua-so"); floorOn(-9000000); }],
+		@[@1, ^{ shot(@"31-khong-cua-so-lot-9tr"); floorOn(1); hideAll(NO); }],
+		@[@2, ^{ shot(@"32-tra-lai"); L(@"hết"); }],
 	];
 	__block int waited = 0; __block void (^wait)(void); wait = ^{ // đợi máy chủ bật ghi hình xong rồi mới bắt đầu
 		if (++waited < 520 && !(waited > 50 && [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"go"]])) return dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 500 * NSEC_PER_MSEC), dispatch_get_main_queue(), wait);

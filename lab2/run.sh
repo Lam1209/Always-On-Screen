@@ -37,7 +37,7 @@ run() { # run <tên> <kiểu máy> <iOS> <bản tweak>
   for c in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -3); do cp "$c" "$OUT/$name/"; rm -f "$c"; done
   cp "$dir"/trace.txt "$dir"/nhatky.txt "$OUT/$name/" 2>/dev/null; grep -aE "acklight|LockScreenManager|lockUI|CoverSheet|Wake|leep|unlock|dim" "$dir/log.txt" | tail -700 | cut -c1-300 > "$OUT/$name/log.txt"
   cp "$dir"/*.jpg "$OUT/$name/" 2>/dev/null
-  [ -f "$dir/video.mp4" ] && [ "$(stat -f %z "$dir/video.mp4")" -lt 45000000 ] && cp "$dir/video.mp4" "$OUT/$name/"
+  ls -la "$dir/video.mp4"; if [ "$(stat -f %z "$dir/video.mp4")" -lt 40000000 ]; then cp "$dir/video.mp4" "$OUT/$name/"; else avconvert --preset Preset1280x720 --source "$dir/video.mp4" --output "$OUT/$name/video.mp4" 2>&1 | tail -2; ls -la "$OUT/$name/video.mp4"; fi
   xcrun simctl shutdown "$udid"; xcrun simctl delete "$udid"
 }
 eval "$PLAN"
