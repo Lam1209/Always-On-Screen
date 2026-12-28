@@ -33,8 +33,9 @@ __attribute__((used, section("__DATA,__interpose"))) static struct { const void 
 };
 __attribute__((visibility("default"))) void MSHookFunction(void *symbol, void *replacement, void **original) {
 	Dl_info i = {0}; dladdr(symbol, &i); L(@"MSHookFunction %s (%p)", i.dli_sname ?: "?", symbol);
-	static int n; n++;
-	if (n == 1) { *original = (void *)realGet; replGet = replacement; } else { *original = (void *)realBlank; replBlank = replacement; }
+	if (symbol == (void *)myBlank || symbol == (void *)BKSDisplayServicesSetScreenBlanked) { *original = (void *)realBlank; replBlank = replacement; }
+	else if (symbol == (void *)myGet || symbol == (void *)BKSHIDServicesGetBacklightFactor) { *original = (void *)realGet; replGet = replacement; }
+	else L(@"!!!! không nhận ra hàm cần hook");
 }
 
 // ---- kịch bản

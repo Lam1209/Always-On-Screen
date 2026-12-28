@@ -1818,7 +1818,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class CSComplicationContainerViewController; @class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; 
+@class SpringBoard; @class SBBacklightController; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; 
 
 
 #line 1777 "/tmp/T220.x"
@@ -1903,7 +1903,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_9ec72032(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) {
+static __attribute__((constructor)) void _logosLocalCtor_9ec72032(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS16 = {16, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS16]) return;

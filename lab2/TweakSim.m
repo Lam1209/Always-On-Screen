@@ -294,6 +294,7 @@ static id AODObjectIvar(id object, const char *name) {
 
 static volatile BOOL gKeepPanelLit = NO;
 static volatile float gPanelFactor = 0.2f;
+static volatile float gPanelFade = 0.4f;  
 
 
 
@@ -363,15 +364,15 @@ static BOOL AODDeviceIsLocked(void) {
 
 
 
-static BOOL AODLockEarly(void) {
+
+static SBScreenSleepCoordinator *AODSleepCoordinator(void) {
 	Class cls = objc_getClass("SBScreenWakeAnimationController");
 	SBScreenWakeAnimationController *controller = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
-	if (![controller respondsToSelector:@selector(delegate)] || ![controller respondsToSelector:@selector(isSleepAnimationInProgress)]) return NO;
+	if (![controller respondsToSelector:@selector(delegate)] || ![controller respondsToSelector:@selector(isSleepAnimationInProgress)]) return nil;
 	SBScreenSleepCoordinator *coordinator = [controller delegate];
 	BOOL *didLock = coordinator ? AODBoolIvar(coordinator, "_didLock") : NULL;
-	if (!didLock || *didLock || ![coordinator respondsToSelector:@selector(_performLock)] || ![controller isSleepAnimationInProgress]) return NO;
-	[coordinator _performLock];
-	return YES;
+	if (!didLock || *didLock || ![coordinator respondsToSelector:@selector(_performLock)]) return nil;
+	return [controller isSleepAnimationInProgress] ? coordinator : nil;
 }
 
 static BOOL AODCallIsActive(void) {
@@ -1100,7 +1101,7 @@ static int AODInstallMusicHook(void);
 static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!gKeepPanelLit) return;
 	AODLog(@"iOS đổi chế độ tấm nền -> %lld trong %.2fs: giữ mức AOD", mode, duration);
-	AODReclaimPanel(gPanelFactor > 0.5f ? 0.03f : 0.4f);
+	AODReclaimPanel(gPanelFade);
 	dispatch_async(dispatch_get_main_queue(), ^{
 		[[AODManager shared] displayModeChanged];
 	});
@@ -1310,17 +1311,19 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		
 		
 		_sinkPending = YES;
-		gQuickSleep = YES;
+		gQuickSleep = !AODSleepCoordinator();  
 		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  
+		gPanelFade = 0.03f;
 		[self keepPanelLit];
 		[self showBlackWindowWithFade:kFrontTime];
 		[self after:0.03 run:^{
-			if (AODLockEarly()) AODLog(@"khóa máy sớm");
+			[AODSleepCoordinator() _performLock];
 			[self tryToShow];
 		}];
 		[self after:0.9 run:^{ [self sink]; }];
 	} else {
 		
+		gPanelFade = 0.4f;
 		[self keepPanelLit];
 		[self showBlackWindowWithFade:kSinkTime];
 		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:kSinkTime];
@@ -1340,7 +1343,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_sinkPending = NO;
 	if (_state != AODStatePending && _state != AODStateShowing) return;
 	[self keepPanelLit];
-	AODReclaimPanel(kClockTime);
+	gPanelFade = kClockTime;
+	AODReclaimPanel(gPanelFade);
 	[_stage stepBackWithin:kClockTime];
 	AODWindow *window = _window;
 	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
@@ -1352,7 +1356,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	if (_state == AODStateShowing) {
 		
-		[self lightPanelWithFade:0.3f];
+		[self lightPanelWithFade:kClockTime];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
 	} else if (_state == AODStatePending && gKeepPanelLit) {
 		
@@ -1599,10 +1603,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)reclaimPanelForAWhile {
 	
 	BOOL quick = _sinkPending;
-	NSArray *delays = quick ? @[@0.0, @0.02, @0.05, @0.1, @0.15, @0.2, @0.3] : @[@0.05, @0.15, @0.35];
+	NSArray *delays = quick ? @[@0.0, @0.01, @0.02, @0.03, @0.04, @0.05, @0.07, @0.1, @0.15, @0.2, @0.3] : @[@0.05, @0.15, @0.35];
 	for (NSNumber *delay in delays) {
 		dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay.doubleValue * NSEC_PER_SEC)), quick ? dispatch_get_global_queue(QOS_CLASS_USER_INTERACTIVE, 0) : dispatch_get_main_queue(), ^{
-			AODReclaimPanel(quick ? 0.03f : 0.35f);  
+			if (!quick || self->_sinkPending) AODReclaimPanel(gPanelFade);
 		});
 	}
 }
@@ -1931,10 +1935,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SpringBoard; @class CSComplicationContainerViewController; @class SBBacklightController; @class MRUNowPlayingViewController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; 
+@class SBDefaultProximityBacklightPolicy; @class SpringBoard; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; 
 
 
-#line 1890 "/home/claude/AODX/Tweak.x"
+#line 1894 "/home/claude/AODX/Tweak.x"
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {
@@ -2090,7 +2094,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_dec5ca9c(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) {
+static __attribute__((constructor)) void _logosLocalCtor_64da9d9e(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
