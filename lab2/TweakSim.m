@@ -1497,7 +1497,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		if (panelIsLit) AODReclaimPanel(0.3f);
 	}
 	if (!panelIsLit) [self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];  
-	[self after:0.5 run:^{ [self->_stage hold]; }];
+	for (NSNumber *delay in @[@0.12, @0.5]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
 	[self after:1.2 run:^{
 		[self sink];
 		[self->_stage hold];
@@ -1963,7 +1963,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class SpringBoard; @class SBBacklightController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; 
+@class SpringBoard; @class SBBacklightController; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
 
 
 #line 1922 "/home/claude/AODX/Tweak.x"
