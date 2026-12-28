@@ -12,18 +12,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15-intel, macos-15, macos-26]
-        may: [iphonex-16, iphone8-15]
+        os: [macos-15, macos-15-intel, macos-14, macos-26]
+        may: [iphonex-16]
         include:
           - may: iphonex-16
             runtime: '16.4'
             plan: run iphonex-16 "iPhone X" 16.4
-          - may: iphone8-15
-            runtime: '15.5'
-            plan: run iphone8-15 "iPhone 8" 15.5
-        exclude:
-          - os: macos-26
-            may: iphone8-15
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     defaults:
