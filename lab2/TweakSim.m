@@ -310,8 +310,14 @@ static double AODSleepDuration(double duration) {
 static void (*gSystemSetBlanked)(bool blanked) = NULL;
 
 static void AODBlankFromSystem(bool blanked) {
-	if (blanked && gKeepPanelLit) return AODLog(@"iOS ngắt tấm nền: giữ lại");
-	gSystemSetBlanked(blanked);
+	if (blanked && gKeepPanelLit) AODLog(@"iOS ngắt tấm nền: giữ lại");
+	else if (gSystemSetBlanked) gSystemSetBlanked(blanked);
+}
+
+
+
+static void AODSkipWakeDip(float factor, float level) {
+	if (factor > 0.0f && factor < 0.05f && level > factor) AODSetPanelFactor(level, 0.0f);
 }
 
 
@@ -544,6 +550,7 @@ static BOOL AODBatteryIsTooLow(void) {
 
 static const CGFloat kBlackLevel = 99999.0;   
 static const CGFloat kCoverLevel = 100000.0;  
+static const CGFloat kFloorLevel = -3.0;       
 static const CGFloat kClockZoom = 0.97;        
 static const CFTimeInterval kSinkTime = 0.5;   
 static const CFTimeInterval kFrontTime = 0.3;  
@@ -1109,6 +1116,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 @implementation AODManager {
 	AODWindow *_window;        
+	AODWindow *_floor;         
 	AODFaceView *_face;        
 	AODStage *_stage;          
 	NSTimer *_clockTimer, *_sensorTimer, *_stopTimer, *_napTimer;
@@ -1317,6 +1325,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		[self keepPanelLit];
 		[self showBlackWindowWithFade:kFrontTime];
 		[self after:0.03 run:^{
+			[CATransaction flush];  
 			[AODSleepCoordinator() _performLock];
 			[self tryToShow];
 		}];
@@ -1507,6 +1516,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)showBlackWindowWithFade:(NSTimeInterval)fade {
+	
+	
+	_floor = [self windowWithColor:[UIColor blackColor] level:kFloorLevel];
+	_floor.hidden = NO;
+
 	AODWindow *window = [self windowWithColor:[UIColor blackColor] level:kBlackLevel];
 	_window = window;
 	window.alpha = fade > 0.0 ? 0.0 : 1.0;
@@ -1546,8 +1560,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	[self stopTimers];
 	[self stopSensors];
-	AODWindow *window = _window;
+	AODWindow *window = _window, *floor = _floor;
 	_window = nil;
+	_floor = nil;
 	_face = nil;
 	_sinkPending = NO;
 	if (visible) {
@@ -1559,6 +1574,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	} else {
 		window.hidden = YES;
 	}
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, NSEC_PER_SEC / 2), dispatch_get_main_queue(), ^{ floor.hidden = YES; });
 	[_stage lowerForWake];
 	[self releasePower];
 	AODLog(@"trả lại màn hình khóa gốc");
@@ -1578,6 +1594,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		self->_state = AODStateIdle;
 		self->_window.hidden = YES;
 		self->_window = nil;
+		self->_floor.hidden = YES;
+		self->_floor = nil;
 		self->_face = nil;
 		self->_sinkPending = NO;
 		[self->_stage lowerSilently];
@@ -1935,10 +1953,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class SpringBoard; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; 
+@class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; @class SBBacklightController; @class SBBacklightPlatformProvider; @class SpringBoard; @class MRUNowPlayingViewController; 
 
 
-#line 1894 "/home/claude/AODX/Tweak.x"
+#line 1912 "/home/claude/AODX/Tweak.x"
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {
@@ -1970,9 +1988,11 @@ static Class _logos_superclass$Backlight15$SBBacklightController; static void (*
 
 static void _logos_method$Backlight15$SBBacklightController$_animateBacklightToFactor$duration$source$silently$completion$(_LOGOS_SELF_TYPE_NORMAL SBBacklightController* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, float factor, double duration, long long source, BOOL silently, id completion) {
 	BOOL off = factor <= 0.0f;
+	float level = gKeepPanelLit ? gPanelFactor : 0.0f;
 	if (off) [[AODManager shared] prepareForSleep];
 	_logos_orig$Backlight15$SBBacklightController$_animateBacklightToFactor$duration$source$silently$completion$(self, _cmd, factor, off ? AODSleepDuration(duration) : duration, source, silently, completion);
 	if (off) AODDisplayModeChanged(0, duration);
+	else AODSkipWakeDip(factor, level);
 }
 
 
@@ -2094,7 +2114,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_64da9d9e(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_3c721790(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

@@ -42,7 +42,14 @@ __attribute__((visibility("default"))) void MSHookFunction(void *symbol, void *r
 static id msg(id o, const char *sel) { SEL s = sel_registerName(sel); return [o respondsToSelector:s] ? ((id (*)(id, SEL))objc_msgSend)(o, s) : nil; }
 static BOOL msgb(id o, const char *sel) { SEL s = sel_registerName(sel); return [o respondsToSelector:s] ? ((BOOL (*)(id, SEL))objc_msgSend)(o, s) : NO; }
 static id shared(const char *c) { return msg(objc_getClass(c), "sharedInstance"); }
-static void shot(NSString *n) { [@"" writeToFile:[dir stringByAppendingPathComponent:[@"want-" stringByAppendingString:n]] atomically:YES encoding:NSUTF8StringEncoding error:nil]; L(@"--- chụp %@", n); }
+static void grab(NSString *n) { // chụp cả màn hình như máy chủ hiển thị đang vẽ, gọi được từ luồng nào cũng được
+	static UIImage *(*create)(void); if (!create) create = dlsym(RTLD_DEFAULT, "_UICreateScreenUIImage"); if (!create) { L(@"!!!! không có hàm chụp"); return; }
+	@autoreleasepool { UIImage *i = create(); CGImageRef g = i.CGImage; if (!g) { L(@"!!!! chụp hỏng"); return; } size_t w = 260, h = CGImageGetHeight(g) * w / CGImageGetWidth(g);
+		CGColorSpaceRef cs = CGColorSpaceCreateDeviceRGB(); CGContextRef c = CGBitmapContextCreate(NULL, w, h, 8, 0, cs, kCGImageAlphaNoneSkipLast); CGContextSetInterpolationQuality(c, kCGInterpolationMedium); CGContextDrawImage(c, CGRectMake(0, 0, w, h), g);
+		CGImageRef small = CGBitmapContextCreateImage(c); [UIImageJPEGRepresentation([UIImage imageWithCGImage:small], 0.8) writeToFile:[dir stringByAppendingPathComponent:[n stringByAppendingString:@".jpg"]] atomically:YES];
+		CGImageRelease(small); CGContextRelease(c); CGColorSpaceRelease(cs); } }
+static void shot(NSString *n) { double t = now(); grab(n); L(@"--- chụp %@ (%.0f ms)", n, (now() - t) * 1000); }
+static void burst(NSString *n, double seconds) { double begin = now(); dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0), ^{ int k = 0; while (now() - begin < seconds) { double t = now() - begin; grab([NSString stringWithFormat:@"%@-%05.0f", n, t * 1000]); k++; usleep(25000); } L(@"--- loạt %@: %d ảnh", n, k); }); }
 static NSInteger state(void) { id m = msg(objc_getClass("AODManager"), "shared"); return m ? ((NSInteger (*)(id, SEL))objc_msgSend)(m, sel_registerName("state")) : -1; }
 static void say(NSString *why) { id b = shared("SBBacklightController"), k = shared("SBLockScreenManager"); L(@"== %@: AOD=%ld, iOS thấy màn hình bật=%d, tấm nền thật=%.3f, khóa=%d", why, (long)state(), msgb(b, "screenIsOn"), realGet(), msgb(k, "isUILocked")); }
 static void watch(double t, NSString *last) {
@@ -51,8 +58,8 @@ static void watch(double t, NSString *last) {
 	if (![s isEqual:last]) L(@"~ %@", s);
 	if (now() < t) dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 8 * NSEC_PER_MSEC), dispatch_get_main_queue(), ^{ watch(t, s); });
 }
-static void press(NSString *why) { say(why); watch(now() + 2, nil); L(@"@@@@ NÚT NGUỒN (%@)", why); ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
-static void home(NSString *why) { say(why); watch(now() + 2, nil); L(@"@@@@ NÚT HOME (%@)", why); ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }
+static void press(NSString *why) { say(why); burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); L(@"@@@@ NÚT NGUỒN (%@)", why); ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
+static void home(NSString *why) { say(why); burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); L(@"@@@@ NÚT HOME (%@)", why); ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }
 static void unlock(void) { L(@"@@@@ mở khóa"); ((BOOL (*)(id, SEL, int, id))objc_msgSend)(shared("SBLockScreenManager"), sel_registerName("unlockUIFromSource:withOptions:"), 17, nil); }
 static void report(NSString *name) { id m = msg(objc_getClass("AODManager"), "shared"); NSString *r = msg(m, "report"); [r writeToFile:[dir stringByAppendingPathComponent:name] atomically:YES encoding:NSUTF8StringEncoding error:nil]; }
 static void ask(NSString *what) { [what writeToFile:[dir stringByAppendingPathComponent:@"ask"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; L(@"--- nhờ máy chủ: %@", what); }
@@ -61,6 +68,11 @@ static void tree(UIView *v, int d, int *left) { if (d > 18 || --*left < 0) retur
 	for (UIView *s in v.subviews) tree(s, d + 1, left); }
 static void dump(NSString *why) { L(@"######## %@", why); say(why); int left = 230; UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); UIView *root = c.viewIfLoaded.window ?: c.viewIfLoaded; if (root) tree(root, 0, &left);
 	SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) L(@"cửa sổ %@ mức %.0f a=%.2f", [w class], w.windowLevel, w.alpha); }
+static NSMutableArray *hiddenLayers; static UIWindow *floorWindow;
+static void hideAll(BOOL hide) { if (hide) { hiddenLayers = [NSMutableArray new]; SEL all = sel_registerName("allWindowsIncludingInternalWindows:onlyVisibleWindows:"); for (UIWindow *w in ((id (*)(id, SEL, BOOL, BOOL))objc_msgSend)([UIWindow class], all, YES, YES)) { w.layer.opacity = 0; [hiddenLayers addObject:w.layer]; } } else { for (CALayer *l in hiddenLayers) l.opacity = 1; hiddenLayers = nil; } L(@"%@ mọi cửa sổ", hide ? @"làm trong suốt" : @"trả lại"); }
+static void floorOn(BOOL on) { if (on) { UIWindowScene *sc = nil; for (UIScene *c in [UIApplication sharedApplication].connectedScenes) if ([c isKindOfClass:[UIWindowScene class]] && ((UIWindowScene *)c).screen == [UIScreen mainScreen]) sc = (UIWindowScene *)c;
+	floorWindow = [[UIWindow alloc] initWithWindowScene:sc]; floorWindow.frame = [UIScreen mainScreen].bounds; floorWindow.windowLevel = -3; floorWindow.backgroundColor = [UIColor blackColor]; floorWindow.rootViewController = [UIViewController new]; floorWindow.hidden = NO; } else { floorWindow.hidden = YES; floorWindow = nil; } L(@"lớp lót %d", on); }
+static void openSettings(void) { id w = msg(objc_getClass("LSApplicationWorkspace"), "defaultWorkspace"); BOOL ok = ((BOOL (*)(id, SEL, id))objc_msgSend)(w, sel_registerName("openApplicationWithBundleID:"), @"com.apple.Preferences"); L(@"mở Cài đặt: %d", ok); }
 static void go(NSArray *steps, NSUInteger i) { if (i >= steps.count) { report(@"nhatky.txt"); [@"" writeToFile:[dir stringByAppendingPathComponent:@"done"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; return; }
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)([steps[i][0] doubleValue] * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{ @try { ((dispatch_block_t)steps[i][1])(); } @catch (id e) { L(@"LỖI %@", e); } go(steps, i + 1); }); }
 static void darkClock(BOOL dark) { UIView *d = msg(msg(shared("SBLockScreenManager"), "coverSheetViewController"), "dateView"); Class s = objc_getClass("_UILegibilitySettings"); if (![d respondsToSelector:sel_registerName("setLegibilitySettings:")]) return;
@@ -71,30 +83,43 @@ __attribute__((constructor)) static void start(void) {
 	dir = @(getenv("AODX_DIR") ?: "/tmp/aodx"); t0 = now(); out = fopen([dir stringByAppendingPathComponent:@"trace.txt"].UTF8String, "a");
 	L(@"SpringBoard khởi động, iOS %@ %s", [NSProcessInfo processInfo].operatingSystemVersionString, getenv("SIMULATOR_DEVICE_NAME") ?: "");
 	BOOL again = [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"dachay"]]; if (again) { L(@"!!!! SpringBoard đã khởi động lại giữa chừng"); report(@"nhatky.txt"); [@"" writeToFile:[dir stringByAppendingPathComponent:@"done"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; return; }
-	go(@[
-		@[@28, ^{ [@"" writeToFile:[dir stringByAppendingPathComponent:@"dachay"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; unlock(); }],
-		@[@4, ^{ say(@"Màn hình chính"); shot(@"1-home"); }],
-		@[@3, ^{ press(@"khóa từ Màn hình chính"); }],
-		@[@4, ^{ dump(@"AOD sau khi khóa từ Màn hình chính"); shot(@"2-aod-tu-home"); }],
-		@[@3, ^{ press(@"mở máy từ AOD"); }],
-		@[@3, ^{ dump(@"màn hình khóa sáng"); shot(@"3-mo-may"); }],
-		@[@2, ^{ press(@"tắt từ màn hình khóa"); }],
-		@[@4, ^{ dump(@"AOD sau khi tắt từ màn hình khóa"); shot(@"4-aod-tu-khoa"); }],
-		@[@3, ^{ home(@"nút Home khi AOD đang hiện"); }],
-		@[@3, ^{ say(@"sau nút Home"); shot(@"5-sau-nut-home"); }],
-		@[@2, ^{ ask(@"push"); }],
-		@[@4, ^{ say(@"có thông báo"); shot(@"6-thong-bao"); }],
-		@[@8, ^{ if (msgb(shared("SBBacklightController"), "screenIsOn")) press(@"tắt khi có thông báo"); }],
-		@[@4, ^{ say(@"AOD có thông báo"); shot(@"7-aod-thong-bao"); }],
-		@[@2, ^{ press(@"mở máy"); }],
+	NSArray *steps = @[
+		@[@1, ^{ [@"" writeToFile:[dir stringByAppendingPathComponent:@"dachay"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; unlock(); }],
+		@[@5, ^{ say(@"Màn hình chính"); shot(@"01-home"); }],
+		@[@2, ^{ press(@"02 khóa từ Màn hình chính"); }],
+		@[@5, ^{ dump(@"AOD sau khi khóa từ Màn hình chính"); shot(@"03-aod-tu-home"); }],
+		@[@2, ^{ press(@"04 mở máy từ AOD"); }],
+		@[@4, ^{ dump(@"màn hình khóa sáng"); shot(@"05-man-hinh-khoa"); }],
+		@[@1, ^{ press(@"06 tắt từ màn hình khóa"); }],
+		@[@5, ^{ say(@"AOD sau khi tắt từ màn hình khóa"); shot(@"07-aod-tu-khoa"); }],
+		@[@2, ^{ home(@"08 nút Home khi AOD đang hiện"); }],
+		@[@4, ^{ say(@"sau nút Home"); shot(@"09-sau-nut-home"); }],
+		@[@1, ^{ unlock(); }],
+		@[@4, ^{ press(@"10 khóa từ Màn hình chính lần hai"); }],
+		@[@5, ^{ say(@"AOD lần hai"); shot(@"11-aod-lan-hai"); }],
+		@[@1, ^{ ask(@"push"); }],
+		@[@6, ^{ say(@"có thông báo"); shot(@"12-thong-bao"); }],
+		@[@8, ^{ if (msgb(shared("SBBacklightController"), "screenIsOn")) press(@"13 tắt khi có thông báo"); }],
+		@[@5, ^{ say(@"AOD có thông báo"); shot(@"14-aod-thong-bao"); }],
+		@[@1, ^{ press(@"15 mở máy"); }],
 		@[@3, ^{ unlock(); }],
-		@[@3, ^{ ask(@"app"); }],
-		@[@6, ^{ say(@"trong ứng dụng"); shot(@"8-ung-dung"); darkClock(YES); }],
-		@[@2, ^{ press(@"khóa từ trong ứng dụng, đồng hồ kiểu chữ tối"); }],
-		@[@4, ^{ dump(@"AOD sau khi khóa từ ứng dụng"); shot(@"9-aod-chu-toi"); }],
-		@[@2, ^{ press(@"mở máy"); }],
-		@[@3, ^{ say(@"sáng lại"); shot(@"a-chu-tra-lai"); }],
-		@[@70, ^{ say(@"sau hơn một phút"); shot(@"b-sau-mot-phut"); }],
-		@[@2, ^{ L(@"hết"); }],
-	], 0);
+		@[@3, ^{ openSettings(); }],
+		@[@6, ^{ say(@"trong ứng dụng"); shot(@"16-ung-dung"); darkClock(YES); }],
+		@[@2, ^{ press(@"17 khóa từ trong ứng dụng"); }],
+		@[@5, ^{ say(@"AOD sau khi khóa từ ứng dụng"); shot(@"18-aod-tu-ung-dung"); }],
+		@[@1, ^{ press(@"19 mở máy"); }],
+		@[@4, ^{ say(@"sáng lại"); shot(@"20-sang-lai"); }],
+		@[@1, ^{ unlock(); }],
+		@[@4, ^{ say(@"trước khi thử vòng xoay"); shot(@"21-truoc"); hideAll(YES); }],
+		@[@1.5, ^{ shot(@"22-khong-cua-so"); }],
+		@[@0.5, ^{ shot(@"23-khong-cua-so"); floorOn(YES); }],
+		@[@1.5, ^{ shot(@"24-co-lop-lot"); }],
+		@[@0.5, ^{ floorOn(NO); }],
+		@[@1.5, ^{ shot(@"25-bo-lop-lot"); hideAll(NO); }],
+		@[@2, ^{ shot(@"26-tra-lai"); L(@"hết"); }],
+	];
+	__block int waited = 0; __block void (^wait)(void); wait = ^{ // đợi máy chủ bật ghi hình xong rồi mới bắt đầu
+		if (++waited < 520 && !(waited > 50 && [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"go"]])) return dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 500 * NSEC_PER_MSEC), dispatch_get_main_queue(), wait);
+		L(@"bắt đầu sau %d nhịp", waited); go(steps, 0); };
+	dispatch_async(dispatch_get_main_queue(), wait);
 }

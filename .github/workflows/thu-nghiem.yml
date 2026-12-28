@@ -12,7 +12,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-15-intel, macos-26]
+        os: [macos-15-intel, macos-15, macos-26]
+        may: [iphonex-16, iphone8-15]
+        include:
+          - may: iphonex-16
+            runtime: '16.4'
+            plan: run iphonex-16 "iPhone X" 16.4
+          - may: iphone8-15
+            runtime: '15.5'
+            plan: run iphone8-15 "iPhone 8" 15.5
+        exclude:
+          - os: macos-26
+            may: iphone8-15
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     defaults:
@@ -23,18 +34,15 @@ jobs:
       - name: Chạy
         run: bash lab2/run.sh || true
         env:
-          RUNTIMES: '15.5 16.4'
+          RUNTIMES: ${{ matrix.runtime }}
           PREFS: 'notifications=1 enabled=1'
-          PLAN: |
-            run iphone8-15 "iPhone 8" 15.5
-            run iphonex-16 "iPhone X" 16.4
-            run iphonex-16-ban220 "iPhone X" 16.4 Tweak220Sim
+          PLAN: ${{ matrix.plan }}
       - name: Gửi kết quả
         if: always()
         run: |
           cp -R out /tmp/ketqua && cd /tmp/ketqua
-          git init -q -b ket-qua-${{ matrix.os }} . && git add -A
+          git init -q -b ket-qua-${{ matrix.may }}-${{ matrix.os }} . && git add -A
           git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm ${GITHUB_RUN_NUMBER}"
-          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-${{ matrix.os }}
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-${{ matrix.may }}-${{ matrix.os }}
         env:
           GITHUB_TOKEN: ${{ github.token }}

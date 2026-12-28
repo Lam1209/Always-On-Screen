@@ -24,12 +24,11 @@ run() { # run <tên> <kiểu máy> <iOS> <bản tweak>
   xcrun simctl shutdown "$udid"; sleep 2
   SIMCTL_CHILD_AODX_DIR="$dir" SIMCTL_CHILD_DYLD_INSERT_LIBRARIES="$lib" xcrun simctl boot "$udid"
   sleep 4; xcrun simctl spawn "$udid" log stream --level debug --style compact --predicate 'process == "SpringBoard" AND subsystem CONTAINS "SpringBoard"' > "$dir/log.txt" 2>&1 & local stream=$!
-  ( sleep 20; exec xcrun simctl io "$udid" recordVideo --codec h264 --force "$dir/video.mp4" ) >/dev/null 2>&1 & local video=$!
-  for i in $(seq 1 1100); do
-    if [ "$i" = 240 ] && [ ! -e "$dir/trace.txt" ]; then echo "!!!! SpringBoard không chạy với tweak"; break; fi
-    for w in "$dir"/want-*; do [ -e "$w" ] || continue; n=$(basename "$w"); n=${n#want-}; rm -f "$w"; xcrun simctl io "$udid" screenshot --type=png "$dir/$n.png" >/dev/null 2>&1; done
-    if [ -e "$dir/ask" ]; then q=$(cat "$dir/ask"); rm -f "$dir/ask"; case "$q" in
-      push) xcrun simctl push "$udid" com.apple.MobileSMS /tmp/push.apns;; app) xcrun simctl launch "$udid" com.apple.Preferences;; esac; fi
+  xcrun simctl io "$udid" recordVideo --codec h264 --force "$dir/video.mp4" > "$dir/rec.txt" 2>&1 & local video=$!
+  for i in $(seq 1 2400); do
+    if [ ! -e "$dir/go" ] && { grep -q "Recording started" "$dir/rec.txt" || [ "$i" = 480 ]; }; then echo "ghi hình: $(cat "$dir/rec.txt") (nhịp $i)"; touch "$dir/go"; fi
+    if [ "$i" = 400 ] && [ ! -e "$dir/trace.txt" ]; then echo "!!!! SpringBoard không chạy với tweak"; break; fi
+    if [ -e "$dir/ask" ]; then q=$(cat "$dir/ask"); rm -f "$dir/ask"; [ "$q" = push ] && xcrun simctl push "$udid" com.apple.MobileSMS /tmp/push.apns; fi
     [ -e "$dir/done" ] && break; sleep 0.25
   done
   kill -INT $video 2>/dev/null; pkill -INT -f "recordVideo.*$name" ; sleep 4; kill $stream 2>/dev/null
@@ -37,7 +36,7 @@ run() { # run <tên> <kiểu máy> <iOS> <bản tweak>
   ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | head -12; head -c 600 "$dir/log.txt"
   for c in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -3); do cp "$c" "$OUT/$name/"; rm -f "$c"; done
   cp "$dir"/trace.txt "$dir"/nhatky.txt "$OUT/$name/" 2>/dev/null; grep -aE "acklight|LockScreenManager|lockUI|CoverSheet|Wake|leep|unlock|dim" "$dir/log.txt" | tail -700 | cut -c1-300 > "$OUT/$name/log.txt"
-  for p in "$dir"/*.png; do sips -Z 700 "$p" --out "$OUT/$name/$(basename "$p")" >/dev/null 2>&1; done
+  cp "$dir"/*.jpg "$OUT/$name/" 2>/dev/null
   [ -f "$dir/video.mp4" ] && [ "$(stat -f %z "$dir/video.mp4")" -lt 45000000 ] && cp "$dir/video.mp4" "$OUT/$name/"
   xcrun simctl shutdown "$udid"; xcrun simctl delete "$udid"
 }
