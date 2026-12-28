@@ -553,6 +553,7 @@ static const CGFloat kCoverLevel = 100000.0;
 static const CGFloat kClockZoom = 0.97;        
 static CFTimeInterval gSinkTime = 0.5;         
 static const CFTimeInterval kFrontTime = 0.3;  
+static const CFTimeInterval kReturnTime = 0.35; 
 static const CFTimeInterval kClockTime = 0.15; 
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
@@ -737,7 +738,6 @@ static void AODTurnMusic(BOOL off) {
 
 @implementation AODStage {
 	__weak UIWindow *_coverWindow;
-	__weak CALayer *_contentLayer;              
 	__weak SBFLockScreenDateView *_whiteClock;  
 	UIColor *_clockColor;                       
 	CGFloat _originalLevel;
@@ -779,26 +779,8 @@ static void AODTurnMusic(BOOL off) {
 
 
 - (void)stepBackWithin:(CFTimeInterval)duration {
-	CAAnimation *current = [_contentLayer animationForKey:kZoom];
-	if (!_raised || (current && !current.removedOnCompletion)) return;  
-	CALayer *layer = self.contentView.layer;
-	id from = [(layer.presentationLayer ?: layer) valueForKeyPath:@"transform.scale"];
-	_contentLayer = layer;
-	AODHold(layer, kZoom, @"transform.scale", from, @(kClockZoom), duration);
-}
-
-
-
-- (UIView *)contentView {
-	UIWindow *window = _coverWindow;
-	NSArray<UIView *> *kept = self.viewsToKeep;
-	for (UIView *view = kept.firstObject.superview; view && view != window; view = view.superview) {
-		if (!CGSizeEqualToSize(view.bounds.size, window.bounds.size)) continue;
-		BOOL containsAll = YES;
-		for (UIView *wanted in kept) containsAll = containsAll && [wanted isDescendantOfView:view];
-		if (containsAll) return view;
-	}
-	return window;
+	CALayer *layer = _coverWindow.layer;
+	if (_raised && ![layer animationForKey:kZoom]) AODHold(layer, kZoom, @"transform.scale", @1, @(kClockZoom), duration);
 }
 
 
@@ -990,17 +972,9 @@ static void AODTurnMusic(BOOL off) {
 	[self restoreClockColor];
 	[self updateClock];
 
+	[self returnFromDistance];
 	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
 	[_hiddenLayers removeAllObjects];
-
-	
-	CALayer *root = _coverWindow.layer, *content = _contentLayer ?: root;
-	AODRelease(content, kZoom, @"transform.scale", 0.35);
-	if (_dx || _dy) {
-		id from = [root valueForKeyPath:@"sublayerTransform"];
-		root.sublayerTransform = CATransform3DIdentity;
-		[content addAnimation:AODAnimation(@"sublayerTransform", from, nil, 0.2) forKey:@"aodx.shift"];
-	}
 
 	_wakeStart = CACurrentMediaTime();
 	_wakeLink = [CADisplayLink displayLinkWithTarget:self selector:@selector(wakeTick)];
@@ -1009,6 +983,41 @@ static void AODTurnMusic(BOOL off) {
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(0.8 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
 		if (self->_generation == generation) [self finishLowering];
 	});
+}
+
+
+
+
+- (void)returnFromDistance {
+	UIWindow *window = _coverWindow;
+	CALayer *root = window.layer;
+	CGFloat zoom = [root animationForKey:kZoom] ? [[(root.presentationLayer ?: root) valueForKeyPath:@"transform.scale"] doubleValue] : 1.0;
+	CGFloat dx = root.sublayerTransform.m41, dy = root.sublayerTransform.m42;
+	[root removeAnimationForKey:kZoom];
+	root.sublayerTransform = CATransform3DIdentity;
+
+	NSMutableSet<UIView *> *parts = [NSMutableSet set];
+	for (UIView *view in self.viewsToKeep) [parts addObject:[self movablePartAround:view]];
+	CGPoint middle = CGPointMake(CGRectGetMidX(window.bounds), CGRectGetMidY(window.bounds));
+	for (UIView *part in parts) {
+		CGPoint center = [part.superview convertPoint:part.center toView:window];
+		CGFloat x = (zoom - 1.0) * (center.x - middle.x) + zoom * dx, y = (zoom - 1.0) * (center.y - middle.y) + zoom * dy;
+		[part.layer addAnimation:AODAnimation(@"transform.scale", @(zoom), nil, kReturnTime) forKey:kZoom];
+		[part.layer addAnimation:AODAnimation(@"transform.translation.x", @(x), nil, kReturnTime) forKey:@"aodx.x"];
+		[part.layer addAnimation:AODAnimation(@"transform.translation.y", @(y), nil, kReturnTime) forKey:@"aodx.y"];
+	}
+}
+
+
+- (UIView *)movablePartAround:(UIView *)view {
+	UIWindow *window = _coverWindow;
+	for (UIView *parent = view.superview; parent && parent != window; parent = parent.superview) {
+		for (UIView *sibling in parent.subviews) {
+			if (CGSizeEqualToSize(sibling.bounds.size, window.bounds.size) && [_hiddenLayers containsObject:sibling.layer]) return view;
+		}
+		view = parent;
+	}
+	return view;
 }
 
 
@@ -1041,7 +1050,7 @@ static void AODTurnMusic(BOOL off) {
 	[self releaseShownLayers];
 	for (UIView *view in _unhiddenViews.allObjects) view.hidden = YES;
 	[_unhiddenViews removeAllObjects];
-	[_contentLayer removeAnimationForKey:kZoom];
+	[_coverWindow.layer removeAnimationForKey:kZoom];
 	_coverWindow.layer.sublayerTransform = CATransform3DIdentity;
 	[self restoreLevel];
 }
@@ -1963,10 +1972,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SpringBoard; @class SBBacklightController; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
+@class SpringBoard; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; 
 
 
-#line 1922 "/home/claude/AODX/Tweak.x"
+#line 1931 "/home/claude/AODX/Tweak.x"
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {
@@ -2125,7 +2134,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_61af86eb(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_44557d96(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
