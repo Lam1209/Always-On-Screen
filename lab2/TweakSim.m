@@ -298,7 +298,8 @@ static volatile float gPanelFade = 0.4f;
 
 
 
-static const double kQuickSleep = 0.03;
+
+static const double kQuickSleep = 0.08;
 static volatile BOOL gQuickSleep = NO;
 
 static double AODSleepDuration(double duration) {
@@ -552,7 +553,7 @@ static const CGFloat kBlackLevel = 99999.0;
 static const CGFloat kCoverLevel = 100000.0;  
 static const CGFloat kClockZoom = 0.97;        
 static CFTimeInterval gSinkTime = 0.5;         
-static const CFTimeInterval kFrontTime = 0.3;  
+static const CFTimeInterval kFrontTime = 0.2;  
 static const CFTimeInterval kReturnTime = 0.35; 
 static const CFTimeInterval kClockTime = 0.15; 
 
@@ -1364,6 +1365,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		[self keepPanelLit];
 		[self showBlackWindowWithFade:gSinkTime];
 		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:gSinkTime];
+		
+		for (NSNumber *delay in @[@0.02, @0.06, @0.12, @0.2]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
 	}
 	[self reclaimPanelForAWhile];
 	if (!_sinkPending) [self after:0.35 run:^{ [self tryToShow]; }];
@@ -1548,7 +1551,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_window = window;
 	window.alpha = fade > 0.0 ? 0.0 : 1.0;
 	window.hidden = NO;
-	if (fade > 0.0) [UIView animateWithDuration:fade animations:^{ window.alpha = 1.0; } completion:nil];
+	if (fade <= 0.0) return;
+	UIViewAnimationOptions curve = _sinkPending ? UIViewAnimationOptionCurveEaseOut : UIViewAnimationOptionCurveEaseInOut;
+	[UIView animateWithDuration:fade delay:0.0 options:curve animations:^{ window.alpha = 1.0; } completion:nil];
 }
 
 - (void)showFaceAnimated:(BOOL)animated {
@@ -1972,10 +1977,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SpringBoard; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; 
+@class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class SBDefaultProximityBacklightPolicy; @class SBBacklightPlatformProvider; @class SpringBoard; 
 
 
-#line 1931 "/home/claude/AODX/Tweak.x"
+#line 1936 "/home/claude/AODX/Tweak.x"
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {
@@ -2134,7 +2139,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_44557d96(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_2c499b01(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
