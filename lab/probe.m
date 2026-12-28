@@ -6,7 +6,7 @@
 #import <sys/time.h>
 #include <stdio.h>
 
-static FILE *out; static double t0; static NSString *dir;
+static double gShort; static FILE *out; static double t0; static NSString *dir;
 static double now(void) { struct timeval t; gettimeofday(&t, NULL); return t.tv_sec + t.tv_usec / 1e6; }
 static void L(NSString *f, ...) { va_list a; va_start(a, f); NSString *s = [[NSString alloc] initWithFormat:f arguments:a]; va_end(a);
 	@synchronized([NSObject class]) { fprintf(out, "%9.3f %c %s\n", now() - t0, [NSThread isMainThread] ? ' ' : '*', s.UTF8String); fflush(out); } }
@@ -43,12 +43,12 @@ static void hooks(void) {
 	{ static IMP o; o = install(B, NO, "_suspendProxAndMultitouch:source:", ^(id self, BOOL f, long long s) { L(@"> _suspendProxAndMultitouch %d nguồn %lld", f, s); ((void (*)(id, SEL, BOOL, long long))o)(self, sel_registerName("_suspendProxAndMultitouch:source:"), f, s); }); }
 	{ static IMP o; o = install(B, NO, "_startFadeOutAnimationFromLockSource:", ^(id self, int s) { L(@"> _startFadeOutAnimationFromLockSource %d", s); ((void (*)(id, SEL, int))o)(self, sel_registerName("_startFadeOutAnimationFromLockSource:"), s); L(@"< _startFadeOut"); }); }
 	HQ(B, "turnOnScreenFullyWithBacklightSource:"); HQ(B, "_undimFromSource:"); HO(B, "_performDeferredBacklightRampWorkWithInfo:"); H0(B, "_deferredScreenUnblankDone");
-	{ static IMP o; o = install(W, NO, "sleepForSource:target:completion:", ^(id self, long long s, id t, id c) { L(@"> sleepForSource %lld target %@", s, [t class]); id wrapped = c ? ^{ L(@"> sleep completion"); ((VB)c)(); L(@"< sleep completion"); } : nil; ((void (*)(id, SEL, long long, id, id))o)(self, sel_registerName("sleepForSource:target:completion:"), s, t, wrapped); L(@"< sleepForSource"); }); }
+	{ static IMP o; o = install(W, NO, "sleepForSource:target:completion:", ^(id self, long long s, id t, id c) { L(@"> sleepForSource %lld target %@", s, [t class]); ((void (*)(id, SEL, long long, id, id))o)(self, sel_registerName("sleepForSource:target:completion:"), s, t, c); L(@"< sleepForSource"); }); }
 	{ static IMP o; o = install(W, NO, "_startWakeAnimationsForWaking:animationSettings:", ^(id self, BOOL w, id s) { L(@"> _startWakeAnimationsForWaking %d %@", w, s); ((void (*)(id, SEL, BOOL, id))o)(self, sel_registerName("_startWakeAnimationsForWaking:animationSettings:"), w, s); L(@"< _startWakeAnimations"); }); }
 	{ static IMP o; o = install(W, NO, "_runCompletionHandlerForWake:reason:", ^(id self, BOOL w, id s) { L(@"> _runCompletionHandlerForWake %d %@", w, s); ((void (*)(id, SEL, BOOL, id))o)(self, sel_registerName("_runCompletionHandlerForWake:reason:"), w, s); L(@"< _runCompletionHandler"); }); }
-	{ static IMP o; o = install(W, YES, "backlightFadeDurationForSource:isWake:", ^double(id self, long long s, BOOL w) { double r = ((double (*)(id, SEL, long long, BOOL))o)(self, sel_registerName("backlightFadeDurationForSource:isWake:"), s, w); L(@"> +backlightFadeDuration nguồn %lld wake=%d = %.3f", s, w, r); return r; }); }
+	{ static IMP o; o = install(W, YES, "backlightFadeDurationForSource:isWake:", ^double(id self, long long s, BOOL w) { double r = ((double (*)(id, SEL, long long, BOOL))o)(self, sel_registerName("backlightFadeDurationForSource:isWake:"), s, w); if (gShort > 0 && !w) r = gShort; L(@"> +backlightFadeDuration nguồn %lld wake=%d = %.3f", s, w, r); return r; }); }
 	HB(W, "_handleAnimationCompletionIfNecessaryForWaking:");
-	H0D("SBBacklightPlatformProvider", "backlightFadeOutDuration"); H0D("SBBacklightPlatformProvider", "backlightFadeInDuration");
+	{ static IMP o; o = install("SBBacklightPlatformProvider", NO, "backlightFadeOutDuration", ^double(id self) { double r = ((double (*)(id, SEL))o)(self, sel_registerName("backlightFadeOutDuration")); if (gShort > 0) r = gShort; L(@"> backlightFadeOutDuration = %.3f", r); return r; }); } H0D("SBBacklightPlatformProvider", "backlightFadeInDuration");
 	{ static IMP o; o = install("BLSHBacklightOSInterfaceProvider", NO, "transitionToDisplayMode:withDuration:", ^(id self, long long m, double d) { L(@"> transitionToDisplayMode %lld trong %.3f", m, d); ((void (*)(id, SEL, long long, double))o)(self, sel_registerName("transitionToDisplayMode:withDuration:"), m, d); L(@"< transitionToDisplayMode"); }); }
 	HB("BLSHBacklightOSInterfaceProvider", "setCABlanked:");
 	{ static IMP o; o = install(K, NO, "lockUIFromSource:withOptions:completion:", ^(id self, int s, id op, id c) { L(@"> lockUIFromSource %d %@", s, op); ((void (*)(id, SEL, int, id, id))o)(self, sel_registerName("lockUIFromSource:withOptions:completion:"), s, op, c); L(@"< lockUIFromSource"); }); }
@@ -89,7 +89,14 @@ static void dump(NSString *why) {
 	UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController");
 	int left = 170; UIView *root = c.viewIfLoaded.window ?: c.viewIfLoaded; if (root) tree(root, 0, &left);
 }
-static void press(NSString *why) { state(why); L(@"@@@@ NHẤN NÚT NGUỒN (%@)", why); ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
+static void watch(double t, NSString *last) {
+	id k = shared("SBLockScreenManager"); UIViewController *c = msg(k, "coverSheetViewController"); UIWindow *w = c.viewIfLoaded.window; UIView *d = msg(c, "dateView");
+	CGRect f = w ? [d convertRect:d.bounds toView:w] : CGRectZero;
+	NSString *s = [NSString stringWithFormat:@"màn hình khóa: khóa=%d cửa sổ=%@ ẩn=%d mức=%.0f đồng hồ trong cửa sổ=%d y=%.0f a=%.2f on=%d", msgb(k, "isUILocked"), [w class], w.hidden, w.windowLevel, d.window == w && w, f.origin.y, d.alpha, msgb(shared("SBBacklightController"), "screenIsOn")];
+	if (![s isEqual:last]) L(@"~ %@", s);
+	if (now() < t) dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 10 * NSEC_PER_MSEC), dispatch_get_main_queue(), ^{ watch(t, s); });
+}
+static void press(NSString *why) { watch(now() + 1.5, nil); state(why); L(@"@@@@ NHẤN NÚT NGUỒN (%@)", why); ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
 static void after(double d, dispatch_block_t b) { dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(d * NSEC_PER_SEC)), dispatch_get_main_queue(), b); }
 static void go(double at, NSArray *steps, NSUInteger i) { if (i >= steps.count) { [@"xong" writeToFile:[dir stringByAppendingPathComponent:@"done"] atomically:YES encoding:NSUTF8StringEncoding error:nil]; return; }
 	NSArray *s = steps[i]; after([s[0] doubleValue], ^{ @try { ((dispatch_block_t)s[1])(); } @catch (id e) { L(@"LỖI %@", e); } go(0, steps, i + 1); }); }
@@ -115,6 +122,18 @@ __attribute__((constructor)) static void start(void) {
 		@[@4, ^{ dump(@"đã tắt, từ màn hình khóa"); shot(@"4-tat-tu-khoa"); }],
 		@[@3, ^{ L(@"@@@@ NHẤN HOME"); ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }],
 		@[@4, ^{ state(@"sau nút Home"); shot(@"5-sau-nut-home"); }],
+		@[@2, ^{ L(@"mở khóa lần 2"); ((BOOL (*)(id, SEL, int, id))objc_msgSend)(shared("SBLockScreenManager"), sel_registerName("unlockUIFromSource:withOptions:"), 17, nil); }],
+		@[@4, ^{ gShort = 0.03; press(@"từ Màn hình chính, iOS tắt nhanh 0.03s"); }],
+		@[@4, ^{ gShort = 0; dump(@"đã tắt sau khi rút ngắn"); shot(@"6-tat-nhanh"); }],
+		// Thử như AOD: màn hình đã tắt với iOS, bật lại tấm nền bằng hàm riêng
+		@[@2, ^{ void (*unblank)(void) = dlsym(RTLD_DEFAULT, "BKSDisplayServicesWillUnblank"); void (*blank)(bool) = dlsym(RTLD_DEFAULT, "BKSDisplayServicesSetScreenBlanked"); void (*quiet)(float, float, int, int) = dlsym(RTLD_DEFAULT, "BKSHIDServicesSetBacklightFactorWithFadeDurationSilently"); void (*loud)(float, float, int, int) = dlsym(RTLD_DEFAULT, "BKSHIDServicesSetBacklightFactorWithFadeDuration");
+			L(@"@@@@ bật tấm nền kiểu AOD: %p %p %p %p", unblank, blank, quiet, loud); if (unblank) unblank(); if (blank) blank(false); if (quiet) quiet(0.12f, 0.1f, 1, 1); state(@"ngay sau"); }],
+		@[@1.5, ^{ state(@"AOD thử"); shot(@"7-aod-thu"); }],
+		@[@3, ^{ press(@"nhấn nguồn khi AOD thử đang hiện"); }],
+		@[@4, ^{ state(@"sau khi nhấn"); shot(@"8-sau-nhan"); }],
+		@[@2, ^{ L(@"mở khóa lần 3"); ((BOOL (*)(id, SEL, int, id))objc_msgSend)(shared("SBLockScreenManager"), sel_registerName("unlockUIFromSource:withOptions:"), 17, nil); }],
+		@[@4, ^{ id w = shared("SBScreenWakeAnimationController"), d = msg(w, "delegate"); L(@"bộ điều phối ngủ: %@", d); press(@"từ Màn hình chính, khóa sớm bằng _performLock"); if ([d respondsToSelector:sel_registerName("_performLock")]) after(0.12, ^{ L(@"@@@@ _performLock sớm"); ((void (*)(id, SEL))objc_msgSend)(d, sel_registerName("_performLock")); L(@"@@@@ _performLock xong"); }); }],
+		@[@4, ^{ dump(@"đã tắt sau khi khóa sớm"); shot(@"9-khoa-som"); }],
 		@[@2, ^{ L(@"hết"); }],
 	], 0);
 }

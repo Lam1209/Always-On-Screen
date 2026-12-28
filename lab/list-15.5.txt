@@ -1,0 +1,44 @@
+SBGetBacklightFactor
+SBGetLastBacklightFactor
+SBAnimateBacklightToFactor
+~^__SBAnimateBacklightToFactor_block_invoke
+SBSetBacklightFactor
+_SBSetBacklightFactor
+~^___SBSetBacklightFactor_block_invoke
+~^_SBBacklight
+SBSetBacklightFactorPending
+BKSHIDServicesGetBacklightFactor
+BKSHIDServicesSetBacklightFactorWithFadeDuration
+BKSHIDServicesSetBacklightFactorWithFadeDurationSilently
+BKSDisplayServicesSetScreenBlanked
+BKSDisplayServicesWillUnblank
+-[SBBacklightController _animateBacklightToFactor:duration:source:silently:completion:]
+~SBBacklightController _animateBacklightToFactor.*block_invoke
+-[SBBacklightController turnOnScreenFullyWithBacklightSource:]
+-[SBBacklightController _performDeferredBacklightRampWorkWithInfo:]
+-[SBBacklightController _deferredScreenUnblankDone]
+-[SBBacklightController _undimFromSource:]
+-[SBBacklightController shouldTurnOnScreenForBacklightSource:]
+-[SBScreenWakeAnimationController sleepForSource:completion:]
+-[SBScreenWakeAnimationController _startWakeAnimationsForWaking:animationSettings:]
+~SBScreenWakeAnimationController _startWakeAnimationsForWaking.*block_invoke
+-[SBScreenWakeAnimationController _handleAnimationCompletionIfNecessaryForWaking:]
+-[SBScreenWakeAnimationController _setRelevantLockScreenViewsHidden:]
+-[SBScreenWakeAnimationController prepareToWakeForSource:timeAlpha:statusBarAlpha:target:completion:]
+-[SBSleepWakeHardwareButtonInteraction consumeInitialPressDown]
+-[SBSleepWakeHardwareButtonInteraction consumeSinglePressUp]
+-[SBSleepWakeHardwareButtonInteraction _performSleep]
+~SBSleepWakeHardwareButtonInteraction _performSleep.*block_invoke
+-[SBSleepWakeHardwareButtonInteraction _performWake]
+-[SBHomeHardwareButtonActions performInitialButtonDownActions]
+-[SBHomeHardwareButtonActions performInitialButtonUpActions]
+-[SBHomeHardwareButtonActions performSinglePressUpActions]
+-[SBLockScreenManager lockUIFromSource:withOptions:completion:]
+-[SBLockScreenManager _handleBacklightDidTurnOff:]
+-[SBCoverSheetPresentationManager noteScreenDidTurnOff]
+-[SBWallpaperController _updateScreenBlanked]
+-[CSCoverSheetViewController setInScreenOffMode:forAutoUnlock:fromUnlockSource:]
+-[SBFLockScreenDateViewController _updateState]
+-[SBFLockScreenDateViewController updateTimeNow]
+-[SBFLockScreenDateView _updateLabels]
+-[SBFLockScreenDateView _updateLabelAlpha]
