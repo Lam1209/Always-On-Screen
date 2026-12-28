@@ -1,0 +1,117 @@
+Mon Dec 28 14:57:33 UTC 2026
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+/dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 15.5
+Mon Dec 28 14:57:41 UTC 2026
+Deleting Archive
+Finished
+Mon Dec 28 15:11:46 UTC 2026
+=== cài iOS 16.4
+Mon Dec 28 15:11:49 UTC 2026
+Deleting Archive
+Finished
+Mon Dec 28 15:15:37 UTC 2026
+đã biên dịch Tweak220Sim
+đã biên dịch TweakSim
+=== iphone8-15 E02C8A93-1450-47C5-B94B-95E1AD7FDE01
+Mon Dec 28 15:15:50 UTC 2026
+Notification sent to 'com.apple.MobileSMS'
+com.apple.Preferences: 36609
+xong iphone8-15: 1-home.png 2-aod-tu-home.png 3-mo-may.png 4-aod-tu-khoa.png 5-sau-nut-home.png 6-thong-bao.png 7-aod-thong-bao.png 8-ung-dung.png 9-aod-chu-toi.png a-chu-tra-lai.png b-sau-mot-phut.png dachay done log.txt nhatky.txt trace.txt video.mp4 
+Mon Dec 28 15:19:56 UTC 2026
+chronod-2026-12-28-151715.ips
+Retired
+localspeechrecognition-2026-12-15-045058.ips
+Error from getpwuid_r: 0 (Undefined error: 0)
+Filtering the log data using "process == "SpringBoard" AND subsystem CONTAINS "SpringBoard""
+Timestamp               Ty Process[PID:TID]
+2026-12-28 15:17:09.680 Df SpringBoard[33042:14cce] [com.apple.SpringBoard:Icon] 0x6000006e4880-SBApplicationIcon Data source did change: <SBApplication: 0x6000011bd0a0; com.apple.Passbook> {
+} (SBApplication)
+2026-12-28 15:17:09.680 I  SpringBoard[33042:14cce] [com.apple.SpringBoard:Common] supportsBadging is false for root folder type 'SBHLibraryCategoriesRootFolder'
+2026-12-28 15:17:09.680 I  SpringBoard[33042:=== iphonex-16 44BC6DE5-17E6-4418-9535-955E77E3AE70
+Mon Dec 28 15:20:00 UTC 2026
+com.apple.Preferences: 46572
+xong iphonex-16: 1-home.png 2-aod-tu-home.png 3-mo-may.png 4-aod-tu-khoa.png 5-sau-nut-home.png 6-thong-bao.png 7-aod-thong-bao.png 8-ung-dung.png 9-aod-chu-toi.png a-chu-tra-lai.png dachay done log.txt nhatky.txt trace.txt video.mp4 want-b-sau-mot-phut 
+Mon Dec 28 15:26:59 UTC 2026
+Retired
+Error from getpwuid_r: 25 (Inappropriate ioctl for device)
+Filtering the log data using "process == "SpringBoard" AND subsystem CONTAINS "SpringBoard""
+Timestamp               Ty Process[PID:TID]
+2026-12-28 15:25:12.074 Db SpringBoard[45209:1c9d3] [com.apple.SpringBoard.buttons:Interaction] Siri: speech interaction activity started
+2026-12-28 15:25:12.075 I  SpringBoard[45209:1c9d3] [com.apple.SpringBoard.buttons:Home] consumeInitialPressDown result: ignored; starting Siri preheat
+2026-12-28 15:25:12.076 Db SpringBoard[45209:1c9d3] [com.apple.SpringBoard.buttons:Interaction] Siri: preheat
+2026=== iphonex-16-ban220 2828A11B-CD4C-4506-8631-2C1CD6E3B539
+Mon Dec 28 15:27:08 UTC 2026
+Notification sent to 'com.apple.MobileSMS'
+com.apple.Preferences: 53804
+xong iphonex-16-ban220: 1-home.png 2-aod-tu-home.png 3-mo-may.png 4-aod-tu-khoa.png 5-sau-nut-home.png 6-thong-bao.png 7-aod-thong-bao.png 8-ung-dung.png 9-aod-chu-toi.png a-chu-tra-lai.png b-sau-mot-phut.png dachay done log.txt nhatky.txt trace.txt video.mp4 
+Mon Dec 28 15:32:56 UTC 2026
+Retired
+Error from getpwuid_r: 25 (Inappropriate ioctl for device)
+Filtering the log data using "process == "SpringBoard" AND subsystem CONTAINS "SpringBoard""
+Timestamp               Ty Process[PID:TID]
+2026-12-28 15:30:30.343 Db SpringBoard[51522:217d2] [com.apple.SpringBoard:Common] [SBMig] MobileCal:51937 calling _SBXXDeactivateReachability (msgID 100054) --> implemented by SpringBoard.
+2026-12-28 15:30:30.359 Db SpringBoard[51522:216a2] [com.apple.SpringBoard:Common] [SBMig] MobileCal:51937 calling _SBXXDeactivateReachability (msgID 100054) --> implemented by SpringBoard.
+2026-12-28 15:30:30.362 Mon Dec 28 15:33:13 UTC 2026
+-rw-r--r--  1 runner  staff  3671 Dec 28 15:33 /Users/runner/work/Always-X/Always-X/out/run.log
+
+/Users/runner/work/Always-X/Always-X/out/iphone8-15:
+total 30040
+drwxr-xr-x  19 runner  staff       608 Dec 28 15:19 .
+drwxr-xr-x   6 runner  staff       192 Dec 28 15:27 ..
+-rw-r--r--   1 runner  staff    365982 Dec 28 15:19 1-home.png
+-rw-r--r--   1 runner  staff     18639 Dec 28 15:19 2-aod-tu-home.png
+-rw-r--r--   1 runner  staff    403650 Dec 28 15:19 3-mo-may.png
+-rw-r--r--   1 runner  staff     18407 Dec 28 15:19 4-aod-tu-khoa.png
+-rw-r--r--   1 runner  staff    403650 Dec 28 15:19 5-sau-nut-home.png
+-rw-r--r--   1 runner  staff    400809 Dec 28 15:19 6-thong-bao.png
+-rw-r--r--   1 runner  staff     49288 Dec 28 15:19 7-aod-thong-bao.png
+-rw-r--r--   1 runner  staff     62626 Dec 28 15:19 8-ung-dung.png
+-rw-r--r--   1 runner  staff     19697 Dec 28 15:19 9-aod-chu-toi.png
+-rw-r--r--   1 runner  staff    404554 Dec 28 15:19 a-chu-tra-lai.png
+-rw-r--r--   1 runner  staff    404577 Dec 28 15:19 b-sau-mot-phut.png
+-rw-------@  1 runner  staff     36022 Dec 28 15:19 chronod-2026-12-28-151715.ips
+-rw-------@  1 runner  staff     14796 Dec 28 15:19 localspeechrecognition-2026-12-15-045058.ips
+-rw-r--r--   1 runner  staff    124485 Dec 28 15:19 log.txt
+-rw-r--r--@  1 runner  staff      6967 Dec 28 15:19 nhatky.txt
+-rw-r--r--   1 runner  staff     43976 Dec 28 15:19 trace.txt
+-rw-r--r--@  1 runner  staff  12573458 Dec 28 15:19 video.mp4
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16:
+total 22320
+drwxr-xr-x  16 runner  staff       512 Dec 28 15:27 .
+drwxr-xr-x   6 runner  staff       192 Dec 28 15:27 ..
+-rw-r--r--   1 runner  staff    272106 Dec 28 15:26 1-home.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 2-aod-tu-home.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 3-mo-may.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 4-aod-tu-khoa.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 5-sau-nut-home.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 6-thong-bao.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 7-aod-thong-bao.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 8-ung-dung.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 9-aod-chu-toi.png
+-rw-r--r--   1 runner  staff     60069 Dec 28 15:27 a-chu-tra-lai.png
+-rw-r--r--   1 runner  staff    125999 Dec 28 15:26 log.txt
+-rw-r--r--@  1 runner  staff      7073 Dec 28 15:26 nhatky.txt
+-rw-r--r--   1 runner  staff     55684 Dec 28 15:26 trace.txt
+-rw-r--r--@  1 runner  staff  10405178 Dec 28 15:27 video.mp4
+
+/Users/runner/work/Always-X/Always-X/out/iphonex-16-ban220:
+total 37464
+drwxr-xr-x  17 runner  staff       544 Dec 28 15:33 .
+drwxr-xr-x   6 runner  staff       192 Dec 28 15:27 ..
+-rw-r--r--   1 runner  staff     19151 Dec 28 15:32 1-home.png
+-rw-r--r--   1 runner  staff    292321 Dec 28 15:32 2-aod-tu-home.png
+-rw-r--r--   1 runner  staff    292321 Dec 28 15:32 3-mo-may.png
+-rw-r--r--   1 runner  staff    292321 Dec 28 15:32 4-aod-tu-khoa.png
+-rw-r--r--   1 runner  staff    310073 Dec 28 15:32 5-sau-nut-home.png
+-rw-r--r--   1 runner  staff     17949 Dec 28 15:32 6-thong-bao.png
+-rw-r--r--   1 runner  staff    314613 Dec 28 15:33 7-aod-thong-bao.png
+-rw-r--r--   1 runner  staff      6337 Dec 28 15:33 8-ung-dung.png
+-rw-r--r--   1 runner  staff      6337 Dec 28 15:33 9-aod-chu-toi.png
+-rw-r--r--   1 runner  staff      6337 Dec 28 15:33 a-chu-tra-lai.png
+-rw-r--r--   1 runner  staff     60082 Dec 28 15:33 b-sau-mot-phut.png
+-rw-r--r--   1 runner  staff    128598 Dec 28 15:32 log.txt
+-rw-r--r--@  1 runner  staff      7296 Dec 28 15:32 nhatky.txt
+-rw-r--r--   1 runner  staff     56342 Dec 28 15:32 trace.txt
+-rw-r--r--@  1 runner  staff  17345660 Dec 28 15:33 video.mp4

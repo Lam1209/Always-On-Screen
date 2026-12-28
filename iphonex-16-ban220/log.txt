@@ -1,0 +1,700 @@
+2026-12-28 15:31:19.154 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.00, 812.00, NO
+2026-12-28 15:31:19.154 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 velocity: 0.00 forPresentationValue: false
+2026-12-28 15:31:19.155 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 0.00
+2026-12-28 15:31:19.155 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600003114460 Creation
+2026-12-28 15:31:19.156 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x0 Fired
+2026-12-28 15:31:19.157 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ended Animation 9352 not retargeted -> putting us in a good state for presenting
+2026-12-28 15:31:19.157 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _cleanupPresentationTransition
+2026-12-28 15:31:19.158 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Making Secure App Window hidden
+2026-12-28 15:31:19.158 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Reenabling idle timer as last reason removed: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:19.159 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600001453030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.159 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600001453030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.160 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600001453030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.160 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600001453030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.161 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] idleTimerDescriptorForBehavior: <SBIdleTimerBehavior: 0x600001444030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.161 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600001444030; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.162 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] not applying updated idle timer descriptor: <SBIdleTimerDescriptor: 0x600000f93bc0; mode: Inherit; total: 10.0s> reason:SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:19.162 Df SpringBoard[51522:21598] [com.apple.SpringBoard:AppSwitcher] Relinquishing asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 0
+2026-12-28 15:31:19.175 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidAppear:] animated: NO
+2026-12-28 15:31:19.175 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) rebuildEverythingForReason:] reason = ViewController Did Appear
+2026-12-28 15:31:19.176 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CSCoverSheetViewController... --------
+2026-12-28 15:31:19.177 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CSCoverSheetViewController]...
+2026-12-28 15:31:19.179 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001baa220; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.181 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.183 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Updating behavior for: <CSCoverSheetViewController: 0x7fdc1e851e00>...
+2026-12-28 15:31:19.187 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:19.187 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:19.188 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities changed from Camera, TodayCenter, QuickNote to Camera, QuickNote for reason: CSCoverSheetViewController
+2026-12-28 15:31:19.189 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x600000ff2440; idleTimerDuration: SystemWake; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Natural; notificationBehavior: Inherit; restri
+2026-12-28 15:31:19.190 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b76d80; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.193 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.194 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet active behavior did change
+2026-12-28 15:31:19.195 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:19.198 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b42d20; type: DidAppear; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.201 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.220 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba9b40; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.220 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.226 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6d6e0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.227 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.233 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba8000; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.236 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.239 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: -> <score: 4108; vpid: 51522(v19326); SpringBoard; reason: SB + backlight-off + pocketTouches; proximityDetectionMode: locked; digitizerEnabled: NO; displayState: off; multitouchHostStateKeys: (Wak
+2026-12-28 15:31:19.246 I  SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Converting unlocked alerts to locked alerts.
+2026-12-28 15:31:19.255 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:19.256 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:19.481 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x6000014ff510; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.481 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x6000014ff510; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.481 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x6000014ff510; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.482 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] idleTimerDescriptorForBehavior: <SBIdleTimerBehavior: 0x6000014ff270; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.482 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x6000014ff270; duration: SystemWake; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:19.482 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] not applying updated idle timer descriptor: <SBIdleTimerDescriptor: 0x600000fc4700; mode: Inherit; total: 10.0s> reason:CoverSheetDidPresent
+2026-12-28 15:31:19.483 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Clearing Secure App View Controllers
+2026-12-28 15:31:19.503 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b7ef80; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.510 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.533 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6ba20; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.535 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:19.577 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:19.578 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:19.581 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6ba60; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.583 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.588 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:19.589 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:19.590 Db SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 15:31:19.592 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _endTransitionToAppeared: YES
+2026-12-28 15:31:19.593 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu )))
+2026-12-28 15:31:19.594 I  SpringBoard[51522:21598] [com.apple.SpringBoard:SystemGestureAppSwitcher] Visible UI change seen by Cover Sheet: transition to CoverSheet (SB interface orientation: portrait (1), switcher interface orientation: unknown (0),  app interface orientation: unknown (0))
+2026-12-28 15:31:19.598 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b63dc0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.607 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.614 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6bda0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.616 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.619 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001baad00; type: Screen Off; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.631 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:19.632 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:19.635 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x600000f8f480; idleTimerDuration: SystemWake; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Viscous; notificationBehavior: Inherit; restri
+2026-12-28 15:31:19.636 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6bda0; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.639 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.641 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet active behavior did change
+2026-12-28 15:31:19.642 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:19.651 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) handleAction:fromSender:] <CSAction: 0x600001b63ba0; type: InactiveContentUpdate; animated: YES> fromSender: <CSCombinedListViewController: 0x7fdc1e84e200>
+2026-12-28 15:31:19.651 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet activity items may have changed
+2026-12-28 15:31:19.652 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:19.654 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) handleAction:fromSender:] <CSAction: 0x600001b63ba0; type: InactiveContentUpdate; animated: YES> fromSender: <CSCombinedListViewController: 0x7fdc1e84e200>
+2026-12-28 15:31:19.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet activity items may have changed
+2026-12-28 15:31:19.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:19.668 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b6bc00; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.670 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.675 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x6000014b3630; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:19.675 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x6000014b3630; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:19.680 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.680 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b7e480; type: ClearNotifications; consumable: NO; stateless: NO>
+2026-12-28 15:31:19.701 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:19.706 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] [92869424] unlockedEnvironmentMode: home-screen
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 15:31:19.711 I  SpringBoard[51522:21598] [com.apple.SpringBoard:SystemGestureAppSwitcher] Visible UI change seen by Main Workspace Transaction: transition to CoverSheet (SB interface orientation: portrait (1), switcher interface orientation: unknown (0),  app interface orientation: unknow
+2026-12-28 15:31:19.717 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x6000014f6640; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:20.157 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update windowLevel(100000.0)
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:20.166 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) will become visible.
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:20.176 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did become visible.
+2026-12-28 15:31:20.391 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:20.392 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:20.398 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: -> <score: 4100; vpid: 51522(v19326); SpringBoard; reason: SB + backlight-off + pocketTouches; digitizerEnabled: NO; displayState: off; multitouchHostStateKeys: (WakeOnTapEnabled)>
+2026-12-28 15:31:20.430 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x6000014f7600; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:20.437 I  SpringBoard[51522:21598] [com.apple.SpringBoard:LiveRendering] <SBFAlwaysOnLiveRenderingAssertionManager: 0x6000014e1980> Ignored live-rendering assertion release with reason 'Backlight state is Off' because we are not holding any
+2026-12-28 15:31:20.444 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:31:20.455 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1fc80; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.456 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.464 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b112a0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.465 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.484 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:20.486 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:20.488 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba1280; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.489 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.493 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:20.494 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:20.522 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:20.524 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:20.529 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba0b00; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.529 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.832 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillLayoutSubviews]
+2026-12-28 15:31:20.842 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidLayoutSubviews]
+2026-12-28 15:31:20.853 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba3ae0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.854 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.862 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0d6a0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.864 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.876 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba2240; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.878 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:20.884 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001ba2240; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:20.886 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.022 Df SpringBoard[51522:21598] [com.apple.SpringBoard.buttons:Interaction] performWake: Unlocking from lock button source with fade-in animation: 1
+2026-12-28 15:31:23.022 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] unlockUIFromSource:LockButton options:({
+2026-12-28 15:31:23.030 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b5c780; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.032 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.034 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Charge UI][Lift Wake] visible 0, showBattery NO \M-b\M^@\M^S isAlreadyShowingChargingModal: 0
+2026-12-28 15:31:23.034 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Charge UI][Lift Wake] \M-b\M^@\M^S endedShowingChargingModal: 0
+2026-12-28 15:31:23.034 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] prepareToWakeForSource: lock button timeAlpha: 1.00 statusBarAlpha: 1.00
+2026-12-28 15:31:23.035 Db SpringBoard[51522:21598] [com.apple.SpringBoard:StatusBarish] -[SBScreenWakeAnimationController prepareToWakeForSource:timeAlpha:statusBarAlpha:target:dateView:completion:]: setting status bar alpha: 0
+2026-12-28 15:31:23.036 Db SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] updateWakeEffectsForWake:false animated:false (sleep -> sleep)
+2026-12-28 15:31:23.037 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] now waiting for screen unblank
+2026-12-28 15:31:23.037 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0d6a0; type: Screen On For User Interaction; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.040 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.040 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] Animating backlight to state active on animated:YES source:3 (lock button)
+2026-12-28 15:31:23.040 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] [EmbeddedPipeline] Backlight is animating with source: lock button to factor: 1.0
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:23.049 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: -> <score: 4108; vpid: 51522(v19326); SpringBoard; reason: SB + backlight-off + pocketTouches; proximityDetectionMode: locked; digitizerEnabled: NO; displayState: off; multitouchHostStateKeys: (Wak
+2026-12-28 15:31:23.055 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] backlight host will transition to state ActiveOn
+2026-12-28 15:31:23.055 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] _updateHIDUISensorModeForBacklightState: active on
+2026-12-28 15:31:23.055 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x600000f8eb00; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: "lock button"; sensorModeController: 0x6000039101
+2026-12-28 15:31:23.055 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x6000000618c0; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: off; source: "lock button"; sensorModeController: 0x600003
+2026-12-28 15:31:23.058 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x600000fdb500; suspendProximitySensor: YES; pocketTouchesExpected: NO; digitizerMode: tapToWake; displayState: <unspecified>; source: "lock button"; sensorModeController:
+2026-12-28 15:31:23.058 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: -> <score: 0; vpid: 51522(v19326); SpringBoard; reason: SB + pocketTouches + backlight-on; changeSource: LockButton; digitizerEnabled: YES; displayState: on; pocketTouchesExpected: YES>
+2026-12-28 15:31:23.071 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] ScreenSleepCoordinator: request to transition from <BLSBacklightSceneVisualState: 0x6000014f9aa0; active: YES; fidelity: Never; adjustedLuminance: Off> to <BLSBacklightSceneVisualState: 0x6000014e7060; active: YES;
+2026-12-28 15:31:23.071 Db SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBScreenSleepCoordinator
+2026-12-28 15:31:23.122 Db SpringBoard[51522:21598] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600001b5f900 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = 0;
+2026-12-28 15:31:23.123 Db SpringBoard[51522:21598] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 15:31:23.123 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b5c460; type: BacklightChanged; value: 1; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.124 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] <CSModalPresentationViewController: 0x7fdc1e89ce00> - Sending event <CSEvent: 0x600001b5c460; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 15:31:23.124 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] <CSMainPageContentViewController: 0x7fdc1e863800> - Sending event <CSEvent: 0x600001b5c460; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 15:31:23.125 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] <SBDashBoardCameraPageViewController: 0x7fdc1e854200> - Sending event <CSEvent: 0x600001b5c460; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 15:31:23.126 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.140 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] _startWakeFromUnblankNotification
+2026-12-28 15:31:23.141 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] no longer waiting for screen unblank
+2026-12-28 15:31:23.142 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: true
+2026-12-28 15:31:23.143 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] _updateHIDUISensorModeForBacklightState: active on
+2026-12-28 15:31:23.143 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x600000fad000; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: "lock button"; sensorModeController: 0x6000039101
+2026-12-28 15:31:23.144 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x600000f8eb00; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: "lock button"; sensorModeController: 0x6000039
+2026-12-28 15:31:23.145 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: no change -- <score: 0; vpid: 51522(v19326); SpringBoard; reason: SB + pocketTouches + backlight-on; changeSource: LockButton; digitizerEnabled: YES; displayState: on; pocketTouchesExpected: YES>
+2026-12-28 15:31:23.146 Db SpringBoard[51522:21598] [com.apple.SpringBoard:StatusBarish] [SBScreenWakeAnimationController] _startFadeAnimationsForFadeIn: setting status bar alpha: 1.000000
+2026-12-28 15:31:23.147 Db SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] updateWakeEffectsForWake:true animated:true (sleep -> awake)
+2026-12-28 15:31:23.155 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:23.156 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:23.168 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) handleAction:fromSender:] <CSAction: 0x600001b5cee0; type: ResetIdleTimer> fromSender: <CSCoverSheetViewController: 0x7fdc1e851e00>
+2026-12-28 15:31:23.169 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b13a80; type: IdleTimerWillRefresh; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.173 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.181 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0e120; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.182 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.191 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0cfe0; type: Screen On; value: 1; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.397 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:23.398 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:23.400 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0f980; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.403 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.406 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet active behavior did change
+2026-12-28 15:31:23.407 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:23.437 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b5a060; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.440 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.454 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1f600; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.457 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.465 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b13da0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.466 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.468 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:31:23.478 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x60000148aa90; duration: Default; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:23.478 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x60000148aa90; duration: Default; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:23.479 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.480 Df SpringBoard[51522:21598] [com.apple.SpringBoard.buttons:Lock] performInitialButtonDownActions result: Sleep/wake interaction handled it
+2026-12-28 15:31:23.483 Df SpringBoard[51522:21598] [com.apple.SpringBoard.buttons:Interaction] wake/sleep consumeSinglePressUp: ignored due to _inhibitNextSinglePressUp (we may be waking the device instead)
+2026-12-28 15:31:23.483 Df SpringBoard[51522:21598] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 15:31:23.490 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:23.515 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillLayoutSubviews]
+2026-12-28 15:31:23.518 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidLayoutSubviews]
+2026-12-28 15:31:23.543 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillLayoutSubviews]
+2026-12-28 15:31:23.543 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidLayoutSubviews]
+2026-12-28 15:31:23.556 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b11d60; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.557 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.567 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1f6a0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.570 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.578 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0eae0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.579 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.582 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b5a060; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.582 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.589 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1f9e0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.590 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.595 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0eae0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.597 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.648 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:23.649 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:23.656 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1fb80; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:23.659 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:23.663 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES skipping callback because:(animatingWallpaper) (cleanupTarget:NO)
+2026-12-28 15:31:23.675 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600001476460; duration: Default; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:24.045 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] Backlight did complete update to state ActiveOn with pending completion: YES
+2026-12-28 15:31:24.046 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] Calling backlight change completion due to state update
+2026-12-28 15:31:24.055 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600001450270; duration: Default; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:24.094 I  SpringBoard[51522:21598] [com.apple.SpringBoard:LiveRendering] <SBFAlwaysOnLiveRenderingAssertionManager: 0x6000014e1980> Ignored live-rendering assertion release with reason 'Backlight state is ActiveOn' because we are not holding any
+2026-12-28 15:31:24.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES invoking callback (cleanupTarget:YES)
+2026-12-28 15:31:24.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake]  invoking _wakeCompletionBlock reason:animation complete
+2026-12-28 15:31:24.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake]  inside _wakeCompletionBlock
+2026-12-28 15:31:24.417 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b591a0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:24.418 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:24.418 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b591a0; type: ScreenFadeCompleted; consumable: NO; stateless: YES>
+2026-12-28 15:31:24.419 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.051 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 15:31:49.053 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 15:31:49.055 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Starting animated dismissal
+2026-12-28 15:31:49.057 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _prepareForDismissalTransition
+2026-12-28 15:31:49.057 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Disabling idle timer for reason: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:49.058 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000142e640; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.058 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000142e640; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.058 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000142e640; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.059 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000142e640; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.060 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000148aa90; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.060 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] not applying updated idle timer descriptor: <SBIdleTimerDescriptor: 0x600000f39e80; mode: Disabled; quickUnwarn: 0.0s> reason:SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:49.061 Db SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Adding pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 15:31:49.066 Df SpringBoard[51522:21598] [com.apple.SpringBoard:AppSwitcher] Acquiring asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 1
+2026-12-28 15:31:49.074 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillDisappear:] animated: NO
+2026-12-28 15:31:49.075 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b59c20; type: WillDisappear; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.080 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:49.080 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: TodayCenter from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:49.084 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0df40; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.086 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.088 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet active behavior did change
+2026-12-28 15:31:49.088 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:49.092 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.120 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b0e5e0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.121 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.129 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x60000147e5e0; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.132 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: -> <score: 0; vpid: 51522(v19326); SpringBoard; reason: SB + backlight-on; digitizerEnabled: YES; displayState: on>
+2026-12-28 15:31:49.133 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ProximitySensor] reevalute: no change -- <score: 0; vpid: 51522(v19326); SpringBoard; reason: SB + backlight-on; digitizerEnabled: YES; displayState: on>
+2026-12-28 15:31:49.133 I  SpringBoard[51522:21598] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600001483600; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 15:31:49.138 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x60000148de00; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.139 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b1ec00; type: Unlock; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.141 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Backlight] SBBacklightPlatformProvider sending significant user interaction notice
+2026-12-28 15:31:49.142 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.143 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x6000014b3870; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.154 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] [92869424] unlockedEnvironmentMode: home-screen
+2026-12-28 15:31:49.155 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Common] Restoring Home screen icons for UI unlock
+2026-12-28 15:31:49.408 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:49.409 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:49.413 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b18360; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.417 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.422 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:49.423 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: TodayCenter from external provider: SBCoverSheetPresentationManager
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:49.427 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: YES. (null)
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:49.462 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _beginTransitionFromAppeared: YES
+2026-12-28 15:31:49.464 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu )))
+2026-12-28 15:31:49.467 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:49.469 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:49.472 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b113c0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.473 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.475 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu )))
+2026-12-28 15:31:49.476 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: relinquishing home gesture ownership
+2026-12-28 15:31:49.477 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+2026-12-28 15:31:49.477 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:49.478 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:49.481 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b39060; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.482 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.485 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:49.485 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: TodayCenter from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:49.486 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x600000f66540; idleTimerDuration: Unlocked; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Natural; notificationBehavior: Inherit; restrict
+2026-12-28 15:31:49.486 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b52260; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.487 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.488 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Requested update preferences for <CoverSheet> with reason: coversheet active behavior did change
+2026-12-28 15:31:49.489 Df SpringBoard[51522:21598] [com.apple.SpringBoard:ZStack] Updated preferences for <CoverSheet>:(
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+2026-12-28 15:31:49.489 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Start Animation 5070 to dismissed
+2026-12-28 15:31:49.489 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Assigning gesture velocity: 0.00 to property with existing velocity: 0.00
+2026-12-28 15:31:49.489 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.00, 0.00, NO
+2026-12-28 15:31:49.490 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: false
+2026-12-28 15:31:49.490 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 15:31:49.496 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] [92869424] unlockedEnvironmentMode: application
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:49.524 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TransactionVerbose] Running <SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30> for transition request:
+    unlockedEnvironmentMode = application;
+    unlockedEnvironmentMode = home-screen;
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:49.754 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:49.756 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:49.757 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b20900; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:49.758 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:49.759 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:49.759 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: TodayCenter from external provider: SBCoverSheetPresentationManager
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+    "<CoverSheet> ownsHomeGesture: YES; activationState: ForegroundActive; suppression: Default;",
+    unlockedEnvironmentMode = application;
+2026-12-28 15:31:49.808 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>:
+2026-12-28 15:31:49.809 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction:0x7fdc1c7c1f30> Transaction started: 
+<SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>
+2026-12-28 15:31:49.821 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x6000014c9e90; duration: Forever; mode: Disabled; warnMode: Disabled>
+2026-12-28 15:31:49.827 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.847 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.06 catchup: 1.00 adjustedProgress: 0.06 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.863 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.15 catchup: 1.00 adjustedProgress: 0.15 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.879 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.26 catchup: 1.00 adjustedProgress: 0.26 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.896 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.36 catchup: 1.00 adjustedProgress: 0.36 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.913 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.46 catchup: 1.00 adjustedProgress: 0.46 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.929 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.55 catchup: 1.00 adjustedProgress: 0.55 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.947 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.63 catchup: 1.00 adjustedProgress: 0.63 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.963 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.70 catchup: 1.00 adjustedProgress: 0.70 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.979 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.76 catchup: 1.00 adjustedProgress: 0.76 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:49.997 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.81 catchup: 1.00 adjustedProgress: 0.81 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.013 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.85 catchup: 1.00 adjustedProgress: 0.85 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.029 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.88 catchup: 1.00 adjustedProgress: 0.88 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.046 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.90 catchup: 1.00 adjustedProgress: 0.90 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.063 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.93 catchup: 1.00 adjustedProgress: 0.93 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.080 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.94 catchup: 1.00 adjustedProgress: 0.94 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.097 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.95 catchup: 1.00 adjustedProgress: 0.95 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.113 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.97 catchup: 1.00 adjustedProgress: 0.97 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.131 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.97 catchup: 1.00 adjustedProgress: 0.97 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.147 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.164 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.180 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.197 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.214 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.230 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.246 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.263 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.268 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:50.272 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:50.276 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001afb320; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:50.281 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.284 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:50.298 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.313 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.330 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.347 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.364 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.379 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.381 Db SpringBoard[51522:2185f] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 velocity: 0.00 forPresentationValue: true
+2026-12-28 15:31:50.718 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 15:31:50.720 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 15:31:50.724 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001aeffe0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 15:31:50.726 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:50.731 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, HostedRemoteContent, AccessoryPresentation, Cov
+2026-12-28 15:31:50.744 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: TodayCenter from external provider: SBCoverSheetPresentationManager
+2026-12-28 15:31:51.480 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600003155180 Creation
+2026-12-28 15:31:51.481 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600003155180 Saved
+2026-12-28 15:31:51.531 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600003155180 Fired
+2026-12-28 15:31:51.531 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600003155180 Cancelled
+2026-12-28 15:31:51.532 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] completionBlock 0x0 Saved
+2026-12-28 15:31:51.533 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ended Animation 5070 not retargeted -> putting us in a good state for dismissing
+2026-12-28 15:31:51.533 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] cover sheet sliding view controller cleanup dismissal transition
+2026-12-28 15:31:51.534 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] cleaning up cover sheet dismissal transition
+2026-12-28 15:31:51.535 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _cleanupDismissalTransition
+2026-12-28 15:31:51.537 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Making CoverSheet Window hidden
+2026-12-28 15:31:51.539 Df SpringBoard[51522:21598] [com.apple.SpringBoard:KeyWindow] Pop (wasKey=YES, reason=caller requested): <SBCoverSheetWindow: 0x7fdc1d470370>
+2026-12-28 15:31:51.559 Df SpringBoard[51522:21598] [com.apple.SpringBoard:KeyboardFocus] rules: window changed from:0x7fdc1d470370 SBCoverSheetWindow to 0x7fdc1d391330 SBHomeScreenWindow
+2026-12-28 15:31:51.566 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) will become hidden.
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:51.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Reenabling idle timer as last reason removed: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:51.656 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000148d3e0; duration: Unlocked; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:51.659 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000148d3e0; duration: Unlocked; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:51.660 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000148d3e0; duration: Unlocked; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:51.661 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x60000148d3e0; duration: Unlocked; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:51.668 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x6000014c2a30; duration: Unlocked; mode: Inherit; warnMode: Inherit>
+2026-12-28 15:31:51.669 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] not applying updated idle timer descriptor: <SBIdleTimerDescriptor: 0x600000f0a000; mode: Inherit; total: 60.0s> reason:SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 15:31:51.669 Df SpringBoard[51522:21598] [com.apple.SpringBoard:AppSwitcher] Relinquishing asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 0
+2026-12-28 15:31:51.713 I  SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Making Secure App Window hidden
+2026-12-28 15:31:51.713 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Clearing Secure App View Controllers
+2026-12-28 15:31:51.714 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidDisappear:] animated: NO
+2026-12-28 15:31:51.714 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001a8a340; type: DidDisappear; consumable: NO; stateless: NO>
+2026-12-28 15:31:51.717 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:51.729 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Sending event: <CSEvent: 0x600001b27180; type: DidDeactivate; consumable: NO; stateless: NO>
+2026-12-28 15:31:51.732 I  SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) _handleEvent:] Event delivered.
+2026-12-28 15:31:51.741 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) handleAction:fromSender:] <CSAction: 0x600001b8b0e0; type: Dismiss> fromSender: <CSMainPageContentViewController: 0x7fdc1e863800>
+2026-12-28 15:31:51.742 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) handleAction:fromSender:] <CSAction: 0x600001b8b0e0; type: Dismiss> fromSender: <SBDashBoardCameraPageViewController: 0x7fdc1e854200>
+2026-12-28 15:31:51.748 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:CSActiveBehavior]
+2026-12-28 15:31:51.749 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: CSActiveBehavior
+2026-12-28 15:31:51.749 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] DashBoard switching to CSCoverSheetParticipantStateInactive
+2026-12-28 15:31:51.750 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu )))
+2026-12-28 15:31:51.752 Df SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 15:31:51.753 I  SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Converting locked alerts to unlocked alerts.
+2026-12-28 15:31:51.755 Df SpringBoard[51522:21598] [com.apple.SpringBoard:Common] [92869424] unlockedEnvironmentMode: application
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu
+2026-12-28 15:31:51.788 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: isHidden
+2026-12-28 15:31:51.796 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+2026-12-28 15:31:51.798 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600001497de0; duration: Unlocked; mode: Auto; warnMode: Warn>
+2026-12-28 15:31:51.798 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600001497de0; duration: Unlocked; mode: Auto; warnMode: Warn>
+2026-12-28 15:31:51.799 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600001497de0; duration: Unlocked; mode: Auto; warnMode: Warn>
+2026-12-28 15:31:51.800 Db SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x6000014989f0; duration: Unlocked; mode: Auto; warnMode: Warn>
+2026-12-28 15:31:51.800 Df SpringBoard[51522:21598] [com.apple.SpringBoard:IdleTimer] not applying updated idle timer descriptor: <SBIdleTimerDescriptor: 0x600000fdb840; mode: Auto; quickUnwarn: 42.0s; warn: 40.0s; total: 60.0s> reason:CoverSheetDidDismiss
+2026-12-28 15:31:51.800 Db SpringBoard[51522:21598] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 15:31:51.802 Db SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] _endTransitionToAppeared: NO
+2026-12-28 15:31:51.803 Db SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370) with role(SBTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu Ll Lr Pd )))
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:31:51.809 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:32:01.760 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:32:01.765 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:32:01.770 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:32:02.076 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+2026-12-28 15:32:02.081 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+    unlockedEnvironmentMode = application;
+2026-12-28 15:32:02.227 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillLayoutSubviews]
+2026-12-28 15:32:02.237 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidLayoutSubviews]
+2026-12-28 15:32:02.250 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewWillLayoutSubviews]
+2026-12-28 15:32:02.250 Db SpringBoard[51522:21598] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x7fdc1e851e00) viewDidLayoutSubviews]
+2026-12-28 15:32:04.349 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.349 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.350 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.371 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.372 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.372 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.388 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.388 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.388 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.394 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.395 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.395 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.401 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.401 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.402 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.407 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.407 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.408 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.414 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.419 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.419 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.420 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.425 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.425 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.425 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.433 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.434 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.434 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.440 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.440 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.441 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.451 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.451 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.452 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.456 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.457 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.457 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.471 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.471 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.472 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.489 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.490 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.490 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.512 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.512 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.512 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.587 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.587 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.590 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.649 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.649 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.649 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.655 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.661 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.661 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.661 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.666 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.666 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.666 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.670 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.670 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.670 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.675 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.675 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.675 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.681 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.682 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.682 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.689 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.690 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.690 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.693 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.693 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.693 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.701 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.701 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.701 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.721 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.721 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.721 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.733 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.733 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.733 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.737 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.738 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.738 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.743 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.743 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.743 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.749 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.750 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.750 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.754 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.754 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.754 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.759 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.759 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:04.759 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+<SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>
+                TIME: 15:32:01.696; DESCRIPTION: Deferring commit to synchronization delegate: <SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>
+2026-12-28 15:32:08.048 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>:
+2026-12-28 15:32:08.050 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction:0x7fdc1c7c1f30> Transaction completed: 
+<SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>
+2026-12-28 15:32:08.053 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction: 0x7fdc1c7c1f30>:
+2026-12-28 15:32:08.053 Db SpringBoard[51522:21598] [com.apple.SpringBoard:Transaction] <SBCoverSheetToAppsWorkspaceTransaction:0x7fdc1c7c1f30> Dealloc
+	\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: All,  last validation failed: isHidden
+				\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 105
+2026-12-28 15:32:08.743 Df SpringBoard[51522:21598] [com.apple.SpringBoard:TraitsArbiter] Window(0x7fdc1d470370)(SBTraitsParticipantRoleCoverSheet-0) validates resolution: NO. isHidden
+				\M-b\M^N\M-? SBTraitsParticipantRoleCoverSheet-0,  z-order: 105
+2026-12-28 15:32:32.095 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.096 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.097 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.151 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.151 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.155 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.218 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.219 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.219 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.242 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.242 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.242 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.250 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.250 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.250 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.258 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.259 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.259 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.265 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.265 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.266 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.274 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.274 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.274 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.311 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.311 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.311 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.375 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.375 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.375 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.385 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.385 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.385 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.393 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.393 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.393 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.400 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.401 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.401 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.405 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.405 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.405 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.412 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.412 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.412 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.421 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.421 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.422 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.428 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.428 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.428 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.438 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.439 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.439 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.443 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.444 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.444 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.449 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.449 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.450 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.457 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.457 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.457 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.465 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.466 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.466 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.475 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.475 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.475 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.484 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.484 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.485 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.495 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.495 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.496 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.499 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.499 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.499 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.504 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.505 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.505 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.512 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.513 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.513 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.527 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.527 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.527 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.537 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.537 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.537 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.540 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.540 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.540 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.545 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.545 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.545 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.548 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.548 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.549 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.553 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.553 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content
+2026-12-28 15:32:32.553 Df SpringBoard[51522:21598] [com.apple.SpringBoard:CoverSheet] Ignoring redundant update for <CSCombinedListViewController: 0x7fdc1e84e200> because there is no content

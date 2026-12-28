@@ -1,0 +1,740 @@
+    0.000   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16-ban220
+    1.669         TẤM NỀN NGẮT
+    9.931         TẤM NỀN nối
+   28.290   @@@@ mở khóa
+   32.333   == Màn hình chính: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   32.334   --- chụp 1-home
+   35.464   == khóa từ Màn hình chính: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   35.464   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=0
+   35.464   @@@@ NÚT NGUỒN (khóa từ Màn hình chính)
+   35.486   nguồn: giữ máy thức
+   35.522         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3361773687)
+   35.984   ~ AOD=1 khóa=0 bật=0 cửa sổ khóa ẩn=1 mức=0
+   35.985         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   35.986         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   35.986         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   35.987         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   35.988         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   35.989         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   35.991         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   35.992         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   36.286         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   37.350         TẤM NỀN nối
+   37.352         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   37.364         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   37.365         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   37.552         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.300 x0=1 x1=1 x2=259)
+   37.554         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   37.556         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   37.569         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=1703008330)
+   37.570   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   37.619         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.500 x0=1 x1=1 x2=4294967291)
+   38.792         TẤM NỀN nối
+   39.659   ######## AOD sau khi khóa từ Màn hình chính
+   39.659   == AOD sau khi khóa từ Màn hình chính: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   39.659   SBCoverSheetWindow a=1.00 (0,0 375x812) [aodx.zoom,aodx.show]
+   39.659     SBFTouchPassThroughView a=1.00 (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> [aodx.show]
+   39.659       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x812) [aodx.hide]
+   39.659         SBFTouchPassThroughView a=1.00 (0,812 375x812)
+   39.659         SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   39.659           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x812)
+   39.659       SBCoverSheetPositionView a=1.00 (0,0 375x812) [aodx.show]
+   39.659         SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+   39.660           CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController> [aodx.show]
+   39.660             SBUIBackgroundView a=1.00 (0,0 375x812) [aodx.hide]
+   39.660               UIView a=0.00 HIDDEN (0,0 375x812)
+   39.660               UIView a=0.00 HIDDEN (0,0 375x812)
+   39.660               UIView a=1.00 (0,0 375x812)
+   39.660               UIView a=1.00 (0,0 375x812)
+   39.660               BSUIBackdropView a=1.00 HIDDEN (0,0 375x812)
+   39.660               MTMaterialView a=0.00 (0,0 375x812)
+   39.660               UIView a=0.00 (0,0 375x812)
+   39.660               UIView a=1.00 (0,0 375x812)
+   39.660             SBFStatusBarLegibilityView a=1.00 (0,0 375x812) [aodx.hide]
+   39.660               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+   39.660             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+   39.660               UIVisualEffectView a=1.00 (0,0 375x812) [aodx.hide]
+   39.660                 _UIVisualEffectBackdropView a=1.00 (0,0 375x812)
+   39.660               UIView a=1.00 (0,0 375x812) [aodx.show]
+   39.660                 SBFLockScreenDateView a=1.00 (0,0 375x812) <SBFLockScreenDateViewController> [aodx.show]
+   39.660                   CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController> [aodx.show]
+   39.660                     UIView a=1.00 (0,0 375x812) [SBFLockScreenDateViewControllerProminentBackgroundMatchMoveAnimation]
+   39.660                       BSUIVibrancyShadowView a=1.00 (0,0 375x812)
+   39.660                     BSUIVibrancyEffectView a=1.00 (24,82 327x212) [aodx.show]
+   39.660                       UIView a=0.00 (0,0 327x212)
+   39.660                         CSProminentTimeView a=1.00 (0,23 327x119) [aodx.show]
+   39.660                           _UIAnimatingLabel a=1.00 (62,0 202x119)
+   39.660                         CSProminentSubtitleDateView a=1.00 (0,0 327x36) [aodx.show]
+   39.660                           _UIAnimatingLabel a=1.00 (53,5 221x26)
+   39.660                         CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   39.660                           CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   39.661                       BSUIVibrancyBackdropView a=1.00 (0,0 327x212)
+   39.661                       BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212)
+   39.661               SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+   39.661                 PBUIPosterFloatingLayerReplica a=1.00 (0,0 375x812)
+   39.661                   _UIPortalView a=1.00 (0,0 375x812)
+   39.661               CSScrollView a=1.00 (0,0 375x812) [aodx.show]
+   39.661                 _UIScrollViewScrollIndicator a=0.00 (369,47 3x745) [aodx.hide]
+   39.661                   UIView a=1.00 (0,0 3x745)
+   39.661                 CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController> [aodx.show]
+   39.661                   CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSCombinedListViewController>
+   39.661                     NCMaterialDisplayingCaptureOnlyViewControllerView a=1.00 (0,0 375x812) <NCMaterialDisplayingCaptureOnlyViewController>
+   39.661                     UIView a=1.00 (0,0 375x812) <NCNotificationStructuredListViewController>
+   39.661                       NCNotificationListView a=1.00 (0,0 375x812)
+   39.661                         NCNotificationListView a=1.00 (10,477 355x100)
+   39.661                           _UIScrollViewScrollIndicator a=0.00 (349,11 3x86)
+   39.661                             UIView a=1.00 (0,0 3x86)
+   39.661                           NCNotificationListSectionRevealHintView a=0.00 (22,-89 311x87)
+   39.661                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+   39.661                               UILabel a=1.00 HIDDEN (0,0 168x20)
+   39.661                               SBUILegibilityView a=1.00 (0,0 168x20)
+   39.661                                 SBUILegibilityShadowView a=1.00 (-12,-12 192x44)
+   39.661                                   UIImageView a=1.00 (0,0 192x44)
+   39.661                                 SBUILegibilityContainerView a=1.00 (0,0 168x20)
+   39.661                                   UIImageView a=1.00 (0,0 168x20)
+   39.661                         NCNotificationListView a=1.00 (10,468 355x0)
+   39.661                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   39.661                             UIView a=1.00 (0,0 3x36)
+   39.661                         NCNotificationListView a=1.00 (10,477 355x0)
+   39.661                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   39.661                             UIView a=1.00 (0,0 3x36)
+   39.661                         NCNotificationListView a=1.00 (10,477 355x0)
+   39.661                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   39.661                             UIView a=1.00 (0,0 3x36)
+   39.662                         NCNotificationListView a=1.00 (10,477 355x0)
+   39.662                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   39.662                             UIView a=1.00 (0,0 3x36)
+   39.662                         NCNotificationListView a=1.00 (10,477 355x0)
+   39.662                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   39.662                             UIView a=1.00 (0,0 3x36)
+   39.662                         UIStackView a=1.00 (0,0 375x0) <CSNotificationAdjunctListViewController>
+   39.662                         _UIScrollViewScrollIndicator a=0.00 (369,-79 3x599)
+   39.662                           UIView a=1.00 (0,0 3x599)
+   39.662               CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController> [aodx.hide]
+   39.662                 CSStatusTextView a=1.00 (35,785 305x0) <CSStatusTextViewController>
+   39.662             CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> [aodx.hide]
+   39.662               CSQuickActionsButton a=1.00 (261,694 86x86)
+   39.662                 UIView a=1.00 (18,18 50x50)
+   39.662                   UIVisualEffectView a=1.00 (0,0 50x50)
+   39.662                     _UIVisualEffectBackdropView a=1.00 (0,0 50x50)
+   39.662                     _UIVisualEffectSubview a=0.12 (0,0 50x50)
+   39.662                     _UIVisualEffectContentView a=1.00 (0,0 50x50)
+   39.662                       UIView a=0.00 (0,0 50x50)
+   39.662                   UIImageView a=1.00 (10,10 30x30)
+   39.662             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x812) [aodx.hide]
+   39.662             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+   39.662               CSTeachableMomentsContainerView a=1.00 (0,0 375x812) <CSTeachableMomentsContainerViewController>
+   39.662                 UIView a=0.00 (0,0 375x812)
+   39.662                   SBUILegibilityLabel a=1.00 (122,784 131x17)
+   39.662                     UILabel a=1.00 HIDDEN (0,0 131x17)
+   39.662                     SBUILegibilityView a=1.00 (0,0 131x17)
+   39.662                       SBUILegibilityShadowView a=1.00 (-12,-12 155x41)
+   39.662                         UIImageView a=1.00 (0,0 155x41)
+   39.662                       SBUILegibilityContainerView a=1.00 (0,0 131x17)
+   39.662                         UIImageView a=1.00 (0,0 131x17)
+   39.662                 UIView a=1.00 (122,751 131x17)
+   39.662                 UIView a=1.00 (0,0 375x812)
+   39.663                   CSPropertyAnimatingTouchPassThroughView a=0.50 (302,36 46x2)
+   39.663                     UIView a=1.00 (0,0 46x2)
+   39.663                   UIView a=1.00 (302,64 46x2)
+   39.663                   UIView a=0.00 (0,0 375x812)
+   39.663                     UIImageView a=1.00 (317,36 17x19)
+   39.663                 CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   39.663                   UIView a=1.00 (0,0 375x812)
+   39.663                     UIView a=1.00 (0,0 375x812)
+   39.663                       CSHomeAffordanceView a=1.00 (121,799 134x5)
+   39.663                         MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5)
+   39.663                         CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5)
+   39.663                         MTStaticColorPillView a=1.00 (0,0 134x5)
+   39.663               CSPropertyAnimatingTouchPassThroughView a=1.00 (56,19 262x88)
+   39.663                 CSCoverSheetViewBase a=1.00 (0,0 375x126) <CSProudLockViewController>
+   39.663                   SBUIProudLockIconView a=0.00 (0,0 375x126) <SBUIProudLockContainerViewController>
+   39.663                     UIView a=1.00 (0,0 375x126)
+   39.663                       BSUICAPackageView a=1.00 (182,54 12x17)
+   39.663                     SBUIFaceIDCoachingView a=0.00 HIDDEN (39,44 322x40)
+   39.663                       UIMorphingLabel a=1.00 (0,0 322x40)
+   39.663                         UIView a=1.00 (0,0 322x40)
+   39.663       UIView a=0.00 (0,0 96x30) [aodx.hide]
+   39.663         _UIBackdropView a=1.00 (0,0 96x30)
+   39.663           _UIBackdropEffectView a=1.00 (0,0 96x30)
+   39.663           UIView a=1.00 HIDDEN (0,0 96x30)
+   39.663         UIImageView a=1.00 (0,-0 22x5)
+   39.663   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+   39.663   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+   39.663   cửa sổ SBRootSceneWindow mức 0 a=1.00
+   39.663   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   39.663   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   39.663   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   39.663   cửa sổ _SBWallpaperSecureWindow mức 1035 a=1.00
+   39.663   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+   39.663   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+   39.663   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00
+   39.664   cửa sổ AODWindow mức 99999 a=1.00
+   39.664   cửa sổ SBCoverSheetWindow mức 100000 a=1.00
+   39.664   --- chụp 2-aod-tu-home
+   42.678   == mở máy từ AOD: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   42.678   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   42.678   @@@@ NÚT NGUỒN (mở máy từ AOD)
+   42.697   nguồn: thả
+   42.994   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   43.028   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   43.444         TẤM NỀN nối
+   43.446         TẤM NỀN nối
+   43.446         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   44.002         TẤM NỀN nối
+   46.079   ######## màn hình khóa sáng
+   46.079   == màn hình khóa sáng: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   46.079   SBCoverSheetWindow a=1.00 (0,0 375x812)
+   46.079     SBFTouchPassThroughView a=1.00 (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+   46.079       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x812)
+   46.080         SBFTouchPassThroughView a=1.00 (0,812 375x812)
+   46.080         SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   46.080           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x812)
+   46.080       SBCoverSheetPositionView a=1.00 (0,0 375x812)
+   46.080         SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   46.080           CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController>
+   46.080             SBUIBackgroundView a=1.00 (0,0 375x812)
+   46.080               UIView a=0.00 HIDDEN (0,0 375x812)
+   46.080               UIView a=0.00 HIDDEN (0,0 375x812)
+   46.080               UIView a=1.00 (0,0 375x812)
+   46.080               UIView a=1.00 (0,0 375x812)
+   46.080               BSUIBackdropView a=1.00 HIDDEN (0,0 375x812)
+   46.080               MTMaterialView a=0.00 (0,0 375x812)
+   46.080               UIView a=0.00 (0,0 375x812)
+   46.080               UIView a=1.00 (0,0 375x812)
+   46.080             SBFStatusBarLegibilityView a=1.00 (0,0 375x812)
+   46.080               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+   46.080             SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   46.080               UIVisualEffectView a=1.00 (0,0 375x812)
+   46.080               UIView a=1.00 (0,0 375x812)
+   46.080                 SBFLockScreenDateView a=1.00 (0,0 375x812) <SBFLockScreenDateViewController>
+   46.080                   CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController>
+   46.080                     UIView a=1.00 (0,0 375x812) [SBFLockScreenDateViewControllerProminentBackgroundMatchMoveAnimation]
+   46.080                       BSUIVibrancyShadowView a=1.00 (0,0 375x812)
+   46.080                     BSUIVibrancyEffectView a=1.00 (24,82 327x212)
+   46.080                       UIView a=0.00 (0,0 327x212)
+   46.080                         CSProminentTimeView a=1.00 (0,23 327x119)
+   46.080                           _UIAnimatingLabel a=1.00 (62,0 202x119)
+   46.080                         CSProminentSubtitleDateView a=1.00 (0,0 327x36)
+   46.080                           _UIAnimatingLabel a=1.00 (53,5 221x26)
+   46.080                         CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   46.080                           CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   46.080                       BSUIVibrancyBackdropView a=1.00 (0,0 327x212)
+   46.080                       BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212)
+   46.080               SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   46.080                 PBUIPosterFloatingLayerReplica a=1.00 (0,0 375x812)
+   46.080                   _UIPortalView a=1.00 (0,0 375x812)
+   46.080               CSScrollView a=1.00 (0,0 375x812)
+   46.080                 _UIScrollViewScrollIndicator a=0.00 (369,34 3x744)
+   46.080                   UIView a=1.00 (0,0 3x744)
+   46.080                 CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController>
+   46.080                   CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSCombinedListViewController>
+   46.080                     NCMaterialDisplayingCaptureOnlyViewControllerView a=1.00 (0,0 375x812) <NCMaterialDisplayingCaptureOnlyViewController>
+   46.080                     UIView a=1.00 (0,0 375x812) <NCNotificationStructuredListViewController>
+   46.080                       NCNotificationListView a=1.00 (0,0 375x812)
+   46.080                         NCNotificationListView a=1.00 (10,477 355x100)
+   46.080                           _UIScrollViewScrollIndicator a=0.00 (349,11 3x86)
+   46.081                             UIView a=1.00 (0,0 3x86)
+   46.081                           NCNotificationListSectionRevealHintView a=0.00 (22,-89 311x87)
+   46.081                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+   46.081                               UILabel a=1.00 HIDDEN (0,0 168x20)
+   46.081                               SBUILegibilityView a=1.00 (0,0 168x20)
+   46.081                                 SBUILegibilityShadowView a=1.00 (-12,-12 192x44)
+   46.081                                   UIImageView a=1.00 (0,0 192x44)
+   46.081                                 SBUILegibilityContainerView a=1.00 (0,0 168x20)
+   46.081                                   UIImageView a=1.00 (0,0 168x20)
+   46.081                         NCNotificationListView a=1.00 (10,468 355x0)
+   46.081                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   46.081                             UIView a=1.00 (0,0 3x36)
+   46.081                         NCNotificationListView a=1.00 (10,477 355x0)
+   46.081                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   46.081                             UIView a=1.00 (0,0 3x36)
+   46.081                         NCNotificationListView a=1.00 (10,477 355x0)
+   46.081                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   46.081                             UIView a=1.00 (0,0 3x36)
+   46.081                         NCNotificationListView a=1.00 (10,477 355x0)
+   46.081                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   46.081                             UIView a=1.00 (0,0 3x36)
+   46.081                         NCNotificationListView a=1.00 (10,477 355x0)
+   46.081                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   46.081                             UIView a=1.00 (0,0 3x36)
+   46.081                         UIStackView a=1.00 (0,0 375x0) <CSNotificationAdjunctListViewController>
+   46.081                         _UIScrollViewScrollIndicator a=0.00 (369,-79 3x597)
+   46.081                           UIView a=1.00 (0,0 3x597)
+   46.081               CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController>
+   46.081                 CSStatusTextView a=1.00 (35,785 305x0) <CSStatusTextViewController>
+   46.081             CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController>
+   46.081               CSQuickActionsButton a=1.00 (261,694 86x86)
+   46.081                 UIView a=1.00 (18,18 50x50)
+   46.081                   UIVisualEffectView a=1.00 (0,0 50x50)
+   46.082                     _UIVisualEffectBackdropView a=1.00 (0,0 50x50)
+   46.082                     _UIVisualEffectSubview a=0.12 (0,0 50x50)
+   46.082                     _UIVisualEffectContentView a=1.00 (0,0 50x50)
+   46.082                       UIView a=0.00 (0,0 50x50)
+   46.082                   UIImageView a=1.00 (10,10 30x30)
+   46.082             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x812)
+   46.082             SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   46.082               CSTeachableMomentsContainerView a=1.00 (0,0 375x812) <CSTeachableMomentsContainerViewController>
+   46.082                 UIView a=0.00 (0,0 375x812) [kCSHomeAffordanceNormalAnimation-position.y-0,kCSHomeAffordanceNormalAnimation-opacity-0,kCSHomeAffordanceNormalAnimation-position.y-1,kCSHomeAffordanceNormalAnimation-opacity-1,kCSHomeAffordanceNormalAnimation-position.y-2,kCSHomeAffordanceNormalAnimation-opacity-2]
+   46.082                   SBUILegibilityLabel a=1.00 (128,784 120x17)
+   46.082                     UILabel a=1.00 HIDDEN (0,0 120x17)
+   46.082                     SBUILegibilityView a=1.00 (0,0 120x17)
+   46.082                       SBUILegibilityShadowView a=1.00 (-12,-12 144x41)
+   46.082                         UIImageView a=1.00 (0,0 144x41)
+   46.082                       SBUILegibilityContainerView a=1.00 (0,0 120x17)
+   46.082                         UIImageView a=1.00 (0,0 120x17)
+   46.082                 UIView a=1.00 (128,751 120x17)
+   46.082                 UIView a=1.00 (0,0 375x812)
+   46.082                   CSPropertyAnimatingTouchPassThroughView a=0.50 (302,36 46x2) [kCSHomeAffordanceNormalAnimation-position.y-0,kCSHomeAffordanceNormalAnimation-opacity-0,kCSHomeAffordanceNormalAnimation-position.y-1,kCSHomeAffordanceNormalAnimation-opacity-1,kCSHomeAffordanceNormalAnimation-position.y-2,kCSHomeAffordanceNormalAnimation-opacity-2]
+   46.082                     UIView a=1.00 (0,0 46x2)
+   46.082                   UIView a=1.00 (302,64 46x2)
+   46.082                   UIView a=0.00 (0,0 375x812) [kCSHomeAffordanceNormalAnimation-opacity-0,kCSHomeAffordanceNormalAnimation-opacity-1,kCSHomeAffordanceNormalAnimation-opacity-2]
+   46.082                     UIImageView a=1.00 (317,36 17x19)
+   46.082                 CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController> [kCSHomeAffordanceNormalAnimation-position.y-0,kCSHomeAffordanceNormalAnimation-position.y-1,kCSHomeAffordanceNormalAnimation-position.y-2]
+   46.082                   UIView a=1.00 (0,0 375x812)
+   46.082                     UIView a=1.00 (0,0 375x812)
+   46.082                       CSHomeAffordanceView a=1.00 (121,799 134x5)
+   46.082                         MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5)
+   46.082                         CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5)
+   46.083                         MTStaticColorPillView a=1.00 (0,0 134x5)
+   46.083               CSPropertyAnimatingTouchPassThroughView a=1.00 (56,19 262x88)
+   46.083                 CSCoverSheetViewBase a=1.00 (0,0 375x126) <CSProudLockViewController>
+   46.083                   SBUIProudLockIconView a=0.00 (0,0 375x126) <SBUIProudLockContainerViewController>
+   46.083                     UIView a=1.00 (0,0 375x126)
+   46.083                       BSUICAPackageView a=1.00 (182,54 12x17)
+   46.083                     SBUIFaceIDCoachingView a=0.00 HIDDEN (39,44 322x40)
+   46.083                       UIMorphingLabel a=1.00 (0,0 322x40)
+   46.083                         UIView a=1.00 (0,0 322x40)
+   46.083       UIView a=0.00 (0,0 96x30)
+   46.083         _UIBackdropView a=1.00 (0,0 96x30)
+   46.083           _UIBackdropEffectView a=1.00 (0,0 96x30)
+   46.083           UIView a=1.00 HIDDEN (0,0 96x30)
+   46.083         UIImageView a=1.00 (0,-0 22x5)
+   46.083   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+   46.083   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+   46.083   cửa sổ SBRootSceneWindow mức 0 a=1.00
+   46.083   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   46.083   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   46.083   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   46.083   cửa sổ _SBWallpaperSecureWindow mức 1035 a=1.00
+   46.083   cửa sổ SBCoverSheetWindow mức 1050 a=1.00
+   46.083   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+   46.083   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+   46.083   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00
+   46.084   --- chụp 3-mo-may
+   48.160   == tắt từ màn hình khóa: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   48.160   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   48.160   @@@@ NÚT NGUỒN (tắt từ màn hình khóa)
+   48.166   nguồn: giữ máy thức
+   48.186         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=3087014016)
+   48.202   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   48.704         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   48.705         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   48.706         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   48.708         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   48.711         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   48.723         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4294967291)
+   48.748         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=0)
+   48.767   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   49.151         TẤM NỀN nối
+   49.152         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=206159675411)
+   49.932         TẤM NỀN nối
+   50.406         TẤM NỀN nối
+   52.277   ######## AOD sau khi tắt từ màn hình khóa
+   52.277   == AOD sau khi tắt từ màn hình khóa: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   52.277   SBCoverSheetWindow a=1.00 (0,0 375x812) [aodx.show,aodx.zoom]
+   52.277     SBFTouchPassThroughView a=1.00 (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> [aodx.show]
+   52.277       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x812) [aodx.hide]
+   52.277         SBFTouchPassThroughView a=1.00 (0,812 375x812)
+   52.277         SBFTouchPassThroughView a=1.00 (0,0 375x812)
+   52.277           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x812)
+   52.277       SBCoverSheetPositionView a=1.00 (0,0 375x812) [aodx.show]
+   52.277         SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+   52.277           CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController> [aodx.show]
+   52.278             SBUIBackgroundView a=1.00 (0,0 375x812) [aodx.hide]
+   52.278               UIView a=0.00 HIDDEN (0,0 375x812)
+   52.278               UIView a=0.00 HIDDEN (0,0 375x812)
+   52.278               UIView a=1.00 (0,0 375x812)
+   52.278               UIView a=1.00 (0,0 375x812)
+   52.278               BSUIBackdropView a=1.00 HIDDEN (0,0 375x812)
+   52.278               MTMaterialView a=0.00 (0,0 375x812)
+   52.278               UIView a=0.00 (0,0 375x812)
+   52.278               UIView a=1.00 (0,0 375x812)
+   52.278             SBFStatusBarLegibilityView a=1.00 (0,0 375x812) [aodx.hide]
+   52.278               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+   52.278             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+   52.278               UIVisualEffectView a=1.00 (0,0 375x812) [aodx.hide]
+   52.278                 _UIVisualEffectBackdropView a=1.00 (0,0 375x812)
+   52.278               UIView a=1.00 (0,0 375x812) [aodx.show]
+   52.278                 SBFLockScreenDateView a=1.00 (0,0 375x812) <SBFLockScreenDateViewController> [aodx.show]
+   52.278                   CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController> [aodx.show]
+   52.278                     UIView a=1.00 (0,0 375x812) [SBFLockScreenDateViewControllerProminentBackgroundMatchMoveAnimation]
+   52.278                       BSUIVibrancyShadowView a=1.00 (0,0 375x812)
+   52.278                     BSUIVibrancyEffectView a=1.00 (24,82 327x212) [aodx.show]
+   52.278                       UIView a=0.00 (0,0 327x212)
+   52.278                         CSProminentTimeView a=1.00 (0,23 327x119) [aodx.show]
+   52.278                           _UIAnimatingLabel a=1.00 (62,0 202x119)
+   52.278                         CSProminentSubtitleDateView a=1.00 (0,0 327x36) [aodx.show]
+   52.278                           _UIAnimatingLabel a=1.00 (53,5 221x26)
+   52.278                         CSProminentEmptyElementView a=1.00 (0,140 327x72)
+   52.278                           CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+   52.278                       BSUIVibrancyBackdropView a=1.00 (0,0 327x212)
+   52.278                       BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212)
+   52.278               SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+   52.278                 PBUIPosterFloatingLayerReplica a=1.00 (0,0 375x812)
+   52.278                   _UIPortalView a=1.00 (0,0 375x812)
+   52.278               CSScrollView a=1.00 (0,0 375x812) [aodx.show]
+   52.278                 _UIScrollViewScrollIndicator a=0.00 (369,19 3x756) [aodx.hide]
+   52.278                   UIView a=1.00 (0,0 3x756)
+   52.278                 CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController> [aodx.show]
+   52.278                   CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSCombinedListViewController>
+   52.279                     NCMaterialDisplayingCaptureOnlyViewControllerView a=1.00 (0,0 375x812) <NCMaterialDisplayingCaptureOnlyViewController>
+   52.279                     UIView a=1.00 (0,0 375x812) <NCNotificationStructuredListViewController>
+   52.279                       NCNotificationListView a=1.00 (0,0 375x812)
+   52.279                         NCNotificationListView a=1.00 (10,477 355x100)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,11 3x86)
+   52.279                             UIView a=1.00 (0,0 3x86)
+   52.279                           NCNotificationListSectionRevealHintView a=0.00 (22,-89 311x87)
+   52.279                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+   52.279                               UILabel a=1.00 HIDDEN (0,0 168x20)
+   52.279                               SBUILegibilityView a=1.00 (0,0 168x20)
+   52.279                                 SBUILegibilityShadowView a=1.00 (-12,-12 192x44)
+   52.279                                   UIImageView a=1.00 (0,0 192x44)
+   52.279                                 SBUILegibilityContainerView a=1.00 (0,0 168x20)
+   52.279                                   UIImageView a=1.00 (0,0 168x20)
+   52.279                         NCNotificationListView a=1.00 (10,468 355x0)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   52.279                             UIView a=1.00 (0,0 3x36)
+   52.279                         NCNotificationListView a=1.00 (10,477 355x0)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   52.279                             UIView a=1.00 (0,0 3x36)
+   52.279                         NCNotificationListView a=1.00 (10,477 355x0)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   52.279                             UIView a=1.00 (0,0 3x36)
+   52.279                         NCNotificationListView a=1.00 (10,477 355x0)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   52.279                             UIView a=1.00 (0,0 3x36)
+   52.279                         NCNotificationListView a=1.00 (10,477 355x0)
+   52.279                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   52.279                             UIView a=1.00 (0,0 3x36)
+   52.279                         UIStackView a=1.00 (0,0 375x0) <CSNotificationAdjunctListViewController>
+   52.279                         _UIScrollViewScrollIndicator a=0.00 (369,-83 3x600)
+   52.279                           UIView a=1.00 (0,0 3x600)
+   52.280               CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController> [aodx.hide]
+   52.280                 CSStatusTextView a=1.00 (35,785 305x0) <CSStatusTextViewController>
+   52.280             CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> [aodx.hide]
+   52.280               CSQuickActionsButton a=1.00 (261,694 86x86)
+   52.280                 UIView a=1.00 (18,18 50x50)
+   52.280                   UIVisualEffectView a=1.00 (0,0 50x50)
+   52.280                     _UIVisualEffectBackdropView a=1.00 (0,0 50x50)
+   52.280                     _UIVisualEffectSubview a=0.12 (0,0 50x50)
+   52.280                     _UIVisualEffectContentView a=1.00 (0,0 50x50)
+   52.280                       UIView a=0.00 (0,0 50x50)
+   52.280                   UIImageView a=1.00 (10,10 30x30)
+   52.280             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x812) [aodx.hide]
+   52.280             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+   52.280               CSTeachableMomentsContainerView a=1.00 (0,0 375x812) <CSTeachableMomentsContainerViewController>
+   52.280                 UIView a=0.00 (0,0 375x812)
+   52.280                   SBUILegibilityLabel a=1.00 (128,784 120x17)
+   52.280                     UILabel a=1.00 HIDDEN (0,0 120x17)
+   52.280                     SBUILegibilityView a=1.00 (0,0 120x17)
+   52.280                       SBUILegibilityShadowView a=1.00 (-12,-12 144x41)
+   52.280                         UIImageView a=1.00 (0,0 144x41)
+   52.280                       SBUILegibilityContainerView a=1.00 (0,0 120x17)
+   52.280                         UIImageView a=1.00 (0,0 120x17)
+   52.280                 UIView a=1.00 (128,751 120x17)
+   52.280                 UIView a=1.00 (0,0 375x812)
+   52.280                   CSPropertyAnimatingTouchPassThroughView a=0.50 (302,36 46x2)
+   52.280                     UIView a=1.00 (0,0 46x2)
+   52.280                   UIView a=1.00 (302,64 46x2)
+   52.280                   UIView a=0.00 (0,0 375x812)
+   52.280                     UIImageView a=1.00 (317,36 17x19)
+   52.280                 CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+   52.280                   UIView a=1.00 (0,0 375x812)
+   52.280                     UIView a=1.00 (0,0 375x812)
+   52.280                       CSHomeAffordanceView a=1.00 (121,799 134x5)
+   52.280                         MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5)
+   52.280                         CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5)
+   52.280                         MTStaticColorPillView a=1.00 (0,0 134x5)
+   52.280               CSPropertyAnimatingTouchPassThroughView a=1.00 (56,19 262x88)
+   52.281                 CSCoverSheetViewBase a=1.00 (0,0 375x126) <CSProudLockViewController>
+   52.281                   SBUIProudLockIconView a=0.00 (0,0 375x126) <SBUIProudLockContainerViewController>
+   52.281                     UIView a=1.00 (0,0 375x126)
+   52.281                       BSUICAPackageView a=1.00 (182,54 12x17)
+   52.281                     SBUIFaceIDCoachingView a=0.00 HIDDEN (39,44 322x40)
+   52.281                       UIMorphingLabel a=1.00 (0,0 322x40)
+   52.281                         UIView a=1.00 (0,0 322x40)
+   52.281       UIView a=0.00 (0,0 96x30) [aodx.hide]
+   52.281         _UIBackdropView a=1.00 (0,0 96x30)
+   52.281           _UIBackdropEffectView a=1.00 (0,0 96x30)
+   52.281           UIView a=1.00 HIDDEN (0,0 96x30)
+   52.281         UIImageView a=1.00 (0,-0 22x5)
+   52.281   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+   52.281   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+   52.281   cửa sổ SBRootSceneWindow mức 0 a=1.00
+   52.281   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   52.281   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   52.281   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   52.281   cửa sổ _SBWallpaperSecureWindow mức 1035 a=1.00
+   52.281   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+   52.281   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+   52.281   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00
+   52.281   cửa sổ AODWindow mức 99999 a=1.00
+   52.281   cửa sổ SBCoverSheetWindow mức 100000 a=1.00
+   52.282   --- chụp 4-aod-tu-khoa
+   55.334   == nút Home khi AOD đang hiện: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   55.334   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   55.334   @@@@ NÚT HOME (nút Home khi AOD đang hiện)
+   55.352   nguồn: thả
+   55.699   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   55.967         TẤM NỀN nối
+   55.968         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   55.970   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   55.984         TẤM NỀN nối
+   56.455         TẤM NỀN nối
+   58.646   == sau nút Home: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   58.646   --- chụp 5-sau-nut-home
+   60.693   --- nhờ máy chủ: push
+   64.760   == có thông báo: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   64.761   --- chụp 6-thong-bao
+   73.161   == tắt khi có thông báo: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   73.161   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   73.161   @@@@ NÚT NGUỒN (tắt khi có thông báo)
+   73.172   nguồn: giữ máy thức
+   73.218         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=2602567754)
+   73.236   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   73.428         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.432         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.433         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.438         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.915         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.921         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4294967291)
+   73.930         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.350 x0=1 x1=1 x2=8447)
+   73.962   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   74.159         TẤM NỀN nối
+   74.159         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=206159675411)
+   75.127         TẤM NỀN nối
+   75.414         TẤM NỀN nối
+   77.365   == AOD có thông báo: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   77.366   --- chụp 7-aod-thong-bao
+   79.424   == mở máy: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   79.425   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   79.425   @@@@ NÚT NGUỒN (mở máy)
+   79.448   nguồn: thả
+   79.790   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   79.871         TẤM NỀN nối
+   79.872         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   79.872   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   79.890         TẤM NỀN nối
+   80.453         TẤM NỀN nối
+   82.636   @@@@ mở khóa
+   86.151   --- nhờ máy chủ: app
+   96.298   == trong ứng dụng: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   96.298   --- chụp 8-ung-dung
+   96.346   đổi kiểu chữ đồng hồ: <_UILegibilitySettings: 0x600003e617a0; style: '_UILegibilityStyleDarkContentWithLightShadow' primaryColor: 'UIExtendedGrayColorSpace 0 1' secondaryColor: 'UIExtendedGrayColorSpace 0 0.45' shadowColor: 'UIExtendedGrayColorSpace 1 1' contentColor: '(null)'>
+   98.435   == khóa từ trong ứng dụng, đồng hồ kiểu chữ tối: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   98.436   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=1050
+   98.436   @@@@ NÚT NGUỒN (khóa từ trong ứng dụng, đồng hồ kiểu chữ tối)
+   98.474   nguồn: giữ máy thức
+   98.521         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=2944403531)
+   98.556   ~ AOD=1 khóa=0 bật=0 cửa sổ khóa ẩn=1 mức=1050
+   98.556         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   98.557         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.564         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.565         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.579         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.626         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.626         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.685         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.685         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.709         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.710         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.857         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.857         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   98.880         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.316         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.500 x0=1 x1=1 x2=4294967291)
+  101.535         TẤM NỀN nối
+  101.535         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+  101.972   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050
+  102.217         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4294967291)
+  102.782   ######## AOD sau khi khóa từ ứng dụng
+  102.782   == AOD sau khi khóa từ ứng dụng: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+  102.782   SBCoverSheetWindow a=1.00 (0,0 375x812) [aodx.zoom,aodx.show]
+  102.782     SBFTouchPassThroughView a=1.00 (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> [aodx.show]
+  102.782       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x812) [aodx.hide]
+  102.782         SBFTouchPassThroughView a=1.00 (0,812 375x812)
+  102.782         SBFTouchPassThroughView a=1.00 (0,0 375x812)
+  102.783           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x812)
+  102.783       SBCoverSheetPositionView a=1.00 (0,0 375x812) [aodx.show]
+  102.783         SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+  102.783           CSCoverSheetView a=1.00 (0,0 375x812) <CSCoverSheetViewController> [aodx.show]
+  102.783             SBUIBackgroundView a=1.00 (0,0 375x812) [aodx.hide]
+  102.783               UIView a=0.00 HIDDEN (0,0 375x812)
+  102.783               UIView a=0.00 HIDDEN (0,0 375x812)
+  102.783               UIView a=1.00 (0,0 375x812)
+  102.783               UIView a=1.00 (0,0 375x812)
+  102.783               BSUIBackdropView a=1.00 HIDDEN (0,0 375x812)
+  102.783               MTMaterialView a=0.00 (0,0 375x812)
+  102.783               UIView a=0.00 (0,0 375x812)
+  102.783               UIView a=1.00 (0,0 375x812)
+  102.783             SBFStatusBarLegibilityView a=1.00 (0,0 375x812) [aodx.hide]
+  102.783               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+  102.783             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.show]
+  102.783               UIVisualEffectView a=1.00 (0,0 375x812) [aodx.hide]
+  102.783                 _UIVisualEffectBackdropView a=1.00 (0,0 375x812)
+  102.783               UIView a=1.00 (0,0 375x812) [aodx.show]
+  102.783                 SBFLockScreenDateView a=1.00 (0,0 375x812) <SBFLockScreenDateViewController> [aodx.show]
+  102.783                   CSProminentDisplayView a=1.00 (0,0 375x812) <CSProminentDisplayViewController> [aodx.show]
+  102.783                     UIView a=1.00 (0,0 375x812) [SBFLockScreenDateViewControllerProminentBackgroundMatchMoveAnimation]
+  102.784                       BSUIVibrancyShadowView a=1.00 (0,0 375x812)
+  102.784                     BSUIVibrancyEffectView a=1.00 (24,82 327x212) [aodx.show]
+  102.784                       UIView a=0.00 (0,0 327x212)
+  102.784                         CSProminentTimeView a=1.00 (0,23 327x119) [aodx.show]
+  102.784                           _UIAnimatingLabel a=1.00 (74,0 180x119)
+  102.784                         CSProminentSubtitleDateView a=1.00 (0,0 327x36) [aodx.show]
+  102.784                           _UIAnimatingLabel a=1.00 (53,5 221x26)
+  102.784                         CSProminentEmptyElementView a=1.00 (0,140 327x72)
+  102.784                           CSCoverSheetViewBase a=1.00 (0,0 327x72) <CSComplicationContainerViewController>
+  102.784                       BSUIVibrancyBackdropView a=1.00 (0,0 327x212)
+  102.784                       BSUIVibrancyAnimatingPortalView a=1.00 (0,0 327x212)
+  102.784               SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+  102.784                 PBUIPosterFloatingLayerReplica a=1.00 (0,0 375x812)
+  102.784                   _UIPortalView a=1.00 (0,0 375x812)
+  102.784               CSScrollView a=1.00 (0,0 375x812) [aodx.show]
+  102.784                 _UIScrollViewScrollIndicator a=0.00 (369,47 3x746) [aodx.hide]
+  102.784                   UIView a=1.00 (0,0 3x746)
+  102.784                 CSMainPageView a=1.00 (0,0 375x812) <CSMainPageContentViewController> [aodx.show]
+  102.784                   CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSCombinedListViewController>
+  102.784                     NCMaterialDisplayingCaptureOnlyViewControllerView a=1.00 (0,0 375x812) <NCMaterialDisplayingCaptureOnlyViewController>
+  102.784                       MTMaterialView a=1.00 (0,0 375x812)
+  102.784                     UIView a=1.00 (0,0 375x812) <NCNotificationStructuredListViewController>
+  102.784                       NCNotificationListView a=1.00 (0,0 375x812)
+  102.784                         NCNotificationListView a=1.00 (10,477 355x136)
+  102.784                           NCNotificationListView a=0.00 (34,-66 287x65)
+  102.784                             _UIScrollViewScrollIndicator a=0.00 (349,4 3x42)
+  102.784                               UIView a=1.00 (0,0 3x42)
+  102.784                             NCNotificationListCell a=1.00 (0,0 355x79)
+  102.784                               UIView a=1.00 (0,0 355x79)
+  102.785                                 NCDimmableView a=1.00 (0,0 355x79) <CSNotificationViewController>
+  102.785                                   UIView a=1.00 (0,0 355x79)
+  102.785                                     NCNotificationShortLookView a=1.00 (0,0 355x79)
+  102.785                                       PLPlatterView a=1.00 (0,0 355x79)
+  102.785                           _UIScrollViewScrollIndicator a=0.00 (349,3 3x99)
+  102.785                             UIView a=1.00 (0,0 3x99)
+  102.785                           NCNotificationListSectionRevealHintView a=0.00 (142,40 71x20)
+  102.785                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+  102.785                               UILabel a=1.00 HIDDEN (0,0 168x20)
+  102.785                               SBUILegibilityView a=1.00 (0,0 168x20)
+  102.785                                 SBUILegibilityShadowView a=1.00 (-12,-12 192x44)
+  102.785                                   UIImageView a=1.00 (0,0 192x44)
+  102.785                                 SBUILegibilityContainerView a=1.00 (0,0 168x20)
+  102.785                                   UIImageView a=1.00 (0,0 168x20)
+  102.785                           NCNotificationListSectionHeaderView a=0.00 (0,-130 355x56)
+  102.785                             NCNotificationListHeaderTitleView a=1.00 (10,14 227x34)
+  102.785                               SBUILegibilityLabel a=1.00 (0,0 227x34)
+  102.785                                 UILabel a=1.00 HIDDEN (0,0 227x34)
+  102.785                                 SBUILegibilityView a=1.00 (0,0 227x34)
+  102.785                                   SBUILegibilityShadowView a=1.00 (-12,-12 251x58)
+  102.785                                     UIImageView a=1.00 (0,0 251x58)
+  102.785                                   SBUILegibilityContainerView a=1.00 (0,0 227x34)
+  102.785                                     UIImageView a=1.00 (0,0 227x34)
+  102.785                             NCToggleControl a=1.00 (299,14 56x34)
+  102.785                               MTMaterialView a=1.00 (22,0 34x34)
+  102.785                               UIImageView a=1.00 (33,11 12x12)
+  102.785                               UILabel a=0.00 (0,0 56x34)
+  102.785                         NCNotificationListView a=1.00 (10,468 355x0)
+  102.785                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+  102.785                             UIView a=1.00 (0,0 3x36)
+  102.785                         NCNotificationListView a=1.00 (10,477 355x0)
+  102.785                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+  102.785                             UIView a=1.00 (0,0 3x36)
+  102.786                         NCNotificationListView a=1.00 (10,477 355x0)
+  102.786                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+  102.786                             UIView a=1.00 (0,0 3x36)
+  102.786                         NCNotificationListView a=1.00 (10,477 355x0)
+  102.786                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+  102.786                             UIView a=1.00 (0,0 3x36)
+  102.786                         NCNotificationListView a=1.00 (10,477 355x0)
+  102.786                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+  102.786                             UIView a=1.00 (0,0 3x36)
+  102.786                         UIStackView a=1.00 (0,0 375x0) <CSNotificationAdjunctListViewController>
+  102.786                         _UIScrollViewScrollIndicator a=0.00 (369,-79 3x599)
+  102.786                           UIView a=1.00 (0,0 3x599)
+  102.786               CSFixedFooterView a=1.00 (0,0 375x812) <CSFixedFooterViewController> [aodx.hide]
+  102.786                 CSStatusTextView a=1.00 (35,785 305x0) <CSStatusTextViewController>
+  102.786             CSQuickActionsView a=1.00 (0,0 375x812) <CSQuickActionsViewController> [aodx.hide]
+  102.786               CSQuickActionsButton a=1.00 (261,694 86x86)
+  102.786                 UIView a=1.00 (18,18 50x50)
+  102.786                   UIVisualEffectView a=1.00 (0,0 50x50)
+  102.786                     _UIVisualEffectBackdropView a=1.00 (0,0 50x50)
+  102.786                     _UIVisualEffectSubview a=0.12 (0,0 50x50)
+  102.786                     _UIVisualEffectContentView a=1.00 (0,0 50x50)
+  102.786                       UIView a=0.00 (0,0 50x50)
+  102.786                   UIImageView a=1.00 (10,10 30x30)
+  102.786             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x812) [aodx.hide]
+  102.786             SBFTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+  102.786               CSTeachableMomentsContainerView a=1.00 (0,0 375x812) <CSTeachableMomentsContainerViewController>
+  102.786                 UIView a=0.00 (0,0 375x812)
+  102.786                   SBUILegibilityLabel a=1.00 (128,784 120x17)
+  102.786                     UILabel a=1.00 HIDDEN (0,0 120x17)
+  102.786                     SBUILegibilityView a=1.00 (0,0 120x17)
+  102.786                       SBUILegibilityShadowView a=1.00 (-12,-12 144x41)
+  102.786                         UIImageView a=1.00 (0,0 144x41)
+  102.786                       SBUILegibilityContainerView a=1.00 (0,0 120x17)
+  102.786                         UIImageView a=1.00 (0,0 120x17)
+  102.787                 UIView a=1.00 (128,751 120x17)
+  102.787                 UIView a=1.00 (0,0 375x812)
+  102.787                   CSPropertyAnimatingTouchPassThroughView a=0.50 (302,36 46x2)
+  102.787                     UIView a=1.00 (0,0 46x2)
+  102.787                   UIView a=1.00 (302,64 46x2)
+  102.787                   UIView a=0.00 (0,0 375x812)
+  102.787                     UIImageView a=1.00 (317,36 17x19)
+  102.787                 CSCoverSheetViewBase a=1.00 (0,0 375x812) <CSHomeAffordanceViewController>
+  102.787                   UIView a=1.00 (0,0 375x812)
+  102.787                     UIView a=1.00 (0,0 375x812)
+  102.787                       CSHomeAffordanceView a=1.00 (121,799 134x5)
+  102.787                         MTLumaDodgePillView a=0.00 HIDDEN (0,0 134x5)
+  102.787                         CSAlwaysOnHomeAffordancePillView a=0.00 HIDDEN (0,0 134x5)
+  102.787                         MTStaticColorPillView a=1.00 (0,0 134x5)
+  102.787               CSPropertyAnimatingTouchPassThroughView a=1.00 (0,0 375x126)
+  102.787                 CSCoverSheetViewBase a=1.00 (0,0 375x126) <CSProudLockViewController>
+  102.787                   SBUIProudLockIconView a=0.00 (0,0 375x126) <SBUIProudLockContainerViewController>
+  102.787                     UIView a=1.00 (0,0 375x126)
+  102.787                       BSUICAPackageView a=1.00 (182,54 12x17)
+  102.787                     SBUIFaceIDCoachingView a=0.00 HIDDEN (39,44 322x40)
+  102.787                       UIMorphingLabel a=1.00 (0,0 322x40)
+  102.787                         UIView a=1.00 (0,0 322x40)
+  102.787             CSPropertyAnimatingTouchPassThroughView a=1.00 (0,0 375x812) [aodx.hide]
+  102.787       UIView a=0.00 (0,0 96x30) [aodx.hide]
+  102.787         _UIBackdropView a=1.00 (0,0 96x30)
+  102.787           _UIBackdropEffectView a=1.00 (0,0 96x30)
+  102.787           UIView a=1.00 HIDDEN (0,0 96x30)
+  102.787         UIImageView a=1.00 (0,-0 22x5)
+  102.788   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+  102.788   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+  102.788   cửa sổ SBRootSceneWindow mức 0 a=1.00
+  102.788   cửa sổ UITextEffectsWindow mức 10 a=1.00
+  102.788   cửa sổ UITextEffectsWindow mức 10 a=1.00
+  102.788   cửa sổ UITextEffectsWindow mức 10 a=1.00
+  102.788   cửa sổ _SBWallpaperSecureWindow mức 1035 a=1.00
+  102.788   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+  102.788   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+  102.788   cửa sổ SBRecordingIndicatorWindow mức 1125 a=1.00
+  102.788   cửa sổ AODWindow mức 99999 a=1.00
+  102.788   cửa sổ SBCoverSheetWindow mức 100000 a=1.00
+  102.789   --- chụp 9-aod-chu-toi
+  103.439         TẤM NỀN nối
+  104.839   == mở máy: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+  104.839   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+  104.839   @@@@ NÚT NGUỒN (mở máy)
+  104.874   nguồn: thả
+  105.454   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+  105.494         TẤM NỀN nối
+  105.494         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+  105.520         TẤM NỀN nối
+  105.913         TẤM NỀN nối
+  108.332   == sáng lại: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+  108.332   --- chụp a-chu-tra-lai
+  181.749   == sau hơn một phút: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+  181.749   --- chụp b-sau-mot-phut
+  183.775   hết
