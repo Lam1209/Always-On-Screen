@@ -1,0 +1,700 @@
+2026-12-28 16:37:09.050 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <CSMainPageContentViewController: 0x15505d200> - Sending event <CSEvent: 0x6000034f0880; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:09.050 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <SBDashBoardCameraPageViewController: 0x15603a600> - Sending event <CSEvent: 0x6000034f0880; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:09.051 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:09.051 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] Animating the date view to _finalTimeAlpha: 1.00
+2026-12-28 16:37:09.052 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:StatusBarish] [SBScreenWakeAnimationController] _startFadeAnimationsForFadeIn: setting status bar alpha: 1.000000
+2026-12-28 16:37:09.054 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:09.054 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:09.058 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:09.058 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:09.060 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES skipping callback because:(animatingWallpaper) (cleanupTarget:NO)
+2026-12-28 16:37:09.097 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ae1a70> {
+    duration = SystemWake;
+    duration = SystemWake;
+2026-12-28 16:37:09.097 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] desc:0x600003ae2130 duration is SystemWake; setting totalInterval to 10; setting timerMode to Inherit
+2026-12-28 16:37:09.261 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES skipping callback because:(animatingWallpaper) (cleanupTarget:YES)
+2026-12-28 16:37:09.329 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:09.715 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES invoking callback (cleanupTarget:YES)
+2026-12-28 16:37:09.715 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  invoking _wakeCompletionBlock reason:animation complete
+2026-12-28 16:37:09.715 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  inside _wakeCompletionBlock
+2026-12-28 16:37:09.716 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000349b560; type: ScreenFadeCompleted; consumable: NO; stateless: YES>
+2026-12-28 16:37:09.716 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.313 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 16:37:12.314 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 16:37:12.314 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Starting animated dismissal
+2026-12-28 16:37:12.317 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _prepareForDismissalTransition
+2026-12-28 16:37:12.317 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Disabling idle timer for reason: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:12.317 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4210> {
+2026-12-28 16:37:12.317 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4210> {
+2026-12-28 16:37:12.317 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4210> {
+2026-12-28 16:37:12.317 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4210> {
+2026-12-28 16:37:12.318 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b06160> {
+2026-12-28 16:37:12.319 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Adding pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:12.320 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Acquiring asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 1
+2026-12-28 16:37:12.321 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000349a2a0; type: WillDisappear; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.321 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.327 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ae5320> {
+2026-12-28 16:37:12.328 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600003b4cf90; suspendProximitySensor: NO; suspendMultitouch: NO; pocketTouchesExpected: YES; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000209d7c0; reason: expect
+2026-12-28 16:37:12.328 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:invalid) to: <none> source:<unspecified>
+2026-12-28 16:37:12.329 I  SpringBoard[13993:aa11] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600003be75a0; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 16:37:12.332 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ae7f90> {
+2026-12-28 16:37:12.333 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035434c0; type: Unlock; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.333 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.334 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] Restoring Home screen icons for UI unlock
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:12.379 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Adding wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003a839f0; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition> 
+[15] <_SBWWallpaperViewControllerAssertion: 0x600003a839f0; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition>
+2026-12-28 16:37:12.379 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:12.379 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:12.380 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035422c0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.380 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:12.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:12.396 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Preparing for icon animation
+2026-12-28 16:37:12.396 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 init
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a8200; frame: {{201, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b080; nodeID: com.apple.Passbook; bundleID: com.apple.Passbook>; location: SBIconLocationRoot; pauseReasons: o
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15488ba00; frame: {{27, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7ba0; nodeID: 5AC0B0BB-E36A-49AD-8612-F7C4DAEE10C4; gridSizeClass: small; widget: com.apple.Maps.Ge
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154884000; frame: {{288, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b480; nodeID: com.apple.news; bundleID: com.apple.news>; location: SBIconLocationRoot; pauseReasons: occluded>
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bb800; frame: {{114, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b380; nodeID: com.apple.Health; bundleID: com.apple.Health>; location: SBIconLocationRoot; pauseReasons: occlu
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154864000; frame: {{27, 206}, {60, 74}}; icon: <SBHCalendarApplicationIcon: 0x6000007b7690; nodeID: com.apple.mobilecal; bundleID: com.apple.mobilecal>; location: SBIconLocationRoot; pause
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a6600; frame: {{288, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85300; nodeID: com.apple.Preferences; bundleID: com.apple.Preferences>; location: SBIconLocationRoot; pauseReas
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560b1600; frame: {{201, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85400; nodeID: com.apple.reminders; bundleID: com.apple.reminders>; location: SBIconLocationRoot; pauseReasons:
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15489fc00; frame: {{200, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7c30; nodeID: 4AD55784-5BE9-46F8-BF29-BFA1F261B17F; gridSizeClass: small; widget: com.apple.mobile
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154862e00; frame: {{27, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b500; nodeID: com.apple.Maps; bundleID: com.apple.Maps>; location: SBIconLocationRoot; pauseReasons: occluded>,
+2026-12-28 16:37:12.398 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bca00; frame: {{114, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b80800; nodeID: com.apple.mobileslideshow; bundleID: com.apple.mobileslideshow>; location: SBIconLocationRoot; p
+2026-12-28 16:37:12.399 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] set icon animator fraction: 1.00
+2026-12-28 16:37:12.399 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionModelValue:		1.00	labelAlpha: 0.000000
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a8200; frame: {{201, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b080; nodeID: com.apple.Passbook; bundleID: com.apple.Passbook>; location: SBIconLocationRoot; pauseReasons: o
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15488ba00; frame: {{27, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7ba0; nodeID: 5AC0B0BB-E36A-49AD-8612-F7C4DAEE10C4; gridSizeClass: small; widget: com.apple.Maps.Ge
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154884000; frame: {{288, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b480; nodeID: com.apple.news; bundleID: com.apple.news>; location: SBIconLocationRoot; pauseReasons: occluded>
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bb800; frame: {{114, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b380; nodeID: com.apple.Health; bundleID: com.apple.Health>; location: SBIconLocationRoot; pauseReasons: occlu
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154864000; frame: {{27, 206}, {60, 74}}; icon: <SBHCalendarApplicationIcon: 0x6000007b7690; nodeID: com.apple.mobilecal; bundleID: com.apple.mobilecal>; location: SBIconLocationRoot; pause
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a6600; frame: {{288, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85300; nodeID: com.apple.Preferences; bundleID: com.apple.Preferences>; location: SBIconLocationRoot; pauseReas
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560b1600; frame: {{201, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85400; nodeID: com.apple.reminders; bundleID: com.apple.reminders>; location: SBIconLocationRoot; pauseReasons:
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15489fc00; frame: {{200, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7c30; nodeID: 4AD55784-5BE9-46F8-BF29-BFA1F261B17F; gridSizeClass: small; widget: com.apple.mobile
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154862e00; frame: {{27, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b500; nodeID: com.apple.Maps; bundleID: com.apple.Maps>; location: SBIconLocationRoot; pauseReasons: occluded>,
+2026-12-28 16:37:12.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bca00; frame: {{114, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b80800; nodeID: com.apple.mobileslideshow; bundleID: com.apple.mobileslideshow>; location: SBIconLocationRoot; p
+2026-12-28 16:37:12.400 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] set icon animator fraction: 1.00
+2026-12-28 16:37:12.401 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionModelValue:		1.00	labelAlpha: 0.000000
+2026-12-28 16:37:12.401 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Creating completion group for icon animation: 0x600001618230
+2026-12-28 16:37:12.401 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _beginTransitionFromAppeared: YES
+2026-12-28 16:37:12.402 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:12.403 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:12.403 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000354ed40; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.404 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.405 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ZStack] SBFZStackParticipantIdentifierCoverSheet requested update preferences for reason: relinquishing home gesture ownership
+2026-12-28 16:37:12.405 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:12.406 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:12.406 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:12.407 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x600002071140; idleTimerDuration: Unlocked; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Viscous; notificationBehavior: Inherit; restricte
+2026-12-28 16:37:12.407 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000354a140; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.408 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+2026-12-28 16:37:12.408 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Start Animation 6957 to dismissed
+2026-12-28 16:37:12.409 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Assigning gesture velocity: -0.00 to property with existing velocity: 0.00
+2026-12-28 16:37:12.409 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.00, 0.00, NO
+2026-12-28 16:37:12.409 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 16:37:12.409 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 16:37:12.410 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock Group Enter 1
+2026-12-28 16:37:12.410 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Entering completion group 0x600001618230 for icon animation
+2026-12-28 16:37:12.410 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Scheduling completion block 0x600001e85730 for icon animation
+2026-12-28 16:37:12.410 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a8200; frame: {{201, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b080; nodeID: com.apple.Passbook; bundleID: com.apple.Passbook>; location: SBIconLocationRoot; pauseReasons: o
+2026-12-28 16:37:12.410 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15488ba00; frame: {{27, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7ba0; nodeID: 5AC0B0BB-E36A-49AD-8612-F7C4DAEE10C4; gridSizeClass: small; widget: com.apple.Maps.Ge
+2026-12-28 16:37:12.410 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154884000; frame: {{288, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b480; nodeID: com.apple.news; bundleID: com.apple.news>; location: SBIconLocationRoot; pauseReasons: occluded>
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bb800; frame: {{114, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b380; nodeID: com.apple.Health; bundleID: com.apple.Health>; location: SBIconLocationRoot; pauseReasons: occlu
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154864000; frame: {{27, 206}, {60, 74}}; icon: <SBHCalendarApplicationIcon: 0x6000007b7690; nodeID: com.apple.mobilecal; bundleID: com.apple.mobilecal>; location: SBIconLocationRoot; pause
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a6600; frame: {{288, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85300; nodeID: com.apple.Preferences; bundleID: com.apple.Preferences>; location: SBIconLocationRoot; pauseReas
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560b1600; frame: {{201, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85400; nodeID: com.apple.reminders; bundleID: com.apple.reminders>; location: SBIconLocationRoot; pauseReasons:
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15489fc00; frame: {{200, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7c30; nodeID: 4AD55784-5BE9-46F8-BF29-BFA1F261B17F; gridSizeClass: small; widget: com.apple.mobile
+2026-12-28 16:37:12.411 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154862e00; frame: {{27, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b500; nodeID: com.apple.Maps; bundleID: com.apple.Maps>; location: SBIconLocationRoot; pauseReasons: occluded>,
+2026-12-28 16:37:12.412 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bca00; frame: {{114, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b80800; nodeID: com.apple.mobileslideshow; bundleID: com.apple.mobileslideshow>; location: SBIconLocationRoot; p
+2026-12-28 16:37:12.412 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] set icon animator fraction: 0.00
+2026-12-28 16:37:12.412 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionModelValue:		0.00	labelAlpha: 1.000000
+2026-12-28 16:37:12.458 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 forPresentationValue: true
+2026-12-28 16:37:12.458 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	1.00	labelAlpha: 0.000000
+2026-12-28 16:37:12.468 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.02 catchup: 1.00 adjustedProgress: 0.02 forPresentationValue: true
+2026-12-28 16:37:12.468 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.99	labelAlpha: 0.000000
+2026-12-28 16:37:12.486 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.09 catchup: 1.00 adjustedProgress: 0.09 forPresentationValue: true
+2026-12-28 16:37:12.486 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.96	labelAlpha: 0.000000
+2026-12-28 16:37:12.501 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.19 catchup: 1.00 adjustedProgress: 0.19 forPresentationValue: true
+2026-12-28 16:37:12.501 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.90	labelAlpha: 0.000000
+2026-12-28 16:37:12.503 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ad9470> {
+2026-12-28 16:37:12.517 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.29 catchup: 1.00 adjustedProgress: 0.29 forPresentationValue: true
+2026-12-28 16:37:12.518 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.84	labelAlpha: 0.000000
+2026-12-28 16:37:12.534 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.40 catchup: 1.00 adjustedProgress: 0.40 forPresentationValue: true
+2026-12-28 16:37:12.534 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.77	labelAlpha: 0.000000
+2026-12-28 16:37:12.550 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.50 catchup: 1.00 adjustedProgress: 0.50 forPresentationValue: true
+2026-12-28 16:37:12.550 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.70	labelAlpha: 0.000000
+2026-12-28 16:37:12.567 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.58 catchup: 1.00 adjustedProgress: 0.58 forPresentationValue: true
+2026-12-28 16:37:12.567 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.63	labelAlpha: 0.000000
+2026-12-28 16:37:12.584 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.66 catchup: 1.00 adjustedProgress: 0.66 forPresentationValue: true
+2026-12-28 16:37:12.584 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.56	labelAlpha: 0.000000
+2026-12-28 16:37:12.601 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.72 catchup: 1.00 adjustedProgress: 0.72 forPresentationValue: true
+2026-12-28 16:37:12.601 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.50	labelAlpha: 0.000000
+2026-12-28 16:37:12.619 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.78 catchup: 1.00 adjustedProgress: 0.78 forPresentationValue: true
+2026-12-28 16:37:12.619 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.44	labelAlpha: 0.000000
+2026-12-28 16:37:12.635 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.82 catchup: 1.00 adjustedProgress: 0.82 forPresentationValue: true
+2026-12-28 16:37:12.635 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.38	labelAlpha: 0.000000
+2026-12-28 16:37:12.651 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.86 catchup: 1.00 adjustedProgress: 0.86 forPresentationValue: true
+2026-12-28 16:37:12.651 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.33	labelAlpha: 0.000000
+2026-12-28 16:37:12.668 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.89 catchup: 1.00 adjustedProgress: 0.89 forPresentationValue: true
+2026-12-28 16:37:12.668 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.29	labelAlpha: 0.000000
+2026-12-28 16:37:12.684 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.91 catchup: 1.00 adjustedProgress: 0.91 forPresentationValue: true
+2026-12-28 16:37:12.684 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.25	labelAlpha: 0.000000
+2026-12-28 16:37:12.686 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:12.687 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:12.687 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003508c20; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:12.688 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:12.692 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:12.692 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:12.701 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.93 catchup: 1.00 adjustedProgress: 0.93 forPresentationValue: true
+2026-12-28 16:37:12.701 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.22	labelAlpha: 0.000000
+2026-12-28 16:37:12.717 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.95 catchup: 1.00 adjustedProgress: 0.95 forPresentationValue: true
+2026-12-28 16:37:12.717 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.18	labelAlpha: 0.011250
+2026-12-28 16:37:12.734 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.96 catchup: 1.00 adjustedProgress: 0.96 forPresentationValue: true
+2026-12-28 16:37:12.734 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.16	labelAlpha: 0.090033
+2026-12-28 16:37:12.751 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.97 catchup: 1.00 adjustedProgress: 0.97 forPresentationValue: true
+2026-12-28 16:37:12.751 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.13	labelAlpha: 0.222047
+2026-12-28 16:37:12.767 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 forPresentationValue: true
+2026-12-28 16:37:12.767 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.11	labelAlpha: 0.376455
+2026-12-28 16:37:12.784 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 forPresentationValue: true
+2026-12-28 16:37:12.784 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.10	labelAlpha: 0.525328
+2026-12-28 16:37:12.801 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:12.801 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.08	labelAlpha: 0.651768
+2026-12-28 16:37:12.818 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:12.818 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.07	labelAlpha: 0.750695
+2026-12-28 16:37:12.834 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:12.834 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.06	labelAlpha: 0.824290
+2026-12-28 16:37:12.851 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:12.851 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.05	labelAlpha: 0.877417
+2026-12-28 16:37:12.868 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.868 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.04	labelAlpha: 0.915085
+2026-12-28 16:37:12.884 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.884 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.03	labelAlpha: 0.941495
+2026-12-28 16:37:12.901 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.901 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.03	labelAlpha: 0.959873
+2026-12-28 16:37:12.918 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.918 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.02	labelAlpha: 0.972592
+2026-12-28 16:37:12.934 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.935 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.02	labelAlpha: 0.981354
+2026-12-28 16:37:12.951 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.952 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.02	labelAlpha: 0.987367
+2026-12-28 16:37:12.968 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.968 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.01	labelAlpha: 0.991477
+2026-12-28 16:37:12.984 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:12.985 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.01	labelAlpha: 0.994275
+2026-12-28 16:37:13.001 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:13.001 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.01	labelAlpha: 0.996172
+2026-12-28 16:37:13.017 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:13.017 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:13.018 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.01	labelAlpha: 0.997453
+2026-12-28 16:37:13.018 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ef59d0 Creation
+2026-12-28 16:37:13.018 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ef59d0 Saved
+2026-12-28 16:37:13.034 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.01	labelAlpha: 0.998314
+2026-12-28 16:37:13.051 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.998891
+2026-12-28 16:37:13.068 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999274
+2026-12-28 16:37:13.084 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999529
+2026-12-28 16:37:13.101 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999696
+2026-12-28 16:37:13.118 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999805
+2026-12-28 16:37:13.134 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999876
+2026-12-28 16:37:13.151 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999922
+2026-12-28 16:37:13.168 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999951
+2026-12-28 16:37:13.169 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999957
+2026-12-28 16:37:13.184 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999970
+2026-12-28 16:37:13.201 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999982
+2026-12-28 16:37:13.218 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999989
+2026-12-28 16:37:13.235 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 0.999993
+2026-12-28 16:37:13.251 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 1.000000
+2026-12-28 16:37:13.251 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionPresentationValue:	0.00	labelAlpha: 1.000000
+2026-12-28 16:37:13.886 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Leaving completion group 0x600001618230 for icon animation
+2026-12-28 16:37:13.886 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock Group Leave 0
+2026-12-28 16:37:13.886 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Running completion for icon animation group 0x600001618230
+2026-12-28 16:37:13.886 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Cancelling completion block 0x600001e85730 for icon animation
+2026-12-28 16:37:13.886 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ef59d0 Fired
+2026-12-28 16:37:13.886 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ef59d0 Cancelled
+2026-12-28 16:37:13.886 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x0 Saved
+2026-12-28 16:37:13.886 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Ended Animation 6957 not retargeted -> putting us in a good state for dismissing
+2026-12-28 16:37:13.886 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] cover sheet sliding view controller cleanup dismissal transition
+2026-12-28 16:37:13.887 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] cleaning up cover sheet dismissal transition
+2026-12-28 16:37:13.887 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _cleanupDismissalTransition
+2026-12-28 16:37:13.887 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making CoverSheet Window hidden
+2026-12-28 16:37:13.887 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyWindow] Pop (wasKey=YES, reason=caller requested): <SBCoverSheetWindow: 0x1545b6ae0>
+2026-12-28 16:37:13.890 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyboardFocus] rules: window changed from:0x1545b6ae0 SBCoverSheetWindow to 0x15457e760 SBHomeScreenWindow
+2026-12-28 16:37:13.891 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) will become hidden.
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,
+2026-12-28 16:37:13.895 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Reenabling idle timer as last reason removed: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:13.895 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad9860> {
+2026-12-28 16:37:13.896 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad9860> {
+2026-12-28 16:37:13.896 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad9860> {
+2026-12-28 16:37:13.896 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad9860> {
+2026-12-28 16:37:13.897 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b488d0> {
+2026-12-28 16:37:13.897 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Relinquishing asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 0
+2026-12-28 16:37:13.897 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making Secure App Window hidden
+2026-12-28 16:37:13.897 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Clearing Secure App View Controllers
+2026-12-28 16:37:13.897 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003549960; type: DidDisappear; consumable: NO; stateless: NO>
+2026-12-28 16:37:13.898 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:13.899 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003549960; type: DidDeactivate; consumable: NO; stateless: NO>
+2026-12-28 16:37:13.899 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:13.900 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x6000034f5560; type: Dismiss> fromSender: <CSMainPageContentViewController: 0x15505d200>
+2026-12-28 16:37:13.900 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x6000034f5560; type: Dismiss> fromSender: <SBDashBoardCameraPageViewController: 0x15603a600>
+2026-12-28 16:37:13.901 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:CSActiveBehavior]
+2026-12-28 16:37:13.901 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: CSActiveBehavior
+2026-12-28 16:37:13.901 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] DashBoard switching to CSCoverSheetParticipantStateInactive
+2026-12-28 16:37:13.901 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 16:37:13.901 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Removing wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003a839f0; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition
+2026-12-28 16:37:13.901 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Converting locked alerts to unlocked alerts.
+2026-12-28 16:37:13.901 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SpringBoard reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003ad8150> {
+2026-12-28 16:37:13.901 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SpringBoard reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003ad8150> {
+2026-12-28 16:37:13.901 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SpringBoard reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003ad8150> {
+2026-12-28 16:37:13.901 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003ad9c50> {
+2026-12-28 16:37:13.901 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:13.903 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _endTransitionToAppeared: NO
+2026-12-28 16:37:14.206 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Cleaning up icon animator for icon animation group 0x0
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a8200; frame: {{201, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b080; nodeID: com.apple.Passbook; bundleID: com.apple.Passbook>; location: SBIconLocationRoot>, viewCenter: (3
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15488ba00; frame: {{27, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7ba0; nodeID: 5AC0B0BB-E36A-49AD-8612-F7C4DAEE10C4; gridSizeClass: small; widget: com.apple.Maps.Ge
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154884000; frame: {{288, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b480; nodeID: com.apple.news; bundleID: com.apple.news>; location: SBIconLocationRoot>, viewCenter: (4.00, 3.0
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bb800; frame: {{114, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b380; nodeID: com.apple.Health; bundleID: com.apple.Health>; location: SBIconLocationRoot>, viewCenter: (2.00,
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154864000; frame: {{27, 206}, {60, 74}}; icon: <SBHCalendarApplicationIcon: 0x6000007b7690; nodeID: com.apple.mobilecal; bundleID: com.apple.mobilecal>; location: SBIconLocationRoot>, view
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1548a6600; frame: {{288, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85300; nodeID: com.apple.Preferences; bundleID: com.apple.Preferences>; location: SBIconLocationRoot>, viewCent
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560b1600; frame: {{201, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b85400; nodeID: com.apple.reminders; bundleID: com.apple.reminders>; location: SBIconLocationRoot>, viewCenter: 
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x15489fc00; frame: {{200, 30.000000000000004}, {148, 162}}; icon: <SBWidgetIcon: 0x6000007b7c30; nodeID: 4AD55784-5BE9-46F8-BF29-BFA1F261B17F; gridSizeClass: small; widget: com.apple.mobile
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x154862e00; frame: {{27, 294}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b8b500; nodeID: com.apple.Maps; bundleID: com.apple.Maps>; location: SBIconLocationRoot>, viewCenter: (1.00, 4.00
+2026-12-28 16:37:14.207 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] extraView: <SBIconView: 0x1560bca00; frame: {{114, 206}, {60, 74}}; icon: <SBApplicationIcon: 0x600001b80800; nodeID: com.apple.mobileslideshow; bundleID: com.apple.mobileslideshow>; location: SBIconLocationRoot>, 
+2026-12-28 16:37:14.207 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] set icon animator fraction: 0.00
+2026-12-28 16:37:14.207 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 fractionModelValue:		0.00	labelAlpha: 1.000000
+2026-12-28 16:37:14.209 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] icon animator: 0x1545df320 cleanup animation
+    unlockedEnvironmentMode = home-screen;
+    unlockedEnvironmentMode = application;
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+    unlockedEnvironmentMode = application;
+2026-12-28 16:37:26.090 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>",
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+    unlockedEnvironmentMode = application;
+2026-12-28 16:37:34.309 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] wake/sleep _performSleep
+2026-12-28 16:37:34.309 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Banners] Asked by system to dismiss all banners with animation for reason: performSleep
+2026-12-28 16:37:34.310 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] performSleep: locking the device with lock button source and animating fade-out
+2026-12-28 16:37:34.311 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] performSleep: start sleep
+2026-12-28 16:37:34.311 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] sleepForSource:lock button reversingWake:NO
+2026-12-28 16:37:34.311 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: false
+2026-12-28 16:37:34.311 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.00 with duration 0.03 source:3 (lock button)
+2026-12-28 16:37:34.328 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.000000,duration,0.030000,permanently,1,silently,0
+2026-12-28 16:37:34.329 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] suspend:YES backlight:YES objectInProximity:NO
+2026-12-28 16:37:34.329 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUILockAssertion: 0x600003adeac0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x60000209d7c0; reason: ba
+2026-12-28 16:37:34.329 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] reevalute: <none> -> disableProximity,disableMultitouch,disableTapToWake
+2026-12-28 16:37:34.329 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: disableProximity,disableMultitouch,disableTapToWake source:lock button
+2026-12-28 16:37:34.332 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000035fcd60 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 0;
+    SBBacklightOldFactorKey = 1;
+2026-12-28 16:37:34.332 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned off
+2026-12-28 16:37:34.336 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 16:37:34.359 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 16:37:34.360 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] [SBHUDController] Dismissing all huds because of notification: NSConcreteNotification 0x6000035810e0 {name = SBBacklightFadeFinishedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+2026-12-28 16:37:34.360 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 16:37:34.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:NO)
+2026-12-28 16:37:34.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  invoking _sleepCompletionBlock reason:animation complete
+2026-12-28 16:37:34.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  inside _sleepCompletionBlock
+2026-12-28 16:37:34.385 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] lockUIFromSource:LockButton options:<nil>
+2026-12-28 16:37:34.388 I  SpringBoard[13993:aa11] [com.apple.SpringBoard.auth:Assertions] Removed authentication assertion <SBFAuthenticationAssertion: 0x600003be75a0; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 16:37:34.389 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Starting not animated presentation not for user gesture
+2026-12-28 16:37:34.389 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] cover sheet sliding view controller prepare for presentation transition
+2026-12-28 16:37:34.389 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _prepareForPresentationTransition
+2026-12-28 16:37:34.390 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Disabling idle timer for reason: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:34.390 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad6010> {
+2026-12-28 16:37:34.390 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad6010> {
+2026-12-28 16:37:34.391 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad6010> {
+2026-12-28 16:37:34.391 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making CoverSheet Window visible
+2026-12-28 16:37:34.391 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) will become visible.
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:34.396 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did become visible.
+2026-12-28 16:37:34.396 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did update supportedInterfaceOrientations(( Pu )))
+2026-12-28 16:37:34.398 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyWindow] Push: <SBCoverSheetWindow: 0x1545b6ae0>
+2026-12-28 16:37:34.398 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyWindow] Evaluate: making new window key: <SBCoverSheetWindow: 0x1545b6ae0>, for reason: push
+2026-12-28 16:37:34.400 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyboardFocus] rules: window changed from:0x154677cb0 SBMainSwitcherWindow to 0x1545b6ae0 SBCoverSheetWindow
+2026-12-28 16:37:34.400 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Adding pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:34.404 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Acquiring asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 1
+2026-12-28 16:37:34.405 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Ignoring attempt to add CoverSheet system gesture: <SBCoverSheetScreenEdgePanGestureRecognizer: 0x154714380; baseClass = UIScreenEdgePanGestureRecognizer; state = Possible; delaysTouchesBegan = YES; view = <UISyste
+    "(action=_handleDismissGesture:, target=<SBCoverSheetPrimarySlidingViewController 0x154811a00>)",
+2026-12-28 16:37:34.406 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Transition] Will begin from CSCoverSheetViewController
+2026-12-28 16:37:34.406 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for beginTransition-CSCoverSheetViewController... --------
+2026-12-28 16:37:34.407 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [beginTransition-CSCoverSheetViewController]...
+2026-12-28 16:37:34.410 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Transition] Update from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 16:37:34.410 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Transition] Will end from CSCoverSheetViewController with context <> CSCoverSheetTransitionContext = {
+2026-12-28 16:37:34.411 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Transition] Updated internal transition context: <> CSCoverSheetTransitionContext = {
+2026-12-28 16:37:34.429 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Transition] Did end transition from CSCoverSheetViewController
+2026-12-28 16:37:34.429 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Removed idle timer disabled reason: CSCoverSheetTransitioningReason
+2026-12-28 16:37:34.429 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for endTransition-CSCoverSheetViewController... --------
+2026-12-28 16:37:34.430 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [endTransition-CSCoverSheetViewController]...
+2026-12-28 16:37:34.434 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] DashBoard switching to CSCoverSheetParticipantStateActive
+2026-12-28 16:37:34.434 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003581540; type: WillActivate; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.436 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.436 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003581540; type: AuthenticationChanged; value: 1; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.437 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x6000035ee2c0; type: ResetIdleTimer> fromSender: <CSFixedFooterViewController: 0x1547aebb0>
+2026-12-28 16:37:34.437 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035ed720; type: IdleTimerWillRefresh; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.438 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.438 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.439 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Adding wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003ad8120; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition> 
+[10] <_SBWWallpaperViewControllerAssertion: 0x600003ad8120; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition>
+2026-12-28 16:37:34.439 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:34.440 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:34.440 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035ed940; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.441 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.442 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:34.442 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:34.443 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x6000020855c0; idleTimerDuration: SystemWake; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Viscous; notificationBehavior: Inherit; restric
+2026-12-28 16:37:34.443 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035829e0; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.444 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.445 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _beginTransitionFromAppeared: NO
+2026-12-28 16:37:34.447 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ZStack] SBFZStackParticipantIdentifierCoverSheet requested update preferences for reason: requesting home gesture ownership
+    <CoverSheet policy:Background ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Background ownsHomeGesture:1 homeAffordanceSuppressed:0>",
+2026-12-28 16:37:34.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Start Not Animation 6806 to presented
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.00, 667.00, NO
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 forPresentationValue: false
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 0.00
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ee10a0 Creation
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x0 Fired
+2026-12-28 16:37:34.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Ended Animation 6806 not retargeted -> putting us in a good state for presenting
+2026-12-28 16:37:34.448 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _cleanupPresentationTransition
+2026-12-28 16:37:34.448 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making Secure App Window hidden
+2026-12-28 16:37:34.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Reenabling idle timer as last reason removed: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b41260> {
+    duration = SystemWake;
+2026-12-28 16:37:34.448 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b41260> {
+    duration = SystemWake;
+2026-12-28 16:37:34.449 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b41260> {
+    duration = SystemWake;
+2026-12-28 16:37:34.449 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003b41260> {
+    duration = SystemWake;
+2026-12-28 16:37:34.449 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae2820> {
+    duration = SystemWake;
+2026-12-28 16:37:34.449 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Relinquishing asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 0
+2026-12-28 16:37:34.451 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035ee640; type: DidAppear; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.452 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.454 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] reevalute: disableProximity,disableMultitouch,disableTapToWake -> disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode
+2026-12-28 16:37:34.454 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:cover sheet) to: disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode source:<unspecified>
+2026-12-28 16:37:34.457 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Converting unlocked alerts to locked alerts.
+2026-12-28 16:37:34.458 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:34.458 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:34.468 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x600003ade2e0> {
+    duration = SystemWake;
+2026-12-28 16:37:34.468 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x600003ade2e0> {
+    duration = SystemWake;
+2026-12-28 16:37:34.468 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x600003ade2e0> {
+    duration = SystemWake;
+2026-12-28 16:37:34.468 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:CoverSheetDidPresent <SBIdleTimerBehavior: 0x600003adf420> {
+    duration = SystemWake;
+2026-12-28 16:37:34.468 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Clearing Secure App View Controllers
+[10] <_SBWWallpaperViewControllerAssertion: 0x600003ad8120; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition>
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:34.487 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:34.487 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:34.488 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000359b1e0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.488 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.490 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:34.490 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:34.492 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Removing wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003ad8120; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition
+2026-12-28 16:37:34.492 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:34.492 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _endTransitionToAppeared: YES
+2026-12-28 16:37:34.493 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:SystemGestureAppSwitcher] Visible UI change seen by Cover Sheet: transition to CoverSheet (SB interface orientation: portrait (1), switcher interface orientation: unknown (0),  app interface orientation: unknown (0))
+2026-12-28 16:37:34.494 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035a7420; type: Screen Off; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.498 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x600003aa3ba0> {
+2026-12-28 16:37:34.498 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x600003aa3ba0> {
+2026-12-28 16:37:34.499 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.499 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035fede0; type: ClearNotifications; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.503 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.506 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:SystemGestureAppSwitcher] Visible UI change seen by Main Workspace Transaction: transition to CoverSheet (SB interface orientation: portrait (1), switcher interface orientation: unknown (0),  app interface orientation: unknown
+2026-12-28 16:37:34.508 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] performSleep: lockUI
+2026-12-28 16:37:34.540 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 forPresentationValue: true
+2026-12-28 16:37:34.540 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 forPresentationValue: true
+2026-12-28 16:37:34.575 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(100000.0)
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, ori
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:34.577 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) will become visible.
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, ori
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 100000.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:34.585 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did become visible.
+2026-12-28 16:37:34.593 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:34.593 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:34.595 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003515760; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:34.595 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:34.610 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] reevalute: disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode -> disableMultitouch,disableTapToWake,pocketTouchMode
+2026-12-28 16:37:34.610 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:invalid) to: disableMultitouch,disableTapToWake,pocketTouchMode source:<unspecified>
+2026-12-28 16:37:34.621 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:34.622 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:34.622 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:34.792 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003b88030> {
+2026-12-28 16:37:35.005 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:NO invoking callback (cleanupTarget:YES)
+2026-12-28 16:37:40.419 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] performWake: Unlocking from lock button source with fade-in animation: 1
+2026-12-28 16:37:40.419 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] unlockUIFromSource:LockButton options:({
+2026-12-28 16:37:40.422 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Charge UI][Lift Wake] visible 0, showBattery NO \M-b\M^@\M^S isAlreadyShowingChargingModal: 0
+2026-12-28 16:37:40.422 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Charge UI][Lift Wake] \M-b\M^@\M^S endedShowingChargingModal: 0
+2026-12-28 16:37:40.422 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] prepareToWakeForSource: lock button timeAlpha: 1.00 statusBarAlpha: 1.00
+2026-12-28 16:37:40.422 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:StatusBarish] -[SBScreenWakeAnimationController prepareToWakeForSource:timeAlpha:statusBarAlpha:target:completion:]: setting status bar alpha: 0
+2026-12-28 16:37:40.423 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] now waiting for screen unblank
+2026-12-28 16:37:40.423 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035eea40; type: Screen On For User Interaction; consumable: NO; stateless: NO>
+2026-12-28 16:37:40.424 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:40.424 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] Animating backlight to factor 0.01 with duration 0.00 source:3 (lock button)
+2026-12-28 16:37:40.425 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] reevalute: disableMultitouch,disableTapToWake,pocketTouchMode -> disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode
+2026-12-28 16:37:40.425 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:invalid) to: disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode source:<unspecified>
+2026-12-28 16:37:40.430 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,0.010000,duration,0.000000,permanently,1,silently,1
+2026-12-28 16:37:40.431 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 16:37:40.431 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600003adeac0; suspendProximitySensor: YES; suspendMultitouch: YES; pocketTouchesExpected: NO; disableTapToWake: NO; source: "lock button"; HIDInterface: 0x60000209d7c0; reason:
+2026-12-28 16:37:40.431 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] reevalute: disableProximity,disableMultitouch,disableTapToWake,pocketTouchMode -> pocketTouchMode
+2026-12-28 16:37:40.431 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:lock button) to: pocketTouchMode source:lock button
+2026-12-28 16:37:40.432 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x6000035fbb80 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = "0.01";
+    SBBacklightOldFactorKey = 0;
+2026-12-28 16:37:40.432 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: screen turned on
+2026-12-28 16:37:40.432 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003580c80; type: BacklightChanged; value: 0.009999999776482582; consumable: NO; stateless: NO>
+2026-12-28 16:37:40.432 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <CSModalPresentationViewController: 0x15453ebf0> - Sending event <CSEvent: 0x600003580c80; type: BacklightChanged; value: 0.009999999776482582; consumable: NO; stateless: NO> to non-active content view controllers: 
+2026-12-28 16:37:40.433 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <CSMainPageContentViewController: 0x15505d200> - Sending event <CSEvent: 0x600003580c80; type: BacklightChanged; value: 0.009999999776482582; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:40.434 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <SBDashBoardCameraPageViewController: 0x15603a600> - Sending event <CSEvent: 0x600003580c80; type: BacklightChanged; value: 0.009999999776482582; consumable: NO; stateless: NO> to non-active content view controllers
+2026-12-28 16:37:40.434 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:40.439 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x600003513920; type: ResetIdleTimer> fromSender: <CSCoverSheetViewController: 0x156064400>
+2026-12-28 16:37:40.440 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003580c80; type: IdleTimerWillRefresh; consumable: NO; stateless: NO>
+2026-12-28 16:37:40.441 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:40.442 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035fd340; type: Screen On; value: 1; consumable: NO; stateless: NO>
+2026-12-28 16:37:40.446 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x600003ae34e0> {
+2026-12-28 16:37:40.447 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBDashBoardScreenOff <SBIdleTimerBehavior: 0x600003ae34e0> {
+2026-12-28 16:37:40.447 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:40.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Lock] performInitialButtonDownActions result: Sleep/wake interaction handled it
+2026-12-28 16:37:40.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Interaction] wake/sleep consumeSinglePressUp: ignored due to _inhibitNextSinglePressUp (we may be waking the device instead)
+2026-12-28 16:37:40.448 Df SpringBoard[13993:aa11] [com.apple.SpringBoard.buttons:Lock] performSinglePressAction result: Sleep/wake interaction handled it
+2026-12-28 16:37:40.449 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] Got notification that a deferred screen unblank has completed
+2026-12-28 16:37:40.457 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _startWakeFromUnblankNotification
+2026-12-28 16:37:40.457 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] no longer waiting for screen unblank
+2026-12-28 16:37:40.457 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _startWakeAnimationsForWaking: true
+2026-12-28 16:37:40.457 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] Animating backlight to factor 1.00 with duration 0.18 source:3 (lock button)
+2026-12-28 16:37:40.457 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] _SBSetBacklightFactor factor,1.000000,duration,0.185000,permanently,1,silently,0
+2026-12-28 16:37:40.458 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Backlight] suspend:YES backlight:NO objectInProximity:NO
+2026-12-28 16:37:40.459 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:LiftToWake] SBLiftToWakeController: backlight changed: NSConcreteNotification 0x600003513ea0 {name = SBBacklightLevelChangedNotification; userInfo = {
+    SBBacklightChangeSourceKey = 3;
+    SBBacklightNewFactorKey = 1;
+    SBBacklightOldFactorKey = "0.01";
+2026-12-28 16:37:40.459 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003580ee0; type: BacklightChanged; value: 1; consumable: NO; stateless: NO>
+2026-12-28 16:37:40.459 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <CSModalPresentationViewController: 0x15453ebf0> - Sending event <CSEvent: 0x600003580ee0; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:40.461 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <CSMainPageContentViewController: 0x15505d200> - Sending event <CSEvent: 0x600003580ee0; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:40.461 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] <SBDashBoardCameraPageViewController: 0x15603a600> - Sending event <CSEvent: 0x600003580ee0; type: BacklightChanged; value: 1; consumable: NO; stateless: NO> to non-active content view controllers: (
+2026-12-28 16:37:40.461 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:40.462 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] Animating the date view to _finalTimeAlpha: 1.00
+2026-12-28 16:37:40.462 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:StatusBarish] [SBScreenWakeAnimationController] _startFadeAnimationsForFadeIn: setting status bar alpha: 1.000000
+2026-12-28 16:37:40.463 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:40.464 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:40.466 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:40.466 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:40.467 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES skipping callback because:(animatingWallpaper) (cleanupTarget:NO)
+2026-12-28 16:37:40.508 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003add590> {
+2026-12-28 16:37:40.674 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES skipping callback because:(animatingWallpaper) (cleanupTarget:YES)
+2026-12-28 16:37:40.730 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) did update windowLevel(1050.0)
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:41.123 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _handleAnimationCompletionIfNecessaryForWaking:YES invoking callback (cleanupTarget:YES)
+2026-12-28 16:37:41.123 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  invoking _wakeCompletionBlock reason:animation complete
+2026-12-28 16:37:41.123 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake]  inside _wakeCompletionBlock
+2026-12-28 16:37:41.125 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003580ee0; type: ScreenFadeCompleted; consumable: NO; stateless: YES>
+2026-12-28 16:37:41.125 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:45.878 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] unlockUIFromSource:SystemServiceRequest options:(<nil>) screenWasOff:NO requestedOrientation:unknown (0)
+2026-12-28 16:37:45.880 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ScreenWake] _finishUIUnlockFromSource: SystemServiceRequest
+2026-12-28 16:37:45.880 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Starting animated dismissal
+2026-12-28 16:37:45.883 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _prepareForDismissalTransition
+2026-12-28 16:37:45.883 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Disabling idle timer for reason: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:45.883 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad5710> {
+2026-12-28 16:37:45.883 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad5710> {
+2026-12-28 16:37:45.883 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad5710> {
+2026-12-28 16:37:45.884 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad5710> {
+2026-12-28 16:37:45.884 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ad7d80> {
+2026-12-28 16:37:45.884 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Adding pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:45.887 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Acquiring asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 1
+2026-12-28 16:37:45.888 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x600003510500; type: WillDisappear; consumable: NO; stateless: NO>
+2026-12-28 16:37:45.890 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:45.898 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ad48d0> {
+2026-12-28 16:37:45.898 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUILockAssertion: 0x600003ad8630; suspendProximitySensor: NO; suspendMultitouch: NO; pocketTouchesExpected: YES; disableTapToWake: NO; source: invalid; HIDInterface: 0x60000209d7c0; reason: expect
+2026-12-28 16:37:45.899 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ProximitySensor] set HID locked state (backlight change source:invalid) to: <none> source:<unspecified>
+2026-12-28 16:37:45.900 I  SpringBoard[13993:aa11] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x600003ae6970; reason: UI unlocked; type: KeybagUnlock; valid: NO>
+2026-12-28 16:37:45.902 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003afbcf0> {
+2026-12-28 16:37:45.903 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035103e0; type: Unlock; consumable: NO; stateless: NO>
+2026-12-28 16:37:45.904 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+    unlockedEnvironmentMode = application;
+    unlockedEnvironmentMode = application;
+    unlockedEnvironmentMode = application;
+    unlockedEnvironmentMode = application;
+2026-12-28 16:37:45.954 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:SystemGestureAppSwitcher] Visible UI change seen by Main Workspace Transaction: transition to CoverSheet (SB interface orientation: portrait (1), switcher interface orientation: unknown (0),  app interface orientation: unknown
+2026-12-28 16:37:45.967 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Adding wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003a3bc00; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition> 
+[4] <_SBWWallpaperViewControllerAssertion: 0x600003a3bc00; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition>
+2026-12-28 16:37:45.967 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:45.967 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:45.967 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000357ffc0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:45.968 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:45.972 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:45.972 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:45.981 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _beginTransitionFromAppeared: YES
+2026-12-28 16:37:45.983 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:45.983 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:45.983 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x6000035439c0; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:45.984 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:45.984 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:ZStack] SBFZStackParticipantIdentifierCoverSheet requested update preferences for reason: relinquishing home gesture ownership
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:0>",
+2026-12-28 16:37:45.984 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Start Animation 4247 to dismissed
+2026-12-28 16:37:45.985 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Assigning gesture velocity: -0.00 to property with existing velocity: 0.00
+2026-12-28 16:37:45.985 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] updateForLocation: 0.00, 0.00, NO
+2026-12-28 16:37:45.985 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: false
+2026-12-28 16:37:45.985 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animateForGestureActive withProgress: 1.00
+2026-12-28 16:37:46.003 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.00 catchup: 1.00 adjustedProgress: 0.00 forPresentationValue: true
+2026-12-28 16:37:46.017 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBWorkspaceCoordinatorRequested <SBIdleTimerBehavior: 0x600003ae2490> {
+2026-12-28 16:37:46.018 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.03 catchup: 1.00 adjustedProgress: 0.03 forPresentationValue: true
+2026-12-28 16:37:46.034 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.12 catchup: 1.00 adjustedProgress: 0.12 forPresentationValue: true
+2026-12-28 16:37:46.051 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.22 catchup: 1.00 adjustedProgress: 0.22 forPresentationValue: true
+2026-12-28 16:37:46.067 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.32 catchup: 1.00 adjustedProgress: 0.32 forPresentationValue: true
+2026-12-28 16:37:46.085 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.43 catchup: 1.00 adjustedProgress: 0.43 forPresentationValue: true
+2026-12-28 16:37:46.100 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.52 catchup: 1.00 adjustedProgress: 0.52 forPresentationValue: true
+2026-12-28 16:37:46.117 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.61 catchup: 1.00 adjustedProgress: 0.61 forPresentationValue: true
+2026-12-28 16:37:46.134 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.68 catchup: 1.00 adjustedProgress: 0.68 forPresentationValue: true
+2026-12-28 16:37:46.150 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.74 catchup: 1.00 adjustedProgress: 0.74 forPresentationValue: true
+2026-12-28 16:37:46.167 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.79 catchup: 1.00 adjustedProgress: 0.79 forPresentationValue: true
+2026-12-28 16:37:46.184 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.83 catchup: 1.00 adjustedProgress: 0.83 forPresentationValue: true
+2026-12-28 16:37:46.200 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.87 catchup: 1.00 adjustedProgress: 0.87 forPresentationValue: true
+2026-12-28 16:37:46.217 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.90 catchup: 1.00 adjustedProgress: 0.90 forPresentationValue: true
+2026-12-28 16:37:46.234 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.92 catchup: 1.00 adjustedProgress: 0.92 forPresentationValue: true
+2026-12-28 16:37:46.239 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Beginning appearance update for CoverSheet... --------
+2026-12-28 16:37:46.239 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Appearance did change for reason [CoverSheet]...
+2026-12-28 16:37:46.240 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000354af00; type: AppearanceChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:46.240 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:46.244 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: (none) from external provider: SBCoverSheetPresentationManager
+2026-12-28 16:37:46.244 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Restricted capabilities: Camera, TouchID, Other Capability: 16, TodayCenter, ControlCenter, Continuity, DismissCoverSheet, QuickNote, NotificationInteract, ModalRemoteContent, AccessoryPresentation, Cover
+2026-12-28 16:37:46.245 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] [Behavior] Aggregate behavior did change: <CSBehavior: 0x600002f9e580; idleTimerDuration: Unlocked; idleTimerMode: Inherit; idleWarnMode: Inherit; scrollingStrategy: Viscous; notificationBehavior: Inherit; restricte
+2026-12-28 16:37:46.245 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000350c0c0; type: BehaviorChanged; consumable: NO; stateless: NO>
+2026-12-28 16:37:46.246 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:46.251 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.94 catchup: 1.00 adjustedProgress: 0.94 forPresentationValue: true
+2026-12-28 16:37:46.267 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.95 catchup: 1.00 adjustedProgress: 0.95 forPresentationValue: true
+2026-12-28 16:37:46.284 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.96 catchup: 1.00 adjustedProgress: 0.96 forPresentationValue: true
+2026-12-28 16:37:46.301 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.97 catchup: 1.00 adjustedProgress: 0.97 forPresentationValue: true
+2026-12-28 16:37:46.317 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 forPresentationValue: true
+2026-12-28 16:37:46.334 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.98 catchup: 1.00 adjustedProgress: 0.98 forPresentationValue: true
+2026-12-28 16:37:46.351 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:46.367 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:46.384 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:46.401 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 0.99 catchup: 1.00 adjustedProgress: 0.99 forPresentationValue: true
+2026-12-28 16:37:46.417 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.434 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.451 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.468 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.484 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.501 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.517 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.534 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.551 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.551 Db SpringBoard[13993:ac37] [com.apple.SpringBoard:CoverSheet] animation ticked with progress: 1.00 catchup: 1.00 adjustedProgress: 1.00 forPresentationValue: true
+2026-12-28 16:37:46.551 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ed9dc0 Creation
+2026-12-28 16:37:46.551 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ed9dc0 Saved
+2026-12-28 16:37:46.551 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ed9dc0 Fired
+2026-12-28 16:37:46.552 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x600001ed9dc0 Cancelled
+2026-12-28 16:37:46.552 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] completionBlock 0x0 Saved
+2026-12-28 16:37:46.552 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Ended Animation 4247 not retargeted -> putting us in a good state for dismissing
+2026-12-28 16:37:46.552 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] cover sheet sliding view controller cleanup dismissal transition
+2026-12-28 16:37:46.552 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] cleaning up cover sheet dismissal transition
+2026-12-28 16:37:46.552 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _cleanupDismissalTransition
+2026-12-28 16:37:46.552 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making CoverSheet Window hidden
+2026-12-28 16:37:46.552 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyWindow] Pop (wasKey=YES, reason=caller requested): <SBCoverSheetWindow: 0x1545b6ae0>
+2026-12-28 16:37:46.553 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:KeyboardFocus] rules: window changed from:0x1545b6ae0 SBCoverSheetWindow to 0x154677cb0 SBMainSwitcherWindow
+2026-12-28 16:37:46.553 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:TraitsArbiter] Window(0x1545b6ae0) with role(SBFTraitsParticipantRoleCoverSheet) will become hidden.
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+2026-12-28 16:37:46.557 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Reenabling idle timer as last reason removed: SBCoverSheetDisableIdleTimerForGestureInProgress
+2026-12-28 16:37:46.557 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4cc0> {
+2026-12-28 16:37:46.557 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBDashBoardIdleTimerController reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4cc0> {
+2026-12-28 16:37:46.557 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4cc0> {
+2026-12-28 16:37:46.557 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBLockScreenManager reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003ae4cc0> {
+2026-12-28 16:37:46.558 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:SBCoverSheetDisableIdleTimerForGestureInProgress <SBIdleTimerBehavior: 0x600003a363d0> {
+2026-12-28 16:37:46.558 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:AppSwitcher] Relinquishing asynchronous rendering assertion: SBCoverSheetAsynchronousRenderingReason, assertion count: 0
+2026-12-28 16:37:46.563 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Making Secure App Window hidden
+2026-12-28 16:37:46.563 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] Clearing Secure App View Controllers
+2026-12-28 16:37:46.563 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000350c560; type: DidDisappear; consumable: NO; stateless: NO>
+2026-12-28 16:37:46.565 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:46.567 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Sending event: <CSEvent: 0x60000354a600; type: DidDeactivate; consumable: NO; stateless: NO>
+2026-12-28 16:37:46.568 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) _handleEvent:] Event delivered.
+2026-12-28 16:37:46.569 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x6000034f5560; type: Dismiss> fromSender: <CSMainPageContentViewController: 0x15505d200>
+2026-12-28 16:37:46.569 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] -[CSCoverSheetViewController (0x156064400) handleAction:fromSender:] <CSAction: 0x6000034f5560; type: Dismiss> fromSender: <SBDashBoardCameraPageViewController: 0x15603a600>
+2026-12-28 16:37:46.569 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] [SBLockScreenManager _setWalletPreArmDisabled:false forReason:CSActiveBehavior]
+2026-12-28 16:37:46.569 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: CSActiveBehavior
+2026-12-28 16:37:46.569 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] DashBoard switching to CSCoverSheetParticipantStateInactive
+2026-12-28 16:37:46.569 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+2026-12-28 16:37:46.569 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:Wallpaper] Removing wallpaper animation (and parallax) assertion: <_SBWWallpaperViewControllerAssertion: 0x600003a3bc00; wallpaperViewController: 0x15605f600; type: 1; reason: SBCoverSheetSuspendWallpaperAnimationForTransition
+2026-12-28 16:37:46.570 I  SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Converting locked alerts to unlocked alerts.
+2026-12-28 16:37:46.570 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003a36e20> {
+2026-12-28 16:37:46.570 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] PROPOSE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003a36e20> {
+2026-12-28 16:37:46.570 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainDisplaySceneManager reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003a36e20> {
+2026-12-28 16:37:46.571 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:IdleTimer] UPDATE BEHAVIOR: SBMainWorkspace reason:CoverSheetDidDismiss <SBIdleTimerBehavior: 0x600003a34c00> {
+2026-12-28 16:37:46.571 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:AlertItems] Removing pend alert items reason: SBCoverSheetForceAlertItemsToPendReason
+2026-12-28 16:37:46.573 Db SpringBoard[13993:aa11] [com.apple.SpringBoard:CoverSheet] _endTransitionToAppeared: NO
+    unlockedEnvironmentMode = application;
+    unlockedEnvironmentMode = home-screen;
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+    unlockedEnvironmentMode = home-screen;
+2026-12-28 16:37:49.119 Df SpringBoard[13993:aa11] [com.apple.SpringBoard:DashBoard] Ignoring appearance update for CoverSheet because we have no view.
+    <CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>
+    "<CoverSheet policy:Active ownsHomeGesture:1 homeAffordanceSuppressed:1>",
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+	\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+		\M-b\M^N\M-? SBFTraitsParticipantRoleCoverSheet-0,  z-order: 1050.0, orientation: Pu,  supported: Pu,  last validation failed: shouldAutorotate(NO) 
+    unlockedEnvironmentMode = home-screen;

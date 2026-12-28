@@ -1,0 +1,576 @@
+    0.000   SpringBoard khởi động, iOS Version 15.5 (Build 19F70) iphone8-15
+    2.964         TẤM NỀN nối
+    3.573   MSHookFunction myBlank (0x104aacfb0)
+   29.823   bắt đầu sau 51 nhịp
+   30.922   @@@@ mở khóa
+   36.321   == Màn hình chính: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   36.375   --- chụp 01-home (54 ms)
+   38.563   == 02 khóa từ Màn hình chính: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   38.564   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=0
+   38.564   @@@@ NÚT NGUỒN (02 khóa từ Màn hình chính)
+   38.591   nguồn: giữ máy thức
+   38.612 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196608)
+   38.616         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7)
+   38.624 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.634 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.643   ~ AOD=1 khóa=0 bật=0 cửa sổ khóa ẩn=1 mức=0
+   38.644 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.644 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7)
+   38.651         TẤM NỀN nối
+   38.652         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   38.653 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.654 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.666 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.667 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.677 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.688 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.688 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.699 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.715 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.715 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.754 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.762 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.803 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.816 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.856 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   38.857   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050
+   38.875         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=7360014064)
+   38.933   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   40.081         TẤM NỀN nối
+   41.219 * --- loạt 02_khóa_từ_Màn_hình_chính: 48 ảnh
+   43.816   ######## AOD sau khi khóa từ Màn hình chính
+   43.817   == AOD sau khi khóa từ Màn hình chính: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   43.817   SBCoverSheetWindow a=1.00 (0,0 375x667) [aodx.zoom,aodx.show]
+   43.817     SBFTouchPassThroughView a=1.00 (0,0 375x667) <SBCoverSheetPrimarySlidingViewController> [aodx.show]
+   43.817       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x667) [aodx.hide]
+   43.817         SBWallpaperEffectView a=1.00 HIDDEN (0,0 375x667)
+   43.817           _SBWFakeBlurView a=1.00 (0,0 375x667)
+   43.817             SBFWallpaperView a=1.00 (0,0 375x667)
+   43.817               UIView a=1.00 (0,0 375x667)
+   43.817                 UIImageView a=1.00 (-210,-64 795x795)
+   43.817         SBFTouchPassThroughView a=1.00 (0,667 375x667)
+   43.817         SBFTouchPassThroughView a=1.00 (0,0 375x667)
+   43.817           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x667)
+   43.817         SBCoverSheetBlurView a=0.00 (0,0 375x667)
+   43.817       SBCoverSheetPositionView a=1.00 (0,0 375x667) [aodx.show]
+   43.817         SBFTouchPassThroughView a=1.00 (0,0 375x667) [aodx.show]
+   43.817           CSCoverSheetView a=1.00 (0,0 375x667) <CSCoverSheetViewController> [aodx.show]
+   43.817             SBUIBackgroundView a=1.00 (0,0 375x667) [aodx.hide]
+   43.817               UIView a=0.00 HIDDEN (0,0 375x667)
+   43.817               UIView a=0.00 HIDDEN (0,0 375x667)
+   43.817               UIView a=1.00 (0,0 375x667)
+   43.818               UIView a=1.00 (0,0 375x667)
+   43.818               BSUIBackdropView a=1.00 HIDDEN (0,0 375x667)
+   43.818               MTMaterialView a=0.00 (0,0 375x667)
+   43.818               UIView a=0.00 (0,0 375x667)
+   43.818               UIView a=1.00 (0,0 375x667)
+   43.818             SBFStatusBarLegibilityView a=1.00 (0,0 375x667) [aodx.hide]
+   43.818               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+   43.818             SBFTouchPassThroughView a=1.00 (0,0 375x667) [aodx.show]
+   43.818               CSFixedFooterView a=1.00 (0,0 375x667) <CSFixedFooterViewController> [aodx.hide]
+   43.818                 CSShakableView a=1.00 (109,615 158x20)
+   43.818                   SBFTouchPassThroughView a=1.00 (0,0 158x20)
+   43.818                     SBUICallToActionLabel a=1.00 (0,0 158x20)
+   43.818                       SBUILegibilityLabel a=1.00 (0,0 158x20)
+   43.818                         UILabel a=1.00 HIDDEN (0,0 158x20)
+   43.818                         _UILegibilityView a=1.00 (0,0 158x20)
+   43.818                           _UILegibilityImageView a=1.00 (-12,-12 182x44)
+   43.818                           _UILegibilityImageView a=1.00 (0,0 158x20)
+   43.818                 CSPageControl a=1.00 HIDDEN (160,651 55x10)
+   43.818                   _UIPageControlContentView a=1.00 (22,0 10x10)
+   43.818                     _UIPageControlIndicatorContentView a=1.00 (0,0 10x10)
+   43.818                       _UIPageIndicatorView a=1.00 (0,0 10x10)
+   43.818                 CSStatusTextView a=1.00 (35,640 305x0) <CSStatusTextViewController>
+   43.818               UIVisualEffectView a=1.00 (0,0 375x667) [aodx.hide]
+   43.818                 _UIVisualEffectBackdropView a=1.00 (0,0 375x667)
+   43.818               UIView a=1.00 (0,0 375x667) [aodx.show]
+   43.818                 SBFLockScreenDateView a=1.00 (8,73 359x110) <SBFLockScreenDateViewController> [aodx.show]
+   43.818                   SBUILegibilityLabel a=1.00 (112,0 137x84) [aodx.show]
+   43.818                     UILabel a=1.00 HIDDEN (0,0 137x84)
+   43.818                     _UILegibilityView a=1.00 (0,0 137x84)
+   43.818                       _UILegibilityImageView a=1.00 (-12,-12 161x108)
+   43.818                       _UILegibilityImageView a=1.00 (0,0 137x84)
+   43.818                   SBFLockScreenDateSubtitleDateView a=1.00 (72,82 216x26) [aodx.show]
+   43.818                     SBUILegibilityLabel a=1.00 (0,0 216x26)
+   43.818                       UILabel a=1.00 HIDDEN (0,0 216x26)
+   43.818                       _UILegibilityView a=1.00 (0,0 216x26)
+   43.818                         _UILegibilityImageView a=1.00 (-12,-12 240x50)
+   43.818                         _UILegibilityImageView a=1.00 (0,0 216x26)
+   43.818               CSScrollView a=1.00 (0,0 375x667) [aodx.show]
+   43.818                 _UIScrollViewScrollIndicator a=0.00 (369,23 3x641) [aodx.hide]
+   43.818                   UIView a=1.00 (0,0 3x641)
+   43.818                 CSMainPageView a=1.00 (0,0 375x667) <CSMainPageContentViewController> [aodx.show]
+   43.818                   CSCoverSheetViewBase a=1.00 (0,0 375x667) <CSCombinedListViewController>
+   43.818                     MTMaterialView a=1.00 (0,0 375x667) <NCNotificationStructuredListCaptureOnlyMaterialViewController>
+   43.818                     UIView a=1.00 (0,0 375x667) <NCNotificationStructuredListViewController>
+   43.818                       NCNotificationListView a=1.00 (0,0 375x667)
+   43.818                         NCNotificationListView a=1.00 (10,8 355x100)
+   43.818                           NCNotificationListSectionRevealHintView a=0.00 (0,0 355x100)
+   43.818                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+   43.818                               UILabel a=1.00 HIDDEN (0,0 168x20)
+   43.818                               _UILegibilityView a=1.00 (0,0 168x20)
+   43.818                                 _UILegibilityImageView a=1.00 (-12,-12 192x44)
+   43.818                                 _UILegibilityImageView a=1.00 (0,0 168x20)
+   43.818                           _UIScrollViewScrollIndicator a=0.00 (349,11 3x86)
+   43.818                             UIView a=1.00 (0,0 3x86)
+   43.818                         NCNotificationListView a=1.00 (10,0 355x0)
+   43.818                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   43.818                             UIView a=1.00 (0,0 3x36)
+   43.818                         UIStackView a=1.00 (0,-58 375x50) <CSNotificationAdjunctListViewController>
+   43.818                           CSAdjunctItemView a=1.00 (10,0 355x50)
+   43.819                             PLPlatterView a=1.00 (0,0 355x50)
+   43.819                               PLPlatterCustomContentView a=1.00 (0,0 355x50)
+   43.819                                 CSFocusActivityView a=1.00 (0,0 355x50) <CSFocusActivityViewController>
+   43.819                         _UIScrollViewScrollIndicator a=0.00 (369,210 3x247)
+   43.819                           UIView a=1.00 (0,0 3x247)
+   43.819             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x667) [aodx.hide]
+   43.819             SBFTouchPassThroughView a=1.00 (0,0 375x667) [aodx.hide]
+   43.819       UIView a=0.00 (0,0 96x30) [aodx.hide]
+   43.819         _UIBackdropView a=1.00 (0,0 96x30)
+   43.819           _UIBackdropEffectView a=1.00 (0,0 96x30)
+   43.819           UIView a=1.00 HIDDEN (0,0 96x30)
+   43.819         UIImageView a=1.00 (0,-0 22x6)
+   43.819   cửa sổ AODWindow mức -9000000 a=1.00
+   43.819   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+   43.819   cửa sổ SBRecordingIndicatorWindow mức -1 a=1.00
+   43.819   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+   43.819   cửa sổ SBRootSceneWindow mức 0 a=1.00
+   43.819   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   43.819   cửa sổ _SBWallpaperWindow mức 1035 a=1.00
+   43.819   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+   43.819   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+   43.819   cửa sổ SBRecordingIndicatorWindow mức 1120 a=1.00
+   43.819   cửa sổ AODWindow mức 99999 a=1.00
+   43.819   cửa sổ SBCoverSheetWindow mức 100000 a=1.00
+   43.834   --- chụp 03-aod-tu-home (15 ms)
+   45.919   == 04 mở máy từ AOD: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   45.919   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   45.919   @@@@ NÚT NGUỒN (04 mở máy từ AOD)
+   45.919         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=7)
+   45.928   nguồn: thả
+   45.933         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=259)
+   45.946         TẤM NỀN nối
+   45.947   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   46.240   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   46.932         TẤM NỀN nối
+   48.573 * --- loạt 04_mở_máy_từ_AOD: 47 ảnh
+   50.333   ######## màn hình khóa sáng
+   50.334   == màn hình khóa sáng: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   50.334   SBCoverSheetWindow a=1.00 (0,0 375x667)
+   50.334     SBFTouchPassThroughView a=1.00 (0,0 375x667) <SBCoverSheetPrimarySlidingViewController>
+   50.334       SBCoverSheetPanelBackgroundContainerView a=1.00 (0,0 375x667)
+   50.334         SBWallpaperEffectView a=1.00 HIDDEN (0,0 375x667)
+   50.334           _SBWFakeBlurView a=1.00 (0,0 375x667)
+   50.334             SBFWallpaperView a=1.00 (0,0 375x667)
+   50.334               UIView a=1.00 (0,0 375x667)
+   50.334                 UIImageView a=1.00 (-210,-64 795x795)
+   50.334         SBFTouchPassThroughView a=1.00 (0,667 375x667)
+   50.334         SBFTouchPassThroughView a=1.00 (0,0 375x667)
+   50.334           SBCoverSheetParallaxContainerView a=1.00 (0,0 375x667)
+   50.334         SBCoverSheetBlurView a=0.00 (0,0 375x667)
+   50.334       SBCoverSheetPositionView a=1.00 (0,0 375x667)
+   50.334         SBFTouchPassThroughView a=1.00 (0,0 375x667)
+   50.334           CSCoverSheetView a=1.00 (0,0 375x667) <CSCoverSheetViewController>
+   50.334             SBUIBackgroundView a=1.00 (0,0 375x667)
+   50.334               UIView a=0.00 HIDDEN (0,0 375x667)
+   50.334               UIView a=0.00 HIDDEN (0,0 375x667)
+   50.334               UIView a=1.00 (0,0 375x667)
+   50.334               UIView a=1.00 (0,0 375x667)
+   50.334               BSUIBackdropView a=1.00 HIDDEN (0,0 375x667)
+   50.334               MTMaterialView a=0.00 (0,0 375x667)
+   50.334               UIView a=0.00 (0,0 375x667)
+   50.334               UIView a=1.00 (0,0 375x667)
+   50.334             SBFStatusBarLegibilityView a=1.00 (0,0 375x667)
+   50.334               SBStatusBarLegibilityGradientView a=1.00 (0,0 375x100)
+   50.334             SBFTouchPassThroughView a=1.00 (0,0 375x667)
+   50.334               CSFixedFooterView a=1.00 (0,0 375x667) <CSFixedFooterViewController>
+   50.334                 CSShakableView a=1.00 (109,615 158x20)
+   50.334                   SBFTouchPassThroughView a=1.00 (0,0 158x20)
+   50.334                     SBUICallToActionLabel a=1.00 (0,0 158x20)
+   50.334                       SBUILegibilityLabel a=1.00 (0,0 158x20)
+   50.334                         UILabel a=1.00 HIDDEN (0,0 158x20)
+   50.334                         _UILegibilityView a=1.00 (0,0 158x20)
+   50.334                           _UILegibilityImageView a=1.00 (-12,-12 182x44)
+   50.334                           _UILegibilityImageView a=1.00 (0,0 158x20)
+   50.334                 CSPageControl a=1.00 HIDDEN (160,651 55x10)
+   50.334                   _UIPageControlContentView a=1.00 (22,0 10x10)
+   50.334                     _UIPageControlIndicatorContentView a=1.00 (0,0 10x10)
+   50.334                       _UIPageIndicatorView a=1.00 (0,0 10x10)
+   50.334                 CSStatusTextView a=1.00 (35,640 305x0) <CSStatusTextViewController>
+   50.334               UIVisualEffectView a=1.00 HIDDEN (0,0 375x667)
+   50.334               UIView a=1.00 (0,0 375x667)
+   50.334                 SBFLockScreenDateView a=1.00 (8,73 359x110) <SBFLockScreenDateViewController>
+   50.334                   SBUILegibilityLabel a=1.00 (112,0 137x84)
+   50.334                     UILabel a=1.00 HIDDEN (0,0 137x84)
+   50.334                     _UILegibilityView a=1.00 (0,0 137x84)
+   50.334                       _UILegibilityImageView a=1.00 (-12,-12 161x108)
+   50.334                       _UILegibilityImageView a=1.00 (0,0 137x84)
+   50.334                   SBFLockScreenDateSubtitleDateView a=1.00 (72,82 216x26)
+   50.334                     SBUILegibilityLabel a=1.00 (0,0 216x26)
+   50.334                       UILabel a=1.00 HIDDEN (0,0 216x26)
+   50.334                       _UILegibilityView a=1.00 (0,0 216x26)
+   50.334                         _UILegibilityImageView a=1.00 (-12,-12 240x50)
+   50.334                         _UILegibilityImageView a=1.00 (0,0 216x26)
+   50.334               CSScrollView a=1.00 (0,0 375x667)
+   50.334                 _UIScrollViewScrollIndicator a=0.00 (369,23 3x641)
+   50.334                   UIView a=1.00 (0,0 3x641)
+   50.334                 CSMainPageView a=1.00 (0,0 375x667) <CSMainPageContentViewController>
+   50.334                   CSCoverSheetViewBase a=1.00 (0,0 375x667) <CSCombinedListViewController>
+   50.334                     MTMaterialView a=1.00 (0,0 375x667) <NCNotificationStructuredListCaptureOnlyMaterialViewController>
+   50.334                     UIView a=1.00 (0,0 375x667) <NCNotificationStructuredListViewController>
+   50.334                       NCNotificationListView a=1.00 (0,0 375x667)
+   50.334                         NCNotificationListView a=1.00 (10,8 355x100)
+   50.334                           NCNotificationListSectionRevealHintView a=0.00 (0,0 355x100)
+   50.334                             SBUILegibilityLabel a=1.00 (93,40 168x20)
+   50.334                               UILabel a=1.00 HIDDEN (0,0 168x20)
+   50.334                               _UILegibilityView a=1.00 (0,0 168x20)
+   50.334                                 _UILegibilityImageView a=1.00 (-12,-12 192x44)
+   50.334                                 _UILegibilityImageView a=1.00 (0,0 168x20)
+   50.334                           _UIScrollViewScrollIndicator a=0.00 (349,11 3x86)
+   50.334                             UIView a=1.00 (0,0 3x86)
+   50.334                         NCNotificationListView a=1.00 (10,0 355x0)
+   50.334                           _UIScrollViewScrollIndicator a=0.00 (349,-39 3x36)
+   50.335                             UIView a=1.00 (0,0 3x36)
+   50.335                         UIStackView a=1.00 (0,-58 375x50) <CSNotificationAdjunctListViewController>
+   50.335                           CSAdjunctItemView a=1.00 (10,0 355x50)
+   50.335                             PLPlatterView a=1.00 (0,0 355x50)
+   50.335                               PLPlatterCustomContentView a=1.00 (0,0 355x50)
+   50.335                                 CSFocusActivityView a=1.00 (0,0 355x50) <CSFocusActivityViewController>
+   50.335                         _UIScrollViewScrollIndicator a=0.00 (369,210 3x247)
+   50.335                           UIView a=1.00 (0,0 3x247)
+   50.335             SBFTouchPassThroughView a=0.00 HIDDEN (0,0 375x667)
+   50.335             SBFTouchPassThroughView a=1.00 (0,0 375x667)
+   50.335       UIView a=0.00 (0,0 96x30)
+   50.335         _UIBackdropView a=1.00 (0,0 96x30)
+   50.335           _UIBackdropEffectView a=1.00 (0,0 96x30)
+   50.335           UIView a=1.00 HIDDEN (0,0 96x30)
+   50.335         UIImageView a=1.00 (0,-0 22x6)
+   50.335   cửa sổ SBHomeScreenWindow mức -2 a=1.00
+   50.335   cửa sổ SBRecordingIndicatorWindow mức -1 a=1.00
+   50.335   cửa sổ _UISystemGestureWindow mức 0 a=1.00
+   50.335   cửa sổ SBRootSceneWindow mức 0 a=1.00
+   50.335   cửa sổ UITextEffectsWindow mức 10 a=1.00
+   50.335   cửa sổ _SBWallpaperWindow mức 1035 a=1.00
+   50.335   cửa sổ SBCoverSheetWindow mức 1050 a=1.00
+   50.335   cửa sổ UIStatusBarWindow mức 1070 a=1.00
+   50.335   cửa sổ SSScreenshotsWindow mức 1115 a=1.00
+   50.335   cửa sổ SBRecordingIndicatorWindow mức 1120 a=1.00
+   50.384   --- chụp 05-man-hinh-khoa (50 ms)
+   51.461   == 06 tắt từ màn hình khóa: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   51.461   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   51.461   @@@@ NÚT NGUỒN (06 tắt từ màn hình khóa)
+   51.463   nguồn: giữ máy thức
+   51.504         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7)
+   51.507   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   51.548         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   51.563         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   51.647         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   51.669         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   51.688         TẤM NỀN nối
+   51.688         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   51.850         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   51.853         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=7360014064)
+   51.856   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   51.865         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   53.057         TẤM NỀN nối
+   54.106 * --- loạt 06_tắt_từ_màn_hình_khóa: 45 ảnh
+   56.529   == AOD sau khi tắt từ màn hình khóa: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   56.540   --- chụp 07-aod-tu-khoa (11 ms)
+   58.544   (màn hình đang tắt)
+   58.546   == 08 nút Home khi AOD đang hiện: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   58.547   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   58.547   @@@@ NÚT HOME (08 nút Home khi AOD đang hiện)
+   58.555   nguồn: thả
+   58.558         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=259)
+   58.575         TẤM NỀN nối
+   58.577   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   58.874   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   59.560         TẤM NỀN nối
+   61.174 * --- loạt 08_nút_Home_khi_AOD_đang_hiện: 45 ảnh
+   62.632   == sau nút Home: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   62.649   --- chụp 09-sau-nut-home (16 ms)
+   63.721   @@@@ mở khóa
+   68.188   == 10 khóa từ Màn hình chính lần hai: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+   68.188   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=1050
+   68.188   @@@@ NÚT NGUỒN (10 khóa từ Màn hình chính lần hai)
+   68.191   nguồn: giữ máy thức
+   68.207 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196608)
+   68.209         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7)
+   68.211   ~ AOD=1 khóa=0 bật=0 cửa sổ khóa ẩn=1 mức=1050
+   68.212 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196608)
+   68.219 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.223 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.229 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.232 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.239 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.240         TẤM NỀN nối
+   68.241         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   68.242 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.249 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.252 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.260 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.264 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.284 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.284 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.311 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.320 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+   68.355         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=7360014064)
+   68.361   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   69.559         TẤM NỀN nối
+   70.791 * --- loạt 10_khóa_từ_Màn_hình_chính_lần_hai: 58 ảnh
+   73.244   == AOD lần hai: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   73.264   --- chụp 11-aod-lan-hai (20 ms)
+   74.353   --- nhờ máy chủ: push
+   76.040   nguồn: thả
+   76.040         TẤM NỀN nối
+   76.046         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=259)
+   77.129         TẤM NỀN nối
+   80.921   == có thông báo: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   80.959   --- chụp 12-thong-bao (38 ms)
+   89.754   == 13 tắt khi có thông báo: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+   89.755   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   89.755   @@@@ NÚT NGUỒN (13 tắt khi có thông báo)
+   89.758   nguồn: giữ máy thức
+   89.783         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7)
+   89.785   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   89.831         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   89.840         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   89.934         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   89.938         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   89.967         TẤM NỀN nối
+   89.967         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   90.136         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   90.137         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=7360014064)
+   90.138   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   90.138         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=524296)
+   91.345         TẤM NỀN nối
+   92.392 * --- loạt 13_tắt_khi_có_thông_báo: 53 ảnh
+   95.075   == AOD có thông báo: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   95.098   --- chụp 14-aod-thong-bao (22 ms)
+   96.117   == 15 mở máy: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+   96.117   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+   96.117   @@@@ NÚT NGUỒN (15 mở máy)
+   96.118         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7)
+   96.131   nguồn: thả
+   96.141         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=259)
+   96.153         TẤM NỀN nối
+   96.155   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+   96.443   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+   97.133         TẤM NỀN nối
+   98.728 * --- loạt 15_mở_máy: 53 ảnh
+   99.422   @@@@ mở khóa
+  112.873   mở Cài đặt: 0
+  119.378   == trong ứng dụng: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+  119.404   --- chụp 16-ung-dung (26 ms)
+  119.407   đổi kiểu chữ đồng hồ: <_UILegibilitySettings: 0x6000011cf480; style: '_UILegibilityStyleDarkContentWithLightShadow' primaryColor: 'UIExtendedGrayColorSpace 0 1' secondaryColor: 'UIExtendedGrayColorSpace 0 0.45' shadowColor: 'UIExtendedGrayColorSpace 1 1' contentColor: '(null)'>
+  121.418   == 17 khóa từ trong ứng dụng: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+  121.418   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=1050
+  121.418   @@@@ NÚT NGUỒN (17 khóa từ trong ứng dụng)
+  121.421   nguồn: giữ máy thức
+  121.438 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196608)
+  121.446         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7)
+  121.447   ~ AOD=1 khóa=0 bật=0 cửa sổ khóa ẩn=1 mức=1050
+  121.447 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196608)
+  121.449 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.458 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.460 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.469 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.469 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.477 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.479 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.488 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.488 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.493         TẤM NỀN nối
+  121.493         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+  121.502 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.515 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.519 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.542 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.555 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.599 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.599 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.643 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.651 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=196616)
+  121.672   ~ AOD=1 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050
+  121.719         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=7360014064)
+  121.746   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+  122.931         TẤM NỀN nối
+  124.046 * --- loạt 17_khóa_từ_trong_ứng_dụng: 53 ảnh
+  126.495   == AOD sau khi khóa từ ứng dụng: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+  126.525   --- chụp 18-aod-tu-ung-dung (30 ms)
+  127.527   == 19 mở máy: AOD=2, iOS thấy màn hình bật=0, tấm nền thật=0.120, khóa=1
+  127.527   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000
+  127.527   @@@@ NÚT NGUỒN (19 mở máy)
+  127.528         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=7)
+  127.539   nguồn: thả
+  127.546         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=259)
+  127.558         TẤM NỀN nối
+  127.563   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000
+  127.844   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050
+  128.543         TẤM NỀN nối
+  130.164 * --- loạt 19_mở_máy: 57 ảnh
+  131.920   == sáng lại: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=1
+  131.946   --- chụp 20-sang-lai (25 ms)
+  132.988   @@@@ mở khóa
+  136.211   == 21 về Màn hình chính: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+  136.211   ~ AOD=0 khóa=0 bật=1 cửa sổ khóa ẩn=1 mức=1050
+  136.211   @@@@ NÚT HOME (21 về Màn hình chính)
+  138.823 * --- loạt 21_về_Màn_hình_chính: 40 ảnh
+  140.322   == trước khi thử vòng xoay: AOD=0, iOS thấy màn hình bật=1, tấm nền thật=1.000, khóa=0
+  140.322   ######## cửa sổ: Màn hình chính
+  140.322     _SBWallpaperWindow mức -3.00 a=1.00 SBWindowScene
+  140.322     SBHomeScreenWindow mức -2.00 a=1.00 SBWindowScene
+  140.322     SBRecordingIndicatorWindow mức -1.00 a=1.00 SBWindowScene
+  140.322     _UISystemGestureWindow mức 0.00 a=1.00 _UIScreenBasedWindowScene
+  140.322     SBRootSceneWindow mức 0.00 a=1.00 _UIScreenBasedWindowScene
+  140.322     UITextEffectsWindow mức 10.00 a=1.00 SBWindowScene
+  140.322     UIStatusBarWindow mức 999.00 a=1.00 SBWindowScene
+  140.322     SSScreenshotsWindow mức 1115.00 a=1.00 SBWindowScene
+  140.322     SBRecordingIndicatorWindow mức 1120.00 a=1.00 SBWindowScene
+  140.352   --- chụp 22-truoc (30 ms)
+  140.356   lớp lót -3 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1545e7ca0; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003ae0000>; layer = <UIWindowLayer: 0x600003ae38a0>>"
+)>
+  141.437   --- chụp 23-lot-3 (14 ms)
+  141.439   lớp lót 1 (null)
+  141.443   lớp lót -1000 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x155f39270; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003a2ba80>; layer = <UIWindowLayer: 0x600003a281e0>>"
+)>
+  142.542   --- chụp 24-lot-1000 (22 ms)
+  142.543   lớp lót 1 (null)
+  142.547   lớp lót -9000000 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1545eef10; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003b63db0>; layer = <UIWindowLayer: 0x600003b897d0>>"
+)>
+  143.644   --- chụp 25-lot-9tr (16 ms)
+  143.647   lớp lót 1 (null)
+  143.647   làm trong suốt mọi cửa sổ
+  144.707   --- chụp 26-khong-cua-so (18 ms)
+  144.711   lớp lót -3 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); alpha = 0; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1545eef10; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003ae32a0>; layer = <UIWindowLayer: 0x600003ae17d0>>"
+)>
+  145.807   --- chụp 27-khong-cua-so-lot-3 (14 ms)
+  145.809   lớp lót 1 (null)
+  145.811   lớp lót -1000 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); alpha = 0; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1546cf2e0; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003ad3660>; layer = <UIWindowLayer: 0x600003ad0b10>>"
+)>
+  146.844   --- chụp 28-khong-cua-so-lot-1000 (22 ms)
+  146.847   lớp lót 1 (null)
+  146.851   lớp lót -9000000 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); alpha = 0; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1545e7ca0; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003ae5ce0>; layer = <UIWindowLayer: 0x600003ae5ad0>>"
+)>
+  147.940   --- chụp 29-khong-cua-so-lot-9tr (19 ms)
+  147.943   lớp lót 1 (null)
+  148.979   --- chụp 30-khong-cua-so (20 ms)
+  148.984   lớp lót -9000000 <SBWindowScene: 0x15470f980; scene = <FBSScene: 0x600001ba8d80; identifier: com.apple.springboard>; persistentIdentifier = com.apple.springboard; activationState = UISceneActivationStateForegroundActive; settingsScene = <SBWindowScene: 0x15470f980>; windows = (
+    "<SBBannerWindow: 0x15451e970; bannerPresentationWindow-Main-0x15451e970-1; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003bc4bd0>>",
+    "<UITextEffectsWindow: 0x154614e70; frame = (0 0; 375 667); alpha = 0; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bc65b0>; layer = <UIWindowLayer: 0x600003bc76f0>>",
+    "<_SBWallpaperWindow: 0x15462c6b0; Wallpaper-0x15462c6b0-4; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003bc4600>; layer = <UIWindowLayer: 0x600003bc63d0>>",
+    "<SBMainDisplaySceneLayoutWindow: 0x15452aeb0; SBSceneLayoutWindow-Main-0x15452aeb0-6; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; opaque = NO; autoresize = W+H; gestureRecognizers = <NSArray: 0x600003bf8d80>; layer = <UIWindowLayer: 0x600003bf8ff0>>",
+    "<SBHomeScreenWindow: 0x15457e760; HomeScreen-0x15457e760-7; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; opaque = NO; gestureRecognizers = <NSArray: 0x600003b40ae0>; layer = <UIWindowLayer: 0x600003b41ce0>>",
+    "<SBWindow: 0x154675670; HomeScreenDimming-0x154675670-8; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b4b060>; layer = <UIWindowLayer: 0x600003b4b510>>",
+    "<SBRecordingIndicatorWindow: 0x15477d050; Recording Indicator-Main-0x15477d050-9; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003abc480>; layer = <UIWindowLayer: 0x600003abc570>>",
+    "<SBRecordingIndicatorWindow: 0x15457f400; Recording Indicator (UIKit Status Bar Portal)-Main-0x15457f400-10; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003b40750>; layer = <UIWindowLayer: 0x600003b433f0>>",
+    "<SBMainSwitcherWindow: 0x154677cb0; SBMainSwitcherViewController-0x154677cb0-11; baseClass = UIWindow; frame = (0 0; 375 667); hidden = YES; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003ab84b0>; layer = <UIWindowLayer: 0x600003ab82a0>>",
+    "<SBControlCenterWindow: 0x1547b4400; ControlCenterWindow-0x1547b4400-12; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003ab2970>; layer = <UIWindowLayer: 0x600003ab2820>>",
+    "<UIWindow: 0x1547b8850; frame = (0 0; 375 667); hidden = YES; gestureRecognizers = <NSArray: 0x600003a9f930>; layer = <UIWindowLayer: 0x600003a9d8f0>>",
+    "<SSScreenshotsWindow: 0x1545a5890; baseClass = UIWindow; frame = (0 0; 375 667); alpha = 0; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x600003af9110>; layer = <UIWindowLayer: 0x600003af87b0>>",
+    "<SBAlertItemWindow: 0x1545a7460; SBAlertItemWindow-Main-0x1545a7460-15; frame: (0 0; 375 667); hidden: YES; rootVCSupportedInterfaceOrientations: none; interfaceOrientation: \"portrait (1)\"; layer: <UIWindowLayer: 0x600003af8270>>",
+    "<SBMedusaHostedKeyboardWindow: 0x1546c7e80; HostedKeyboardWindow-0x1546c7e80-17; frame: (0 0; 375 667); hidden: YES; layer: <UIWindowLayer: 0x600003b16fa0>> {\n    presenter = <_UIScenePresenter: 0x6000016d83c0; identifier: SBMedusaHostedKeyboardWindow; sortContext: 1>;\n    window level assertions = ( <SBMedusaHostedKeyboardWindowLevelAssertion: 0x6000034ca520> );\n}",
+    "<SBCoverSheetWindow: 0x1545b6ae0; CoverSheet-0x1545b6ae0-20; baseClass = UIWindow; frame = (0 0; 375 667); clipsToBounds = YES; hidden = YES; gestureRecognizers = <NSArray: 0x600003bf8f00>; layer = <UIWindowLayer: 0x600003bfa910>>",
+    "<UIWindow: 0x1545e7ca0; frame = (0 0; 375 667); gestureRecognizers = <NSArray: 0x600003b63db0>; layer = <UIWindowLayer: 0x600003b625e0>>"
+)>
+  150.073   --- chụp 31-khong-cua-so-lot-9tr (19 ms)
+  150.076   lớp lót 1 (null)
+  150.076   trả lại mọi cửa sổ
+  152.250   --- chụp 32-tra-lai (28 ms)
+  152.250   hết
