@@ -1977,7 +1977,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class SBBacklightController; @class SpringBoard; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class MRUNowPlayingViewController; 
+@class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class SpringBoard; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
 
 
 #line 1936 "/home/claude/AODX/Tweak.x"
