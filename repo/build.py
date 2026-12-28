@@ -59,7 +59,7 @@ release = [
     "Codename: ios",
     "Architectures: iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
-    "Description: Always-On Display cho iPhone màn hình OLED, của Law.",
+    "Description: Always-On Display cho iPhone trên iOS 15 và 16, của Law.",
     f"Date: {email.utils.formatdate(usegmt=True).replace('GMT', 'UTC')}",
 ]
 for title, algorithm in (("MD5Sum", hashlib.md5), ("SHA256", hashlib.sha256)):
@@ -94,7 +94,7 @@ depiction = {
         page("Chi tiết", [
             markdown((HERE / "depiction.vi.md").read_text(encoding="utf-8")),
             line,
-            text("Phiên bản", version), text("Yêu cầu", "iOS 16, màn hình OLED"), text("Tác giả", "Law"),
+            text("Phiên bản", version), text("Yêu cầu", "iOS 15 hoặc 16"), text("Tác giả", "Law"),
             link("Mã nguồn trên GitHub", source), link("Báo lỗi", f"{source}/issues"),
         ]),
         page("Thay đổi", [markdown("\n\n".join(f"### {v}\n" + "\n".join(f"- {c}" for c in items) for v, items in changes))]),

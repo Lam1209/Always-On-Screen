@@ -10,7 +10,7 @@
 			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>footerText</key>
-			<string>Khóa máy để hiện AOD. Chạm màn hình, nhấc máy hoặc bấm nút nguồn để về màn hình khóa.</string>
+			<string>Khóa máy để hiện AOD. Bấm nút nguồn, nhấc máy hoặc chạm màn hình để về màn hình khóa. Máy có nút Home thì bấm nút Home thay cho chạm.</string>
 		</dict>
 		<dict>
 			<key>cell</key>
@@ -106,7 +106,7 @@
 			<key>label</key>
 			<string>Độ sáng AOD (1–40%)</string>
 			<key>footerText</key>
-			<string>Tính theo phần trăm độ sáng hiện tại của máy. Khi máy tự giảm sáng ban đêm, AOD vẫn giữ ở mức đủ nhìn.</string>
+			<string>Tính theo phần trăm độ sáng hiện tại của máy. Khi máy tự giảm sáng ban đêm, AOD vẫn giữ ở mức đủ nhìn. Máy màn hình LCD (có nút Home, XR, 11) nên để thấp cho đỡ tốn pin.</string>
 		</dict>
 		<dict>
 			<key>cell</key>

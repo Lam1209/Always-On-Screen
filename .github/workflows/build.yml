@@ -137,10 +137,10 @@ jobs:
         run: |
           tag="build-$GITHUB_RUN_NUMBER"
           printf '%s\n' \
-            "Chọn đúng một file theo kiểu jailbreak, mở bằng Sileo rồi cài. Cần iOS 16." "" \
+            "Chọn đúng một file theo kiểu jailbreak, mở bằng Sileo rồi cài. Cần iOS 15 hoặc 16." "" \
             "- **AOD-X_${VERSION}_RootHide.deb**: Dopamine bản RootHide" \
             "- **AOD-X_${VERSION}_Rootless.deb**: Dopamine, palera1n rootless" "" \
-            "Mới được dùng trên iPhone X. Các máy khác chưa có ai thử." > notes.md
+            "Mới chạy thật trên iPhone X, iOS 16.7.16. iOS 15 mới thử trong iOS Simulator." > notes.md
           gh release create "$tag" out/*.deb --target "$GITHUB_SHA" \
             --title "AOD X $VERSION (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
             || gh release upload "$tag" out/*.deb --clobber

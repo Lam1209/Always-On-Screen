@@ -1,11 +1,11 @@
 //
-//  AOD X - Always-On Display cho iPhone OLED - iOS 16.x - RootHide và rootless
+//  AOD X - Always-On Display cho iPhone - iOS 15 và 16 - RootHide và rootless
 //
 //  Kiểu "Giống Apple" (mặc định)
 //    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.
 //    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền chìm
 //       vào đen, còn đồng hồ, ngày, widget thật lùi rất nhẹ và ở lại, kể cả đồng hồ do tweak khác
-//       vẽ. Khóa từ Màn hình chính: biểu tượng mờ đi, đồng hồ hiện lên, rồi mới chìm vào đen.
+//       vẽ. Khóa từ Màn hình chính: biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc.
 //    3. iOS bật màn hình: nền đen tan đi, hình nền hiện lại.
 //  Kiểu "Tối giản": đồng hồ mảnh, ngày và phần trăm pin do tweak tự vẽ trên nền đen.
 //
@@ -36,6 +36,18 @@
 + (instancetype)sharedInstance;
 - (void)addObserver:(id)observer;
 - (BOOL)screenIsOn;
+- (long long)backlightState;  // từ iOS 16
+@end
+
+// Điều khiển hiệu ứng lúc màn hình tắt và bật.
+@interface SBScreenWakeAnimationController : NSObject
++ (instancetype)sharedInstance;
+- (BOOL)isSleepAnimationInProgress;
+- (id)delegate;  // iOS 16: SBScreenSleepCoordinator
+@end
+
+@interface SBScreenSleepCoordinator : NSObject
+- (void)_performLock;
 @end
 
 @interface SBLockScreenManager : NSObject
@@ -46,8 +58,15 @@
 @end
 
 // Đồng hồ của màn hình khóa: ba lớp này đều có thể được yêu cầu cập nhật giờ.
+@interface _UILegibilitySettings : NSObject
+- (UIColor *)primaryColor;
+@end
+
 @interface SBFLockScreenDateView : UIView
 - (void)setDate:(NSDate *)date;
+- (UIColor *)textColor;
+- (void)setTextColor:(UIColor *)color;
+- (_UILegibilitySettings *)legibilitySettings;
 @end
 
 @interface SBFLockScreenDateViewController : UIViewController
@@ -94,6 +113,7 @@
 - (BOOL)isObjectInProximity;
 @end
 
+// iOS 16: SBHIDUISensorModeController. iOS 15: SBHIDInterface.
 @interface SBHIDUISensorModeController : NSObject
 - (void)_reevaluateLockStateForSource:(long long)source;
 @end
@@ -273,6 +293,32 @@ static id AODObjectIvar(id object, const char *name) {
 // Phần này được gọi từ hook ở cuối file, có thể trên luồng khác luồng chính.
 static volatile BOOL gKeepPanelLit = NO;
 static volatile float gPanelFactor = 0.2f;
+static volatile float gPanelFade = 0.4f;  // thời gian để tấm nền về mức trên khi iOS vừa ra lệnh khác
+
+// iOS mất 0,185 giây để tắt màn hình rồi mới khóa máy. Khóa từ Màn hình chính thì nền đen của tweak đã che dần mọi
+// thứ, nên iOS 15 được rút ngắn quãng đó để đồng hồ hiện ngay khi biểu tượng vừa mất. Các bước của iOS giữ nguyên.
+// Không rút ngắn hơn nữa: vừa tắt xong màn hình là iOS 15 bỏ ngay hình nền, nên lúc đó nền đen phải gần kín rồi.
+static const double kQuickSleep = 0.08;
+static volatile BOOL gQuickSleep = NO;
+
+static double AODSleepDuration(double duration) {
+	return gQuickSleep ? MIN(duration, kQuickSleep) : duration;
+}
+
+// iOS 15 ngắt tấm nền bằng một hàm C (hook ở cuối file). iOS 15 tự nhớ là màn hình đang tắt chứ không hỏi lại tấm
+// nền, nên chỉ cần bỏ qua lệnh ngắt.
+static void (*gSystemSetBlanked)(bool blanked) = NULL;
+
+static void AODBlankFromSystem(bool blanked) {
+	if (blanked && gKeepPanelLit) AODLog(@"iOS ngắt tấm nền: giữ lại");
+	else if (gSystemSetBlanked) gSystemSetBlanked(blanked);
+}
+
+// iOS 15 mở máy theo hai bước: đặt tấm nền ở mức gần như tắt, vài phần trăm giây sau mới nâng sáng. AOD đang hiện thì
+// giữ nguyên mức AOD tới lúc nâng sáng, để đồng hồ không chớp tối. level: mức AOD ngay trước lệnh của iOS, 0 = không có AOD.
+static void AODSkipWakeDip(float factor, float level) {
+	if (factor > 0.0f && factor < 0.05f && level > factor) AODSetPanelFactor(level, 0.0f);
+}
 
 // iOS vừa ra lệnh làm tối tấm nền: đặt lại mức AOD ngay sau lệnh đó, trước khi tấm nền kịp tối.
 static void AODReclaimPanel(float fade) {
@@ -320,6 +366,19 @@ static BOOL AODDeviceIsLocked(void) {
 	Class cls = objc_getClass("SBLockScreenManager");
 	SBLockScreenManager *manager = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
 	return [manager respondsToSelector:@selector(isUILocked)] && [manager isUILocked];
+}
+
+// Bình thường iOS 16 tắt hẳn tấm nền rồi mới khóa máy. Khi AOD gốc của Apple chạy thì chính bộ điều phối này khóa máy
+// sớm hơn, ngay khi màn hình đã được che đen, rồi bỏ qua lần khóa sau đó (_didLock). Tweak dùng lại đúng bước ấy.
+// Trả về nil nếu iOS không có bước này, không phải đang tắt máy, hoặc đã khóa rồi.
+static SBScreenSleepCoordinator *AODSleepCoordinator(void) {
+	Class cls = objc_getClass("SBScreenWakeAnimationController");
+	SBScreenWakeAnimationController *controller = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+	if (![controller respondsToSelector:@selector(delegate)] || ![controller respondsToSelector:@selector(isSleepAnimationInProgress)]) return nil;
+	SBScreenSleepCoordinator *coordinator = [controller delegate];
+	BOOL *didLock = coordinator ? AODBoolIvar(coordinator, "_didLock") : NULL;
+	if (!didLock || *didLock || ![coordinator respondsToSelector:@selector(_performLock)]) return nil;
+	return [controller isSleepAnimationInProgress] ? coordinator : nil;
 }
 
 static BOOL AODCallIsActive(void) {
@@ -492,9 +551,10 @@ static BOOL AODBatteryIsTooLow(void) {
 static const CGFloat kBlackLevel = 99999.0;   // cửa sổ đen: trên mọi cửa sổ khác của iOS
 static const CGFloat kCoverLevel = 100000.0;  // màn hình khóa: ngay trên cửa sổ đen
 static const CGFloat kClockZoom = 0.97;        // cụm đồng hồ lùi rất nhẹ khi màn hình chìm vào đen
-static const CFTimeInterval kSinkTime = 0.5;   // màn hình khóa chìm vào đen
-static const CFTimeInterval kFrontTime = 0.2;  // khóa từ Màn hình chính: biểu tượng, ứng dụng mờ đi
-static const CFTimeInterval kClockTime = 0.2;  // rồi đồng hồ hiện lên
+static CFTimeInterval gSinkTime = 0.5;         // tắt từ màn hình khóa: mọi thứ sau đồng hồ chìm vào đen
+static const CFTimeInterval kFrontTime = 0.2;  // khóa từ Màn hình chính: thời gian tối đa để mọi thứ mờ hết
+static const CFTimeInterval kReturnTime = 0.35; // mở máy: cụm đồng hồ trở lại cỡ cũ
+static const CFTimeInterval kClockTime = 0.15; // màn hình khóa vừa sẵn sàng: đồng hồ hiện lên, phần còn lại chìm vào đen
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
 
@@ -669,7 +729,7 @@ static void AODTurnMusic(BOOL off) {
 - (void)hold;
 - (void)updateClock;
 - (void)shift;
-- (void)stepBack;
+- (void)stepBackWithin:(CFTimeInterval)duration;
 - (void)lowerForWake;
 - (void)lowerSilently;
 - (void)recordLayout;
@@ -678,6 +738,8 @@ static void AODTurnMusic(BOOL off) {
 
 @implementation AODStage {
 	__weak UIWindow *_coverWindow;
+	__weak SBFLockScreenDateView *_whiteClock;  // đồng hồ đang được đổi sang chữ trắng
+	UIColor *_clockColor;                       // màu chữ trước đó, nil = theo hình nền
 	CGFloat _originalLevel;
 	NSHashTable<CALayer *> *_hiddenLayers, *_shownLayers;
 	NSHashTable<UIView *> *_unhiddenViews;
@@ -716,9 +778,9 @@ static void AODTurnMusic(BOOL off) {
 #pragma mark Đưa lên
 
 // Cả cụm đồng hồ, ngày, widget, thông báo lùi nhẹ ra xa, rồi giữ nguyên cỡ đó tới khi mở máy.
-- (void)stepBack {
+- (void)stepBackWithin:(CFTimeInterval)duration {
 	CALayer *layer = _coverWindow.layer;
-	if (_raised && ![layer animationForKey:kZoom]) AODHold(layer, kZoom, @"transform.scale", @1, @(kClockZoom), kSinkTime);
+	if (_raised && ![layer animationForKey:kZoom]) AODHold(layer, kZoom, @"transform.scale", @1, @(kClockZoom), duration);
 }
 
 // Trả về NO nếu màn hình khóa chưa sẵn sàng (chưa được dựng xong, hoặc bản iOS này khác cấu trúc).
@@ -817,14 +879,35 @@ static void AODTurnMusic(BOOL off) {
 		}
 	}
 
-	// Bên trong đồng hồ, iOS chỉnh độ mờ của riêng phần giờ và phần ngày.
-	UIView *display = AODClockDisplay().viewIfLoaded;
-	UIView *timeView = AODPart(display, @selector(timeView), "_timeView", [UIView class]);
+	// Bên trong đồng hồ, iOS chỉnh độ mờ của riêng phần giờ và phần ngày. iOS 15 chưa có khung riêng cho hai
+	// phần này, chúng nằm ngay trong đồng hồ.
+	UIView *display = AODClockDisplay().viewIfLoaded ?: AODClockView();
+	UIView *timeView = AODPart(display, @selector(timeView), "_timeView", [UIView class]) ?: AODObjectIvar(display, "_timeLabel");
 	if (timeView) [self keepVisible:timeView.layer];
 	// Dòng ngày: bỏ qua nếu iOS đang tạm thay nó bằng dòng khác (ví dụ "80% đã sạc").
-	UIView *dateLine = AODPart(display, @selector(subtitleView), "_subtitleView", [UIView class]);
+	UIView *dateLine = AODPart(display, @selector(subtitleView), "_subtitleView", [UIView class]) ?: AODObjectIvar(display, "_dateSubtitleView");
 	BOOL replaced = AODObjectIvar(display, "_customSubtitleView") || AODObjectIvar(display, "_transientSubtitleView");
 	if (dateLine && !replaced) [self keepVisible:dateLine.layer];
+	[self whitenClock];
+}
+
+// Hình nền sáng thì iOS 15 vẽ đồng hồ bằng chữ tối, trên nền đen sẽ không thấy gì. Trong lúc AOD hiện, chữ được
+// đổi sang trắng rồi trả lại đúng màu cũ khi mở máy.
+- (void)whitenClock {
+	SBFLockScreenDateView *clock = (SBFLockScreenDateView *)AODClockView();
+	if (_whiteClock || AODClockDisplay() || ![clock respondsToSelector:@selector(textColor)] || ![clock respondsToSelector:@selector(setTextColor:)] || ![clock respondsToSelector:@selector(legibilitySettings)]) return;
+	UIColor *color = [clock textColor] ?: [[clock legibilitySettings] primaryColor];
+	CGFloat red = 1.0, green = 1.0, blue = 1.0;
+	if (![color getRed:&red green:&green blue:&blue alpha:NULL] || 0.3 * red + 0.59 * green + 0.11 * blue > 0.5) return;
+	_whiteClock = clock;
+	_clockColor = [clock textColor];
+	[clock setTextColor:[UIColor whiteColor]];
+}
+
+- (void)restoreClockColor {
+	[_whiteClock setTextColor:_clockColor];
+	_whiteClock = nil;
+	_clockColor = nil;
 }
 
 // Duyệt từ cửa sổ xuống: nhánh nào không chứa thứ cần giữ thì ẩn cả nhánh (nút đèn pin, camera, thanh
@@ -886,17 +969,12 @@ static void AODTurnMusic(BOOL off) {
 	if (!_raised) return;
 	_raised = NO;
 	_lowering = YES;
+	[self restoreClockColor];
 	[self updateClock];
+
+	[self returnFromDistance];
 	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
 	[_hiddenLayers removeAllObjects];
-	AODRelease(_coverWindow.layer, kZoom, @"transform.scale", 0.35);
-
-	CALayer *root = _coverWindow.layer;
-	if (_dx || _dy) {
-		id from = [root valueForKeyPath:@"sublayerTransform"];
-		root.sublayerTransform = CATransform3DIdentity;
-		[root addAnimation:AODAnimation(@"sublayerTransform", from, nil, 0.2) forKey:@"aodx.shift"];
-	}
 
 	_wakeStart = CACurrentMediaTime();
 	_wakeLink = [CADisplayLink displayLinkWithTarget:self selector:@selector(wakeTick)];
@@ -905,6 +983,41 @@ static void AODTurnMusic(BOOL off) {
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(0.8 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
 		if (self->_generation == generation) [self finishLowering];
 	});
+}
+
+// Mở máy: cụm đồng hồ trở lại cỡ và chỗ cũ. Trong AOD thì cả cửa sổ cùng lùi, nhưng lúc này chỉ những gì đang hiện được
+// chuyển động, vì trong cửa sổ còn có lớp hiệu ứng mở máy của iOS: nó phải phủ kín màn hình ngay từ đầu, nếu không quanh
+// mép sẽ lộ một viền sáng.
+- (void)returnFromDistance {
+	UIWindow *window = _coverWindow;
+	CALayer *root = window.layer;
+	CGFloat zoom = [root animationForKey:kZoom] ? [[(root.presentationLayer ?: root) valueForKeyPath:@"transform.scale"] doubleValue] : 1.0;
+	CGFloat dx = root.sublayerTransform.m41, dy = root.sublayerTransform.m42;
+	[root removeAnimationForKey:kZoom];
+	root.sublayerTransform = CATransform3DIdentity;
+
+	NSMutableSet<UIView *> *parts = [NSMutableSet set];
+	for (UIView *view in self.viewsToKeep) [parts addObject:[self movablePartAround:view]];
+	CGPoint middle = CGPointMake(CGRectGetMidX(window.bounds), CGRectGetMidY(window.bounds));
+	for (UIView *part in parts) {
+		CGPoint center = [part.superview convertPoint:part.center toView:window];
+		CGFloat x = (zoom - 1.0) * (center.x - middle.x) + zoom * dx, y = (zoom - 1.0) * (center.y - middle.y) + zoom * dy;
+		[part.layer addAnimation:AODAnimation(@"transform.scale", @(zoom), nil, kReturnTime) forKey:kZoom];
+		[part.layer addAnimation:AODAnimation(@"transform.translation.x", @(x), nil, kReturnTime) forKey:@"aodx.x"];
+		[part.layer addAnimation:AODAnimation(@"transform.translation.y", @(y), nil, kReturnTime) forKey:@"aodx.y"];
+	}
+}
+
+// Phần lớn nhất quanh view mà bên trong không có lớp nền nào của iOS đang bị ẩn.
+- (UIView *)movablePartAround:(UIView *)view {
+	UIWindow *window = _coverWindow;
+	for (UIView *parent = view.superview; parent && parent != window; parent = parent.superview) {
+		for (UIView *sibling in parent.subviews) {
+			if (CGSizeEqualToSize(sibling.bounds.size, window.bounds.size) && [_hiddenLayers containsObject:sibling.layer]) return view;
+		}
+		view = parent;
+	}
+	return view;
 }
 
 // Mỗi lần mở máy, iOS cho đồng hồ mờ dần hiện ra. Đồng hồ đang hiện sẵn, nên giữ nó đứng yên trong lúc
@@ -931,6 +1044,7 @@ static void AODTurnMusic(BOOL off) {
 	[self restWidgets];
 	if (!_raised) return;
 	_raised = NO;
+	[self restoreClockColor];
 	for (CALayer *layer in _hiddenLayers.allObjects) [layer removeAnimationForKey:kHide];
 	[_hiddenLayers removeAllObjects];
 	[self releaseShownLayers];
@@ -1002,7 +1116,7 @@ typedef NS_ENUM(NSInteger, AODState) {
 };
 
 static BOOL gProximityGuardInstalled = NO;
-static NSString *AODInstallBacklightHooks(void);
+static NSString *AODInstallBacklightHooks(BOOL *seamless);
 static BOOL AODInstallWidgetHook(void);
 static int AODInstallMusicHook(void);
 
@@ -1011,6 +1125,7 @@ static int AODInstallMusicHook(void);
 @property (nonatomic, readonly) BOOL ownsProximity;
 + (instancetype)shared;
 - (void)start;
+- (void)prepareForSleep;
 - (void)checkWake;
 - (void)displayModeChanged;
 - (void)preferencesChanged;
@@ -1022,7 +1137,7 @@ static int AODInstallMusicHook(void);
 static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!gKeepPanelLit) return;
 	AODLog(@"iOS đổi chế độ tấm nền -> %lld trong %.2fs: giữ mức AOD", mode, duration);
-	AODReclaimPanel(gPanelFactor > 0.5f ? 0.03f : 0.4f);
+	AODReclaimPanel(gPanelFade);
 	dispatch_async(dispatch_get_main_queue(), ^{
 		[[AODManager shared] displayModeChanged];
 	});
@@ -1037,10 +1152,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSUInteger _attempts;
 	NSUInteger _relights;      // số lần phải bật lại tấm nền trong phiên hiện tại
 	CFAbsoluteTime _relitAt;   // lần bật lại gần nhất
+	CFAbsoluteTime _pendingSince;     // lúc bắt đầu chờ iOS khóa máy
 	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
 	BOOL _seamless;            // giữ được tấm nền sáng suốt lúc iOS tắt máy
-	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: đang chờ đồng hồ hiện xong mới dịu xuống
+	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: tấm nền còn sáng như cũ, chờ đồng hồ để dịu xuống
 	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
 	uint32_t _powerAssertion;
 	BOOL _holdingPower;
@@ -1091,8 +1207,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODLoadPreferences();
 	[UIDevice currentDevice].batteryMonitoringEnabled = YES;
 	_stage = [AODStage new];
-	NSString *hooks = AODInstallBacklightHooks();
-	_seamless = [hooks isEqualToString:@"1/1"];
+	NSString *hooks = AODInstallBacklightHooks(&_seamless);
 	BOOL widgets = AODInstallWidgetHook();
 	int music = AODInstallMusicHook();
 
@@ -1122,6 +1237,29 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 #pragma mark iOS báo màn hình bật/tắt
+
+// iOS 15 báo bằng hệ số sáng của tấm nền, iOS 16 báo bằng trạng thái (bên dưới). iOS 16 vẫn gọi cả hai kiểu.
+- (BOOL)systemReportsStates {
+	return [AODBacklight() respondsToSelector:@selector(backlightState)];
+}
+
+- (void)backlightController:(id)controller willAnimateBacklightToFactor:(float)factor source:(long long)source {
+	if ([self systemReportsStates]) return;
+	[self onMain:^{
+		if (factor > 0.0f) [self screenTurnedOn];
+		else [self screenWillTurnOff];
+	}];
+}
+
+- (void)backlightController:(id)controller didAnimateBacklightToFactor:(float)factor source:(long long)source {
+	if ([self systemReportsStates]) return;
+	[self onMain:^{
+		AODLog(@"iOS: màn hình -> hệ số %.2f (nguồn %lld)", factor, source);
+		self->_turningOffSince = 0;
+		if (factor > 0.0f) [self screenTurnedOn];
+		else [self screenTurnedOff];
+	}];
+}
 
 - (void)backlightController:(id)controller willTransitionToBacklightState:(long long)state source:(long long)source {
 	[self onMain:^{
@@ -1199,44 +1337,65 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;  // hủy lưới an toàn của lần bật trước nếu nó còn đang chờ
 	if ([self reasonToStayOff]) return;
 	if (Sys.objectNear && Sys.objectNear()) return;  // đang áp máy vào tai: để iOS tắt thật
+	BOOL fromLockScreen = [self wasOnLockScreen];
 	_turningOffSince = CFAbsoluteTimeGetCurrent();
 	[self enterPending];
 	if (P.style == AODStyleApple) [_stage keepWidgets];  // trước khi iOS kịp gỡ nội dung widget
 
-	if (P.style == AODStyleApple && _seamless && ![self wasOnLockScreen]) {
-		// Ở Màn hình chính hoặc trong ứng dụng: mọi thứ mờ đi, đồng hồ hiện lên sáng rõ, rồi mới dịu xuống.
-		// Chỉ dùng cửa sổ đen của tweak, không đụng vào cửa sổ nào của iOS và không chen vào lúc iOS đang khóa máy.
+	if (P.style == AODStyleApple && _seamless && !fromLockScreen) {
+		// Ở Màn hình chính hoặc trong ứng dụng: mọi thứ mờ đi, iOS khóa máy ngay lúc đó nên màn hình khóa hiện ra bên
+		// dưới, rồi đồng hồ sáng lên đúng lúc hình nền chìm vào đen. Tweak chỉ thêm cửa sổ đen của mình, không đụng
+		// vào cửa sổ nào của iOS.
 		_sinkPending = YES;
+		gQuickSleep = !AODSleepCoordinator();  // không nhờ iOS khóa sớm được thì rút ngắn lúc iOS tắt màn hình
 		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  // giữ độ sáng đang có
+		gPanelFade = 0.03f;
 		[self keepPanelLit];
 		[self showBlackWindowWithFade:kFrontTime];
+		[self after:0.03 run:^{
+			[CATransaction flush];  // nền đen phải tới nơi trước khi iOS chiếm luồng chính
+			[AODSleepCoordinator() _performLock];
+			[self tryToShow];
+		}];
 		[self after:0.9 run:^{ [self sink]; }];
 	} else {
 		// Ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
+		gPanelFade = 0.4f;
 		[self keepPanelLit];
-		[self showBlackWindowWithFade:kSinkTime];
-		if (P.style == AODStyleApple && [self wasOnLockScreen] && [_stage raiseFromLockScreen:YES]) [_stage stepBack];
+		[self showBlackWindowWithFade:gSinkTime];
+		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:gSinkTime];
+		// Vừa mở máy đã tắt lại ngay: iOS cho đồng hồ mờ đi giữa chừng, nên giữ lại vài lần trong lúc chờ.
+		for (NSNumber *delay in @[@0.02, @0.06, @0.12, @0.2]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
 	}
 	[self reclaimPanelForAWhile];
-	[self after:_sinkPending ? kFrontTime : 0.35 run:^{ [self tryToShow]; }];
+	if (!_sinkPending) [self after:0.35 run:^{ [self tryToShow]; }];
 }
 
-// Khóa từ ngoài màn hình khóa: đồng hồ đã hiện xong thì tấm nền hạ xuống mức AOD, cả cụm lùi nhẹ.
+// iOS 15 quyết định thời gian tắt màn hình trước khi báo cho ai biết, nên phải hỏi trước lúc đó.
+- (void)prepareForSleep {
+	gQuickSleep = _state == AODStateIdle && P.style == AODStyleApple && _seamless && ![self reasonToStayOff] && ![self wasOnLockScreen];
+}
+
+// Khóa từ ngoài màn hình khóa: đồng hồ vừa hiện lên thì tấm nền cũng hạ xuống mức AOD, cả cụm lùi nhẹ.
 - (void)sink {
 	if (!_sinkPending) return;
 	_sinkPending = NO;
 	if (_state != AODStatePending && _state != AODStateShowing) return;
 	[self keepPanelLit];
-	AODReclaimPanel(kSinkTime);
-	[_stage stepBack];
+	gPanelFade = kClockTime;
+	AODReclaimPanel(gPanelFade);
+	[_stage stepBackWithin:kClockTime];
+	AODWindow *window = _window;
+	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
 }
 
 #pragma mark iOS đã tắt hoặc bật xong
 
 - (void)screenTurnedOff {
+	gQuickSleep = NO;
 	if (_state == AODStateShowing) {
-		// iOS vừa tắt tấm nền thêm lần nữa trong lúc AOD đang hiện.
-		[self lightPanelWithFade:0.3f];
+		// AOD hiện trước khi iOS tắt xong, hoặc iOS vừa tắt tấm nền thêm lần nữa.
+		[self lightPanelWithFade:kClockTime];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
 	} else if (_state == AODStatePending && gKeepPanelLit) {
 		// Đường liền mạch: tấm nền vẫn sáng. Bật lại cho chắc, phòng khi iOS ngắt bằng cách khác.
@@ -1256,12 +1415,14 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)enterPending {
 	_state = AODStatePending;
 	_session++;
+	_pendingSince = CFAbsoluteTimeGetCurrent();
 	_attempts = 0;
 	_relights = 0;
 	[self holdPower];
 }
 
 - (void)screenTurnedOn {
+	gQuickSleep = NO;
 	_turningOffSince = 0;
 	_nativeAOD = NO;
 	if (_state != AODStateIdle) [self removeOverlay];
@@ -1302,9 +1463,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 	// Chờ iOS tắt màn hình và khóa máy xong, rồi chờ màn hình khóa được dựng xong.
 	BOOL ready = !screenIsOn && AODDeviceIsLocked();
-	if (ready && P.style == AODStyleApple && !_stage.raised && _attempts < 28) ready = [_stage raiseFromLockScreen:NO];
+	if (ready && P.style == AODStyleApple && !_stage.raised && _attempts < 70) ready = [_stage raiseFromLockScreen:NO];
 	if (!ready) {
-		if (++_attempts < 48) return [self after:0.05 run:^{ [self tryToShow]; }];
+		if (++_attempts < 120) return [self after:0.02 run:^{ [self tryToShow]; }];
 		if (screenIsOn) {
 			AODLog(@"iOS không tắt màn hình nữa");
 			return [self screenTurnedOn];
@@ -1339,14 +1500,15 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[CATransaction flush];
 
 	if (_sinkPending) {
-		[self after:kClockTime + 0.08 run:^{ [self sink]; }];
+		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", CFAbsoluteTimeGetCurrent() - _pendingSince);
+		[self sink];
 	} else {
-		[_stage stepBack];
+		[_stage stepBackWithin:gSinkTime];
+		[self keepPanelLit];
+		if (panelIsLit) AODReclaimPanel(0.3f);
 	}
-	[self keepPanelLit];
-	if (panelIsLit) AODReclaimPanel(0.3f);
-	else [self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];  // đợi nền đen được vẽ xong rồi mới bật
-	[self after:0.5 run:^{ [self->_stage hold]; }];
+	if (!panelIsLit) [self after:0.12 run:^{ [self lightPanelWithFade:0.6f]; }];  // đợi nền đen được vẽ xong rồi mới bật
+	for (NSNumber *delay in @[@0.12, @0.5]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
 	[self after:1.2 run:^{
 		[self sink];
 		[self->_stage hold];
@@ -1388,7 +1550,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_window = window;
 	window.alpha = fade > 0.0 ? 0.0 : 1.0;
 	window.hidden = NO;
-	if (fade > 0.0) [UIView animateWithDuration:fade animations:^{ window.alpha = 1.0; } completion:nil];
+	if (fade <= 0.0) return;
+	UIViewAnimationOptions curve = _sinkPending ? UIViewAnimationOptionCurveEaseOut : UIViewAnimationOptionCurveEaseInOut;
+	[UIView animateWithDuration:fade delay:0.0 options:curve animations:^{ window.alpha = 1.0; } completion:nil];
 }
 
 - (void)showFaceAnimated:(BOOL)animated {
@@ -1478,10 +1642,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 // Lệnh làm tối của iOS có thể tới nơi trễ hơn lệnh của tweak vài phần trăm giây, nên đặt lại vài lần.
 // Tấm nền đang trên đường giảm từ sáng xuống mức AOD, nên việc này không nhìn thấy được.
 - (void)reclaimPanelForAWhile {
-	NSArray *delays = _sinkPending ? @[@0.0, @0.02, @0.05, @0.1, @0.15, @0.2, @0.3] : @[@0.05, @0.15, @0.35];
+	// Khóa từ Màn hình chính: iOS chiếm luồng chính trong lúc khóa máy, nên đặt lại từ luồng khác.
+	BOOL quick = _sinkPending;
+	NSArray *delays = quick ? @[@0.0, @0.01, @0.02, @0.03, @0.04, @0.05, @0.07, @0.1, @0.15, @0.2, @0.3] : @[@0.05, @0.15, @0.35];
 	for (NSNumber *delay in delays) {
-		dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay.doubleValue * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
-			AODReclaimPanel(self->_sinkPending ? 0.03f : 0.35f);  // chưa chìm: kéo lại ngay để không thấy tối đi
+		dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay.doubleValue * NSEC_PER_SEC)), quick ? dispatch_get_global_queue(QOS_CLASS_USER_INTERACTIVE, 0) : dispatch_get_main_queue(), ^{
+			if (!quick || self->_sinkPending) AODReclaimPanel(gPanelFade);
 		});
 	}
 }
@@ -1683,12 +1849,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 // Khi màn hình tắt, iOS tạm ngưng cảm biến tiệm cận bằng một cờ trong "assertion" hiện hành.
 // Chỉ đổi đúng cờ đó rồi nhờ iOS tính lại; chế độ chạm để đánh thức giữ nguyên.
 - (void)setProximitySuspended:(BOOL)suspended {
-	id assertion = AODObjectIvar(AODBacklight(), "_currentHIDUISensorModeAssertion");
-	Class assertionClass = objc_getClass("SBHIDUISensorModeAssertion");
-	if (!assertionClass || ![assertion isKindOfClass:assertionClass]) return;
+	// iOS 16: SBHIDUISensorModeAssertion. iOS 15: SBHIDUILockAssertion.
+	id assertion = AODObjectIvar(AODBacklight(), "_currentHIDUISensorModeAssertion") ?: AODObjectIvar(AODBacklight(), "_currentHIDUILockAssertion");
+	if (!assertion) return;
 
 	BOOL *flag = AODBoolIvar(assertion, "_suspendProximitySensor");
-	SBHIDUISensorModeController *controller = AODObjectIvar(assertion, "_sensorModeController");
+	SBHIDUISensorModeController *controller = AODObjectIvar(assertion, "_sensorModeController") ?: AODObjectIvar(assertion, "_HIDInterface");
 	if (!flag || ![controller respondsToSelector:@selector(_reevaluateLockStateForSource:)]) return;
 	if (*flag == suspended) return;
 	*flag = suspended;
@@ -1785,6 +1951,28 @@ static void AODCopyLogNotification(CFNotificationCenterRef center, void *observe
 %end
 %end
 
+%group QuickSleep
+%hook SBBacklightPlatformProvider
+- (double)backlightFadeOutDuration {
+	return AODSleepDuration(%orig);
+}
+%end
+%end
+
+// iOS 15 không có lớp nào ở trên: SBBacklightController ra lệnh cho tấm nền.
+%group Backlight15
+%hook SBBacklightController
+- (void)_animateBacklightToFactor:(float)factor duration:(double)duration source:(long long)source silently:(BOOL)silently completion:(id)completion {
+	BOOL off = factor <= 0.0f;
+	float level = gKeepPanelLit ? gPanelFactor : 0.0f;
+	if (off) [[AODManager shared] prepareForSleep];
+	%orig(factor, off ? AODSleepDuration(duration) : duration, source, silently, completion);
+	if (off) AODDisplayModeChanged(0, duration);
+	else AODSkipWakeDip(factor, level);
+}
+%end
+%end
+
 // Widget: xem phần "Widget của màn hình khóa".
 %group Widgets
 %hook CSComplicationContainerViewController
@@ -1832,13 +2020,37 @@ static BOOL AODInstallWidgetHook(void) {
 	return YES;
 }
 
-static NSString *AODInstallBacklightHooks(void) {
-	Class provider = objc_getClass("BLSHBacklightOSInterfaceProvider");
-	BOOL blank = provider && class_getInstanceMethod(provider, @selector(setCABlanked:));
-	BOOL mode = provider && class_getInstanceMethod(provider, @selector(transitionToDisplayMode:withDuration:));
-	if (blank) %init(BacklightBlank);
-	if (mode) %init(BacklightMode);
-	return [NSString stringWithFormat:@"%d/%d", blank, mode];
+// Hook một hàm C của iOS. Chỉ iOS 15 cần, vì ở đó việc ngắt tấm nền không đi qua phương thức nào.
+static BOOL AODHookFunction(const char *name, void *replacement, void **original) {
+	void (*hook)(void *symbol, void *replacement, void **original) = dlsym(RTLD_DEFAULT, "MSHookFunction");
+	void *symbol = dlsym(RTLD_DEFAULT, name);
+	if (!hook || !symbol) return NO;
+	hook(symbol, replacement, original);
+	return *original != NULL;
+}
+
+// Trả về mô tả ngắn cho nhật ký. seamless = giữ được tấm nền sáng suốt lúc iOS tắt máy.
+static NSString *AODInstallBacklightHooks(BOOL *seamless) {
+	Class provider = objc_getClass("BLSHBacklightOSInterfaceProvider"), controller = objc_getClass("SBBacklightController");
+	if (provider) {
+		BOOL blank = class_getInstanceMethod(provider, @selector(setCABlanked:)) != NULL;
+		BOOL mode = class_getInstanceMethod(provider, @selector(transitionToDisplayMode:withDuration:)) != NULL;
+		Class platform = objc_getClass("SBBacklightPlatformProvider");
+		BOOL quick = platform && class_getInstanceMethod(platform, @selector(backlightFadeOutDuration)) != NULL;
+		if (blank) %init(BacklightBlank);
+		if (mode) %init(BacklightMode);
+		if (quick) %init(QuickSleep);
+		*seamless = blank && mode;
+		return [NSString stringWithFormat:@"%d/%d/%d", blank, mode, quick];
+	}
+
+	BOOL animate = class_getInstanceMethod(controller, @selector(_animateBacklightToFactor:duration:source:silently:completion:)) != NULL;
+	BOOL blank = animate && AODHookFunction("BKSDisplayServicesSetScreenBlanked", (void *)AODBlankFromSystem, (void **)&gSystemSetBlanked);
+	if (animate) %init(Backlight15);
+	if (blank) Sys.setBlanked = gSystemSetBlanked;  // tweak luôn gọi thẳng bản gốc
+	gSinkTime = 0.2;  // iOS 15 bỏ hẳn hình nền ngay khi tắt xong màn hình, nên phải chìm hết trước lúc đó
+	*seamless = blank;
+	return [NSString stringWithFormat:@"%d/%d kiểu iOS 15", blank, animate];
 }
 
 %group Core
@@ -1881,8 +2093,8 @@ static NSString *AODInstallBacklightHooks(void) {
 
 %ctor {
 	@autoreleasepool {
-		NSOperatingSystemVersion iOS16 = {16, 0, 0};
-		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS16]) return;
+		NSOperatingSystemVersion iOS15 = {15, 0, 0};
+		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
 
 		%init(Core);
 

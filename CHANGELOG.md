@@ -1,5 +1,10 @@
 # Thay đổi
 
+## 2.3.0
+- Hỗ trợ iOS 15, kể cả máy có nút Home như iPhone 7 và 8.
+- Khóa từ Màn hình chính nhanh hơn: biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc.
+- Mở máy từ AOD: hết viền sáng mỏng quanh mép màn hình lúc hình nền hiện trở lại.
+
 ## 2.2.1
 - Khóa từ Màn hình chính: làm lại theo cách an toàn hơn để tránh vòng xoay lúc tắt máy.
 - Trình phát nhạc giữ tên bài, tác giả và thời gian khi AOD hiện.

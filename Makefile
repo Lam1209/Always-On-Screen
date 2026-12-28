@@ -1,4 +1,4 @@
-# AOD X - Always-On Display cho iPhone OLED - iOS 16
+# AOD X - Always-On Display cho iPhone - iOS 15 và 16
 #
 #   Bản RootHide:  make package FINALPACKAGE=1
 #   Bản rootless:  make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless

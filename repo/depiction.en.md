@@ -7,10 +7,12 @@ Lock your iPhone and the wallpaper fades to black. The real Lock Screen clock, d
 - Turns fully off in a pocket or face down.
 - Shifts by a few pixels to prevent burn-in.
 
-Tap to wake, the side button, Face ID and the passcode stay stock.
+The buttons, Face ID, Touch ID, tap to wake and the passcode stay stock.
 
 ### Before you install
 - Remove NativeAOD, ForceAOD and other always-on tweaks.
 - Respring, then open **Settings → AOD X** (in Vietnamese).
-- Only tested on an iPhone X running iOS 16.7.16 with RootHide.
+- Works on iOS 15 and 16, including iPhones with a Home button.
+- Only tested on an iPhone X running iOS 16.7.16 with RootHide. iOS 15 has only been tested in Apple's iOS Simulator.
 - Always-on uses extra battery, because these iPhones have no 1 Hz display.
+- LCD models (iPhone 7, 8, SE, XR, 11) keep the whole backlight on, so black looks slightly gray and battery use is higher.

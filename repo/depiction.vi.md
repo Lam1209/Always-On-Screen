@@ -7,10 +7,12 @@ Khóa máy, hình nền chìm vào đen. Đồng hồ, ngày và widget thật c
 - Tắt hẳn khi máy nằm trong túi hoặc úp mặt.
 - Tự dịch vài pixel để chống lưu ảnh.
 
-Chạm để đánh thức, nút nguồn, Face ID và mật khẩu vẫn là cơ chế gốc của iOS.
+Nút nguồn, nút Home, Face ID, Touch ID, mật khẩu và chạm để đánh thức vẫn là cơ chế gốc của iOS.
 
 ### Trước khi cài
 - Gỡ NativeAOD, ForceAOD và các tweak AOD khác.
 - Cài xong thì respring, rồi vào **Cài đặt → AOD X**.
-- Mới chạy thật trên iPhone X, iOS 16.7.16, RootHide. Các máy khác chưa có ai thử.
+- Chạy trên iOS 15 và 16, kể cả máy có nút Home.
+- Mới chạy thật trên iPhone X, iOS 16.7.16, RootHide. iOS 15 mới thử trong iOS Simulator của Apple, chưa ai thử trên máy thật.
 - AOD tốn thêm pin, vì các máy này không có màn hình 1 Hz.
+- Máy LCD (iPhone 7, 8, SE, XR, 11) phải bật cả tấm nền, nên nền đen hơi ánh xám và tốn pin hơn máy OLED.
