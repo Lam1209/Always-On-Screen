@@ -2,6 +2,7 @@ SO=3
 # 2.4.0 lần gửi 0f313e8 (đã sửa vòng lặp vô hạn khi không hiện AOD), so với 2.3.0 trên cùng một máy.
 case "$MAY" in iphonex-16) tao iphonex-16 "iPhone X" 16.4;; iphone8-15) tao iphone8-15 "iPhone 8" 15.5;; esac
 G=AODX_GIALAP=tui,giatoc,pin; T=AODX_GIALAP=tui,giatoc,pin,tkpin
+[ "$MAY" = iphonex-16 ] && muc 240d-onhac2 chay 240d-onhac2 Tweak240Sim onhac2 $G
 case "$MAY-$OS-$LAN" in
 iphonex-16-macos-15-1)
   muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
