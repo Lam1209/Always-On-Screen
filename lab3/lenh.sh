@@ -1,31 +1,32 @@
-SO=2
-# So sánh 2.3.0 và 2.4.0 (lần gửi df520f3).
+SO=3
+# 2.4.0 lần gửi 0f313e8 (đã sửa vòng lặp vô hạn khi không hiện AOD), so với 2.3.0 trên cùng một máy.
 case "$MAY" in iphonex-16) tao iphonex-16 "iPhone X" 16.4;; iphone8-15) tao iphone8-15 "iPhone 8" 15.5;; esac
-[ -e "$KQ/l1/230-nguon/trace.txt" ] && touch /tmp/xong-230-nguon /tmp/xong-230-nhac
-G=AODX_GIALAP=tui,giatoc,pin
-muc domay domay
-muc 240c-dopm chay 240c-dopm Tweak240Sim dopm,nhip
+G=AODX_GIALAP=tui,giatoc,pin; T=AODX_GIALAP=tui,giatoc,pin,tkpin
 case "$OS-$LAN" in
 macos-15-1)
-  muc 240c-nguon chay 240c-nguon Tweak240Sim nguon $G
-  muc 240c-nhac chay 240c-nhac Tweak240Sim nhac $G
-  muc 230-hinh chay 230-hinh Tweak230Sim hinh
-  muc 240c-hinh chay 240c-hinh Tweak240Sim hinh
-  muc 240c-bao chay 240c-bao Tweak240Sim bao AODX_GIALAP=tui,giatoc,pin,tkpin AODX_HAT=1
-  muc 240c-tietkiem chay 240c-tietkiem Tweak240Sim tietkiem,respring,saurespring AODX_GIALAP=tui,giatoc,pin,tkpin AODX_CHORESPRING=1
-  muc 240c-phien chay 240c-phien Tweak240Sim phien $G;;
+  muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
+  muc 240d-nguon chay 240d-nguon Tweak240Sim nguon $G
+  muc 230-nguon2 chay 230-nguon2 Tweak230Sim nguon $G AODX_BO_TAT=1
+  muc 240d-nhac chay 240d-nhac Tweak240Sim nhac $G
+  muc 230-nhac chay 230-nhac Tweak230Sim nhac $G AODX_BO_TAT=1
+  muc 240d-tietkiem chay 240d-tietkiem Tweak240Sim tietkiem,respring,saurespring $T AODX_CHORESPRING=1
+  muc 240d-bao chay 240d-bao Tweak240Sim bao $T AODX_HAT=1
+  muc 240d-phien chay 240d-phien Tweak240Sim phien $G;;
 macos-15-*)
-  muc 240c-tui chay 240c-tui Tweak240Sim tui $G
-  muc 240c-tiemcan chay 240c-tiemcan Tweak240Sim tiemcan AODX_GIALAP=giatoc,pin
-  muc 240c-tietkiem chay 240c-tietkiem Tweak240Sim tietkiem,respring,saurespring AODX_GIALAP=tui,giatoc,pin,tkpin AODX_CHORESPRING=1
-  muc 240c-dem chay 240c-dem Tweak240Sim dem $G
+  muc 240d-hinh chay 240d-hinh Tweak240Sim hinh
   muc 230-hinh chay 230-hinh Tweak230Sim hinh
-  muc 240c-hinh chay 240c-hinh Tweak240Sim hinh
-  muc 240c-ro chay 240c-ro Tweak240Sim ro
+  muc 240d-tui chay 240d-tui Tweak240Sim tui $G
+  muc 240d-tiemcan chay 240d-tiemcan Tweak240Sim tiemcan AODX_GIALAP=giatoc,pin
+  muc 240d-dem chay 240d-dem Tweak240Sim dem $G
+  muc 240d-bao2 chay 240d-bao2 Tweak240Sim bao $T AODX_HAT=2
+  muc 240d-ro chay 240d-ro Tweak240Sim ro
   muc 230-ro chay 230-ro Tweak230Sim ro;;
 *)
-  muc 240c-nguon chay 240c-nguon Tweak240Sim nguon $G
-  muc 240c-tui chay 240c-tui Tweak240Sim tui $G
-  muc 240c-dem chay 240c-dem Tweak240Sim dem $G
-  muc 240c-hinh chay 240c-hinh Tweak240Sim hinh;;
+  muc 240d-dopm chay 240d-dopm Tweak240Sim dopm,nhip
+  muc domay domay
+  muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
+  muc 240d-nguon chay 240d-nguon Tweak240Sim nguon $G
+  muc 230-nguon2 chay 230-nguon2 Tweak230Sim nguon $G AODX_BO_TAT=1
+  muc 240d-tui chay 240d-tui Tweak240Sim tui $G
+  muc 240d-hinh chay 240d-hinh Tweak240Sim hinh;;
 esac

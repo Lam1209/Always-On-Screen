@@ -1306,6 +1306,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _pendingSince;     
 	CFAbsoluteTime _turningOffSince;  
 	BOOL _touchedPanel;        
+	BOOL _restUntilWake;       
 	BOOL _seamless;            
 	BOOL _sinkPending;         
 	BOOL _nativeAOD;           
@@ -1454,7 +1455,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 
 - (void)checkWake {
-	if (_state == AODStateIdle && !_touchedPanel) return;
+	if (_state == AODStateIdle && !_touchedPanel && !_restUntilWake) return;
 	[self after:0.1 run:^{
 		if (AODScreenIsOn()) [self screenTurnedOn];
 	}];
@@ -1500,6 +1501,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)screenWillTurnOff {
 	if (_state != AODStateIdle) return;
+	if (AODScreenIsOn()) _restUntilWake = NO;  
+	else if (_restUntilWake) return;
 	_session++;  
 	if ([self reasonToStayOff]) return;
 	if (Sys.objectNear && Sys.objectNear()) return;  
@@ -1567,10 +1570,13 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	} else if (_state == AODStatePending && gKeepPanelLit) {
 		
 		[self lightPanelWithFade:0.2f];
-	} else if (_state == AODStateIdle) {
+	} else if (_state == AODStateIdle && !_restUntilWake) {
 		NSString *reason = [self reasonToStayOff];
 		if (reason) {
 			AODLog(@"không hiện AOD: %@", reason);
+			
+			
+			_restUntilWake = YES;
 			if (Sys.setBlanked && !_nativeAOD && !AODScreenIsOn()) Sys.setBlanked(true);  
 			return;
 		}
@@ -1592,6 +1598,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	_turningOffSince = 0;
 	_nativeAOD = NO;
+	_restUntilWake = NO;
 	if (_state != AODStateIdle) [self removeOverlay];
 	if (!_touchedPanel) return;
 	_touchedPanel = NO;
@@ -1786,6 +1793,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if ([self systemIsOn]) return [self screenTurnedOn];
 	if (_state == AODStatePending && !gKeepPanelLit) return [self cancelPending:reason];
 	AODLog(@"tắt AOD: %@", reason);
+	if (_state != AODStatePending) _restUntilWake = YES;  
 	_state = AODStateClosing;
 	[self stopTimers];
 	[self stopSensors];
@@ -2275,7 +2283,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; @class MRUNowPlayingViewController; 
+@class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class SpringBoard; @class CSComplicationContainerViewController; @class SBBacklightController; @class SBBacklightPlatformProvider; 
 
 
 
@@ -2437,7 +2445,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_ce0a9b2d(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_3cff24e6(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

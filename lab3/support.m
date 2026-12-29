@@ -38,7 +38,8 @@ extern float BKSHIDServicesGetBacklightFactor(void); extern void BKSDisplayServi
 extern void BKSHIDServicesSetBacklightFactorWithFadeDuration(float, double, long, long, long, long); extern void BKSHIDServicesSetBacklightFactorWithFadeDurationSilently(float, double, long, long, long, long);
 static float (*replGet)(void); static void (*replBlank)(bool); static volatile BOOL tamNenNgat; static volatile int soLenhTamNen;
 static float realGet(void) { return BKSHIDServicesGetBacklightFactor(); }
-static void realBlank(bool b) { L(@"      TẤM NỀN %@", b ? @"NGẮT" : @"nối"); tamNenNgat = b; soLenhTamNen++; BKSDisplayServicesSetScreenBlanked(b); }
+static volatile int soLanNgat;
+static void realBlank(bool b) { static int giong; if (b != tamNenNgat) giong = 0; if (++giong <= 20) L(@"      TẤM NỀN %@%@", b ? @"NGẮT" : @"nối", giong == 20 ? @" (từ đây thôi ghi các lần giống nhau)" : @""); tamNenNgat = b; soLenhTamNen++; if (b) soLanNgat++; BKSDisplayServicesSetScreenBlanked(b); }
 static float myGet(void) { return replGet ? replGet() : realGet(); }
 static void myBlank(bool b) { if (replBlank) replBlank(b); else realBlank(b); }
 static void mySet(float f, double d, long a, long b, long c, long e) { L(@"      TẤM NỀN hệ số %.3f (d=%.3f/%.3f x0=%ld x1=%ld x2=%ld)", f, d, (double)*(float *)&d, a, b, c); soLenhTamNen++; BKSHIDServicesSetBacklightFactorWithFadeDuration(f, d, a, b, c, e); }
@@ -200,12 +201,16 @@ static void dongThoiGianKhung(NSString *nhan, double giay) { NSMutableString *s 
 static void moMay(void) { chinh(^{ if (!screenOn()) nutNguon(); }); cho(2); chinh(^{ unlock(); }); double d = choToi(8, ^{ return (BOOL)!locked(); }); L(@"đã mở khóa sau %.2f giây", d); cho(3); }
 static double khoa(BOOL coAOD) { chinh(^{ L(@"@@@@ NÚT NGUỒN"); nutNguon(); }); double d = coAOD ? choToi(10, ^{ return (BOOL)(state() == 2); }) : choToi(10, ^{ return (BOOL)(!screenOn() && locked()); }); L(@"%@ sau %.2f giây", coAOD ? @"AOD hiện" : @"màn hình tắt", d); return d; }
 
-// So sánh ba trạng thái: AOD hiện, khóa máy với tweak đã tắt, AOD hiện nhưng không có Pocket Mode.
+// Chờ cả máy giả lập yên, không chỉ SpringBoard: iOS vừa dựng xong thì các dịch vụ nền của nó còn bận nhiều phút.
+static double cpuCaMay(void) { double t = 0; NSDictionary *d = docMoiTienTrinh(); for (NSArray *v in d.allValues) { TienTrinh x; [v[1] getBytes:&x length:sizeof x]; t += x.cpu / 1e9; } return t + cpuSB(); }
+static void yenCaMay(double max) { double b = now(); int c = 0; while (now() - b < max && c < 2) { double x = cpuCaMay(); cho(10); double u = (cpuCaMay() - x) / 10; c = u < 0.25 ? c + 1 : 0; L(@"... cả máy giả lập dùng %.0f%% CPU", u * 100); } L(@"cả máy yên sau %.0f giây", now() - b); }
+
+// So sánh ba trạng thái: AOD hiện, khóa máy với tweak đã tắt (AODX_BO_TAT: bỏ qua, vì bản 2.3.0 bị lặp vô hạn ở đây), AOD hiện nhưng không có Pocket Mode.
 static void kbNguon(void) {
-	double dai = atof(getenv("AODX_GIAY") ?: "120"); moMay(); caiDat(@{@"enabled": @1, @"notifications": @1, @"pocketMode": @1}); yen(200);
-	khoa(YES); cho(8); choDenGiay(8); doDien(@"AOD hiện", dai); chinh(^{ shot(@"nguon-aod"); }); dongThoiGianKhung(@"AOD hiện", 65);
-	moMay(); caiDat(@{@"enabled": @0}); khoa(NO); cho(8); choDenGiay(8); doDien(@"khóa máy, tweak tắt", dai); chinh(^{ shot(@"nguon-tat"); });
-	moMay(); caiDat(@{@"enabled": @1, @"pocketMode": @0}); khoa(YES); cho(8); choDenGiay(8); doDien(@"AOD hiện, không Pocket Mode", 60); moMay(); caiDat(@{@"pocketMode": @1}); report(@"nhatky-nguon.txt"); }
+	double dai = atof(getenv("AODX_GIAY") ?: "120"); moMay(); caiDat(@{@"enabled": @1, @"notifications": @1, @"pocketMode": @1}); yenCaMay(300);
+	khoa(YES); cho(8); choDenGiay(8); doDien(@"AOD hiện", dai); chinh(^{ shot(@"nguon-aod"); }); moMay();
+	if (!getenv("AODX_BO_TAT")) { caiDat(@{@"enabled": @0}); khoa(NO); cho(8); choDenGiay(8); doDien(@"khóa máy, tweak tắt", dai); moMay(); }
+	caiDat(@{@"enabled": @1, @"pocketMode": @0}); khoa(YES); cho(8); choDenGiay(8); doDien(@"AOD hiện, không Pocket Mode", 60); dongThoiGianKhung(@"AOD hiện", 62); moMay(); caiDat(@{@"pocketMode": @1}); report(@"nhatky-nguon.txt"); }
 
 static void kbNhac(void) { // trình phát nhạc trên màn hình khóa trong lúc AOD hiện
 	moMay(); caiDat(@{@"enabled": @1, @"notifications": @1, @"pocketMode": @1}); nho(@"nhac", 90); cho(8); chinh(^{ shot(@"nhac-1-app"); nutHome(); }); cho(3);
@@ -213,7 +218,8 @@ static void kbNhac(void) { // trình phát nhạc trên màn hình khóa trong l
 	yen(60); khoa(YES); cho(6); chinh(^{ shot(@"nhac-3-aod"); UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); id v = tim(c.viewIfLoaded.window, "MRUNowPlayingTimeControlsView"); CADisplayLink *k = [v respondsToSelector:sel_registerName("displayLink")] ? msg(v, "displayLink") : nil;
 		L(@"đồng hồ bài hát %@: display link %@ tạm dừng=%d nhịp=%ld", [v class], k, k.paused, (long)k.preferredFramesPerSecond); if (v) { int left = 40; tree(v, 0, &left); } });
 	choDenGiay(8); doDien(@"AOD hiện + đang phát nhạc", 60); chinh(^{ shot(@"nhac-4-aod"); }); dongThoiGianKhung(@"AOD + nhạc", 12); cho(3); chinh(^{ shot(@"nhac-5-aod"); });
-	moMay(); caiDat(@{@"enabled": @0}); khoa(NO); cho(8); choDenGiay(8); doDien(@"khóa máy, tweak tắt + đang phát nhạc", 60); moMay(); caiDat(@{@"enabled": @1}); nho(@"dungnhac", 20); report(@"nhatky-nhac.txt"); }
+	moMay(); chinh(^{ UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); id v = tim(c.viewIfLoaded.window, "MRUNowPlayingTimeControlsView"); CADisplayLink *k = [v respondsToSelector:sel_registerName("displayLink")] ? msg(v, "displayLink") : nil; L(@"sau khi mở máy: display link %@ tạm dừng=%d nhịp=%ld", k, k.paused, (long)k.preferredFramesPerSecond); });
+	if (!getenv("AODX_BO_TAT")) { caiDat(@{@"enabled": @0}); khoa(NO); cho(8); choDenGiay(8); doDien(@"khóa máy, tweak tắt + đang phát nhạc", 60); moMay(); } caiDat(@{@"enabled": @1}); nho(@"dungnhac", 20); report(@"nhatky-nhac.txt"); }
 
 static void lietKe(const char *ten) { Class c = objc_getClass(ten); L(@"######## lớp %s: %@, nằm ở %s", ten, c, c ? class_getImageName(c) : "-"); if (!c) return;
 	for (int meta = 1; meta >= 0; meta--) { unsigned n = 0; Method *m = class_copyMethodList(meta ? object_getClass(c) : c, &n); for (unsigned i = 0; i < n; i++) L(@"  %c%s  %s", meta ? '+' : '-', sel_getName(method_getName(m[i])), method_getTypeEncoding(m[i])); free(m); } }
