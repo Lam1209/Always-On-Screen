@@ -1,0 +1,202 @@
+    0.009   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 10:47:08 +0000
+    0.795         TẤM NỀN NGẮT
+    3.973         TẤM NỀN nối
+   29.439 * ################ kịch bản tui
+   31.459   @@@@ mở khóa
+   31.481 * đã mở khóa sau 0.00 giây
+   34.500 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   34.807 * trạng thái túi nào tính là bị che: 0:0 1:1 2:0 3:1 4:0 5:0 6:0 7:0 8:0
+   34.815   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   39.955 * ... SpringBoard dùng 0.5% CPU
+   44.965 * ... SpringBoard dùng 4.5% CPU
+   49.978 * ... SpringBoard dùng 0.5% CPU
+   54.983 * ... SpringBoard dùng 1.3% CPU
+   59.986 * ... SpringBoard dùng 0.3% CPU
+   59.986 * đã yên sau 25 giây
+   59.986   @@@@ NÚT NGUỒN
+   60.107   nguồn: giữ máy thức
+   60.121 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.134 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.137         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   60.144 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.154 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.156 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.164 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.168 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.172 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.176 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.188 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.195 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.196 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.208 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.222 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.229 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.261 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.277 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.312 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.332 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.357 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.428 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.438         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4310097248)
+   60.444   IOKit: tìm IOPMPowerSource
+   60.444   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   60.480 * AOD hiện sau 0.30 giây
+   60.575         TẤM NỀN nối
+   60.575         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+   61.698         TẤM NỀN nối
+   61.781         TẤM NỀN nối
+   66.488   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   67.491         TẤM NỀN hệ số 0.000 im lặng (d=0.000/0.300 x0=1 x1=1 x2=0)
+   67.498 * KT|đạt|cho vào túi: tấm nền tối sau 1.01 giây (cần dưới 3)
+   67.950         TẤM NỀN NGẮT
+   69.012 * KT|đạt|trạng thái khi bị che = 3 (cần 3)
+   69.126   --- chụp tui-1-che (114 ms)
+   69.126   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   69.127         TẤM NỀN nối
+   69.127         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=206159675411)
+   69.138 * KT|đạt|lấy ra khỏi túi: sáng lại sau 0.01 giây
+   70.176         TẤM NỀN nối
+   71.145 * KT|đạt|sau khi lấy ra: trạng thái 2, tấm nền 0.120
+   71.177   --- chụp tui-2-lay-ra (31 ms)
+   71.177   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   71.639   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   75.140 * KT|đạt|che thoáng qua 0,45 giây: tấm nền thấp nhất 0.120 (không được chớp tối)
+   75.140   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   75.452   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   75.763   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   76.071   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   76.373   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   76.684   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   76.995   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   77.298   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   77.609   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   77.910   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   78.213   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   78.515   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   80.326 * KT|đạt|che và bỏ che liên tục 6 lần: trạng thái 2, tấm nền 0.120
+   80.326   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   81.232   @@@@ TÚI QUẦN -> 3 (SBPocketStateMonitor)
+   81.329         TẤM NỀN hệ số 0.000 im lặng (d=0.000/0.300 x0=1 x1=1 x2=0)
+   81.334 * KT|đạt|đổi từ túi quần sang úp mặt khi đang chờ: tối sau 0.10 giây nữa
+   81.792         TẤM NỀN NGẮT
+   82.346   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   82.348         TẤM NỀN nối
+   82.348         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=206159675411)
+   83.376         TẤM NỀN nối
+   84.349 * KT|đạt|có bộ nhận biết túi quần thì gia tốc kế phải nghỉ: 0 mẫu
+   84.361   nguồn: thả
+   84.446         TẤM NỀN nối
+   85.377         TẤM NỀN nối
+   86.419 * IOKit: tìm IOPMPowerSource
+   86.419 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   86.444   @@@@ mở khóa
+   86.556 * đã mở khóa sau 0.02 giây
+   89.559   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+   90.560   @@@@ NÚT NGUỒN
+   90.562   nguồn: giữ máy thức
+   90.564 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.565         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   90.566 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.575 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.576 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.585 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.587 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.595 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.598 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.606 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.608 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.615 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.618 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.638 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.638 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   90.638         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4310097248)
+   90.639   IOKit: tìm IOPMPowerSource
+   90.639   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   90.651 * AOD hiện sau 0.08 giây
+   90.783         TẤM NỀN nối
+   90.783         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+   91.846         TẤM NỀN nối
+   91.995         TẤM NỀN nối
+   92.849         TẤM NỀN hệ số 0.000 im lặng (d=0.000/0.300 x0=1 x1=1 x2=0)
+   92.856 * KT|đạt|máy đã nằm trong túi từ trước: tối sau 2.20 giây kể từ lúc AOD hiện
+   93.312         TẤM NỀN NGẮT
+   94.864   @@@@ NÚT NGUỒN khi đang bị che
+   94.868   nguồn: thả
+   94.903         TẤM NỀN nối
+   95.917         TẤM NỀN nối
+   96.969 * IOKit: tìm IOPMPowerSource
+   96.969 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   97.388 * KT|đạt|bấm nút nguồn khi bị che: bật=1 trạng thái 0 tấm nền 1.000
+   97.388   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+   97.388   @@@@ NÚT NGUỒN
+   97.390   nguồn: giữ máy thức
+   97.394         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7413925648)
+   97.445         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.448         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.549         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.549         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.611         TẤM NỀN nối
+   97.611         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   97.757         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.759         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4310097248)
+   97.759   IOKit: tìm IOPMPowerSource
+   97.759   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   97.759         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   97.768 * AOD hiện sau 0.37 giây
+   99.013         TẤM NỀN nối
+  101.780   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+  102.782         TẤM NỀN hệ số 0.000 im lặng (d=0.000/0.300 x0=1 x1=1 x2=0)
+  103.249         TẤM NỀN NGẮT
+  162.813   nguồn: thả
+  167.815 * KT|đạt|nằm trong túi hơn 1 phút: thả cho máy ngủ (đang giữ nguồn=0)
+  167.815   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+  167.815   nguồn: giữ máy thức
+  167.818         TẤM NỀN nối
+  167.818         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=206159675411)
+  167.825 * KT|đạt|lấy ra sau hơn 1 phút: sáng lại sau 0.01 giây, giữ nguồn=1
+  168.836         TẤM NỀN nối
+  169.878   --- chụp tui-3-sau-1-phut (46 ms)
+  169.886   nguồn: thả
+  169.941         TẤM NỀN nối
+  170.927         TẤM NỀN nối
+  171.886 * IOKit: tìm IOPMPowerSource
+  171.886 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  171.921   @@@@ mở khóa
+  172.026 * đã mở khóa sau 0.02 giây
+  175.030 * cài đặt: {     pocketMode = 0; }
+  175.341   @@@@ NÚT NGUỒN
+  175.343   nguồn: giữ máy thức
+  175.345 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.345         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+  175.347 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.357 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.358 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.366 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.368 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.376 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.377 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.386 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.389 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.397 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.397 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.416 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  175.416         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4310097248)
+  175.417   IOKit: tìm IOPMPowerSource
+  175.417   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  175.419 * AOD hiện sau 0.07 giây
+  175.552         TẤM NỀN nối
+  175.552         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+  176.672         TẤM NỀN nối
+  176.761         TẤM NỀN nối
+  177.425   @@@@ TÚI QUẦN -> 1 (SBPocketStateMonitor)
+  180.932 * KT|đạt|Pocket Mode tắt: vào túi vẫn sáng (tấm nền 0.120)
+  180.932   @@@@ TÚI QUẦN -> 0 (SBPocketStateMonitor)
+  180.935   nguồn: thả
+  180.966         TẤM NỀN nối
+  181.985         TẤM NỀN nối
+  182.968   @@@@ mở khóa
+  183.059 * đã mở khóa sau 0.04 giây
+  183.115 * IOKit: tìm IOPMPowerSource
+  183.116 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  186.065 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+  186.375 * ################ hết

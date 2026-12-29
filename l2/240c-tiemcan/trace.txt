@@ -1,0 +1,90 @@
+    0.011   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 10:50:26 +0000
+    0.895         TẤM NỀN NGẮT
+    4.178         TẤM NỀN nối
+   29.628 * ################ kịch bản tiemcan
+   31.644   @@@@ mở khóa
+   31.660 * đã mở khóa sau 0.00 giây
+   34.668 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   40.134 * ... SpringBoard dùng 0.3% CPU
+   45.144 * ... SpringBoard dùng 3.0% CPU
+   50.155 * ... SpringBoard dùng 0.2% CPU
+   50.155 * đã yên sau 15 giây
+   50.155   @@@@ NÚT NGUỒN
+   50.187   nguồn: giữ máy thức
+   50.194 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.206 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.213         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   50.216 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.226 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.236 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.247 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.252 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.264 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.264 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.273 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.283 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.292 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.295 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.305 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.323 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.346 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.357 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.400 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.403 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.453 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.507 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.561 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   50.712         TẤM NỀN nối
+   50.712         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   50.743         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4335590752)
+   50.758   gia tốc kế: bật, 4.00 giây một mẫu
+   50.758   IOKit: tìm IOPMPowerSource
+   50.758   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   50.760 * AOD hiện sau 0.49 giây
+   51.956         TẤM NỀN nối
+   56.767   @@@@ TIỆM CẬN -> 1
+   56.767   !!!! không đặt được tiệm cận <SBProximitySensorManager: 0x600002a3ae40; _proximityDetectionEnabled: YES; _proximityDetectionPermitted: YES; _objectInProximity: NO; _clientsWantingDetectionEnabled: {(
+    <AODManager: 0x600003514300>
+)}; _clientsWantingGracePeriodDisabled: {(
+)}>
+   56.774     người nghe tiệm cận: SBNotchedStatusBarProximityBacklightPolicy, SBRecalibrateProximitySensorMultiphaseHardwareButtonInteraction, SBDefaultCoverSheetContext
+   57.274         TẤM NỀN nối
+   57.274         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+   58.499         TẤM NỀN nối
+   64.782 * KT|HỎNG|tiệm cận che: tối sau -1.00 giây
+   66.284 * KT|HỎNG|trạng thái khi bị che = 2
+   66.284   @@@@ TIỆM CẬN -> 0
+   66.284   !!!! không đặt được tiệm cận <SBProximitySensorManager: 0x600002a3ae40; _proximityDetectionEnabled: YES; _proximityDetectionPermitted: YES; _objectInProximity: NO; _clientsWantingDetectionEnabled: {(
+    <AODManager: 0x600003514300>
+)}; _clientsWantingGracePeriodDisabled: {(
+)}>
+   66.287   gia tốc kế: tắt
+   66.289   nguồn: thả
+   66.296 * KT|đạt|bỏ che: sáng lại sau 0.00 giây
+   66.325         TẤM NỀN nối
+   67.329         TẤM NỀN nối
+   68.306 * KT|HỎNG|bỏ che không được làm sáng cả máy: bật=1 trạng thái 0
+   68.306   @@@@ TIỆM CẬN -> 1
+   68.306   !!!! không đặt được tiệm cận <SBProximitySensorManager: 0x600002a3ae40; _proximityDetectionEnabled: NO; _proximityDetectionPermitted: YES; _objectInProximity: NO; _clientsWantingDetectionEnabled: {(
+)}; _clientsWantingGracePeriodDisabled: {(
+)}>
+   68.370 * IOKit: tìm IOPMPowerSource
+   68.370 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   68.762   @@@@ TIỆM CẬN -> 0
+   68.762   !!!! không đặt được tiệm cận <SBProximitySensorManager: 0x600002a3ae40; _proximityDetectionEnabled: NO; _proximityDetectionPermitted: YES; _objectInProximity: NO; _clientsWantingDetectionEnabled: {(
+)}; _clientsWantingGracePeriodDisabled: {(
+)}>
+   72.268 * KT|đạt|che thoáng qua: tấm nền thấp nhất 1.000
+   92.279 * gia tốc kế: 0.0 mẫu mỗi phút
+   92.279 * @@@@ ÚP MẶT
+  106.291 * KT|HỎNG|úp mặt xuống bàn: tối sau -1.00 giây
+  107.298 * @@@@ LẬT LẠI
+  107.298 * KT|đạt|lật lại: sáng sau 0.00 giây
+  109.303   @@@@ mở khóa
+  109.444 * đã mở khóa sau 0.01 giây
+  112.471   @@@@ TIỆM CẬN -> 0
+  112.471   !!!! không đặt được tiệm cận <SBProximitySensorManager: 0x600002a3ae40; _proximityDetectionEnabled: NO; _proximityDetectionPermitted: YES; _objectInProximity: NO; _clientsWantingDetectionEnabled: {(
+)}; _clientsWantingGracePeriodDisabled: {(
+)}>
+  113.478 * KT|đạt|sau cùng máy sáng bình thường: 1.000
+  113.479 * ################ hết

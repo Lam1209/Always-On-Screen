@@ -1,0 +1,97 @@
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+đã biên dịch Tweak240Sim
+đã biên dịch Tweak230Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== tạo iphonex-16 8AF8886E-959D-484B-BAB7-F63E7208F6DD
+Tue Dec 29 10:41:00 UTC 2026
+
+đã cài app nhạc
+Tue Dec 29 10:43:49 UTC 2026
+nạp LowPowerMode của macOS: được
+lớp _PMLowPowerMode: /System/Library/PrivateFrameworks/LowPowerMode.framework/Versions/A/LowPowerMode
+  +sharedInstance  @16@0:8
+  -dealloc  v16@0:8
+  -init  @16@0:8
+  -.cxx_destruct  v16@0:8
+  -setPowerMode:fromSource:  B32@0:8q16@24
+  -getPowerMode  q16@0:8
+  -setPowerMode:fromSource:withCompletion:  v40@0:8q16@24@?32
+  -setPowerMode:fromSource:withParams:  B40@0:8q16@24@32
+  -setPowerMode:fromSource:withParams:withCompletion:  v48@0:8q16@24@32@?40
+theo 1 giao thức
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+  kPMLPMSourceControlCenter = ControlCenter
+  kPMLPMSourceLostMode = LostMode
+  kPMLPMSourceReenableBulletin = Reenable
+  kPMLPMSourceSettings = Settings
+  kPMLPMSourceSiri = Siri
+  kPMLPMSourceSpringBoardAlert = SpringBoard
+  kPMLPMSourceSystemDisable = SystemDisable
+  kPMLPMSourceWorkouts = Workouts
+  kPMLowPowerModeServiceName = com.apple.powerd.lowpowermode
+sharedInstance có
+getPowerMode = 0
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov  5 07:31 .
+drwxr-xr-x  1942 root  wheel  62144 Nov  5 07:31 ..
+lrwxr-xr-x     1 root  wheel     29 Nov  5 07:31 LowPowerMode -> Versions/Current/LowPowerMode
+lrwxr-xr-x     1 root  wheel     26 Nov  5 07:31 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov  5 07:31 Versions
+### /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pt_BR.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/da.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/bg.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+remote: 
+remote: Create a pull request for 'ket-qua-iphonex-16-macos-15-2' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-iphonex-16-macos-15-2        
+remote: 
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:46:09
+=== 240c-dopm (dopm,nhip )
+Tue Dec 29 10:46:10 UTC 2026
+xong 240c-dopm sau 44 giây
+Tue Dec 29 10:47:03 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:47:05
+=== 240c-tui (tui AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 10:47:06 UTC 2026
+xong 240c-tui sau 189 giây
+Tue Dec 29 10:50:21 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:50:23
+=== 240c-tiemcan (tiemcan AODX_GIALAP=giatoc,pin)
+Tue Dec 29 10:50:23 UTC 2026
+xong 240c-tiemcan sau 116 giây
+Tue Dec 29 10:52:26 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:52:28
+=== 240c-tietkiem (tietkiem,respring,saurespring AODX_GIALAP=tui,giatoc,pin,tkpin AODX_CHORESPRING=1)
+Tue Dec 29 10:52:28 UTC 2026
+xong 240c-tietkiem sau 1163 giây
+Tue Dec 29 11:11:58 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:12:00
+có danh sách mới

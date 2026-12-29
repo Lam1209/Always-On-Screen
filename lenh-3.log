@@ -1,0 +1,83 @@
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak240Sim
+đã biên dịch Tweak230Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 241a-nhacmoi (nhacmoi AODX_GIALAP=tui,giatoc,pin AODX_SO_TAT=1)
+Tue Dec 29 11:17:15 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 31337
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 241a-nhacmoi sau 359 giây
+Tue Dec 29 11:23:21 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:23:27
+=== 230-hinh (hinh )
+Tue Dec 29 11:23:27 UTC 2026
+nhờ: quay
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+Recording started
+nhờ: push
+Notification sent to 'com.apple.MobileSMS'
+nhờ: ngungquay
+-rw-r--r--@ 1 runner  wheel  149299682 Dec 29 11:25 /tmp/aodx-230-hinh/video.mp4
+xong 230-hinh sau 148 giây
+
+Tue Dec 29 11:26:17 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:26:28
+=== 240d-tiemcan2 (tiemcan AODX_GIALAP=giatoc,pin)
+Tue Dec 29 11:26:29 UTC 2026
+xong 240d-tiemcan2 sau 110 giây
+Tue Dec 29 11:28:26 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:28:37
+=== 240d-bao2 (bao AODX_GIALAP=tui,giatoc,pin,tkpin AODX_HAT=2)
+Tue Dec 29 11:28:38 UTC 2026
+xong 240d-bao2 sau 258 giây
+Tue Dec 29 11:33:03 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:33:15
+=== 240d-ro (ro )
+Tue Dec 29 11:33:15 UTC 2026
+nhờ: nho_heap truoc
+nhờ: nho_heap sau
+xong 240d-ro sau 301 giây
+Tue Dec 29 11:38:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:38:36
+=== 230-ro (ro )
+Tue Dec 29 11:38:36 UTC 2026
+nhờ: nho_heap truoc
+nhờ: nho_heap sau
+xong 230-ro sau 284 giây
+Tue Dec 29 11:43:27 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:43:40
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:43:52

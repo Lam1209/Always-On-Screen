@@ -1,0 +1,233 @@
+    0.009   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:17:18 +0000
+    0.806         TẤM NỀN NGẮT
+    4.025         TẤM NỀN nối
+   29.488 * ################ kịch bản nhacmoi
+   31.489   @@@@ mở khóa
+   31.489 * đã mở khóa sau 0.00 giây
+   34.492 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   34.795 * --- nhờ máy chủ: nhac
+   40.142 * --- máy chủ đã làm: nhac (5.3 giây)
+   48.201   bám theo CSActivityItemViewController < UIViewController: 9 hàm
+   48.209   bám theo ACUISActivityHostViewController < UIViewController: 5 hàm
+   48.216   ## Màn hình chính, nhạc đang phát: 0 CSActivityItemViewController
+   48.216   @@@@ KHÓA TỪ MÀN HÌNH CHÍNH
+   48.242   nguồn: giữ máy thức
+   48.244 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.252         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   48.255 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.257 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.265 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.268 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.275 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.278 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.284 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.287 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.296 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.299 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.310 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.317 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.329 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.349 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.360 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.401 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.412 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.446 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.458 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.500   » CSActivityItemViewController notificationListSupplementaryViewPresentableContentWillBecomeVisible:  YES
+   48.500   » CSActivityItemViewController setContentVisible:  YES
+   48.500   » ACUISActivityHostViewController setVisibility:  1
+   48.500   » CSActivityItemViewController _updatePresentationModeWithReason:  notificationListSupplementaryViewPresentable:contentWillBecomeVisible:
+   48.500   » CSActivityItemViewController isContentVisible
+   48.500      « isContentVisible = 1
+   48.500   » CSActivityItemViewController isListAppeared
+   48.500      « isListAppeared = 0
+   48.500   » CSActivityItemViewController isScreenOn
+   48.500      « isScreenOn = 1
+   48.500   » CSActivityItemViewController setPresentationMode:  2
+   48.500   » ACUISActivityHostViewController setPresentationMode:  2
+   48.500   » ACUISActivityHostViewController swiftPresentationMode:  2
+   48.500   » CSActivityItemViewController _updatePresentationModeWithReason:  traitCollectionDidChange
+   48.500   » CSActivityItemViewController isContentVisible
+   48.500      « isContentVisible = 1
+   48.500   » CSActivityItemViewController isListAppeared
+   48.500      « isListAppeared = 0
+   48.500   » CSActivityItemViewController isScreenOn
+   48.500      « isScreenOn = 1
+   48.501   » CSActivityItemViewController setPresentationMode:  2
+   48.501   » ACUISActivityHostViewController setPresentationMode:  2
+   48.501   » ACUISActivityHostViewController swiftPresentationMode:  2
+   48.541   » CSActivityItemViewController setListAppeared:  YES
+   48.541   » CSActivityItemViewController _updatePresentationModeWithReason:  setListAppeared:
+   48.541   » CSActivityItemViewController isContentVisible
+   48.541      « isContentVisible = 1
+   48.541   » CSActivityItemViewController isListAppeared
+   48.541      « isListAppeared = 1
+   48.541   » CSActivityItemViewController isScreenOn
+   48.541      « isScreenOn = 1
+   48.541   » CSActivityItemViewController setPresentationMode:  1
+   48.541   » ACUISActivityHostViewController setPresentationMode:  1
+   48.541   » ACUISActivityHostViewController swiftPresentationMode:  1
+   48.549 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.564 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   48.619   » CSActivityItemViewController _updatePresentationModeWithReason:  traitCollectionDidChange
+   48.619   » CSActivityItemViewController isContentVisible
+   48.619      « isContentVisible = 1
+   48.619   » CSActivityItemViewController isListAppeared
+   48.619      « isListAppeared = 1
+   48.619   » CSActivityItemViewController isScreenOn
+   48.619      « isScreenOn = 1
+   48.619   » CSActivityItemViewController setPresentationMode:  1
+   48.619   » ACUISActivityHostViewController setPresentationMode:  1
+   48.619   » ACUISActivityHostViewController swiftPresentationMode:  1
+   48.643   » CSActivityItemViewController setScreenOn:  NO
+   48.660         TẤM NỀN nối
+   48.660         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   48.705         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4336049656)
+   48.705   IOKit: tìm IOPMPowerSource
+   48.705   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   49.955         TẤM NỀN nối
+   50.381   --- chụp nhacmoi-01-tu-home-2s (94 ms)
+   53.391   ## AOD, khóa từ Màn hình chính: 1 CSActivityItemViewController
+   53.391       CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   53.391      chủ: ACUISActivityHostViewController:
+   53.391   » ACUISActivityHostViewController presentationMode
+   53.391         chủ.presentationMode = 1
+   53.391   » ACUISActivityHostViewController visibility
+   53.391         chủ.visibility = 1
+   53.396         chủ.contentVisibility = 0
+   53.396       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+   53.415   --- chụp nhacmoi-02-tu-home-5s (19 ms)
+   73.442   --- chụp nhacmoi-03-tu-home-25s (19 ms)
+   73.442   @@@@ BẬT MÀN HÌNH
+   73.446   nguồn: thả
+   73.489   » CSActivityItemViewController setScreenOn:  YES
+   73.490   » CSActivityItemViewController _updatePresentationModeWithReason:  traitCollectionDidChange
+   73.490   » CSActivityItemViewController isContentVisible
+   73.490      « isContentVisible = 1
+   73.490   » CSActivityItemViewController isListAppeared
+   73.490      « isListAppeared = 1
+   73.490   » CSActivityItemViewController isScreenOn
+   73.490      « isScreenOn = 1
+   73.490   » CSActivityItemViewController setPresentationMode:  1
+   73.490   » ACUISActivityHostViewController setPresentationMode:  1
+   73.490   » ACUISActivityHostViewController swiftPresentationMode:  1
+   73.510         TẤM NỀN nối
+   74.490         TẤM NỀN nối
+   75.534 * IOKit: tìm IOPMPowerSource
+   75.534 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   77.499   ## màn hình khóa sáng: 1 CSActivityItemViewController
+   77.499       CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   77.499      chủ: ACUISActivityHostViewController:
+   77.499   » ACUISActivityHostViewController presentationMode
+   77.499         chủ.presentationMode = 1
+   77.499   » ACUISActivityHostViewController visibility
+   77.499         chủ.visibility = 1
+   77.499         chủ.contentVisibility = 0
+   77.499       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+   77.526   --- chụp nhacmoi-04-sang (27 ms)
+   77.528   @@@@ TẮT TỪ MÀN HÌNH KHÓA
+   77.531   nguồn: giữ máy thức
+   77.541         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7413925648)
+   77.591         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   77.597         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   77.692         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   77.700         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   77.734   » CSActivityItemViewController _updatePresentationModeWithReason:  traitCollectionDidChange
+   77.734   » CSActivityItemViewController isContentVisible
+   77.734      « isContentVisible = 1
+   77.734   » CSActivityItemViewController isListAppeared
+   77.734      « isListAppeared = 1
+   77.734   » CSActivityItemViewController isScreenOn
+   77.734      « isScreenOn = 1
+   77.734   » CSActivityItemViewController setPresentationMode:  1
+   77.734   » ACUISActivityHostViewController setPresentationMode:  1
+   77.734   » ACUISActivityHostViewController swiftPresentationMode:  1
+   77.778   » CSActivityItemViewController setScreenOn:  NO
+   77.784         TẤM NỀN nối
+   77.784         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   77.890         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   77.894         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4336049656)
+   77.894   IOKit: tìm IOPMPowerSource
+   77.894   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   77.912         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   79.120         TẤM NỀN nối
+   82.556   ## AOD, tắt từ màn hình khóa: 1 CSActivityItemViewController
+   82.556       CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   82.556      chủ: ACUISActivityHostViewController:
+   82.556   » ACUISActivityHostViewController presentationMode
+   82.556         chủ.presentationMode = 1
+   82.556   » ACUISActivityHostViewController visibility
+   82.556         chủ.visibility = 1
+   82.556         chủ.contentVisibility = 0
+   82.556       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+   82.581   --- chụp nhacmoi-05-tu-khoa-5s (25 ms)
+  112.602   --- chụp nhacmoi-06-tu-khoa-35s (19 ms)
+  169.991   == trước khi đo: AOD hiện + đang phát nhạc: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  231.008 * ĐO|AOD hiện + đang phát nhạc|giây=60.0|khung/phút=1801.9|SB cpu ms/phút=7.0|SB cpu(getrusage) ms/phút=7.0|SB idle-wakeup/phút=6.0|SB interrupt-wakeup/phút=18.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=16.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=2255.2|backboardd wakeup/phút=258.0|mọi tiến trình khác cpu ms/phút=32763.1|mọi tiến trình khác wakeup/phút=4436.8|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=128.6
+  231.008 *    hàm của tweak đã chạy: checkCover 1, clockTick 1, hold 1, keepProximityAwake 1, refreshContent 1, scheduleClock 1, shift 1, shiftContent 1, startSaver 1, updateClock 1, whitenClock 1
+  231.008 *    tiến trình khác (mỗi phút): diagnosticd 15531.9 ms/0 lần, apsd 9213.5 ms/998 lần, backboardd 2255.2 ms/258 lần, securityd 1706.4 ms/0 lần, trustd 1306.9 ms/0 lần, MediaRemoteUI 1094.2 ms/2758 lần, Nhac 446.1 ms/0 lần, logd 393.4 ms/0 lần, launchd_sim 174.6 ms/9 lần, systemsoundserver-simd 170.6 ms/0 lần, proactiveeventtrackerd 152.0 ms/0 lần, notifyd 116.6 ms/0 lần
+  231.008 *    luồng chính bận 3.7 ms/phút; các lần quá 1,5 ms, giây(ms): 51.54(1.8)
+  231.009   == sau khi đo: AOD hiện + đang phát nhạc: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  231.030   --- chụp nhacmoi-07-hon-1-phut (22 ms)
+  231.031   ## AOD, hơn một phút sau: 1 CSActivityItemViewController
+  231.031       CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+  231.031      chủ: ACUISActivityHostViewController:
+  231.031         chủ.presentationMode = 1
+  231.031         chủ.visibility = 1
+  231.031         chủ.contentVisibility = 0
+  231.031       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+  241.060 * KHUNG|AOD + nhạc|giây trong phút(số khung vẽ thêm): 9.2(+3) 9.3(+3) 9.4(+4) 9.5(+3) 9.6(+3) 9.7(+3) 9.8(+3) 9.9(+4) 10.0(+3) 10.1(+3) 10.2(+3) 10.3(+3) 10.4(+4) 10.5(+3) 10.7(+3) 10.8(+3) 10.9(+3) 11.0(+4) 11.1(+3) 11.2(+3) 11.3(+3) 11.4(+3) 11.5(+3) 11.6(+4) 11.7(+3) 11.8(+3) 11.9(+3) 12.0(+4) 12.1(+3) 12.2(+3) 12.3(+3) 12.5(+3) 12.6(+4) 12.7(+3) 12.8(+3) 12.9(+3) 13.0(+3) 13.1(+3) 13.2(+4) 13.3(+3) 13.4(+3) 13.5(+3) 13.6(+4) 13.7(+3) 13.8(+3) 14.0(+3) 14.1(+3) 14.2(+4) 14.3(+3) 14.4(+3) 14.5(+3) 14.6(+3) 14.7(+3) 14.8(+3) 14.9(+4) 15.0(+3) 15.1(+3) 15.2(+3) 15.3(+4) 15.4(+3) 15.6(+3) 15.7(+3) 15.8(+4) 15.9(+3) 16.0(+3) 16.1(+3) 16.2(+3) 16.3(+4) 16.4(+3) 16.5(+3) 16.6(+3) 16.7(+3) 16.8(+4) 16.9(+3) 17.0(+3) 17.2(+3) 17.3(+3) 17.4(+4) 17.5(+3) 17.6(+3) 17.7(+3) 17.8(+4) 17.9(+3) 18.0(+3) 18.1(+3) 18.2(+3) 18.3(+4) 18.4(+3) 18.5(+3) 18.6(+3) 18.8(+3) 18.9(+3) 19.0(+4) 19.1(+3)
+  241.060   @@@@ BẬT MÀN HÌNH
+  241.064   nguồn: thả
+  241.075   » CSActivityItemViewController setScreenOn:  YES
+  241.076   » CSActivityItemViewController _updatePresentationModeWithReason:  traitCollectionDidChange
+  241.076   » CSActivityItemViewController isContentVisible
+  241.076      « isContentVisible = 1
+  241.076   » CSActivityItemViewController isListAppeared
+  241.076      « isListAppeared = 1
+  241.076   » CSActivityItemViewController isScreenOn
+  241.076      « isScreenOn = 1
+  241.076   » CSActivityItemViewController setPresentationMode:  1
+  241.076   » ACUISActivityHostViewController setPresentationMode:  1
+  241.076   » ACUISActivityHostViewController swiftPresentationMode:  1
+  241.121         TẤM NỀN nối
+  242.107         TẤM NỀN nối
+  243.162 * IOKit: tìm IOPMPowerSource
+  243.162 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  244.107   ## mở lại: 1 CSActivityItemViewController
+  244.107       CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+  244.107      chủ: ACUISActivityHostViewController:
+  244.107   » ACUISActivityHostViewController presentationMode
+  244.107         chủ.presentationMode = 1
+  244.107   » ACUISActivityHostViewController visibility
+  244.107         chủ.visibility = 1
+  244.107         chủ.contentVisibility = 0
+  244.107       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+  244.136   --- chụp nhacmoi-08-sang (29 ms)
+  246.140   @@@@ mở khóa
+  246.227 * đã mở khóa sau 0.03 giây
+  249.240 * cài đặt: {     enabled = 0; }
+  249.545   @@@@ NÚT NGUỒN
+  249.743         TẤM NỀN NGẮT
+  249.750         TẤM NỀN NGẮT
+  249.822 * màn hình tắt sau 0.26 giây
+  289.996   == trước khi đo: khóa máy, tweak tắt + đang phát nhạc: AOD=0 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050 tấm nền=0.000 NGẮT
+  351.031 * ĐO|khóa máy, tweak tắt + đang phát nhạc|giây=60.0|khung/phút=0.0|SB cpu ms/phút=168.4|SB cpu(getrusage) ms/phút=168.4|SB idle-wakeup/phút=3.0|SB interrupt-wakeup/phút=20.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=27.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=2.1|backboardd wakeup/phút=19.0|mọi tiến trình khác cpu ms/phút=37091.3|mọi tiến trình khác wakeup/phút=1477.8|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=128.8
+  351.031 *    hàm của tweak đã chạy: không có
+  351.032 *    tiến trình khác (mỗi phút): diagnosticd 19709.6 ms/0 lần, apsd 11165.0 ms/1006 lần, securityd 1931.3 ms/0 lần, trustd 1528.9 ms/1 lần, logd 472.9 ms/0 lần, Nhac 317.2 ms/0 lần, launchd_sim 303.4 ms/15 lần, mobileassetd 279.4 ms/16 lần, com.apple.StreamingUnzipService 235.3 ms/1 lần, com.apple.SiriTTSService.TrialProxy 190.9 ms/5 lần, AssetCacheLocatorService 174.4 ms/3 lần, MediaRemoteUI 146.7 ms/2 lần
+  351.032 *    luồng chính bận 2.0 ms/phút; các lần quá 1,5 ms, giây(ms):
+  351.032   == sau khi đo: khóa máy, tweak tắt + đang phát nhạc: AOD=0 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050 tấm nền=0.000 NGẮT
+  351.032   ## khóa máy, tweak tắt: 1 CSActivityItemViewController
+  351.032       CSActivityItemViewController: _screenOn=0 _listAppeared=1 _contentVisible=1
+  351.032      chủ: ACUISActivityHostViewController:
+  351.032         chủ.presentationMode = 2
+  351.032         chủ.visibility = 1
+  351.032         chủ.contentVisibility = 0
+  351.032       khung nhìn {{0, 0}, {355, 143.66666666666666}} cửa sổ=SBCoverSheetWindow ẩn=0
+  351.078         TẤM NỀN nối
+  353.071   @@@@ mở khóa
+  353.119 * đã mở khóa sau 0.00 giây
+  356.124 * cài đặt: {     enabled = 1; }
+  356.431 * --- nhờ máy chủ: dungnhac
+  357.282 * --- máy chủ đã làm: dungnhac (0.9 giây)
+  357.283 * ################ hết

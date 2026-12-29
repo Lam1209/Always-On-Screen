@@ -1,0 +1,834 @@
+nạp LowPowerMode của macOS: được
+lớp _PMLowPowerMode: /System/Library/PrivateFrameworks/LowPowerMode.framework/Versions/A/LowPowerMode
+  +sharedInstance  @16@0:8
+  -dealloc  v16@0:8
+  -init  @16@0:8
+  -.cxx_destruct  v16@0:8
+  -setPowerMode:fromSource:  B32@0:8q16@24
+  -getPowerMode  q16@0:8
+  -setPowerMode:fromSource:withCompletion:  v40@0:8q16@24@?32
+  -setPowerMode:fromSource:withParams:  B40@0:8q16@24@32
+  -setPowerMode:fromSource:withParams:withCompletion:  v48@0:8q16@24@32@?40
+theo 1 giao thức
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+  kPMLPMSourceControlCenter = ControlCenter
+  kPMLPMSourceLostMode = LostMode
+  kPMLPMSourceReenableBulletin = Reenable
+  kPMLPMSourceSettings = Settings
+  kPMLPMSourceSiri = Siri
+  kPMLPMSourceSpringBoardAlert = SpringBoard
+  kPMLPMSourceSystemDisable = SystemDisable
+  kPMLPMSourceWorkouts = Workouts
+  kPMLowPowerModeServiceName = com.apple.powerd.lowpowermode
+sharedInstance có
+getPowerMode = 0
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov  5 07:31 .
+drwxr-xr-x  1942 root  wheel  62144 Nov  5 07:31 ..
+lrwxr-xr-x     1 root  wheel     29 Nov  5 07:31 LowPowerMode -> Versions/Current/LowPowerMode
+lrwxr-xr-x     1 root  wheel     26 Nov  5 07:31 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov  5 07:31 Versions
+### /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pt_BR.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/da.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/bg.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+com.apple.springboard.lowBatteryAlertAction.lowPowerMode
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/batterySaver
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceBatterySaverStream
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/batterySaver
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceBatterySaverStream
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ur.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/mr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/gu.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/kn.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pa.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/sl.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+_batterySaverAnimationAssertion
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+_enableLowPowerMode
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ur.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/mr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/gu.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/kn.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pa.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/sl.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+_batterySaverAnimationAssertion
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+_enableLowPowerMode
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ur.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/mr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/gu.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/kn.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pa.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/sl.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+Device Motion Effect performance optimization settings have changed. areAllPerformanceOptimizationsDisabled: %{BOOL}u, Reduced Motion(OptimizationEnabled: %{BOOL}u, ReducedMotionSetting: %{BOOL}u), Low Power Mode(OptimizationEnabled: %{BOOL}u, LowPowerModeSetting: %{BOOL}u), Wallpaper Obscured(OptimizationEnabled: %{BOOL}u, isWallpaperObscured: %{BOOL}u), User Presence(OptimizationEnabled: %{BOOL}u, isUserPresenceDetected: %{BOOL}u), Significant Motion (OptimizationEnabled: %{BOOL}u, hasSignificantMotion: %{BOOL}u), Backlight Change Source(OptimizationEnabled: %{BOOL}u)
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+_batterySaverAnimationAssertion
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ur.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/mr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/gu.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/kn.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pa.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/sl.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+Device Motion Effect performance optimization settings have changed. areAllPerformanceOptimizationsDisabled: %{BOOL}u, Reduced Motion(OptimizationEnabled: %{BOOL}u, ReducedMotionSetting: %{BOOL}u), Low Power Mode(OptimizationEnabled: %{BOOL}u, LowPowerModeSetting: %{BOOL}u), Wallpaper Obscured(OptimizationEnabled: %{BOOL}u, isWallpaperObscured: %{BOOL}u), User Presence(OptimizationEnabled: %{BOOL}u, isUserPresenceDetected: %{BOOL}u), Significant Motion (OptimizationEnabled: %{BOOL}u, hasSignificantMotion: %{BOOL}u), Backlight Change Source(OptimizationEnabled: %{BOOL}u)
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+_batterySaverAnimationAssertion
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ur.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/mr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/gu.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/kn.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pa.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/sl.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+Device Motion Effect performance optimization settings have changed. areAllPerformanceOptimizationsDisabled: %{BOOL}u, Reduced Motion(OptimizationEnabled: %{BOOL}u, ReducedMotionSetting: %{BOOL}u), Low Power Mode(OptimizationEnabled: %{BOOL}u, LowPowerModeSetting: %{BOOL}u), Wallpaper Obscured(OptimizationEnabled: %{BOOL}u, isWallpaperObscured: %{BOOL}u), User Presence(OptimizationEnabled: %{BOOL}u, isUserPresenceDetected: %{BOOL}u), Significant Motion (OptimizationEnabled: %{BOOL}u, hasSignificantMotion: %{BOOL}u), Backlight Change Source(OptimizationEnabled: %{BOOL}u)
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+isBatterySaverModeActive is YES and warnInterval (%@) lt MAX_WARNING_INTERVAL_DELTA_BATTERY_SAVER (%@)
+lowPowerMode
+SBWallpaperViewBatterySaverReason
+BatterySaverMode
+BatterySaverModeActive
+SBLowPowerModeAlwaysOnPolicy
+T@"<BSInvalidatable>",&,N,V_batterySaverAnimationAssertion
+_batterySaverAnimationAssertion
+setHasEnableLowPowerModeAction:
+TB,N,GisBatterySaverModeActive,V_batterySaverModeActive
+TB,N,GisLowPowerModeEnabled,V_lowPowerModeEnabled
+TB,N,V_hasEnableLowPowerModeAction
+TB,R,N,GisBatterySaverModeActive
+_batterySaverModeActive
+_batterySaverModeChanged:
+_batterySaverModeMonitor
+-- System/Library/CoreServices/SpringBoard.app/SpringBoard
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+<key>com.apple.coreduetd.batterysaver.allow</key>
+<key>com.apple.powerd.lowpowermode.allow</key>
+0+&com.apple.coreduetd.batterysaver.allow
+0(#com.apple.powerd.lowpowermode.allow
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/tvOS_22L572/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 18.5.simruntime/Contents/Resources/RuntimeRoot
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/tvOS_22L572/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/tvOS_22L572/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/tvOS_23J579/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/tvOS_23J579/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/tvOS_23J579/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/tvOS_23K51/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/tvOS_23K51/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/tvOS_23K51/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/Carousel.app/LowPowerMode.plist
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle/LowPowerModeAlertProvider
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/he.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ar.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/el.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/en.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/uk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_419.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pt_PT.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ms.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/cs.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/hu.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_US.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/vi.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/id.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ro.lproj/NanoPassKitUI-LowPowerMode.strings
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/watchOS_22T572/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 11.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/Carousel.app/LowPowerMode.plist
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle/LowPowerModeAlertProvider
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/he.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ar.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/el.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/en.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/uk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_419.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pt_PT.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ms.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/cs.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/hu.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_US.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/vi.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/id.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ro.lproj/NanoPassKitUI-LowPowerMode.strings
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S303/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/Carousel.app/LowPowerMode.plist
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/Carousel/Alerts/LowPowerModeAlertProvider.bundle/LowPowerModeAlertProvider
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/he.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ar.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/el.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/en.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/uk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_419.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/sk.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pt_PT.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ms.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/cs.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/hu.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/pl.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/es_US.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/vi.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/id.lproj/NanoPassKitUI-LowPowerMode.strings
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoPassKitUI.framework/ro.lproj/NanoPassKitUI-LowPowerMode.strings
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ko.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_HK.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_TW.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_GB.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr_CA.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.powerui.lowpowermode.bundle
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/xrOS_22N895/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ko.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_HK.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_TW.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_GB.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr_CA.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.powerui.lowpowermode.bundle
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O237/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ko.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_HK.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_TW.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_GB.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr_CA.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.powerui.lowpowermode.bundle
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/xrOS_22O473/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 2.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ko.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_HK.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_TW.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_GB.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr_CA.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.powerui.lowpowermode.bundle
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N301/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+### /Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ko.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_HK.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_TW.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_GB.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr_CA.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/fr.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.powerui.lowpowermode.bundle
+-- System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture x86_64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+/Library/Developer/CoreSimulator/Volumes/xrOS_23N47/Library/Developer/CoreSimulator/Profiles/Runtimes/xrOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (architecture arm64):
+	/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol (compatibility version 1.0.0, current version 1.0.0)
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream
+_DKBatterySaverMetadataKey__source
+/device/lowPowerMode
+_DKBatterySaverMetadataKey-source
+_DKBatterySaverMetadataKey
+_DKBatterySaverMetadataKey__source
+deviceLowPowerModeStream

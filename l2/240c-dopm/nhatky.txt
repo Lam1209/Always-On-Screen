@@ -1,0 +1,9 @@
+Always On Screen Tweak240Sim khác - arm64 - iOS 16.4 - trạng thái 0
+API: blank=1 unblank=1 hệ số=1/1 đọc=1 sáng=1 trạng thái=1 túi=1 tiệm cận=1 AOD gốc=0 nguồn thấp=0
+Cài đặt: bật=1 kiểu=0 thông báo=0 sáng=12% thời lượng=0 pin yếu=1 dịch=1/12px/60s túi=1 nguồn thấp=0 nghỉ đêm=0/23-6 giờ
+
+10:46:22.163  khởi động: backlight=1 quan sát=1 tấm nền=1 hook=1/1/1 widget=1 nhạc=2/2
+10:46:22.337  iOS: màn hình -> 1 (nguồn 15)
+
+Màn hình khóa lúc hiện AOD gần nhất:
+(chưa có)

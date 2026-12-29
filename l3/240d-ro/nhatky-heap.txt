@@ -1,0 +1,84 @@
+### truoc pid 77050
+Process:         SpringBoard [77050]
+Parent Process:  launchd_sim [77046]
+Process 77050: 3 zones
+All zones: 172719 nodes malloced - Sizes: 4096KB[1] 1040KB[1] 272KB[1] 144KB[2] 112KB[1] 96KB[2] 64KB[1] 48KB[6] 27KB[4] 24KB[1] 20KB[1] 19KB[1] 18KB[1] 17KB[2] 16KB[29] 14KB[2] 13.5KB[6] 13KB[1] 12.5KB[1] 12KB[2] 11.5KB[1] 11KB[1] 10.5KB[1] 10KB[32] 9.5KB[1] 9KB[20] 8.5KB[25] 8KB[65] 7.5KB[5] 7KB[2] 6.5KB[4] 6KB[117] 5.5KB[3] 5KB[67] 4.5KB[33] 4KB[212] 3.5KB[29] 3KB[92] 2.5KB[115] 2KB[448] 1.5KB[311] 1KB[329] 1008[51] 992[25] 976[9] 960[7] 944[10] 928[11] 912[16] 896[44] 880[52] 864[15] 848[18] 832[19] 816[10] 800[38] 784[194] 768[76] 752[15] 736[6] 720[17] 704[3] 688[12] 672[47] 656[256] 640[38] 624[7] 608[16] 592[45] 576[59] 560[78] 544[107] 528[171] 512[698] 496[250] 480[147] 464[295] 448[224] 432[187] 416[135] 400[126] 384[360] 368[511] 352[112] 336[663] 320[285] 304[555] 288[1504] 272[721] 256[2093] 240[524] 224[845] 208[2676] 192[2666] 176[647] 160[1267] 144[1783] 128[7200] 112[3849] 96[5657] 80[12574] 64[19875] 48[36092] 32[52843] 16[11904] 
+All zones: 172719 nodes (27035072 bytes) 
+     287      22960      80.0   RBSProcessState                                   ObjC    RunningBoardServices
+     126       4032      32.0   RBSProcessInstance                                ObjC    RunningBoardServices
+     112       8960      80.0   RBSOSServiceProcessIdentity                       ObjC    RunningBoardServices
+      99       9504      96.0   RBSProcessHandle                                  ObjC    RunningBoardServices
+      99       6336      64.0   RBSProcessBundle                                  ObjC    RunningBoardServices
+      95       7600      80.0   RBSEmbeddedAppWithPersonaProcessIdentity          ObjC    RunningBoardServices
+      87       2784      32.0   RBSProcessIdentifier                              ObjC    RunningBoardServices
+      57       2736      48.0   BSProcessHandle                                   ObjC    BaseBoard
+      32       1024      32.0   FBProcessState                                    ObjC    FrontBoard
+      29       2784      96.0   FBProcessExecutionContext                         ObjC    FrontBoard
+      27       1728      64.0   RBSXPCServiceProcessIdentity                      ObjC    RunningBoardServices
+      14       4480     320.0   FBProcess                                         ObjC    FrontBoard
+      10       3520     352.0   FBExtensionProcess                                ObjC    FrontBoard
+       9        864      96.0   RBSProcessMonitorConfiguration                    ObjC    RunningBoardServices
+       9        576      64.0   RBSProcessMonitor                                 ObjC    RunningBoardServices
+       7       1344     192.0   NSTimer                                           ObjC    CoreFoundation
+       7        224      32.0   RBSProcessStateDescriptor                         ObjC    RunningBoardServices
+       7        112      16.0   RBSProcessPredicate                               ObjC    RunningBoardServices
+       6        384      64.0   FBProcessObserver                                 ObjC    FrontBoard
+       6        384      64.0   RBSEmbeddedAppProcessIdentity                     ObjC    RunningBoardServices
+       5       1840     368.0   FBApplicationProcess                              ObjC    FrontBoard
+       5        720     144.0   FBSProcessResourceProvision                       ObjC    FrontBoardServices
+       5        320      64.0   FBProcessCPUStatistics                            ObjC    FrontBoard
+       5        320      64.0   RBSProcessIdentity                                ObjC    RunningBoardServices
+       5        240      48.0   RBSProcessAssertionInfo                           ObjC    RunningBoardServices
+       3         96      32.0   FBSProcessWatchdogPolicy                          ObjC    FrontBoardServices
+       3         96      32.0   SBApplicationProcessState                         ObjC    SpringBoard
+       2        160      80.0   BLSHInactiveProcessSecondsBudget                  ObjC    BacklightServicesHost
+       2        128      64.0   BLSHInactiveProcessMinutesBudget                  ObjC    BacklightServicesHost
+       2         96      48.0   BLSHInactiveProcessBudget                         ObjC    BacklightServicesHost
+       2         32      16.0   RBSProcessBundleIdentifierPredicate               ObjC    RunningBoardServices
+       1        336     336.0   UIViewInProcessAnimationManager                   ObjC    UIKitCore
+       1        272     272.0   CADisplayLink._impl (malloc)                      C       QuartzCore
+       1        256     256.0   AODManager                                        ObjC    Tweak240Sim.dylib
+       1        144     144.0   BMProcessCurrent                                  ObjC    BiomeFoundation
+Process 77050: 0 leaks for 0 total leaked bytes.
+### sau pid 77050
+Process:         SpringBoard [77050]
+Parent Process:  launchd_sim [77046]
+Process 77050: 3 zones
+All zones: 174477 nodes malloced - Sizes: 4096KB[1] 1040KB[1] 272KB[1] 144KB[2] 112KB[1] 96KB[2] 64KB[1] 48KB[10] 27KB[4] 24KB[1] 20KB[1] 19KB[1] 18KB[1] 17KB[2] 16KB[29] 14KB[2] 13.5KB[6] 13KB[1] 12.5KB[1] 12KB[2] 11.5KB[1] 11KB[1] 10.5KB[1] 10KB[32] 9.5KB[1] 9KB[20] 8.5KB[25] 8KB[65] 7.5KB[5] 7KB[2] 6.5KB[4] 6KB[117] 5.5KB[3] 5KB[68] 4.5KB[33] 4KB[213] 3.5KB[29] 3KB[94] 2.5KB[114] 2KB[452] 1.5KB[312] 1KB[331] 1008[51] 992[25] 976[10] 960[7] 944[11] 928[11] 912[16] 896[45] 880[53] 864[14] 848[18] 832[19] 816[10] 800[38] 784[194] 768[76] 752[15] 736[6] 720[17] 704[3] 688[12] 672[47] 656[256] 640[38] 624[7] 608[16] 592[47] 576[61] 560[78] 544[106] 528[171] 512[700] 496[250] 480[147] 464[295] 448[227] 432[187] 416[135] 400[128] 384[360] 368[512] 352[112] 336[661] 320[292] 304[577] 288[1519] 272[729] 256[2097] 240[536] 224[845] 208[2684] 192[2666] 176[649] 160[1278] 144[1809] 128[7203] 112[3893] 96[5718] 80[12630] 64[21071] 48[36203] 32[52979] 16[11914] 
+All zones: 174477 nodes (27392624 bytes) 
+     289      23120      80.0   RBSProcessState                                   ObjC    RunningBoardServices
+     127       4064      32.0   RBSProcessInstance                                ObjC    RunningBoardServices
+     113       9040      80.0   RBSOSServiceProcessIdentity                       ObjC    RunningBoardServices
+     100       9600      96.0   RBSProcessHandle                                  ObjC    RunningBoardServices
+     100       6400      64.0   RBSProcessBundle                                  ObjC    RunningBoardServices
+      95       7600      80.0   RBSEmbeddedAppWithPersonaProcessIdentity          ObjC    RunningBoardServices
+      88       2816      32.0   RBSProcessIdentifier                              ObjC    RunningBoardServices
+      58       2784      48.0   BSProcessHandle                                   ObjC    BaseBoard
+      32       1024      32.0   FBProcessState                                    ObjC    FrontBoard
+      29       2784      96.0   FBProcessExecutionContext                         ObjC    FrontBoard
+      27       1728      64.0   RBSXPCServiceProcessIdentity                      ObjC    RunningBoardServices
+      14       4480     320.0   FBProcess                                         ObjC    FrontBoard
+      10       3520     352.0   FBExtensionProcess                                ObjC    FrontBoard
+       9        864      96.0   RBSProcessMonitorConfiguration                    ObjC    RunningBoardServices
+       9        576      64.0   RBSProcessMonitor                                 ObjC    RunningBoardServices
+       7       1344     192.0   NSTimer                                           ObjC    CoreFoundation
+       7        224      32.0   RBSProcessStateDescriptor                         ObjC    RunningBoardServices
+       7        112      16.0   RBSProcessPredicate                               ObjC    RunningBoardServices
+       6        384      64.0   FBProcessObserver                                 ObjC    FrontBoard
+       6        384      64.0   RBSEmbeddedAppProcessIdentity                     ObjC    RunningBoardServices
+       5       1840     368.0   FBApplicationProcess                              ObjC    FrontBoard
+       5        720     144.0   FBSProcessResourceProvision                       ObjC    FrontBoardServices
+       5        320      64.0   FBProcessCPUStatistics                            ObjC    FrontBoard
+       5        320      64.0   RBSProcessIdentity                                ObjC    RunningBoardServices
+       5        240      48.0   RBSProcessAssertionInfo                           ObjC    RunningBoardServices
+       3         96      32.0   FBSProcessWatchdogPolicy                          ObjC    FrontBoardServices
+       3         96      32.0   SBApplicationProcessState                         ObjC    SpringBoard
+       2        160      80.0   BLSHInactiveProcessSecondsBudget                  ObjC    BacklightServicesHost
+       2        128      64.0   BLSHInactiveProcessMinutesBudget                  ObjC    BacklightServicesHost
+       2         96      48.0   BLSHInactiveProcessBudget                         ObjC    BacklightServicesHost
+       2         32      16.0   RBSProcessBundleIdentifierPredicate               ObjC    RunningBoardServices
+       1        336     336.0   UIViewInProcessAnimationManager                   ObjC    UIKitCore
+       1        272     272.0   CADisplayLink._impl (malloc)                      C       QuartzCore
+       1        256     256.0   AODManager                                        ObjC    Tweak240Sim.dylib
+       1        144     144.0   BMProcessCurrent                                  ObjC    BiomeFoundation
+Process 77050: 0 leaks for 0 total leaked bytes.

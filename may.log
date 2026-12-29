@@ -1,0 +1,251 @@
+Tue Dec 29 10:39:09 UTC 2026
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 arm64
+3 7516192768 /dev/disk2s1s1   320Gi    10Gi    44Gi    20%    426k  466M    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Tue Dec 29 10:39:40 UTC 2026
+Deleting Archive
+Finished
+Tue Dec 29 10:40:53 UTC 2026
+=== lệnh 2 (aabdaaf251f78c56de4490e20fba41794e5a2d18)
+Tue Dec 29 10:40:54 UTC 2026
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+đã biên dịch Tweak240Sim
+đã biên dịch Tweak230Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== tạo iphonex-16 8AF8886E-959D-484B-BAB7-F63E7208F6DD
+Tue Dec 29 10:41:00 UTC 2026
+
+đã cài app nhạc
+Tue Dec 29 10:43:49 UTC 2026
+nạp LowPowerMode của macOS: được
+lớp _PMLowPowerMode: /System/Library/PrivateFrameworks/LowPowerMode.framework/Versions/A/LowPowerMode
+  +sharedInstance  @16@0:8
+  -dealloc  v16@0:8
+  -init  @16@0:8
+  -.cxx_destruct  v16@0:8
+  -setPowerMode:fromSource:  B32@0:8q16@24
+  -getPowerMode  q16@0:8
+  -setPowerMode:fromSource:withCompletion:  v40@0:8q16@24@?32
+  -setPowerMode:fromSource:withParams:  B40@0:8q16@24@32
+  -setPowerMode:fromSource:withParams:withCompletion:  v48@0:8q16@24@32@?40
+theo 1 giao thức
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+giao thức _PMLowPowerModeProtocol
+  -setPowerMode:fromSource:withParams:withCompletion: (bắt buộc) v48@0:8q16@24@32@?40 | đầy đủ: v48@0:8q16@"NSString"24@"NSDictionary"32@?<v@?B@"NSError">40
+  -setPowerMode:fromSource:withCompletion: (tùy chọn) v40@0:8q16@24@?32 | đầy đủ: v40@0:8q16@"NSString"24@?<v@?B@"NSError">32
+  kPMLPMSourceControlCenter = ControlCenter
+  kPMLPMSourceLostMode = LostMode
+  kPMLPMSourceReenableBulletin = Reenable
+  kPMLPMSourceSettings = Settings
+  kPMLPMSourceSiri = Siri
+  kPMLPMSourceSpringBoardAlert = SpringBoard
+  kPMLPMSourceSystemDisable = SystemDisable
+  kPMLPMSourceWorkouts = Workouts
+  kPMLowPowerModeServiceName = com.apple.powerd.lowpowermode
+sharedInstance có
+getPowerMode = 0
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov  5 07:31 .
+drwxr-xr-x  1942 root  wheel  62144 Nov  5 07:31 ..
+lrwxr-xr-x     1 root  wheel     29 Nov  5 07:31 LowPowerMode -> Versions/Current/LowPowerMode
+lrwxr-xr-x     1 root  wheel     26 Nov  5 07:31 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov  5 07:31 Versions
+### /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPowerModule
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower-light.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/LowPowerModule.bundle/LowPower_IC.ca
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/de.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/he.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/en_AU.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ar.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/el.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/ja.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/uk.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es_419.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/zh_CN.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/es.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/pt_BR.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/da.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/it.lproj/LowPowerMode_NFC_Localizable.strings
+/Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NearField.framework/bg.lproj/LowPowerMode_NFC_Localizable.strings
+-- System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+SBBatterySaverModeDidChangeNotification
+com.apple.system.lowpowermode
+isBatterySaverModeActive is YES
+remote: 
+remote: Create a pull request for 'ket-qua-iphonex-16-macos-15-2' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-iphonex-16-macos-15-2        
+remote: 
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:46:09
+=== 240c-dopm (dopm,nhip )
+Tue Dec 29 10:46:10 UTC 2026
+xong 240c-dopm sau 44 giây
+Tue Dec 29 10:47:03 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:47:05
+=== 240c-tui (tui AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 10:47:06 UTC 2026
+xong 240c-tui sau 189 giây
+Tue Dec 29 10:50:21 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:50:23
+=== 240c-tiemcan (tiemcan AODX_GIALAP=giatoc,pin)
+Tue Dec 29 10:50:23 UTC 2026
+xong 240c-tiemcan sau 116 giây
+Tue Dec 29 10:52:26 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 10:52:28
+=== 240c-tietkiem (tietkiem,respring,saurespring AODX_GIALAP=tui,giatoc,pin,tkpin AODX_CHORESPRING=1)
+Tue Dec 29 10:52:28 UTC 2026
+xong 240c-tietkiem sau 1163 giây
+Tue Dec 29 11:11:58 UTC 2026
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:12:00
+có danh sách mới
+=== xong lệnh 2
+Tue Dec 29 11:12:01 UTC 2026
+=== lệnh 3 (c196c83f7d85d1eb2ced25359d6a4acbe8313fb8)
+Tue Dec 29 11:12:10 UTC 2026
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak230Sim
+đã biên dịch Tweak240Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 240d-hinh (hinh )
+Tue Dec 29 11:12:12 UTC 2026
+nhờ: quay
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+Recording started
+nhờ: push
+Notification sent to 'com.apple.MobileSMS'
+nhờ: ngungquay
+-rw-r--r--@ 1 runner  wheel  145189443 Dec 29 11:14 /tmp/aodx-240d-hinh/video.mp4
+xong 240d-hinh sau 150 giây
+
+Tue Dec 29 11:15:03 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:15:09
+có danh sách mới
+=== xong lệnh 3
+Tue Dec 29 11:15:09 UTC 2026
+=== lệnh 3 (00aa9f08d0c9754804c50f661fb173841b66e216)
+Tue Dec 29 11:15:18 UTC 2026
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak230Sim
+đã biên dịch Tweak240Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 240d-onhac2 (onhac2 AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 11:15:21 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 25525
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 240d-onhac2 sau 91 giây
+Tue Dec 29 11:16:57 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:17:03
+có danh sách mới
+=== xong lệnh 3
+Tue Dec 29 11:17:04 UTC 2026
+=== lệnh 3 (e3111ae7a81c42b4ed94a662a400a0587be55a05)
+Tue Dec 29 11:17:12 UTC 2026
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak240Sim
+đã biên dịch Tweak230Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 241a-nhacmoi (nhacmoi AODX_GIALAP=tui,giatoc,pin AODX_SO_TAT=1)
+Tue Dec 29 11:17:15 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 31337
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 241a-nhacmoi sau 359 giây
+Tue Dec 29 11:23:21 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:23:27
+=== 230-hinh (hinh )
+Tue Dec 29 11:23:27 UTC 2026
+nhờ: quay
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+Recording started
+nhờ: push
+Notification sent to 'com.apple.MobileSMS'
+nhờ: ngungquay
+-rw-r--r--@ 1 runner  wheel  149299682 Dec 29 11:25 /tmp/aodx-230-hinh/video.mp4
+xong 230-hinh sau 148 giây
+
+Tue Dec 29 11:26:17 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:26:28
+=== 240d-tiemcan2 (tiemcan AODX_GIALAP=giatoc,pin)
+Tue Dec 29 11:26:29 UTC 2026
+xong 240d-tiemcan2 sau 110 giây
+Tue Dec 29 11:28:26 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:28:37
+=== 240d-bao2 (bao AODX_GIALAP=tui,giatoc,pin,tkpin AODX_HAT=2)
+Tue Dec 29 11:28:38 UTC 2026
+xong 240d-bao2 sau 258 giây
+Tue Dec 29 11:33:03 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:33:15
+=== 240d-ro (ro )
+Tue Dec 29 11:33:15 UTC 2026
+nhờ: nho_heap truoc
+nhờ: nho_heap sau
+xong 240d-ro sau 301 giây
+Tue Dec 29 11:38:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:38:36
+=== 230-ro (ro )
+Tue Dec 29 11:38:36 UTC 2026
+nhờ: nho_heap truoc
+nhờ: nho_heap sau
+xong 230-ro sau 284 giây
+Tue Dec 29 11:43:27 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:43:40
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l3/230-hinh/video.mp4 is 60.78 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l3/240d-hinh/video.mp4 is 54.03 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-2 11:43:52
+=== xong lệnh 3
+Tue Dec 29 11:43:52 UTC 2026
+=== nghỉ
+Tue Dec 29 12:18:53 UTC 2026
