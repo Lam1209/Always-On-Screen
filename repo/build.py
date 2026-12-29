@@ -52,8 +52,8 @@ for file, data in index.items():
 
 # --- Release: giới thiệu repo và mã kiểm tra của các file Packages
 release = [
-    "Origin: AOD X",
-    "Label: AOD X",
+    "Origin: Always On Screen",
+    "Label: Always On Screen",
     "Suite: stable",
     "Version: 1.0",
     "Codename: ios",
@@ -113,4 +113,4 @@ for key, value in {"URL": url, "SOURCE": source, "VERSION": version, "CHANGES": 
 for image, target in (("icon.png", "CydiaIcon.png"), ("banner.png", "banner.png")):
     shutil.copy(HERE / image, site / target)
 
-print(f"Đã dựng repo {url} với AOD X {version}")
+print(f"Đã dựng repo {url} với Always On Screen {version}")

@@ -1,5 +1,5 @@
 //
-//  AOD X - Always-On Display cho iPhone - iOS 15 và 16 - RootHide và rootless
+//  Always On Screen - Always-On Display cho iPhone - iOS 15 và 16 - RootHide và rootless
 //
 //  Kiểu "Giống Apple" (mặc định)
 //    1. iOS bắt đầu tắt màn hình: tweak giữ tấm nền sáng ở mức AOD, không để nó tối đi nhịp nào.
@@ -12,6 +12,9 @@
 //  Với iOS, màn hình vẫn đang "tắt". Khóa máy, Face ID, chạm để đánh thức, nút nguồn, nhấc máy,
 //  thông báo, cuộc gọi và báo thức đều là cơ chế gốc.
 //
+//  Tiết kiệm pin: AOD đứng yên thì không vẽ lại và không hỏi cảm biến, mỗi phút máy chỉ thức dậy một lần để đổi giờ. Nếu
+//  được bật trong Cài đặt, tweak nhờ Chế độ nguồn điện thấp của iOS trong lúc AOD hiện và trả lại như cũ khi mở máy.
+//
 //  Mọi API riêng của Apple đều được kiểm tra tồn tại trước khi gọi. Thiếu API nào thì phần đó tự
 //  bỏ qua. Tweak không dùng đường dẫn cố định: cài đặt đọc qua CFPreferences, nhật ký nằm trong RAM.
 //
@@ -20,6 +23,8 @@
 #import <CoreMotion/CoreMotion.h>
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
+#import <mach/mach.h>
+#import <sys/resource.h>
 #import <sys/utsname.h>
 #import <notify.h>
 #import <os/lock.h>
@@ -122,6 +127,21 @@
 extern int IOPMAssertionCreateWithName(CFStringRef type, uint32_t level, CFStringRef name, uint32_t *assertionID);
 extern int IOPMAssertionRelease(uint32_t assertionID);
 
+// IOKit: đọc lượng điện còn trong pin (mAh).
+extern CFMutableDictionaryRef IOServiceMatching(const char *name) CF_RETURNS_RETAINED;
+extern uint32_t IOServiceGetMatchingService(uint32_t port, CFDictionaryRef CF_RELEASES_ARGUMENT matching);
+extern CFTypeRef IORegistryEntryCreateCFProperty(uint32_t entry, CFStringRef key, CFAllocatorRef allocator, uint32_t options) CF_RETURNS_RETAINED;
+extern int IOObjectRelease(uint32_t object);
+
+// LowPowerMode.framework: tweak liên kết kiểu "weak" trong Makefile, nên iOS tự nạp nó cùng tweak, thiếu cũng không sao.
+// Không rõ chắc kiểu trả về của lệnh thứ nhất, nên lệnh có được nhận hay không thì xem lại qua NSProcessInfo. Khối
+// completion phải khai báo đúng kiểu, vì iOS kiểm tra kiểu đó khi gửi lệnh sang tiến trình khác.
+@interface _PMLowPowerMode : NSObject
++ (instancetype)sharedInstance;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source withCompletion:(void (^)(BOOL done, NSError *error))completion;
+@end
+
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
 
 #ifndef AOD_VERSION
@@ -186,6 +206,10 @@ static struct {
 	float shiftRange;         // khoảng dịch tối đa, tính bằng pixel
 	NSInteger shiftInterval;  // giây
 	BOOL pocketMode;
+	BOOL saver;               // bật Chế độ nguồn điện thấp của iOS trong lúc AOD hiện
+	BOOL nightOff;            // không hiện AOD trong giờ nghỉ đêm
+	NSInteger nightFrom;      // giờ nghỉ đêm bắt đầu và kết thúc (0...23), có thể vắt qua nửa đêm
+	NSInteger nightTo;
 } P;
 
 static double AODPreference(NSString *key, double fallback, double min, double max) {
@@ -207,6 +231,16 @@ static void AODLoadPreferences(void) {
 	P.shiftRange    = (float)AODPreference(@"shiftRange", 12, 2, 40);
 	P.shiftInterval = (NSInteger)AODPreference(@"shiftInterval", 60, 15, 3600);
 	P.pocketMode    = AODPreference(@"pocketMode", 1, 0, 1) > 0;
+	P.saver         = AODPreference(@"saver", 0, 0, 1) > 0;
+	P.nightOff      = AODPreference(@"nightOff", 0, 0, 1) > 0;
+	P.nightFrom     = (NSInteger)AODPreference(@"nightFrom", 23, 0, 23);
+	P.nightTo       = (NSInteger)AODPreference(@"nightTo", 6, 0, 23);
+}
+
+// value = nil: xóa mục đó.
+static void AODStorePreference(NSString *key, id value) {
+	CFPreferencesSetAppValue((__bridge CFStringRef)key, (__bridge CFPropertyListRef)value, (__bridge CFStringRef)kDomain);
+	CFPreferencesAppSynchronize((__bridge CFStringRef)kDomain);
 }
 
 #pragma mark - Điều khiển tấm nền (BackBoardServices)
@@ -395,6 +429,83 @@ static BOOL AODIsCharging(void) {
 static BOOL AODBatteryIsTooLow(void) {
 	float level = [UIDevice currentDevice].batteryLevel;
 	return P.lowBatteryOff && !AODIsCharging() && level >= 0.0f && level < 0.20f;
+}
+
+// Tính theo giờ trên đồng hồ của máy. Hai mốc giờ bằng nhau nghĩa là không dùng.
+static BOOL AODIsNight(void) {
+	if (!P.nightOff || P.nightFrom == P.nightTo) return NO;
+	NSInteger hour = [[NSCalendar currentCalendar] component:NSCalendarUnitHour fromDate:[NSDate date]];
+	if (P.nightFrom < P.nightTo) return hour >= P.nightFrom && hour < P.nightTo;
+	return hour >= P.nightFrom || hour < P.nightTo;
+}
+
+#pragma mark - Chế độ nguồn điện thấp của iOS
+
+// Tweak không tự tắt nhân CPU: nhân nào rảnh thì iOS đã tự ngắt điện, còn tắt cứng thì dễ làm treo máy. Chế độ nguồn điện
+// thấp là cách của chính Apple để CPU chạy nhẹ lại và hoãn các việc chạy nền.
+static BOOL AODLowPowerIsOn(void) {
+	return [NSProcessInfo processInfo].lowPowerModeEnabled;
+}
+
+// Các lệnh chạy lần lượt trên một hàng đợi riêng: luồng chính không phải chờ, và lệnh tắt không bao giờ vượt lên trước lệnh bật.
+static dispatch_queue_t AODSaverQueue(void) {
+	static dispatch_queue_t queue;
+	static dispatch_once_t once;
+	dispatch_once(&once, ^{ queue = dispatch_queue_create("com.aodx.tweak.saver", DISPATCH_QUEUE_SERIAL); });
+	return queue;
+}
+
+static void AODSetLowPower(BOOL on) {
+	dispatch_async(AODSaverQueue(), ^{
+		if (on) AODStorePreference(@"saverOn", @YES);  // ghi nhớ trước khi bật, phòng khi respring giữa chừng
+		Class cls = objc_getClass("_PMLowPowerMode");
+		_PMLowPowerMode *control = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+		if ([control respondsToSelector:@selector(setPowerMode:fromSource:)]) {
+			[control setPowerMode:on fromSource:@"SpringBoard"];
+		} else if ([control respondsToSelector:@selector(setPowerMode:fromSource:withCompletion:)]) {
+			[control setPowerMode:on fromSource:@"SpringBoard" withCompletion:^(BOOL done, NSError *error) {}];
+		}
+	});
+}
+
+#pragma mark - Đo lượng pin đã dùng
+
+// Chỉ đọc vài con số có sẵn ở đầu và cuối mỗi phiên AOD, không đo định kỳ.
+typedef struct {
+	CFAbsoluteTime time;  // 0 = chưa đo
+	float percent;        // 0...1, âm = không rõ
+	double charge;        // mAh còn trong pin, 0 = máy không cho đọc
+	double cpu;           // số giây CPU mà SpringBoard đã dùng
+	uint64_t wakeups;     // số lần SpringBoard đánh thức CPU
+} AODMeter;
+
+static AODMeter AODReadMeter(void) {
+	AODMeter meter = {0};
+	meter.time = CFAbsoluteTimeGetCurrent();
+	meter.percent = [UIDevice currentDevice].batteryLevel;
+	struct rusage usage = {0};
+	getrusage(RUSAGE_SELF, &usage);
+	meter.cpu = usage.ru_utime.tv_sec + usage.ru_stime.tv_sec + (usage.ru_utime.tv_usec + usage.ru_stime.tv_usec) / 1e6;
+	task_power_info_data_t power = {0};
+	mach_msg_type_number_t count = TASK_POWER_INFO_COUNT;
+	if (task_info(mach_task_self(), TASK_POWER_INFO, (task_info_t)&power, &count) == KERN_SUCCESS) meter.wakeups = power.task_interrupt_wakeups;
+	return meter;
+}
+
+static double AODBatteryCharge(void) {
+	uint32_t battery = IOServiceGetMatchingService(0, IOServiceMatching("IOPMPowerSource"));
+	if (!battery) return 0.0;
+	id charge = CFBridgingRelease(IORegistryEntryCreateCFProperty(battery, CFSTR("AppleRawCurrentCapacity"), kCFAllocatorDefault, 0));
+	IOObjectRelease(battery);
+	return [charge isKindOfClass:[NSNumber class]] ? [charge doubleValue] : 0.0;
+}
+
+static NSString *AODDurationText(double seconds) {
+	long minutes = (long)(seconds / 60.0);
+	if (minutes < 1) return [NSString stringWithFormat:@"%.0f giây", seconds];
+	if (minutes < 60) return [NSString stringWithFormat:@"%ld phút", minutes];
+	NSString *hours = [NSString stringWithFormat:@"%ld giờ", minutes / 60];
+	return minutes % 60 ? [hours stringByAppendingFormat:@" %ld phút", minutes % 60] : hours;
 }
 
 #pragma mark - Mặt đồng hồ
@@ -721,6 +832,39 @@ static void AODTurnMusic(BOOL off) {
 	}
 }
 
+// Phần thời gian của bài hát tự vẽ lại theo từng khung hình của màn hình (60 lần mỗi giây), trong khi chữ trên đó mỗi
+// giây mới đổi một lần. Lúc AOD hiện thì cho nó chạy đúng 1 lần mỗi giây, AOD hết thì trả lại nhịp cũ.
+static __weak CADisplayLink *gMusicLink;  // bộ đếm khung hình đang bị làm chậm
+static CAFrameRateRange gMusicRate;       // nhịp cũ của nó
+
+static UIView *AODSubviewOfClass(UIView *view, Class cls, NSInteger depth) {
+	if ([view isKindOfClass:cls]) return view;
+	if (depth <= 0) return nil;
+	for (UIView *subview in view.subviews) {
+		UIView *found = AODSubviewOfClass(subview, cls, depth - 1);
+		if (found) return found;
+	}
+	return nil;
+}
+
+static void AODRestoreMusicRate(void) {
+	gMusicLink.preferredFrameRateRange = gMusicRate;
+	gMusicLink = nil;
+}
+
+// Được gọi lại mỗi phút, vì iOS có thể tạo bộ đếm mới khi đổi bài hoặc khi nhạc bắt đầu phát giữa chừng.
+static void AODSlowMusicRate(void) {
+	Class cls = objc_getClass("MRUNowPlayingTimeControlsView");
+	UIView *timeView = cls ? AODSubviewOfClass(AODMusicPlayer().viewIfLoaded, cls, 12) : nil;
+	CADisplayLink *link = AODPart(timeView, @selector(displayLink), "_displayLink", [CADisplayLink class]);
+	if (!link || link.preferredFrameRateRange.preferred == 1.0f) return;
+	AODRestoreMusicRate();
+	gMusicLink = link;
+	gMusicRate = link.preferredFrameRateRange;
+	link.preferredFrameRateRange = CAFrameRateRangeMake(1.0f, 1.0f, 1.0f);
+	AODLog(@"trình phát nhạc: phần thời gian vẽ 1 lần mỗi giây");
+}
+
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
 - (void)keepWidgets;
@@ -769,6 +913,7 @@ static void AODTurnMusic(BOOL off) {
 
 // Màn hình vẫn tắt nhưng AOD không hiện nữa: để widget nghỉ như iOS muốn.
 - (void)restWidgets {
+	AODRestoreMusicRate();
 	if (!gKeepWidgets) return;
 	gKeepWidgets = NO;
 	AODTurnWidgets(YES);
@@ -846,6 +991,7 @@ static void AODTurnMusic(BOOL off) {
 	if (gKeepWidgets) {
 		AODTurnWidgets(NO);
 		AODTurnMusic(NO);
+		AODSlowMusicRate();
 	}
 	if (window.windowLevel != kCoverLevel) {
 		AODLog(@"iOS đổi mức cửa sổ màn hình khóa thành %.0f, đưa lên lại", window.windowLevel);
@@ -965,6 +1111,7 @@ static void AODTurnMusic(BOOL off) {
 
 // iOS đang bật màn hình: các phần đã ẩn hiện dần trở lại.
 - (void)lowerForWake {
+	AODRestoreMusicRate();
 	gKeepWidgets = NO;  // iOS sắp tự báo cho widget là màn hình đã bật
 	if (!_raised) return;
 	_raised = NO;
@@ -1128,6 +1275,7 @@ static int AODInstallMusicHook(void);
 - (void)prepareForSleep;
 - (void)checkWake;
 - (void)displayModeChanged;
+- (void)proximityChanged;
 - (void)preferencesChanged;
 - (void)sendReport;
 - (void)copyLog;
@@ -1147,7 +1295,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODWindow *_window;        // nền đen
 	AODFaceView *_face;        // đồng hồ tối giản, nằm trên nền đen
 	AODStage *_stage;          // màn hình khóa thật, nằm trên nền đen
-	NSTimer *_clockTimer, *_sensorTimer, *_stopTimer, *_napTimer;
+	NSTimer *_clockTimer, *_stopTimer, *_napTimer;
+	NSTimer *_coverTimer;      // đang bị che, chờ đủ 1 giây mới tắt tấm nền
+	NSTimer *_faceDownTimer;   // chỉ dùng cho máy không có bộ nhận biết túi quần của iOS
 	NSUInteger _session;       // tăng mỗi khi đổi trạng thái, để các khối trễ cũ tự hủy
 	NSUInteger _attempts;
 	NSUInteger _relights;      // số lần phải bật lại tấm nền trong phiên hiện tại
@@ -1155,6 +1305,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _pendingSince;     // lúc bắt đầu chờ iOS khóa máy
 	CFAbsoluteTime _turningOffSince;  // iOS báo sắp tắt màn hình nhưng chưa tắt xong; 0 = không
 	BOOL _touchedPanel;        // tweak đã can thiệp tấm nền kể từ lần iOS bật màn hình gần nhất
+	BOOL _restUntilWake;       // lần tắt màn hình này đã xử lý xong: nghỉ hẳn cho tới khi màn hình bật lại
 	BOOL _seamless;            // giữ được tấm nền sáng suốt lúc iOS tắt máy
 	BOOL _sinkPending;         // khóa từ ngoài màn hình khóa: tấm nền còn sáng như cũ, chờ đồng hồ để dịu xuống
 	BOOL _nativeAOD;           // AOD gốc của Apple đã chạy kể từ lần bật màn hình gần nhất
@@ -1164,10 +1315,16 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _lockedAt;  // lúc iOS báo đã khóa máy; 0 = đang mở khóa
 	int _blankToken, _lockToken;
 
+	AODMeter _began;           // số đo lúc bắt đầu phiên AOD
+	BOOL _charged;             // phiên này có lúc cắm sạc
+	CFAbsoluteTime _steadySince;  // AOD hiện liền mạch, không cắm sạc, từ lúc nào
+	BOOL _saverOn;             // chính tweak đã bật Chế độ nguồn điện thấp và chưa trả lại
+	BOOL _saverSeen;           // đã thấy iOS bật thật
+	BOOL _saverTried;          // phiên này đã thử một lần, không bật thêm nữa
+
 	CMMotionManager *_motion;
 	SBPocketStateMonitor *_pocketMonitor;
 	SBProximitySensorManager *_proximity;
-	NSUInteger _coveredSamples;
 }
 
 + (instancetype)shared {
@@ -1232,6 +1389,14 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
+	BOOL lowPower = AODLowPowerIsOn();  // phải hỏi một lần trước thì iOS mới gửi thông báo bên dưới
+	[center addObserver:self selector:@selector(lowPowerChanged) name:NSProcessInfoPowerStateDidChangeNotification object:nil];
+	if (AODPreference(@"saverOn", 0, 0, 1) > 0) {
+		// SpringBoard đã khởi động lại trong lúc tweak còn bật Chế độ nguồn điện thấp.
+		_saverOn = _saverSeen = YES;
+		if (lowPower) [self endSaver];
+		else [self forgetSaver];
+	}
 
 	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
@@ -1289,7 +1454,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 // Gọi sau khi iOS yêu cầu bật màn hình, phòng khi không nhận được báo hiệu ở trên.
 - (void)checkWake {
-	if (_state == AODStateIdle && !_touchedPanel) return;
+	if (_state == AODStateIdle && !_touchedPanel && !_restUntilWake) return;
 	[self after:0.1 run:^{
 		if (AODScreenIsOn()) [self screenTurnedOn];
 	}];
@@ -1315,6 +1480,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!AODPanelAvailable()) return @"không điều khiển được tấm nền";
 	if (AODCallIsActive()) return @"đang có cuộc gọi";
 	if (AODBatteryIsTooLow()) return @"pin dưới 20%";
+	if (AODIsNight()) return @"đang trong giờ nghỉ đêm";
 	return nil;
 }
 
@@ -1334,6 +1500,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 // iOS bắt đầu tắt màn hình. Vào AOD ngay từ đây để tấm nền không tối đi nhịp nào.
 - (void)screenWillTurnOff {
 	if (_state != AODStateIdle) return;
+	if (AODScreenIsOn()) _restUntilWake = NO;  // đang bật thật, nên đây là một lần tắt mới
+	else if (_restUntilWake) return;
 	_session++;  // hủy lưới an toàn của lần bật trước nếu nó còn đang chờ
 	if ([self reasonToStayOff]) return;
 	if (Sys.objectNear && Sys.objectNear()) return;  // đang áp máy vào tai: để iOS tắt thật
@@ -1395,15 +1563,19 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	if (_state == AODStateShowing) {
 		// AOD hiện trước khi iOS tắt xong, hoặc iOS vừa tắt tấm nền thêm lần nữa.
+		[self keepProximityAwake];
 		[self lightPanelWithFade:kClockTime];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
 	} else if (_state == AODStatePending && gKeepPanelLit) {
 		// Đường liền mạch: tấm nền vẫn sáng. Bật lại cho chắc, phòng khi iOS ngắt bằng cách khác.
 		[self lightPanelWithFade:0.2f];
-	} else if (_state == AODStateIdle) {
+	} else if (_state == AODStateIdle && !_restUntilWake) {
 		NSString *reason = [self reasonToStayOff];
 		if (reason) {
 			AODLog(@"không hiện AOD: %@", reason);
+			// Chỉ làm một lần: mỗi lệnh ngắt tấm nền lại khiến iOS báo "đã tắt màn hình" thêm lần nữa, tức là gọi lại
+			// đúng hàm này. Không chặn thì thành vòng lặp vô tận, CPU chạy hết cỡ suốt lúc máy đang khóa.
+			_restUntilWake = YES;
 			if (Sys.setBlanked && !_nativeAOD && !AODScreenIsOn()) Sys.setBlanked(true);  // chắc chắn là tắt hẳn
 			return;
 		}
@@ -1425,6 +1597,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	_turningOffSince = 0;
 	_nativeAOD = NO;
+	_restUntilWake = NO;
 	if (_state != AODStateIdle) [self removeOverlay];
 	if (!_touchedPanel) return;
 	_touchedPanel = NO;
@@ -1493,7 +1666,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	_relights = 0;
 	if (!_window) [self showBlackWindowWithFade:0.0];
-	if (!_stage.raised) [self showFaceAnimated:panelIsLit];
+	if (!_stage.raised) {
+		[self showFaceAnimated:panelIsLit];
+		[_stage restWidgets];  // màn hình khóa thật bị che hết, nên widget và nhạc ở dưới được nghỉ
+	}
 	[self refreshContent];
 	_lastShift = CFAbsoluteTimeGetCurrent();
 	if (P.pixelShift) [self shiftContent];
@@ -1514,6 +1690,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		[self->_stage hold];
 		[self->_stage recordLayout];
 		[self verifyPanel];
+		[self checkCover];  // máy có thể đã nằm trong túi từ trước
 	}];
 
 	[self scheduleClock];
@@ -1521,6 +1698,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (P.duration > 0) {
 		_stopTimer = [NSTimer scheduledTimerWithTimeInterval:P.duration target:self selector:@selector(durationElapsed) userInfo:nil repeats:NO];
 	}
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	_saverTried = NO;
+	_charged = AODIsCharging();
+	_began = AODReadMeter();
+	_began.charge = AODBatteryCharge();
 	AODLog(@"hiện AOD: %@, %@, hệ số sáng %.3f, thời lượng %lds", _stage.raised ? @"màn hình khóa thật" : @"đồng hồ tối giản",
 		panelIsLit ? @"liền mạch" : @"bật lại sau khi tắt", gPanelFactor, (long)P.duration);
 }
@@ -1587,6 +1769,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:2.0];  // chờ hiệu ứng mở máy chạy xong
 	AODWindow *window = _window;
 	_window = nil;
 	_face = nil;
@@ -1611,9 +1795,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if ([self systemIsOn]) return [self screenTurnedOn];
 	if (_state == AODStatePending && !gKeepPanelLit) return [self cancelPending:reason];
 	AODLog(@"tắt AOD: %@", reason);
+	if (_state != AODStatePending) _restUntilWake = YES;  // AOD đã hiện xong phần của nó, đừng để iOS báo tắt lần nữa làm nó hiện lại
 	_state = AODStateClosing;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:0.0];  // làm ngay, vì máy sắp ngủ
 	[self holdPower];  // giữ máy thức thêm nửa giây để tắt tấm nền cho trọn vẹn
 	[self darkenPanelThen:^{
 		self->_state = AODStateIdle;
@@ -1693,25 +1880,32 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 #pragma mark Đồng hồ và chống lưu ảnh
 
-// Một bộ hẹn giờ duy nhất: thức dậy đúng lúc đổi phút hoặc đến hạn dịch pixel.
+// Khoảng cách giữa hai nhịp hẹn giờ. Đổi phút và dịch pixel làm chung một nhịp, nên mỗi phút máy chỉ phải thức dậy một
+// lần. Chỉ khi người dùng chọn dịch nhanh hơn 1 phút thì mỗi phút mới được chia thành vài nhịp đều nhau.
+- (CFTimeInterval)clockStep {
+	return P.pixelShift && P.shiftInterval < 60 ? P.shiftInterval : 60.0;
+}
+
 - (void)scheduleClock {
-	CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
-	CFAbsoluteTime next = (floor(now / 60.0) + 1.0) * 60.0;
-	if (P.pixelShift) next = MIN(next, MAX(now + 1.0, _lastShift + P.shiftInterval));
+	CFAbsoluteTime now = CFAbsoluteTimeGetCurrent(), minute = floor(now / 60.0) * 60.0;
+	CFTimeInterval step = [self clockStep];
+	CFAbsoluteTime next = MIN(minute + 60.0, minute + (floor((now - minute) / step) + 1.0) * step);
 	NSDate *fire = [NSDate dateWithTimeIntervalSinceReferenceDate:next + 0.05];
 	[_clockTimer invalidate];
 	_clockTimer = [[NSTimer alloc] initWithFireDate:fire interval:0 target:self selector:@selector(clockTick) userInfo:nil repeats:NO];
-	_clockTimer.tolerance = 0.2;
+	_clockTimer.tolerance = 0.5;  // cho iOS gộp chung với việc khác của nó
 	[[NSRunLoop mainRunLoop] addTimer:_clockTimer forMode:NSRunLoopCommonModes];
 }
 
 - (void)clockTick {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
 	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	if (_state == AODStateShowing) {
+		[self startSaver];
 		[self refreshContent];
 		CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
-		if (P.pixelShift && now - _lastShift >= P.shiftInterval - 0.5) {
+		if (P.pixelShift && now - _lastShift >= P.shiftInterval - [self clockStep] / 2.0) {  // nhịp nào gần hạn nhất thì dịch
 			_lastShift = now;
 			[self shiftContent];
 		}
@@ -1722,21 +1916,108 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		}
 	}
 	[self scheduleClock];
+	[self keepProximityAwake];
+	[self checkCover];  // phòng khi cảm biến báo thiếu một lần
 }
 
 - (void)batteryChanged {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if (AODBatteryIsTooLow()) [self stop:@"pin dưới 20%"];
-	else [_face refresh];
+	if (AODBatteryIsTooLow()) return [self stop:@"pin dưới 20%"];
+	[_face refresh];
+	if (!AODIsCharging()) return;
+	_charged = YES;
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	if (!_saverOn) return;
+	_saverTried = NO;  // rút sạc ra thì được bật lại
+	[self endSaver];
+}
+
+#pragma mark Tiết kiệm pin
+
+// Gọi ở nhịp mỗi phút. AOD hiện đủ 1 phút mới bật, để những lần khóa máy chốc lát không làm cả máy đổi chế độ.
+- (void)startSaver {
+	if (_saverOn) {
+		_saverSeen = AODLowPowerIsOn();
+		if (_saverSeen) return;
+		AODLog(@"iOS không giữ Chế độ nguồn điện thấp: thôi");
+		return [self forgetSaver];
+	}
+	if (!P.saver || _saverTried || AODIsCharging() || !objc_getClass("_PMLowPowerMode")) return;
+	if (CFAbsoluteTimeGetCurrent() - _steadySince < 60.0) return;
+	_saverTried = YES;
+	if (AODLowPowerIsOn()) return;  // người dùng đã tự bật: không đụng tới
+	_saverOn = YES;
+	_saverSeen = NO;
+	AODLog(@"bật Chế độ nguồn điện thấp");
+	AODSetLowPower(YES);
+}
+
+// Mở máy, AOD kết thúc hoặc bắt đầu sạc: trả Chế độ nguồn điện thấp về như cũ.
+- (void)endSaver {
+	[self endSaverTrying:5];
+}
+
+- (void)endSaverTrying:(NSInteger)tries {
+	if (!_saverOn) return;
+	AODSetLowPower(NO);
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)NSEC_PER_SEC), dispatch_get_main_queue(), ^{
+		if (!self->_saverOn) return;
+		if (!AODLowPowerIsOn()) return [self forgetSaver];
+		AODLog(@"iOS chưa tắt Chế độ nguồn điện thấp: %@", tries > 1 ? @"nhắc lại" : @"để lần sau");
+		if (tries > 1) [self endSaverTrying:tries - 1];
+	});
+}
+
+// Từ đây chế độ đó là của người dùng, tweak không đụng tới nữa.
+- (void)forgetSaver {
+	_saverOn = NO;
+	dispatch_async(AODSaverQueue(), ^{ AODStorePreference(@"saverOn", nil); });
+}
+
+// iOS báo chế độ nguồn vừa đổi, có thể trên luồng khác. Đã thấy bật mà giờ tắt, dù do tweak hay do ai khác, thì coi như đã trả lại.
+- (void)lowPowerChanged {
+	[self onMain:^{
+		if (!self->_saverOn) return;
+		if (AODLowPowerIsOn()) {
+			self->_saverSeen = YES;
+		} else if (self->_saverSeen) {
+			AODLog(@"Chế độ nguồn điện thấp đã tắt");
+			[self forgetSaver];
+		}
+	}];
+}
+
+// Ghi vào nhật ký phiên AOD vừa xong dài bao lâu và hao bao nhiêu pin.
+- (void)reportSessionAfter:(NSTimeInterval)delay {
+	if (_began.time <= 0) return;
+	AODMeter began = _began, ended = AODReadMeter();
+	BOOL charged = _charged;
+	_began.time = 0;
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay * NSEC_PER_SEC)), dispatch_get_global_queue(QOS_CLASS_UTILITY, 0), ^{
+		double seconds = ended.time - began.time, charge = AODBatteryCharge();
+		double used = began.charge > 0.0 && charge > 0.0 ? began.charge - charge : -1.0;
+		NSString *duration = AODDurationText(seconds);
+		AODLog(@"phiên AOD: %@%@, pin %.0f%% -> %.0f%%, hao %@, SpringBoard dùng %.1f giây CPU và thức %llu lần", duration, charged ? @" (có sạc)" : @"",
+			began.percent * 100.0f, ended.percent * 100.0f, used >= 0.0 ? [NSString stringWithFormat:@"%.0f mAh", used] : @"không rõ mAh",
+			ended.cpu - began.cpu, (unsigned long long)(ended.wakeups - began.wakeups));
+
+		// Trang Cài đặt chỉ hiện phiên đủ dài và không cắm sạc, vì phiên ngắn không nói lên điều gì.
+		if (seconds < 600.0 || charged || began.percent < 0.0f || ended.percent < 0.0f) return;
+		long percent = lroundf((began.percent - ended.percent) * 100.0f);
+		NSString *summary = [NSString stringWithFormat:@"%@, hao %@ pin", duration, percent > 0 ? [NSString stringWithFormat:@"%ld%%", percent] : @"chưa tới 1%"];
+		// Máy chỉ báo tròn từng mAh, nên hao ít quá thì chia ra mỗi giờ sẽ sai nhiều: bỏ qua.
+		if (used >= 10.0) summary = [summary stringByAppendingFormat:@" (%.0f mAh mỗi giờ)", used * 3600.0 / seconds];
+		AODStorePreference(@"lastSession", summary);
+	});
 }
 
 #pragma mark Túi quần / úp mặt
 
+// Pocket Mode không hỏi cảm biến định kỳ: cảm biến tự báo khi có thay đổi, nên lúc máy nằm yên thì CPU được nghỉ.
 - (void)startSensors {
-	_coveredSamples = 0;
 	if (!P.pocketMode) return;
 
-	// Nguồn 1: bộ nhận biết túi quần của iOS (kết hợp tiệm cận và chuyển động).
+	// Nguồn 1: bộ nhận biết túi quần của iOS (kết hợp tiệm cận và chuyển động), biết cả lúc máy úp mặt.
 	Class pocketManager = objc_getClass("CMPocketStateManager");
 	Class pocketMonitor = objc_getClass("SBPocketStateMonitor");
 	BOOL pocketAvailable = [pocketManager respondsToSelector:@selector(isPocketStateAvailable)] && [pocketManager isPocketStateAvailable];
@@ -1748,24 +2029,26 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		}
 	}
 
-	// Nguồn 2: đọc thẳng cảm biến tiệm cận, chỉ dùng khi máy không có nguồn 1.
-	if (!_pocketMonitor) [self startProximity];
+	if (!_pocketMonitor) {
+		// Nguồn 2: cảm biến tiệm cận, báo thay đổi qua hook ở cuối file.
+		[self startProximity];
 
-	// Nguồn 3: gia tốc kế, nhận biết úp mặt xuống bàn.
-	_motion = [CMMotionManager new];
-	if (_motion.accelerometerAvailable) {
-		_motion.accelerometerUpdateInterval = 1.0;
-		[_motion startAccelerometerUpdates];
+		// Nguồn 3: gia tốc kế, nhận biết úp mặt xuống bàn. Nguồn này không tự báo nên phải hỏi, 4 giây một lần.
+		_motion = [CMMotionManager new];
+		if (_motion.accelerometerAvailable) {
+			_motion.accelerometerUpdateInterval = 4.0;
+			[_motion startAccelerometerUpdates];
+			_faceDownTimer = [NSTimer scheduledTimerWithTimeInterval:4.0 target:self selector:@selector(checkCover) userInfo:nil repeats:YES];
+			_faceDownTimer.tolerance = 1.5;
+		}
 	}
-
-	_sensorTimer = [NSTimer scheduledTimerWithTimeInterval:1.0 target:self selector:@selector(sensorTick) userInfo:nil repeats:YES];
-	_sensorTimer.tolerance = 0.2;
 	AODLog(@"Pocket Mode: iOS=%d tiệm cận=%d gia tốc=%d", _pocketMonitor != nil, _proximity != nil, _motion.accelerometerActive);
 }
 
 - (void)stopSensors {
-	[_sensorTimer invalidate];
-	_sensorTimer = nil;
+	[_coverTimer invalidate];
+	[_faceDownTimer invalidate];
+	_coverTimer = _faceDownTimer = nil;
 	[_motion stopAccelerometerUpdates];
 	_motion = nil;
 	[_pocketMonitor removeObserver:self];
@@ -1776,31 +2059,48 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)pocketStateMonitor:(id)monitor pocketStateDidChangeFrom:(long long)oldState to:(long long)newState {
 	dispatch_async(dispatch_get_main_queue(), ^{
 		AODLog(@"trạng thái túi: %lld -> %lld", oldState, newState);
-		[self sensorTick];
+		[self checkCover];
 	});
 }
 
-- (void)sensorTick {
-	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if ([self systemIsOn]) return [self screenTurnedOn];
+- (void)proximityChanged {
+	dispatch_async(dispatch_get_main_queue(), ^{
+		[self checkCover];
+	});
+}
 
-	BOOL pocket = NO, near = NO, faceDown = NO;
+// Thứ đang che màn hình, mô tả ngắn cho nhật ký; nil = không bị che.
+- (NSString *)currentCover {
 	if (_pocketMonitor) {
 		long long state = [_pocketMonitor pocketState];
-		pocket = Sys.pocketStateIsObscured ? Sys.pocketStateIsObscured(state) : (state >= 1 && state <= 3);
+		BOOL covered = Sys.pocketStateIsObscured ? Sys.pocketStateIsObscured(state) : (state >= 1 && state <= 3);
+		return covered ? [NSString stringWithFormat:@"túi=%lld", state] : nil;
 	}
-	if (_proximity) near = [_proximity isObjectInProximity] || (Sys.objectNear && Sys.objectNear());
-	CMAccelerometerData *data = _motion.accelerometerData;
-	if (data) faceDown = data.acceleration.z > 0.80;
+	if (_proximity && ([_proximity isObjectInProximity] || (Sys.objectNear && Sys.objectNear()))) return @"tiệm cận";
+	return _motion.accelerometerData.acceleration.z > 0.80 ? @"úp mặt" : nil;
+}
 
-	// Cần 2 lần đo liên tiếp mới tắt để không chớp; bỏ che thì bật lại ngay.
-	if (!(pocket || near || faceDown)) {
-		_coveredSamples = 0;
+// Bị che liền 1 giây mới tắt tấm nền để không chớp; bỏ che thì bật lại ngay.
+- (void)checkCover {
+	if (_state != AODStateShowing && _state != AODStateCovered) return;
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (![self currentCover]) {
+		[_coverTimer invalidate];
+		_coverTimer = nil;
 		if (_state == AODStateCovered) [self uncover];
-	} else if (++_coveredSamples >= 2 && _state == AODStateShowing) {
-		AODLog(@"bị che: túi=%d tiệm cận=%d úp mặt=%d", pocket, near, faceDown);
-		[self cover];
+	} else if (_state == AODStateShowing && !_coverTimer) {
+		_coverTimer = [NSTimer scheduledTimerWithTimeInterval:1.0 target:self selector:@selector(coverHeld) userInfo:nil repeats:NO];
+		_coverTimer.tolerance = 0.2;
 	}
+}
+
+- (void)coverHeld {
+	_coverTimer = nil;
+	NSString *what = [self currentCover];
+	if (_state != AODStateShowing || !what) return;
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	AODLog(@"bị che: %@", what);
+	[self cover];
 }
 
 - (void)cover {
@@ -1813,9 +2113,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)uncover {
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	_state = AODStateShowing;
 	_session++;
 	_relights = 0;
+	_steadySince = CFAbsoluteTimeGetCurrent();
 	[_napTimer invalidate];
 	_napTimer = nil;
 	[self holdPower];
@@ -1836,7 +2138,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (![manager respondsToSelector:@selector(client:wantsProximityDetectionEnabled:)] || ![manager respondsToSelector:@selector(isObjectInProximity)]) return;
 	_proximity = manager;
 	[manager client:self wantsProximityDetectionEnabled:YES];
-	[self setProximitySuspended:NO];
+	[self keepProximityAwake];
+}
+
+// Tắt xong màn hình, iOS có thể thay "assertion" mới với cờ tạm ngưng bật lại, nên phải xem lại vài lần.
+- (void)keepProximityAwake {
+	if (_proximity) [self setProximitySuspended:NO];
 }
 
 - (void)stopProximity {
@@ -1886,18 +2193,20 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)preferencesChanged {
 	AODLoadPreferences();
 	if (!P.enabled) [self stop:@"đã tắt trong Cài đặt"];
+	if (!P.saver) [self endSaver];
 }
 
 - (NSString *)report {
 	struct utsname machine = {0};
 	uname(&machine);
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
+	NSMutableString *report = [NSMutableString stringWithFormat:@"Always On Screen " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
 		machine.machine, [UIDevice currentDevice].systemVersion, (long)_state];
-	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
+	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d nguồn thấp=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
-		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];
-	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d\n\n",
-		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
+		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported(), objc_getClass("_PMLowPowerMode") != Nil];
+	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d nguồn thấp=%d nghỉ đêm=%d/%ld-%ld giờ\n\n",
+		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode,
+		P.saver, P.nightOff, (long)P.nightFrom, (long)P.nightTo];
 	[report appendString:AODLogText()];
 	[report appendFormat:@"\n\nMàn hình khóa lúc hiện AOD gần nhất:\n%@", [_stage layoutDescription]];
 	return report;
@@ -2083,7 +2392,7 @@ static NSString *AODInstallBacklightHooks(BOOL *seamless) {
 %hook SBDefaultProximityBacklightPolicy
 
 - (void)proximitySensorManager:(id)manager objectWithinProximityDidChange:(BOOL)near {
-	if ([AODManager shared].ownsProximity) return;
+	if ([AODManager shared].ownsProximity) return [[AODManager shared] proximityChanged];
 	%orig;
 }
 

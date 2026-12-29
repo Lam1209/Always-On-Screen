@@ -5,7 +5,7 @@ name: Cập nhật repo Sileo
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: [Build AOD X]
+    workflows: [Build Always On Screen]
     types: [completed]
     branches: [main]
   push:

@@ -1,4 +1,4 @@
-# AOD X - Always-On Display cho iPhone - iOS 15 và 16
+# Always On Screen - Always-On Display cho iPhone - iOS 15 và 16
 #
 #   Bản RootHide:  make package FINALPACKAGE=1
 #   Bản rootless:  make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
@@ -22,6 +22,8 @@ TWEAK_NAME = AOD
 AOD_FILES = Tweak.x
 AOD_CFLAGS = -fobjc-arc -DAOD_VERSION='"$(AOD_VERSION)"'
 AOD_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore CoreMotion IOKit
+# Chế độ nguồn điện thấp của iOS. Liên kết "weak": máy nào không có thì tweak vẫn nạp được.
+AOD_WEAK_FRAMEWORKS = LowPowerMode
 
 include $(THEOS_MAKE_PATH)/tweak.mk
 

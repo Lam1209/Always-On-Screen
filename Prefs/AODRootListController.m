@@ -1,5 +1,7 @@
 #import "AODRootListController.h"
 #import <FrontBoardServices/FBSSystemService.h>
+#import <Preferences/PSSpecifier.h>
+#import <Preferences/PSTableCell.h>
 #import <SpringBoardServices/SBSRelaunchAction.h>
 #import <UIKit/UIKit.h>
 #import <notify.h>
@@ -10,6 +12,28 @@ extern char **environ;
 
 static CFStringRef const kDomain = CFSTR("com.aodx.tweak");
 
+// Hàng "AOD gần nhất": nội dung dài hơn một hàng thường nên nằm ở dòng thứ hai, dưới tên hàng.
+@interface AODLastSessionCell : PSTableCell
+@end
+
+@implementation AODLastSessionCell
+
+- (instancetype)initWithStyle:(UITableViewCellStyle)style reuseIdentifier:(NSString *)reuseIdentifier specifier:(PSSpecifier *)specifier {
+	return [super initWithStyle:UITableViewCellStyleSubtitle reuseIdentifier:reuseIdentifier specifier:specifier];
+}
+
+- (void)refreshCellContentsWithSpecifier:(PSSpecifier *)specifier {
+	[super refreshCellContentsWithSpecifier:specifier];
+	UILabel *value = self.detailTextLabel;
+	value.text = [specifier performGetter];
+	value.font = [UIFont preferredFontForTextStyle:UIFontTextStyleFootnote];
+	value.textColor = [UIColor secondaryLabelColor];
+	value.adjustsFontSizeToFitWidth = YES;  // màn hình hẹp thì chữ nhỏ lại chứ không bị cắt
+	value.minimumScaleFactor = 0.7;
+}
+
+@end
+
 @implementation AODRootListController {
 	int _reportToken;
 	BOOL _listening, _waitingForReport;
@@ -18,6 +42,35 @@ static CFStringRef const kDomain = CFSTR("com.aodx.tweak");
 - (NSMutableArray *)specifiers {
 	if (!_specifiers) _specifiers = [self loadSpecifiersFromPlistName:@"Root" target:self];
 	return _specifiers;
+}
+
+- (void)viewDidLoad {
+	[super viewDidLoad];
+	[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(refreshLastSession) name:UIApplicationDidBecomeActiveNotification object:nil];
+}
+
+- (void)viewWillAppear:(BOOL)animated {
+	[super viewWillAppear:animated];
+	[self refreshLastSession];
+}
+
+// Tweak ghi lần AOD vừa xong sau khi máy đã mở khoảng 2 giây. Mở máy ra là thấy ngay trang này thì lúc đó chưa có số
+// mới, nên đọc lại thêm một lần.
+- (void)refreshLastSession {
+	[self reloadLastSession];
+	[NSObject cancelPreviousPerformRequestsWithTarget:self selector:@selector(reloadLastSession) object:nil];
+	[self performSelector:@selector(reloadLastSession) withObject:nil afterDelay:3.0];
+}
+
+- (void)reloadLastSession {
+	PSSpecifier *row = [self specifierForID:@"lastSession"];
+	if (row) [self reloadSpecifier:row];
+}
+
+- (NSString *)lastSession:(PSSpecifier *)specifier {
+	CFPreferencesAppSynchronize(kDomain);
+	id session = CFBridgingRelease(CFPreferencesCopyAppValue(CFSTR("lastSession"), kDomain));
+	return [session isKindOfClass:[NSString class]] && [session length] > 0 ? session : @"Chưa có";
 }
 
 // Cách chính: yêu cầu iOS tự khởi động lại SpringBoard, không cần đường dẫn nào.
@@ -60,7 +113,7 @@ static CFStringRef const kDomain = CFSTR("com.aodx.tweak");
 	CFPreferencesSetAppValue(CFSTR("report"), NULL, kDomain);
 	CFPreferencesAppSynchronize(kDomain);
 
-	NSURL *file = [[NSURL fileURLWithPath:NSTemporaryDirectory() isDirectory:YES] URLByAppendingPathComponent:@"AOD-X-nhat-ky.txt"];
+	NSURL *file = [[NSURL fileURLWithPath:NSTemporaryDirectory() isDirectory:YES] URLByAppendingPathComponent:@"Always-On-Screen-nhat-ky.txt"];
 	if (![report isKindOfClass:[NSString class]] || ![report writeToURL:file atomically:YES encoding:NSUTF8StringEncoding error:NULL]) return;
 
 	_waitingForReport = NO;

@@ -1,12 +1,12 @@
-# Always X
+# Always On Screen
 
-Mã nguồn tweak **AOD X**: Always-On Display cho iPhone trên iOS 15 và 16, kể cả máy có nút Home. Có hai bản: **RootHide** và **rootless**.
+Mã nguồn tweak **Always On Screen**: Always-On Display cho iPhone trên iOS 15 và 16, kể cả máy có nút Home. Có hai bản: **RootHide** và **rootless**.
 
 Tác giả: **Law**. Made with Claude.
 
 *English: see [below](#english).*
 
-Có hai kiểu, chọn trong **Cài đặt → AOD X**:
+Có hai kiểu, chọn trong **Cài đặt → Always On Screen**:
 
 - **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
 - **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
@@ -19,20 +19,22 @@ Cần có: iOS 15 hoặc 16 đang jailbreak, **ElleKit** và **PreferenceLoader*
 
 Cách dễ nhất là thêm repo vào Sileo, sau này có bản mới Sileo tự báo:
 
-1. Mở https://lam1209.github.io/Always-X/ trên iPhone, bấm **Thêm repo vào Sileo**. Hoặc trong Sileo, chọn **Nguồn**, bấm dấu **+** rồi dán địa chỉ đó.
-2. Tìm **AOD X** trong Sileo → cài → **Respring**.
-3. Vào **Cài đặt → AOD X** để chỉnh.
+1. Mở https://lam1209.github.io/Always-On-Screen/ trên iPhone, bấm **Thêm repo vào Sileo**. Hoặc trong Sileo, chọn **Nguồn**, bấm dấu **+** rồi dán địa chỉ đó.
+2. Tìm **Always On Screen** trong Sileo → cài → **Respring**.
+3. Vào **Cài đặt → Always On Screen** để chỉnh.
+
+Nguồn cũ `lam1209.github.io/Always-X` không dùng được nữa: xóa nó trong Sileo rồi thêm https://lam1209.github.io/Always-On-Screen/. Cài đặt giữ nguyên.
 
 Hoặc cài bằng file:
 
 1. Mở **Releases** của repo này và tải đúng một file về ứng dụng Tệp:
-   - `AOD-X_..._RootHide.deb`: Dopamine bản RootHide.
-   - `AOD-X_..._Rootless.deb`: Dopamine, palera1n rootless.
+   - `Always-On-Screen_..._RootHide.deb`: Dopamine bản RootHide.
+   - `Always-On-Screen_..._Rootless.deb`: Dopamine, palera1n rootless.
 2. Trong Tệp, giữ vào file `.deb` → **Chia sẻ** → chọn **Sileo** → cài → **Respring**.
-3. Vào **Cài đặt → AOD X** để chỉnh.
+3. Vào **Cài đặt → Always On Screen** để chỉnh.
 4. Máy có Face ID: vào **Cài đặt → Trợ năng → Cảm ứng** và bật **Chạm để đánh thức**. Máy có nút Home không có tính năng này, bấm nút Home hoặc nút nguồn để mở.
 
-Không dùng chung với tweak AOD khác. Sileo sẽ đề nghị gỡ NativeAOD và ForceAOD khi cài; các tweak như SimpleAOD thì bạn tự gỡ. Nếu AOD gốc của Apple vẫn đang bật, AOD X tự nhường và không hiện gì.
+Không dùng chung với tweak AOD khác. Sileo sẽ đề nghị gỡ NativeAOD và ForceAOD khi cài; các tweak như SimpleAOD thì bạn tự gỡ. Nếu AOD gốc của Apple vẫn đang bật, tweak tự nhường và không hiện gì.
 
 ## Máy nào dùng được
 
@@ -47,6 +49,24 @@ Không dùng chung với tweak AOD khác. Sileo sẽ đề nghị gỡ NativeAOD
 - palera1n kiểu rootful chưa có gói riêng.
 - iPhone 14 Pro và 14 Pro Max đã có sẵn AOD nên không cần tweak này.
 
+## Tiết kiệm pin
+
+Màn hình còn sáng thì máy không ngủ sâu được, nên AOD luôn tốn pin hơn tắt hẳn màn hình. Tweak cố để chip được nghỉ nhiều nhất trong lúc đó:
+
+- Đổi giờ và dịch pixel làm chung một lần mỗi phút. Riêng khi **Dịch chuyển mỗi** đặt 30 giây thì chip phải thức thêm.
+- Pocket Mode chờ iOS báo máy bị che, không tự đo mỗi giây. Máy nào iOS không báo được thì dùng cảm biến tiệm cận, và 4 giây một lần xem máy có úp mặt không.
+- Đang phát nhạc thì thời gian bài hát vẽ lại mỗi giây một lần.
+
+Trong **Cài đặt → Always On Screen**, mục **Tiết kiệm pin** có:
+
+- **Nguồn điện thấp khi có AOD**: AOD hiện được 1 phút thì Chế độ nguồn điện thấp của iOS tự bật, mở máy hoặc cắm sạc thì trả lại như cũ. Trong lúc đó, iPhone tạm ngừng tìm nạp email và làm mới ứng dụng trong nền, “Hey Siri” có thể không nghe và đồng hồ AOD có thể tối hơn một chút. Bạn đã tự bật chế độ này từ trước thì tweak không đụng tới.
+- **Tắt AOD ban đêm**: trong khung giờ đã chọn, khóa máy thì màn hình tắt hẳn như bình thường. Mặc định từ 23 giờ đến 6 giờ.
+- **AOD gần nhất**: thời lượng và số pin hao của lần AOD gần nhất, tính khi AOD hiện từ 10 phút trở lên và máy không sạc. Đó là số hao của cả máy, không riêng AOD.
+
+Kéo **Độ sáng AOD** xuống thấp hoặc giảm **Thời gian hiện AOD** cũng đỡ tốn pin. Phần tiết kiệm pin của bản 2.4.0 chưa được đo trên máy thật, nên ở đây không ghi con số nào.
+
+**Vì sao tweak không tắt bớt nhân của chip?** iOS tự ngắt điện những nhân đang rảnh, nên tắt nhân bằng tay gần như không tiết kiệm thêm. Muốn làm việc đó phải can thiệp vào kernel của iOS, sai một chút là treo máy. Chế độ nguồn điện thấp là cách an toàn hơn: iOS tự giảm tốc độ chip và bớt việc chạy nền.
+
 ## Tự build trên GitHub, chỉ dùng iPhone
 
 Mỗi lần sửa một file rồi bấm **Commit changes**, GitHub tự build lại. Không cần máy tính.
@@ -58,13 +78,13 @@ Mỗi lần sửa một file rồi bấm **Commit changes**, GitHub tự build l
 
 Sửa trên nhánh khác `main` thì GitHub chỉ build thử, không đưa lên Releases.
 
-Muốn build lại mà không sửa gì: **Actions → Build AOD X → Run workflow**.
+Muốn build lại mà không sửa gì: **Actions → Build Always On Screen → Run workflow**.
 Không thấy nút: bấm **aA** cạnh thanh địa chỉ → **Yêu cầu trang web cho máy tính**.
 
 ### Dựng lại từ một repo trống
 
 1. Tạo repo mới, tích **Add a README file**.
-2. Mở `https://github.com/TÊN-BẠN/TÊN-REPO/upload/main`, tải lên `AODX-source.zip` rồi bấm **Commit changes**.
+2. Tải mã nguồn: https://github.com/Lam1209/Always-On-Screen/archive/refs/heads/main.zip rồi mở `https://github.com/TÊN-BẠN/TÊN-REPO/upload/main`, tải file `.zip` đó lên và bấm **Commit changes**.
 3. Mở `https://github.com/TÊN-BẠN/TÊN-REPO/new/main?filename=.github/workflows/build.yml`, dán nội dung file `build.yml` rồi bấm **Commit changes**. GitHub tự giải nén và build.
 
 ## Cấu trúc
@@ -74,7 +94,7 @@ Makefile                     cấu hình build; mặc định là RootHide, thê
 control                      thông tin gói .deb và số phiên bản
 AOD.plist                    chỉ nạp vào com.apple.springboard
 Tweak.x                      toàn bộ phần AOD
-Prefs/                       mục AOD X trong ứng dụng Cài đặt
+Prefs/                       mục Always On Screen trong ứng dụng Cài đặt
   Makefile, Info.plist, Root.plist, entry.plist
   AODRootListController.h/.m
   icon*.png
@@ -86,10 +106,10 @@ repo/                        repo Sileo: build.py dựng trang, index.html, ph�
 
 ## Khi có sự cố
 
-- **SpringBoard khởi động lại và báo Safe Mode:** tweak đang được tắt tạm. Mở Sileo, gỡ **AOD X**, rồi respring.
+- **SpringBoard khởi động lại và báo Safe Mode:** tweak đang được tắt tạm. Mở Sileo, gỡ **Always On Screen**, rồi respring.
 - **Không vào được màn hình chính:** respring trong lúc giữ nút **Tăng âm lượng** để vào Safe Mode, rồi gỡ như trên.
-- **Vẫn không được:** khởi động lại máy. Máy trở về trạng thái chưa jailbreak, không tweak nào chạy. Mở Dopamine, tắt **Tweak Injection**, jailbreak lại rồi gỡ AOD X.
-- **AOD không hiện hoặc chạy sai:** khóa máy cho lỗi xảy ra, mở lại, vào **Cài đặt → AOD X → Xuất nhật ký chẩn đoán (.txt)** rồi lưu hoặc gửi file đó. Nhật ký chỉ có thời điểm, trạng thái và tên lớp giao diện, không có nội dung thông báo.
+- **Vẫn không được:** khởi động lại máy. Máy trở về trạng thái chưa jailbreak, không tweak nào chạy. Mở Dopamine, tắt **Tweak Injection**, jailbreak lại rồi gỡ Always On Screen.
+- **AOD không hiện hoặc chạy sai:** khóa máy cho lỗi xảy ra, mở lại, vào **Cài đặt → Always On Screen → Xuất nhật ký chẩn đoán (.txt)** rồi lưu hoặc gửi file đó. Nhật ký chỉ có thời điểm, trạng thái và tên lớp giao diện, không có nội dung thông báo.
 
 ## Tweak hoạt động thế nào
 
@@ -111,8 +131,12 @@ repo/                        repo Sileo: build.py dựng trang, index.html, ph�
 
 ## English
 
-**AOD X** is an always-on display tweak for iPhones on iOS 15 and 16, including models with a Home button, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. The buttons, Face ID, Touch ID, tap to wake and the passcode stay stock.
+**Always On Screen** is an always-on display tweak for iPhones on iOS 15 and 16, including models with a Home button, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. The buttons, Face ID, Touch ID, tap to wake and the passcode stay stock.
 
-Add https://lam1209.github.io/Always-X/ to Sileo, or download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → AOD X** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
+Add https://lam1209.github.io/Always-On-Screen/ to Sileo, or download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → Always On Screen** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
+
+The old Sileo source `lam1209.github.io/Always-X` no longer works: remove it and add the address above. Your settings are kept.
+
+To save battery, the tweak wakes the chip once a minute to update the clock, and Pocket Mode waits for iOS instead of polling every second. Optional settings turn on iOS Low Power Mode while the display is on, keep the screen off during night hours, and show how much battery the last session used. The battery changes in 2.4.0 have not been measured on a real phone. The tweak does not switch off CPU cores: iOS already cuts power to idle cores, and doing it by hand needs kernel changes that can hang the phone.
 
 Tested on an iPhone X running iOS 16.7.16 with RootHide. iOS 15 has only been tested in Apple's iOS Simulator (iPhone 8, iOS 15.5), not on a real device. The rootless package and the arm64e slice (iPhone XS and later) build from the same source but have not been tested on a device yet. On LCD iPhones the whole backlight stays on, so black looks slightly gray and battery use is higher.

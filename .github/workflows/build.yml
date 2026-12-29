@@ -1,10 +1,10 @@
-# Build AOD X thành hai file .deb trên máy chủ của GitHub, không cần máy tính:
+# Build Always On Screen thành hai file .deb trên máy chủ của GitHub, không cần máy tính:
 #   RootHide  (Dopamine RootHide)
 #   Rootless  (Dopamine, palera1n rootless)
 # Mỗi file chạy được cả trên chip A11 (arm64) lẫn A12 trở lên (arm64e). Phần arm64e của iOS 14+ chỉ
 # trình biên dịch của Apple mới tạo đúng, nên máy build phải là macOS.
 # Bộ công cụ được ghim đúng phiên bản để kết quả không đổi theo thời gian.
-name: Build AOD X
+name: Build Always On Screen
 
 on:
   push:
@@ -44,7 +44,7 @@ jobs:
           fi
           zip=$(ls -t ./*.zip 2>/dev/null | head -n 1 || true)
           if [ -z "$zip" ]; then
-            echo "::error::Chưa thấy mã nguồn. Hãy tải file AODX-source.zip lên repo rồi chạy lại."
+            echo "::error::Chưa thấy mã nguồn. Hãy tải file .zip mã nguồn lên repo rồi chạy lại."
             exit 1
           fi
           unzip -q "$zip" -d "$RUNNER_TEMP/src"
@@ -120,14 +120,14 @@ jobs:
             otool -L "$root$2/Library/MobileSubstrate/DynamicLibraries/AOD.dylib"
             cp "$deb" "out/$3"
           }
-          check iphoneos-arm64e ""        "AOD-X_${version}_RootHide.deb"
-          check iphoneos-arm64  "/var/jb" "AOD-X_${version}_Rootless.deb"
+          check iphoneos-arm64e ""        "Always-On-Screen_${version}_RootHide.deb"
+          check iphoneos-arm64  "/var/jb" "Always-On-Screen_${version}_Rootless.deb"
           echo "VERSION=$version" >> "$GITHUB_ENV"
 
       - name: Lưu vào Artifacts
         uses: actions/upload-artifact@v7
         with:
-          name: AODX-deb
+          name: Always-On-Screen-deb
           path: out/*.deb
 
       - name: Đưa lên Releases
@@ -138,9 +138,9 @@ jobs:
           tag="build-$GITHUB_RUN_NUMBER"
           printf '%s\n' \
             "Chọn đúng một file theo kiểu jailbreak, mở bằng Sileo rồi cài. Cần iOS 15 hoặc 16." "" \
-            "- **AOD-X_${VERSION}_RootHide.deb**: Dopamine bản RootHide" \
-            "- **AOD-X_${VERSION}_Rootless.deb**: Dopamine, palera1n rootless" "" \
+            "- **Always-On-Screen_${VERSION}_RootHide.deb**: Dopamine bản RootHide" \
+            "- **Always-On-Screen_${VERSION}_Rootless.deb**: Dopamine, palera1n rootless" "" \
             "Mới chạy thật trên iPhone X, iOS 16.7.16. iOS 15 mới thử trong iOS Simulator." > notes.md
           gh release create "$tag" out/*.deb --target "$GITHUB_SHA" \
-            --title "AOD X $VERSION (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
+            --title "Always On Screen $VERSION (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
             || gh release upload "$tag" out/*.deb --clobber

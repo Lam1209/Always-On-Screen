@@ -1,5 +1,13 @@
 # Thay đổi
 
+## 2.4.0
+- Đổi tên thành Always On Screen. Cài đè lên bản cũ được, cài đặt giữ nguyên.
+- Nguồn Sileo cũ lam1209.github.io/Always-X không dùng được nữa: xóa nó rồi thêm https://lam1209.github.io/Always-On-Screen/.
+- Để đỡ tốn pin, chip được nghỉ nhiều hơn khi AOD hiện: đổi giờ và dịch pixel làm chung một lần mỗi phút, Pocket Mode chờ iOS báo chứ không tự đo mỗi giây, thời gian bài hát vẽ lại mỗi giây một lần. Các hiệu ứng giữ nguyên.
+- Sửa lỗi hao pin nặng: khóa máy mà AOD không hiện (đã tắt trong Cài đặt, pin dưới 20%, đang có cuộc gọi) thì tweak ra lệnh tắt màn hình liên tục, CPU chạy không nghỉ. Nay chỉ ra lệnh một lần.
+- Sửa lỗi hết thời lượng đã chọn mà AOD lại tự hiện lên.
+- Thêm mục Tiết kiệm pin trong Cài đặt: bật Chế độ nguồn điện thấp của iOS khi AOD hiện, tắt AOD ban đêm theo khung giờ, xem lần AOD gần nhất hao bao nhiêu pin.
+
 ## 2.3.0
 - Hỗ trợ iOS 15, kể cả máy có nút Home như iPhone 7 và 8.
 - Khóa từ Màn hình chính nhanh hơn: biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc.

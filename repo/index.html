@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AOD X cho iPhone jailbreak</title>
+<title>Always On Screen cho iPhone jailbreak</title>
 <meta name="description" content="Always-On Display cho iPhone trên iOS 15 và 16, kể cả máy có nút Home. Thêm repo vào Sileo để cài.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="CydiaIcon.png">
@@ -50,8 +50,8 @@ h2 { font: 650 21px/1.25 var(--face); margin: 44px 0 12px; }
 .add { display: block; padding: 16px 20px; border-radius: 15px; background: var(--text); color: #000; font: 650 18px/1.3 var(--face); text-align: center; text-decoration: none; }
 .add:active { background: #cdd2dc; }
 .address { display: flex; gap: 8px; align-items: center; margin-top: 14px; padding: 4px 4px 4px 0; border-bottom: 1px solid var(--rule); }
-.address code { flex: 1; min-width: 0; overflow-wrap: anywhere; font: 500 14px/1.4 -apple-system, "Segoe UI", system-ui, sans-serif; user-select: all; -webkit-user-select: all; }
-button.copy { flex: none; min-width: 84px; padding: 11px 0; text-align: right; border: 0; background: none; color: #8fa8ff; font: 600 16px/1.3 var(--face); cursor: pointer; }
+.address code { flex: 1; min-width: 0; overflow-wrap: anywhere; letter-spacing: -.01em; font: 500 clamp(11px, 3vw, 14px)/1.4 -apple-system, "Segoe UI", system-ui, sans-serif; user-select: all; -webkit-user-select: all; }
+button.copy { flex: none; min-width: 72px; padding: 11px 0; text-align: right; border: 0; background: none; color: #8fa8ff; font: 600 16px/1.3 var(--face); cursor: pointer; }
 .hint, small { color: var(--soft); font-size: 15px; line-height: 1.5; }
 .hint { margin-top: 12px; }
 ul { padding-left: 20px; }
@@ -110,12 +110,13 @@ footer { margin-top: 48px; color: var(--soft); font-size: 15px; }
 </button>
 
 <main>
-  <h1>AOD X</h1>
+  <h1>Always On Screen</h1>
   <p class="lead">Always-On Display cho iPhone jailbreak. Khóa máy, hình nền tắt đi, đồng hồ và widget ở lại.</p>
 
   <a class="add" href="sileo://source/{{URL}}">Thêm repo vào Sileo</a>
   <div class="address"><code id="url">{{URL}}</code><button class="copy" id="copy" type="button">Sao chép</button></div>
-  <p class="hint">Nếu nút trên không mở Sileo: vào Sileo, chọn <b>Nguồn</b>, bấm dấu <b>+</b>, dán địa chỉ này rồi tìm “AOD X”.</p>
+  <p class="hint">Nếu nút trên không mở Sileo: vào Sileo, chọn <b>Nguồn</b>, bấm dấu <b>+</b>, dán địa chỉ này rồi tìm “Always On Screen”.</p>
+  <p class="hint">Nguồn cũ lam1209.github.io/Always-X không dùng được nữa: xóa nó trong Sileo rồi thêm địa chỉ ở trên. Cài đặt giữ nguyên.</p>
 
   <h2>Cần có</h2>
   <ul>
