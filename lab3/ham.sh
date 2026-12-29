@@ -48,3 +48,7 @@ chay() { # chay <nhãn> <bản tweak> <kịch bản> [BIẾN=giá trị...]
 gui() { # đẩy mọi kết quả đang có lên nhánh ket-qua-* của máy này
   local g=/tmp/gui; rm -rf "$g"; mkdir "$g"; cp -R /tmp/ketqua/. "$g/"; ( cd "$g" && git init -q -b "$NHANH" . && git add -A && git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm $GITHUB_RUN_NUMBER ($(date -u +%H:%M))" \
     && git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$NHANH" && echo "đã gửi lên $NHANH $(date -u +%H:%M:%S)" ); }
+nho_heap() { local p; p=$(pgrep -f "RuntimeRoot/System/Library/CoreServices/SpringBoard.app/SpringBoard" | head -1); local d; d=$(ls -dt /tmp/aodx-* | head -1); { echo "### $1 pid $p"; heap "$p" 2>/dev/null | grep -E "AOD|Process|zones|CABasicAnimation|CADisplayLink|NSTimer|All zones" | head -40; leaks "$p" 2>/dev/null | grep -E "leaks for|AOD|ROOT" | head -30; } >> "$d/nhatky-heap.txt" 2>&1; }
+
+# muc <nhãn> <lệnh...>: làm một mục đúng một lần trên mỗi máy, gửi kết quả ngay, rồi nhường cho danh sách mới hơn nếu đã có
+muc() { local n="$1"; shift; [ -e "/tmp/xong-$n" ] && return 0; "$@"; touch "/tmp/xong-$n"; gui; git fetch -q --depth 1 origin thu-nghiem; if [ "$(git rev-parse FETCH_HEAD:lab3)" != "$(git rev-parse HEAD:lab3)" ]; then echo "có danh sách mới"; exit 0; fi; }

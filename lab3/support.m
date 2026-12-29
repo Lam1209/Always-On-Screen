@@ -25,6 +25,12 @@ static void L(NSString *f, ...) { if (!out) return; va_list a; va_start(a, f); N
 static volatile BOOL dangGiuNguon; static volatile int soLanGiu;
 int IOPMAssertionCreateWithName(CFStringRef t, uint32_t l, CFStringRef n, uint32_t *i) { L(@"nguồn: giữ máy thức"); dangGiuNguon = YES; soLanGiu++; *i = 7; return 0; }
 int IOPMAssertionRelease(uint32_t i) { L(@"nguồn: thả"); dangGiuNguon = NO; return 0; }
+// Dung lượng pin thô (mAh) mà bản 2.4.0 đọc qua IOKit.
+static volatile int dungLuongPin = 2000;
+CFMutableDictionaryRef IOServiceMatching(const char *n) { L(@"IOKit: tìm %s", n); return CFDictionaryCreateMutable(NULL, 0, &kCFTypeDictionaryKeyCallBacks, &kCFTypeDictionaryValueCallBacks); }
+uint32_t IOServiceGetMatchingService(uint32_t port, CFDictionaryRef d) { if (d) CFRelease(d); return 77; }
+CFTypeRef IORegistryEntryCreateCFProperty(uint32_t e, CFStringRef k, CFAllocatorRef a, uint32_t o) { int v = dungLuongPin; BOOL co = CFEqual(k, CFSTR("AppleRawCurrentCapacity")); L(@"IOKit: đọc %@ -> %@", k, co ? @(v) : @"không có"); return co ? CFNumberCreate(NULL, kCFNumberIntType, &v) : NULL; }
+int IOObjectRelease(uint32_t o) { return 0; }
 
 #pragma mark - Thay hàm bằng cơ chế interpose của dyld, để kiểm tra được cả đường hook hàm C của iOS 15
 
@@ -134,10 +140,12 @@ static void gaPin(void) { Class c = [UIDevice class]; thay(c, "batteryLevel", ^f
 static void datPin(float m, NSInteger t) { L(@"@@@@ PIN %.0f%% trạng thái %ld", m * 100, (long)t); BOOL a = mucPin != m, b = trangThaiPin != t; mucPin = m; trangThaiPin = t; NSNotificationCenter *n = [NSNotificationCenter defaultCenter];
 	if (a) [n postNotificationName:UIDeviceBatteryLevelDidChangeNotification object:[UIDevice currentDevice]]; if (b) [n postNotificationName:UIDeviceBatteryStateDidChangeNotification object:[UIDevice currentDevice]]; }
 
+static void gaTietKiem(void);
 static void giaLap(void) {
 	if (coGiaLap(@"tui")) thay(object_getClass(objc_getClass("CMPocketStateManager")), "isPocketStateAvailable", ^BOOL(id s) { return YES; });
 	if (coGiaLap(@"giatoc")) gaGiaToc();
 	if (coGiaLap(@"pin")) gaPin();
+	if (coGiaLap(@"tkpin")) gaTietKiem();
 }
 
 #pragma mark - Đo điện
