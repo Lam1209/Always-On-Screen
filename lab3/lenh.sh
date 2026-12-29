@@ -5,6 +5,7 @@ G=AODX_GIALAP=tui,giatoc,pin; T=AODX_GIALAP=tui,giatoc,pin,tkpin
 case "$OS-$LAN" in
 macos-15-1)
   muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
+  muc 240d-nhacdo chay 240d-nhacdo Tweak240Sim nhacdo $G
   muc 240d-nguon chay 240d-nguon Tweak240Sim nguon $G
   muc 230-nguon2 chay 230-nguon2 Tweak230Sim nguon $G AODX_BO_TAT=1
   muc 240d-nhac chay 240d-nhac Tweak240Sim nhac $G
@@ -16,13 +17,13 @@ macos-15-*)
   muc 240d-hinh chay 240d-hinh Tweak240Sim hinh
   muc 230-hinh chay 230-hinh Tweak230Sim hinh
   muc 240d-tui chay 240d-tui Tweak240Sim tui $G
-  muc 240d-tiemcan chay 240d-tiemcan Tweak240Sim tiemcan AODX_GIALAP=giatoc,pin
+  muc 240d-tiemcan2 chay 240d-tiemcan2 Tweak240Sim tiemcan AODX_GIALAP=giatoc,pin
   muc 240d-dem chay 240d-dem Tweak240Sim dem $G
   muc 240d-bao2 chay 240d-bao2 Tweak240Sim bao $T AODX_HAT=2
   muc 240d-ro chay 240d-ro Tweak240Sim ro
   muc 230-ro chay 230-ro Tweak230Sim ro;;
 *)
-  muc 240d-dopm chay 240d-dopm Tweak240Sim dopm,nhip
+  muc 240d-nhacdo chay 240d-nhacdo Tweak240Sim nhacdo $G
   muc domay domay
   muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
   muc 240d-nguon chay 240d-nguon Tweak240Sim nguon $G

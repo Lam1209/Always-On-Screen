@@ -214,7 +214,7 @@ static void kbNguon(void) {
 
 static void kbNhac(void) { // trình phát nhạc trên màn hình khóa trong lúc AOD hiện
 	moMay(); caiDat(@{@"enabled": @1, @"notifications": @1, @"pocketMode": @1}); nho(@"nhac", 90); cho(8); chinh(^{ shot(@"nhac-1-app"); nutHome(); }); cho(3);
-	chinh(^{ nutNguon(); }); cho(4); chinh(^{ nutNguon(); }); cho(4); chinh(^{ shot(@"nhac-2-man-hinh-khoa"); UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); UIView *v = tim(c.viewIfLoaded.window, "MRUNowPlayingView"); int left = 120; L(@"trình phát nhạc: %@", v); if (v) tree(v, 0, &left); });
+	chinh(^{ nutNguon(); }); cho(4); chinh(^{ nutNguon(); }); cho(4); chinh(^{ shot(@"nhac-2-man-hinh-khoa"); UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); UIView *v = tim(c.viewIfLoaded.window, "MRUNowPlayingView") ?: tim(c.viewIfLoaded.window, "MRUCoverSheetView"); int left = 120; L(@"trình phát nhạc: %@", v); if (v) tree(v, 0, &left); });
 	yen(60); khoa(YES); cho(6); chinh(^{ shot(@"nhac-3-aod"); UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); id v = tim(c.viewIfLoaded.window, "MRUNowPlayingTimeControlsView"); CADisplayLink *k = [v respondsToSelector:sel_registerName("displayLink")] ? msg(v, "displayLink") : nil;
 		L(@"đồng hồ bài hát %@: display link %@ tạm dừng=%d nhịp=%ld", [v class], k, k.paused, (long)k.preferredFramesPerSecond); if (v) { int left = 40; tree(v, 0, &left); } });
 	choDenGiay(8); doDien(@"AOD hiện + đang phát nhạc", 60); chinh(^{ shot(@"nhac-4-aod"); }); dongThoiGianKhung(@"AOD + nhạc", 12); cho(3); chinh(^{ shot(@"nhac-5-aod"); });
