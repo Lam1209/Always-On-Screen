@@ -135,11 +135,12 @@ extern CFTypeRef IORegistryEntryCreateCFProperty(uint32_t entry, CFStringRef key
 extern int IOObjectRelease(uint32_t object);
 
 
+
+
 @interface _PMLowPowerMode : NSObject
 + (instancetype)sharedInstance;
-- (BOOL)setPowerMode:(long long)mode fromSource:(NSString *)source;
-
-- (void)setPowerMode:(long long)mode fromSource:(NSString *)source withCompletion:(void (^)(BOOL done))completion;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source withCompletion:(void (^)(BOOL done, NSError *error))completion;
 @end
 
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
@@ -460,13 +461,10 @@ static void AODSetLowPower(BOOL on) {
 		if (on) AODStorePreference(@"saverOn", @YES);  
 		Class cls = objc_getClass("_PMLowPowerMode");
 		_PMLowPowerMode *control = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
-		void (^answered)(BOOL) = ^(BOOL done) {
-			if (!done) AODLog(@"Chế độ nguồn điện thấp: iOS không nhận lệnh %@", on ? @"bật" : @"tắt");
-		};
 		if ([control respondsToSelector:@selector(setPowerMode:fromSource:)]) {
-			answered([control setPowerMode:on fromSource:@"SpringBoard"]);
+			[control setPowerMode:on fromSource:@"SpringBoard"];
 		} else if ([control respondsToSelector:@selector(setPowerMode:fromSource:withCompletion:)]) {
-			[control setPowerMode:on fromSource:@"SpringBoard" withCompletion:answered];
+			[control setPowerMode:on fromSource:@"SpringBoard" withCompletion:^(BOOL done, NSError *error) {}];
 		}
 	});
 }
@@ -1563,6 +1561,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	if (_state == AODStateShowing) {
 		
+		[self keepProximityAwake];
 		[self lightPanelWithFade:kClockTime];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
 	} else if (_state == AODStatePending && gKeepPanelLit) {
@@ -1907,6 +1906,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		}
 	}
 	[self scheduleClock];
+	[self keepProximityAwake];
 	[self checkCover];  
 }
 
@@ -1928,8 +1928,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)startSaver {
 	if (_saverOn) {
 		_saverSeen = AODLowPowerIsOn();
-		if (!_saverSeen) [self forgetSaver];  
-		return;
+		if (_saverSeen) return;
+		AODLog(@"iOS không giữ Chế độ nguồn điện thấp: thôi");
+		return [self forgetSaver];
 	}
 	if (!P.saver || _saverTried || AODIsCharging() || !objc_getClass("_PMLowPowerMode")) return;
 	if (CFAbsoluteTimeGetCurrent() - _steadySince < 60.0) return;
@@ -1951,8 +1952,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODSetLowPower(NO);
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)NSEC_PER_SEC), dispatch_get_main_queue(), ^{
 		if (!self->_saverOn) return;
-		if (!AODLowPowerIsOn()) [self forgetSaver];
-		else if (tries > 1) [self endSaverTrying:tries - 1];  
+		if (!AODLowPowerIsOn()) return [self forgetSaver];
+		AODLog(@"iOS chưa tắt Chế độ nguồn điện thấp: %@", tries > 1 ? @"nhắc lại" : @"để lần sau");
+		if (tries > 1) [self endSaverTrying:tries - 1];
 	});
 }
 
@@ -2126,7 +2128,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (![manager respondsToSelector:@selector(client:wantsProximityDetectionEnabled:)] || ![manager respondsToSelector:@selector(isObjectInProximity)]) return;
 	_proximity = manager;
 	[manager client:self wantsProximityDetectionEnabled:YES];
-	[self setProximitySuspended:NO];
+	[self keepProximityAwake];
+}
+
+
+- (void)keepProximityAwake {
+	if (_proximity) [self setProximitySuspended:NO];
 }
 
 - (void)stopProximity {
@@ -2268,7 +2275,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class SBBacklightPlatformProvider; @class SBBacklightController; @class SpringBoard; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; 
+@class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; @class MRUNowPlayingViewController; 
 
 
 
@@ -2430,7 +2437,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_d92eda02(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_ce0a9b2d(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

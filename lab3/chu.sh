@@ -6,6 +6,7 @@ date; sw_vers | tr '\n' ' '; uname -m; sysctl -n hw.ncpu hw.memsize | tr '\n' ' 
 have() { xcrun simctl list runtimes | grep -q "iOS $1 "; }
 command -v xcodes >/dev/null || { curl -fsSL -o /tmp/xcodes.zip "$(curl -fsSL https://api.github.com/repos/XcodesOrg/xcodes/releases/latest | grep -o 'https://[^"]*xcodes.zip' | head -1)" && unzip -oq /tmp/xcodes.zip -d /tmp/xcodes && export PATH="/tmp/xcodes:$PATH"; }
 for v in $RUNTIME; do have "$v" || { echo "=== cài iOS $v"; date; sudo "$(command -v xcodes)" runtimes install "iOS $v" --no-color 2>&1 | tail -2; date; }; done
+( . lab3/ham.sh; gui )  # báo là máy đã sẵn sàng
 cu=""; luc=$SECONDS
 while [ $SECONDS -lt "${TONG:-7200}" ] && [ $((SECONDS - luc)) -lt "${NGHI:-2100}" ]; do
   git fetch -q --depth 1 origin thu-nghiem && git checkout -q -f FETCH_HEAD; moi=$(git rev-parse HEAD:lab3)
