@@ -17,10 +17,15 @@
 
 
 
+
+
+
 #import <UIKit/UIKit.h>
 #import <CoreMotion/CoreMotion.h>
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
+#import <mach/mach.h>
+#import <sys/resource.h>
 #import <sys/utsname.h>
 #import <notify.h>
 #import <os/lock.h>
@@ -123,6 +128,20 @@
 extern int IOPMAssertionCreateWithName(CFStringRef type, uint32_t level, CFStringRef name, uint32_t *assertionID);
 extern int IOPMAssertionRelease(uint32_t assertionID);
 
+
+extern CFMutableDictionaryRef IOServiceMatching(const char *name) CF_RETURNS_RETAINED;
+extern uint32_t IOServiceGetMatchingService(uint32_t port, CFDictionaryRef CF_RELEASES_ARGUMENT matching);
+extern CFTypeRef IORegistryEntryCreateCFProperty(uint32_t entry, CFStringRef key, CFAllocatorRef allocator, uint32_t options) CF_RETURNS_RETAINED;
+extern int IOObjectRelease(uint32_t object);
+
+
+@interface _PMLowPowerMode : NSObject
++ (instancetype)sharedInstance;
+- (BOOL)setPowerMode:(long long)mode fromSource:(NSString *)source;
+
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source withCompletion:(void (^)(BOOL done))completion;
+@end
+
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
 
 #ifndef AOD_VERSION
@@ -187,6 +206,10 @@ static struct {
 	float shiftRange;         
 	NSInteger shiftInterval;  
 	BOOL pocketMode;
+	BOOL saver;               
+	BOOL nightOff;            
+	NSInteger nightFrom;      
+	NSInteger nightTo;
 } P;
 
 static double AODPreference(NSString *key, double fallback, double min, double max) {
@@ -208,6 +231,16 @@ static void AODLoadPreferences(void) {
 	P.shiftRange    = (float)AODPreference(@"shiftRange", 12, 2, 40);
 	P.shiftInterval = (NSInteger)AODPreference(@"shiftInterval", 60, 15, 3600);
 	P.pocketMode    = AODPreference(@"pocketMode", 1, 0, 1) > 0;
+	P.saver         = AODPreference(@"saver", 0, 0, 1) > 0;
+	P.nightOff      = AODPreference(@"nightOff", 0, 0, 1) > 0;
+	P.nightFrom     = (NSInteger)AODPreference(@"nightFrom", 23, 0, 23);
+	P.nightTo       = (NSInteger)AODPreference(@"nightTo", 6, 0, 23);
+}
+
+
+static void AODStorePreference(NSString *key, id value) {
+	CFPreferencesSetAppValue((__bridge CFStringRef)key, (__bridge CFPropertyListRef)value, (__bridge CFStringRef)kDomain);
+	CFPreferencesAppSynchronize((__bridge CFStringRef)kDomain);
 }
 
 #pragma mark - Điều khiển tấm nền (BackBoardServices)
@@ -396,6 +429,86 @@ static BOOL AODIsCharging(void) {
 static BOOL AODBatteryIsTooLow(void) {
 	float level = [UIDevice currentDevice].batteryLevel;
 	return P.lowBatteryOff && !AODIsCharging() && level >= 0.0f && level < 0.20f;
+}
+
+
+static BOOL AODIsNight(void) {
+	if (!P.nightOff || P.nightFrom == P.nightTo) return NO;
+	NSInteger hour = [[NSCalendar currentCalendar] component:NSCalendarUnitHour fromDate:[NSDate date]];
+	if (P.nightFrom < P.nightTo) return hour >= P.nightFrom && hour < P.nightTo;
+	return hour >= P.nightFrom || hour < P.nightTo;
+}
+
+#pragma mark - Chế độ nguồn điện thấp của iOS
+
+
+
+static BOOL AODLowPowerIsOn(void) {
+	return [NSProcessInfo processInfo].lowPowerModeEnabled;
+}
+
+
+static dispatch_queue_t AODSaverQueue(void) {
+	static dispatch_queue_t queue;
+	static dispatch_once_t once;
+	dispatch_once(&once, ^{ queue = dispatch_queue_create("com.aodx.tweak.saver", DISPATCH_QUEUE_SERIAL); });
+	return queue;
+}
+
+static void AODSetLowPower(BOOL on) {
+	dispatch_async(AODSaverQueue(), ^{
+		if (on) AODStorePreference(@"saverOn", @YES);  
+		Class cls = objc_getClass("_PMLowPowerMode");
+		_PMLowPowerMode *control = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+		void (^answered)(BOOL) = ^(BOOL done) {
+			if (!done) AODLog(@"Chế độ nguồn điện thấp: iOS không nhận lệnh %@", on ? @"bật" : @"tắt");
+		};
+		if ([control respondsToSelector:@selector(setPowerMode:fromSource:)]) {
+			answered([control setPowerMode:on fromSource:@"SpringBoard"]);
+		} else if ([control respondsToSelector:@selector(setPowerMode:fromSource:withCompletion:)]) {
+			[control setPowerMode:on fromSource:@"SpringBoard" withCompletion:answered];
+		}
+	});
+}
+
+#pragma mark - Đo lượng pin đã dùng
+
+
+typedef struct {
+	CFAbsoluteTime time;  
+	float percent;        
+	double charge;        
+	double cpu;           
+	uint64_t wakeups;     
+} AODMeter;
+
+static AODMeter AODReadMeter(void) {
+	AODMeter meter = {0};
+	meter.time = CFAbsoluteTimeGetCurrent();
+	meter.percent = [UIDevice currentDevice].batteryLevel;
+	struct rusage usage = {0};
+	getrusage(RUSAGE_SELF, &usage);
+	meter.cpu = usage.ru_utime.tv_sec + usage.ru_stime.tv_sec + (usage.ru_utime.tv_usec + usage.ru_stime.tv_usec) / 1e6;
+	task_power_info_data_t power = {0};
+	mach_msg_type_number_t count = TASK_POWER_INFO_COUNT;
+	if (task_info(mach_task_self(), TASK_POWER_INFO, (task_info_t)&power, &count) == KERN_SUCCESS) meter.wakeups = power.task_interrupt_wakeups;
+	return meter;
+}
+
+static double AODBatteryCharge(void) {
+	uint32_t battery = IOServiceGetMatchingService(0, IOServiceMatching("IOPMPowerSource"));
+	if (!battery) return 0.0;
+	id charge = CFBridgingRelease(IORegistryEntryCreateCFProperty(battery, CFSTR("AppleRawCurrentCapacity"), kCFAllocatorDefault, 0));
+	IOObjectRelease(battery);
+	return [charge isKindOfClass:[NSNumber class]] ? [charge doubleValue] : 0.0;
+}
+
+static NSString *AODDurationText(double seconds) {
+	long minutes = (long)(seconds / 60.0);
+	if (minutes < 1) return [NSString stringWithFormat:@"%.0f giây", seconds];
+	if (minutes < 60) return [NSString stringWithFormat:@"%ld phút", minutes];
+	NSString *hours = [NSString stringWithFormat:@"%ld giờ", minutes / 60];
+	return minutes % 60 ? [hours stringByAppendingFormat:@" %ld phút", minutes % 60] : hours;
 }
 
 #pragma mark - Mặt đồng hồ
@@ -1204,6 +1317,13 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _lockedAt;  
 	int _blankToken, _lockToken;
 
+	AODMeter _began;           
+	BOOL _charged;             
+	CFAbsoluteTime _steadySince;  
+	BOOL _saverOn;             
+	BOOL _saverSeen;           
+	BOOL _saverTried;          
+
 	CMMotionManager *_motion;
 	SBPocketStateMonitor *_pocketMonitor;
 	SBProximitySensorManager *_proximity;
@@ -1271,6 +1391,14 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
+	BOOL lowPower = AODLowPowerIsOn();  
+	[center addObserver:self selector:@selector(lowPowerChanged) name:NSProcessInfoPowerStateDidChangeNotification object:nil];
+	if (AODPreference(@"saverOn", 0, 0, 1) > 0) {
+		
+		_saverOn = _saverSeen = YES;
+		if (lowPower) [self endSaver];
+		else [self forgetSaver];
+	}
 
 	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
@@ -1354,6 +1482,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!AODPanelAvailable()) return @"không điều khiển được tấm nền";
 	if (AODCallIsActive()) return @"đang có cuộc gọi";
 	if (AODBatteryIsTooLow()) return @"pin dưới 20%";
+	if (AODIsNight()) return @"đang trong giờ nghỉ đêm";
 	return nil;
 }
 
@@ -1561,6 +1690,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (P.duration > 0) {
 		_stopTimer = [NSTimer scheduledTimerWithTimeInterval:P.duration target:self selector:@selector(durationElapsed) userInfo:nil repeats:NO];
 	}
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	_saverTried = NO;
+	_charged = AODIsCharging();
+	_began = AODReadMeter();
+	_began.charge = AODBatteryCharge();
 	AODLog(@"hiện AOD: %@, %@, hệ số sáng %.3f, thời lượng %lds", _stage.raised ? @"màn hình khóa thật" : @"đồng hồ tối giản",
 		panelIsLit ? @"liền mạch" : @"bật lại sau khi tắt", gPanelFactor, (long)P.duration);
 }
@@ -1627,6 +1761,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:2.0];  
 	AODWindow *window = _window;
 	_window = nil;
 	_face = nil;
@@ -1654,6 +1790,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_state = AODStateClosing;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:0.0];  
 	[self holdPower];  
 	[self darkenPanelThen:^{
 		self->_state = AODStateIdle;
@@ -1753,7 +1891,9 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)clockTick {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
 	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	if (_state == AODStateShowing) {
+		[self startSaver];
 		[self refreshContent];
 		CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
 		if (P.pixelShift && now - _lastShift >= P.shiftInterval - [self clockStep] / 2.0) {  
@@ -1772,8 +1912,90 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)batteryChanged {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if (AODBatteryIsTooLow()) [self stop:@"pin dưới 20%"];
-	else [_face refresh];
+	if (AODBatteryIsTooLow()) return [self stop:@"pin dưới 20%"];
+	[_face refresh];
+	if (!AODIsCharging()) return;
+	_charged = YES;
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	if (!_saverOn) return;
+	_saverTried = NO;  
+	[self endSaver];
+}
+
+#pragma mark Tiết kiệm pin
+
+
+- (void)startSaver {
+	if (_saverOn) {
+		_saverSeen = AODLowPowerIsOn();
+		if (!_saverSeen) [self forgetSaver];  
+		return;
+	}
+	if (!P.saver || _saverTried || AODIsCharging() || !objc_getClass("_PMLowPowerMode")) return;
+	if (CFAbsoluteTimeGetCurrent() - _steadySince < 60.0) return;
+	_saverTried = YES;
+	if (AODLowPowerIsOn()) return;  
+	_saverOn = YES;
+	_saverSeen = NO;
+	AODLog(@"bật Chế độ nguồn điện thấp");
+	AODSetLowPower(YES);
+}
+
+
+- (void)endSaver {
+	[self endSaverTrying:5];
+}
+
+- (void)endSaverTrying:(NSInteger)tries {
+	if (!_saverOn) return;
+	AODSetLowPower(NO);
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)NSEC_PER_SEC), dispatch_get_main_queue(), ^{
+		if (!self->_saverOn) return;
+		if (!AODLowPowerIsOn()) [self forgetSaver];
+		else if (tries > 1) [self endSaverTrying:tries - 1];  
+	});
+}
+
+
+- (void)forgetSaver {
+	_saverOn = NO;
+	dispatch_async(AODSaverQueue(), ^{ AODStorePreference(@"saverOn", nil); });
+}
+
+
+- (void)lowPowerChanged {
+	[self onMain:^{
+		if (!self->_saverOn) return;
+		if (AODLowPowerIsOn()) {
+			self->_saverSeen = YES;
+		} else if (self->_saverSeen) {
+			AODLog(@"Chế độ nguồn điện thấp đã tắt");
+			[self forgetSaver];
+		}
+	}];
+}
+
+
+- (void)reportSessionAfter:(NSTimeInterval)delay {
+	if (_began.time <= 0) return;
+	AODMeter began = _began, ended = AODReadMeter();
+	BOOL charged = _charged;
+	_began.time = 0;
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay * NSEC_PER_SEC)), dispatch_get_global_queue(QOS_CLASS_UTILITY, 0), ^{
+		double seconds = ended.time - began.time, charge = AODBatteryCharge();
+		double used = began.charge > 0.0 && charge > 0.0 ? began.charge - charge : -1.0;
+		NSString *duration = AODDurationText(seconds);
+		AODLog(@"phiên AOD: %@%@, pin %.0f%% -> %.0f%%, hao %@, SpringBoard dùng %.1f giây CPU và thức %llu lần", duration, charged ? @" (có sạc)" : @"",
+			began.percent * 100.0f, ended.percent * 100.0f, used >= 0.0 ? [NSString stringWithFormat:@"%.0f mAh", used] : @"không rõ mAh",
+			ended.cpu - began.cpu, (unsigned long long)(ended.wakeups - began.wakeups));
+
+		
+		if (seconds < 600.0 || charged || began.percent < 0.0f || ended.percent < 0.0f) return;
+		long percent = lroundf((began.percent - ended.percent) * 100.0f);
+		NSString *summary = [NSString stringWithFormat:@"%@, hao %@ pin", duration, percent > 0 ? [NSString stringWithFormat:@"%ld%%", percent] : @"chưa tới 1%"];
+		if (used >= 0.0) summary = [summary stringByAppendingFormat:@" (%.0f mAh mỗi giờ)", used * 3600.0 / seconds];
+		AODStorePreference(@"lastSession", summary);
+	});
 }
 
 #pragma mark Túi quần / úp mặt
@@ -1878,9 +2100,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)uncover {
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	_state = AODStateShowing;
 	_session++;
 	_relights = 0;
+	_steadySince = CFAbsoluteTimeGetCurrent();
 	[_napTimer invalidate];
 	_napTimer = nil;
 	[self holdPower];
@@ -1951,18 +2175,20 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)preferencesChanged {
 	AODLoadPreferences();
 	if (!P.enabled) [self stop:@"đã tắt trong Cài đặt"];
+	if (!P.saver) [self endSaver];
 }
 
 - (NSString *)report {
 	struct utsname machine = {0};
 	uname(&machine);
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
+	NSMutableString *report = [NSMutableString stringWithFormat:@"Always On Screen " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
 		machine.machine, [UIDevice currentDevice].systemVersion, (long)_state];
-	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
+	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d nguồn thấp=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
-		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];
-	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d\n\n",
-		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
+		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported(), objc_getClass("_PMLowPowerMode") != Nil];
+	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d nguồn thấp=%d nghỉ đêm=%d/%ld-%ld giờ\n\n",
+		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode,
+		P.saver, P.nightOff, (long)P.nightFrom, (long)P.nightTo];
 	[report appendString:AODLogText()];
 	[report appendFormat:@"\n\nMàn hình khóa lúc hiện AOD gần nhất:\n%@", [_stage layoutDescription]];
 	return report;
@@ -2041,7 +2267,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBBacklightController; @class SpringBoard; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
+@class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; 
 
 
 
@@ -2203,7 +2429,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_20cb57ee(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_319a008e(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

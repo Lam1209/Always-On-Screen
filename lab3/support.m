@@ -217,12 +217,24 @@ static void kbNhac(void) { // trình phát nhạc trên màn hình khóa trong l
 
 static void lietKe(const char *ten) { Class c = objc_getClass(ten); L(@"######## lớp %s: %@, nằm ở %s", ten, c, c ? class_getImageName(c) : "-"); if (!c) return;
 	for (int meta = 1; meta >= 0; meta--) { unsigned n = 0; Method *m = class_copyMethodList(meta ? object_getClass(c) : c, &n); for (unsigned i = 0; i < n; i++) L(@"  %c%s  %s", meta ? '+' : '-', sel_getName(method_getName(m[i])), method_getTypeEncoding(m[i])); free(m); } }
+extern const char *_protocol_getMethodTypeEncoding(Protocol *p, SEL sel, BOOL batBuoc, BOOL cuaDoiTuong);
+static void giaoThuc(Protocol *p) { if (!p) return; L(@"  giao thức %s", protocol_getName(p)); for (int bb = 1; bb >= 0; bb--) for (int dt = 1; dt >= 0; dt--) { unsigned n = 0; struct objc_method_description *d = protocol_copyMethodDescriptionList(p, bb, dt, &n); for (unsigned i = 0; i < n; i++) L(@"    %c%s (%s) %s | kiểu đầy đủ: %s", dt ? '-' : '+', sel_getName(d[i].name), bb ? "bắt buộc" : "tùy chọn", d[i].types, _protocol_getMethodTypeEncoding(p, d[i].name, bb, dt) ?: "-"); free(d); } }
+// Bộ đếm khung hình chạy 1 lần mỗi giây rồi trả lại nhịp cũ có đúng không
+@interface DemNhip : NSObject { @public int n; } - (void)nhip:(CADisplayLink *)l; @end
+@implementation DemNhip - (void)nhip:(CADisplayLink *)l { n++; } @end
+static void kbNhip(void) { DemNhip *d = [DemNhip new]; __block CADisplayLink *l; __block CAFrameRateRange cu; __block int bao = 0; void (^dem1)(NSString *, double) = ^(NSString *k, double s) { chinh(^{ d->n = 0; }); cho(s); chinh(^{ bao = d->n; }); L(@"bộ đếm khung hình, %@: %d nhịp trong %.0f giây", k, bao, s); };
+	chinh(^{ l = [CADisplayLink displayLinkWithTarget:d selector:@selector(nhip:)]; [l addToRunLoop:[NSRunLoop mainRunLoop] forMode:NSRunLoopCommonModes]; cu = l.preferredFrameRateRange; L(@"nhịp mặc định %.0f-%.0f (%.0f)", cu.minimum, cu.maximum, cu.preferred); }); dem1(@"mặc định", 2);
+	chinh(^{ l.preferredFrameRateRange = CAFrameRateRangeMake(1, 1, 1); CAFrameRateRange r = l.preferredFrameRateRange; L(@"đặt 1 lần mỗi giây -> %.0f-%.0f (%.0f)", r.minimum, r.maximum, r.preferred); }); dem1(@"1 lần mỗi giây", 5); L(@"KT|%@|đặt 1 lần mỗi giây: %d nhịp trong 5 giây", bao >= 4 && bao <= 6 ? @"đạt" : @"HỎNG", bao);
+	chinh(^{ l.preferredFrameRateRange = cu; }); dem1(@"trả lại nhịp cũ", 2); L(@"KT|%@|trả lại nhịp cũ: %d nhịp trong 2 giây", bao > 40 ? @"đạt" : @"HỎNG", bao); chinh(^{ [l invalidate]; }); }
+
 static void kbDoPM(void) { // _PMLowPowerMode có thật sự trả lời không
 	chinh(^{ L(@"lớp có sẵn khi chưa nạp gì thêm: %@", objc_getClass("_PMLowPowerMode")); });
 	const char *hang[] = {"kPMLPMSourceControlCenter", "kPMLPMSourceLostMode", "kPMLPMSourceReenableBulletin", "kPMLPMSourceSettings", "kPMLPMSourceSiri", "kPMLPMSourceSpringBoardAlert", "kPMLPMSourceSystemDisable", "kPMLPMSourceWorkouts", "kPMLowPowerModeServiceName"};
 	for (int i = 0; i < 9; i++) { void **p = dlsym(RTLD_DEFAULT, hang[i]); L(@"  %s = %@", hang[i], p ? (__bridge id)*p : @"(không có)"); }
 	lietKe("_PMLowPowerMode"); Protocol *pr = objc_getProtocol("_PMLowPowerModeProtocol"); L(@"giao thức XPC: %@", pr); if (pr) for (int q = 0; q < 2; q++) { unsigned n = 0; struct objc_method_description *d = protocol_copyMethodDescriptionList(pr, q, YES, &n); for (unsigned i = 0; i < n; i++) L(@"  %s %s (%d)", sel_getName(d[i].name), d[i].types, q); free(d); }
 	lietKe("SBPocketStateMonitor"); lietKe("CMPocketStateManager"); lietKe("MRUNowPlayingTimeControlsView"); lietKe("SBDefaultProximityBacklightPolicy"); lietKe("SBProximitySensorManager");
+	{ unsigned n = 0; Class c = objc_getClass("_PMLowPowerMode"); Protocol * __unsafe_unretained *p = class_copyProtocolList(c, &n); L(@"_PMLowPowerMode theo %u giao thức", n); for (unsigned i = 0; i < n; i++) giaoThuc(p[i]); free(p); giaoThuc(objc_getProtocol("_PMLowPowerModeProtocol")); giaoThuc(objc_getProtocol("_PMLowPowerModeProtocolInternal"));
+		Method m = class_getInstanceMethod(c, sel_registerName("setPowerMode:fromSource:")); L(@"-setPowerMode:fromSource: %s", m ? method_getTypeEncoding(m) : "không có"); m = class_getInstanceMethod(c, sel_registerName("setPowerMode:fromSource:withCompletion:")); L(@"-setPowerMode:fromSource:withCompletion: %s", m ? method_getTypeEncoding(m) : "không có"); }
 	id n = [[NSNotificationCenter defaultCenter] addObserverForName:NSProcessInfoPowerStateDidChangeNotification object:nil queue:nil usingBlock:^(NSNotification *x) { L(@">>>> NSProcessInfoPowerStateDidChange: lowPowerModeEnabled=%d", [NSProcessInfo processInfo].lowPowerModeEnabled); }];
 	int tk = 0; notify_register_dispatch("com.apple.system.lowpowermode", &tk, dispatch_get_global_queue(0, 0), ^(int t) { uint64_t s = 9; notify_get_state(t, &s); L(@">>>> notify com.apple.system.lowpowermode = %llu", s); }); uint64_t s0 = 9; notify_get_state(tk, &s0); L(@"notify com.apple.system.lowpowermode lúc đầu = %llu", s0);
 	id pm = shared("_PMLowPowerMode"); L(@"sharedInstance = %@, lowPowerModeEnabled = %d", pm, [NSProcessInfo processInfo].lowPowerModeEnabled); if (!pm) return;
@@ -285,7 +297,7 @@ static void kbHinh(void) { // trình tự nhìn bằng mắt, giống hệt các
 
 static void tepTrong(NSString *n) { [@"" writeToFile:[dir stringByAppendingPathComponent:n] atomically:YES encoding:NSUTF8StringEncoding error:nil]; }
 static void chayKichBan(void) {
-	NSDictionary *moi = @{@"nguon": ^{ kbNguon(); }, @"nhac": ^{ kbNhac(); }, @"dopm": ^{ kbDoPM(); }, @"hinh": ^{ kbHinh(); }}; NSMutableDictionary *bang = [moi mutableCopy]; [bang addEntriesFromDictionary:kichBanThem()];
+	NSDictionary *moi = @{@"nguon": ^{ kbNguon(); }, @"nhac": ^{ kbNhac(); }, @"dopm": ^{ kbDoPM(); }, @"nhip": ^{ kbNhip(); }, @"hinh": ^{ kbHinh(); }}; NSMutableDictionary *bang = [moi mutableCopy]; [bang addEntriesFromDictionary:kichBanThem()];
 	for (NSString *k in [@(getenv("AODX_KICHBAN") ?: "hinh") componentsSeparatedByString:@","]) { dispatch_block_t b = bang[k]; L(@"################ kịch bản %@%@", k, b ? @"" : @": không có"); if (b) @try { b(); } @catch (id e) { L(@"LỖI %@", e); } }
 	L(@"################ hết"); report(@"nhatky.txt"); tepTrong(@"done"); }
 
