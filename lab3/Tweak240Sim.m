@@ -90,6 +90,11 @@
 @end
 
 
+@interface CSActivityItemViewController : UIViewController
+- (void)setScreenOn:(BOOL)on;
+@end
+
+
 @interface CSComplicationContainerViewController : UIViewController
 - (void)setScreenOff:(BOOL)off;
 @end
@@ -809,7 +814,41 @@ static MRUNowPlayingViewController *AODMusicPlayer(void) {
 	return area ? AODMusicPlayerIn(area, cls, 24) : nil;
 }
 
+
+
+
+static const void *kActivityWantedOff = &kActivityWantedOff;
+
+static NSHashTable<CSActivityItemViewController *> *AODActivities(void) {
+	static NSHashTable *activities;
+	if (!activities) activities = [NSHashTable weakObjectsHashTable];
+	return activities;
+}
+
+
+static BOOL AODActivityShouldStayOn(CSActivityItemViewController *activity, BOOL on) {
+	[AODActivities() addObject:activity];
+	if (!gAdjustingWidgets) objc_setAssociatedObject(activity, kActivityWantedOff, @(!on), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+	return on || (gKeepWidgets && P.notifications);
+}
+
+static void AODTurnActivities(BOOL off) {
+	if (!off && !P.notifications) return;
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		if (!isOn || *isOn == !off) continue;
+		
+		if (off && ![objc_getAssociatedObject(activity, kActivityWantedOff) boolValue]) continue;
+		if (!off) objc_setAssociatedObject(activity, kActivityWantedOff, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+		gAdjustingWidgets = YES;
+		[activity setScreenOn:!off];
+		gAdjustingWidgets = NO;
+		AODLog(@"hoạt động trực tiếp: %@", off ? @"trả về trạng thái tắt" : @"bật lại nội dung");
+	}
+}
+
 static void AODTurnMusic(BOOL off) {
+	AODTurnActivities(off);
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	if (!player) return;
 	const struct { const char *ivar; const void *wanted; SEL setter; BOOL asleep; } flags[] = {
@@ -1229,6 +1268,10 @@ static void AODSlowMusicRate(void) {
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	BOOL *onScreen = player ? AODBoolIvar(player, "_onScreen") : NULL, *dimmed = player ? AODBoolIvar(player, "_dimmed") : NULL;
 	[lines addObject:[NSString stringWithFormat:@"trình phát nhạc %@ onScreen=%d dimmed=%d", player ? @"có" : @"không có", onScreen ? *onScreen : -1, dimmed ? *dimmed : -1]];
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		[lines addObject:[NSString stringWithFormat:@"hoạt động trực tiếp screenOn=%d trong cây=%d", isOn ? *isOn : -1, activity.viewIfLoaded.window != nil]];
+	}
 	if (_coverWindow) [self describe:_coverWindow depth:0 into:lines];
 	_lastLayout = [lines componentsJoinedByString:@"\n"];
 }
@@ -1399,7 +1442,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		else [self forgetSaver];
 	}
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/3", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -2286,7 +2329,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class SpringBoard; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SBBacklightController; 
+@class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class MRUNowPlayingViewController; @class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class SpringBoard; 
 
 
 
@@ -2355,6 +2398,14 @@ static void _logos_method$MusicDim$MRUNowPlayingViewController$setDimmed$(_LOGOS
 
 
 
+static Class _logos_superclass$Activities$CSActivityItemViewController; static void (*_logos_orig$Activities$CSActivityItemViewController$setScreenOn$)(_LOGOS_SELF_TYPE_NORMAL CSActivityItemViewController* _LOGOS_SELF_CONST, SEL, BOOL);
+
+static void _logos_method$Activities$CSActivityItemViewController$setScreenOn$(_LOGOS_SELF_TYPE_NORMAL CSActivityItemViewController* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL on) {
+	_logos_orig$Activities$CSActivityItemViewController$setScreenOn$(self, _cmd, AODActivityShouldStayOn(self, on));
+}
+
+
+
 
 static int AODInstallMusicHook(void) {
 	Class player = objc_getClass("MRUNowPlayingViewController");
@@ -2365,6 +2416,11 @@ static int AODInstallMusicHook(void) {
 	}
 	if (player && class_getInstanceMethod(player, @selector(setDimmed:))) {
 		{Class _logos_class$MusicDim$MRUNowPlayingViewController = objc_getClass("MRUNowPlayingViewController"); _logos_superclass$MusicDim$MRUNowPlayingViewController = class_getSuperclass(_logos_class$MusicDim$MRUNowPlayingViewController); { _logos_register_hook(_logos_class$MusicDim$MRUNowPlayingViewController, @selector(setDimmed:), (IMP)&_logos_method$MusicDim$MRUNowPlayingViewController$setDimmed$, (IMP *)&_logos_orig$MusicDim$MRUNowPlayingViewController$setDimmed$);}}
+		count++;
+	}
+	Class activity = objc_getClass("CSActivityItemViewController");
+	if (activity && class_getInstanceMethod(activity, @selector(setScreenOn:))) {
+		{Class _logos_class$Activities$CSActivityItemViewController = objc_getClass("CSActivityItemViewController"); _logos_superclass$Activities$CSActivityItemViewController = class_getSuperclass(_logos_class$Activities$CSActivityItemViewController); { _logos_register_hook(_logos_class$Activities$CSActivityItemViewController, @selector(setScreenOn:), (IMP)&_logos_method$Activities$CSActivityItemViewController$setScreenOn$, (IMP *)&_logos_orig$Activities$CSActivityItemViewController$setScreenOn$);}}
 		count++;
 	}
 	return count;
@@ -2448,7 +2504,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_ffaac561(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_f65747e9(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

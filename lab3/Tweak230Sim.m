@@ -1977,7 +1977,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class SBBacklightController; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; 
+@class SBBacklightController; @class CSComplicationContainerViewController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; 
 
 
 
