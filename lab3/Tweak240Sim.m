@@ -1667,7 +1667,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	_relights = 0;
 	if (!_window) [self showBlackWindowWithFade:0.0];
-	if (!_stage.raised) [self showFaceAnimated:panelIsLit];
+	if (!_stage.raised) {
+		[self showFaceAnimated:panelIsLit];
+		[_stage restWidgets];  
+	}
 	[self refreshContent];
 	_lastShift = CFAbsoluteTimeGetCurrent();
 	if (P.pixelShift) [self shiftContent];
@@ -2283,7 +2286,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class SBBacklightController; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; @class BLSHBacklightOSInterfaceProvider; 
+@class MRUNowPlayingViewController; @class SpringBoard; @class SBBacklightController; @class CSComplicationContainerViewController; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; 
 
 
 
@@ -2445,7 +2448,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_3cff24e6(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_ffaac561(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

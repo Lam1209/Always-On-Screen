@@ -7,6 +7,7 @@ iphonex-16-macos-15-1)
   muc 240d-nghi chay 240d-nghi Tweak240Sim nghi $G
   muc 240d-nhacdo chay 240d-nhacdo Tweak240Sim nhacdo $G
   muc 240d-nguon chay 240d-nguon Tweak240Sim nguon $G
+  muc 240d-onhac chay 240d-onhac Tweak240Sim onhac $G
   muc 230-nguon2 chay 230-nguon2 Tweak230Sim nguon $G AODX_BO_TAT=1
   muc 240d-nhac chay 240d-nhac Tweak240Sim nhac $G
   muc 230-nhac chay 230-nhac Tweak230Sim nhac $G AODX_BO_TAT=1
