@@ -1,0 +1,107 @@
+    0.019   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:27:16 +0000
+    1.755         TẤM NỀN NGẮT
+    6.828         TẤM NỀN nối
+   32.624 * ################ kịch bản nguon
+   34.633   @@@@ mở khóa
+   34.763 * đã mở khóa sau 0.00 giây
+   37.772 * cài đặt: {     enabled = 1;     notifications = 1;     pocketMode = 1; }
+   48.108 * ... cả máy giả lập dùng 122% CPU
+   58.127 * ... cả máy giả lập dùng 185% CPU
+   68.140 * ... cả máy giả lập dùng 190% CPU
+   78.161 * ... cả máy giả lập dùng 152% CPU
+   88.183 * ... cả máy giả lập dùng 80% CPU
+   98.201 * ... cả máy giả lập dùng 89% CPU
+  108.222 * ... cả máy giả lập dùng 94% CPU
+  118.242 * ... cả máy giả lập dùng 50% CPU
+  128.273 * ... cả máy giả lập dùng 27% CPU
+  138.299 * ... cả máy giả lập dùng 25% CPU
+  148.316 * ... cả máy giả lập dùng 26% CPU
+  158.331 * ... cả máy giả lập dùng 39% CPU
+  168.366 * ... cả máy giả lập dùng 25% CPU
+  178.392 * ... cả máy giả lập dùng 24% CPU
+  188.422 * ... cả máy giả lập dùng 22% CPU
+  188.423 * cả máy yên sau 150 giây
+  188.423   @@@@ NÚT NGUỒN
+  188.573   nguồn: giữ máy thức
+  188.594 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.606 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.609         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+  188.615 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.625 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.636 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.646 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.667 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.698 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.727 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.740 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.747 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.747 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.759 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.769 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.777 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.800 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.801 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.832 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.883 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.908 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.936 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  188.978         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4303019128)
+  188.978   gia tốc kế: bật, 1.00 giây một mẫu
+  188.982 * AOD hiện sau 0.27 giây
+  189.099         TẤM NỀN nối
+  189.099         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+  190.233         TẤM NỀN nối
+  190.315         TẤM NỀN nối
+  231.197   == trước khi đo: AOD hiện: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  352.234 * ĐO|AOD hiện|giây=120.0|khung/phút=2.0|SB cpu ms/phút=210.0|SB cpu(getrusage) ms/phút=210.0|SB idle-wakeup/phút=27.0|SB interrupt-wakeup/phút=80.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=78.5|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=10.4|backboardd wakeup/phút=21.5|mọi tiến trình khác cpu ms/phút=34685.2|mọi tiến trình khác wakeup/phút=1259.0|gia tốc mẫu/phút=60.0|lệnh tấm nền=0|RAM MB=126.8
+  352.234 *    hàm của tweak đã chạy: clockTick 4, hold 4, refreshContent 4, scheduleClock 4, sensorTick 120, shift 2, shiftContent 2, updateClock 4, whitenClock 4
+  352.235 *    tiến trình khác (mỗi phút): diagnosticd 17520.0 ms/0 lần, apsd 11111.3 ms/783 lần, securityd 1886.2 ms/0 lần, trustd 1274.5 ms/0 lần, logd 408.1 ms/0 lần, launchd_sim 359.9 ms/8 lần, com.apple.MapKit.SnapshotService 347.1 ms/23 lần, GeneralMapsWidget 336.6 ms/6 lần, intelligenceplatformd 294.5 ms/2 lần, systemsoundserver-simd 269.6 ms/0 lần, com.apple.SiriTTSService.TrialProxy 168.8 ms/3 lần, notifyd 151.8 ms/0 lần
+  352.235 *    luồng chính bận 17.5 ms/phút; các lần quá 1,5 ms, giây(ms): 16.99(2.7) 50.96(5.6) 51.19(4.1) 77.22(3.1) 88.76(2.1) 110.96(2.6) 111.21(2.6)
+  352.235   == sau khi đo: AOD hiện: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  352.275   --- chụp nguon-aod (40 ms)
+  352.288   gia tốc kế: tắt
+  352.290   nguồn: thả
+  352.429         TẤM NỀN nối
+  353.332         TẤM NỀN nối
+  354.402   @@@@ mở khóa
+  354.571 * đã mở khóa sau 0.00 giây
+  357.575 * cài đặt: {     enabled = 1;     pocketMode = 0; }
+  357.882   @@@@ NÚT NGUỒN
+  357.889   nguồn: giữ máy thức
+  357.893 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.895         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+  357.903 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.905 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.912 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.914 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.924 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.924 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.933 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.935 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.943 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.946 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.954 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.967 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.975 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  357.998 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  358.005 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  358.012         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4303019128)
+  358.015 * AOD hiện sau 0.11 giây
+  358.143         TẤM NỀN nối
+  358.143         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+  359.239         TẤM NỀN nối
+  359.355         TẤM NỀN nối
+  411.185   == trước khi đo: AOD hiện, không Pocket Mode: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  472.234 * ĐO|AOD hiện, không Pocket Mode|giây=60.0|khung/phút=2.0|SB cpu ms/phút=43.9|SB cpu(getrusage) ms/phút=43.9|SB idle-wakeup/phút=5.0|SB interrupt-wakeup/phút=17.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=15.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=15.1|backboardd wakeup/phút=17.0|mọi tiến trình khác cpu ms/phút=47911.1|mọi tiến trình khác wakeup/phút=1004.8|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=127.6
+  472.235 *    hàm của tweak đã chạy: clockTick 2, hold 2, refreshContent 2, scheduleClock 2, shift 1, shiftContent 1, updateClock 2, whitenClock 2
+  472.235 *    tiến trình khác (mỗi phút): diagnosticd 25660.9 ms/0 lần, apsd 16150.6 ms/690 lần, securityd 2549.9 ms/0 lần, trustd 1697.8 ms/0 lần, logd 545.7 ms/0 lần, systemsoundserver-simd 286.7 ms/0 lần, launchd_sim 275.1 ms/9 lần, proactiveeventtrackerd 230.5 ms/0 lần, configd_sim 218.1 ms/0 lần, notifyd 205.5 ms/0 lần, cfprefsd 16.4 ms/7 lần, backboardd 15.1 ms/17 lần
+  472.235 *    luồng chính bận 31.9 ms/phút; các lần quá 1,5 ms, giây(ms): 6.05(9.8) 50.98(12.8) 51.20(8.3)
+  472.235   == sau khi đo: AOD hiện, không Pocket Mode: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  534.308 * KHUNG|AOD hiện|giây trong phút(số khung vẽ thêm): 15.3(+1) 0.2(+1)
+  534.326   nguồn: thả
+  534.502         TẤM NỀN nối
+  535.362         TẤM NỀN nối
+  536.393   @@@@ mở khóa
+  536.567 * đã mở khóa sau 0.03 giây
+  539.595 * cài đặt: {     pocketMode = 1; }
+  539.901 * ################ hết

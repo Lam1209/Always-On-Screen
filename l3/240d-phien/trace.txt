@@ -1,0 +1,65 @@
+    0.017   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:46:49 +0000
+    1.655         TẤM NỀN NGẮT
+    6.674         TẤM NỀN nối
+   32.422 * ################ kịch bản phien
+   34.426   @@@@ mở khóa
+   34.429 * đã mở khóa sau 0.00 giây
+   37.429 * cài đặt: {     duration = 0;     enabled = 1;     lastSession = "<null>";     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   37.742   @@@@ PIN 80% trạng thái 1
+   42.751 * ... SpringBoard dùng 1.2% CPU
+   47.762 * ... SpringBoard dùng 0.4% CPU
+   52.767 * ... SpringBoard dùng 4.2% CPU
+   57.784 * ... SpringBoard dùng 3.1% CPU
+   62.796 * ... SpringBoard dùng 3.5% CPU
+   67.811 * ... SpringBoard dùng 0.4% CPU
+   72.818 * ... SpringBoard dùng 0.6% CPU
+   77.829 * ... SpringBoard dùng 0.3% CPU
+   77.829 * đã yên sau 40 giây
+   77.829   @@@@ NÚT NGUỒN
+   77.878   nguồn: giữ máy thức
+   77.889 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.901 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.909         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   77.911 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.921 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.931 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.942 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.961 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   77.992 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.004 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.016 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.026 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.036 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.040 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.046 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.056 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.077 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.094 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.104 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.160 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.199 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.204 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.306 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   78.339         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4314635768)
+   78.340   IOKit: tìm IOPMPowerSource
+   78.340   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   78.347 * AOD hiện sau 0.41 giây
+   78.480         TẤM NỀN nối
+   78.480         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+   79.585         TẤM NỀN nối
+   79.686         TẤM NỀN nối
+  438.145   @@@@ PIN 78% trạng thái 1
+  738.178 * ĐO|AOD hiện, 10 phút|giây=600.0|khung/phút=1.0|SB cpu ms/phút=73.4|SB cpu(getrusage) ms/phút=73.4|SB idle-wakeup/phút=6.8|SB interrupt-wakeup/phút=17.2|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=15.2|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=9.1|backboardd wakeup/phút=18.8|mọi tiến trình khác cpu ms/phút=26606.1|mọi tiến trình khác wakeup/phút=1247.1|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=126.1
+  738.180 *    hàm của tweak đã chạy: batteryChanged 1, checkCover 10, clockTick 10, hold 10, keepProximityAwake 10, refreshContent 10, scheduleClock 10, shift 10, shiftContent 10, startSaver 10, updateClock 10, whitenClock 10
+  738.181 *    tiến trình khác (mỗi phút): diagnosticd 13638.9 ms/0 lần, apsd 8658.8 ms/802 lần, securityd 1468.6 ms/0 lần, trustd 993.9 ms/0 lần, logd 313.5 ms/0 lần, systemsoundserver-simd 283.1 ms/0 lần, launchd_sim 213.5 ms/9 lần, PhotosReliveWidget 119.1 ms/2 lần, notifyd 114.5 ms/0 lần, configd_sim 112.4 ms/0 lần, ScreenTimeAgent 101.8 ms/1 lần, com.apple.MapKit.SnapshotService 75.0 ms/6 lần
+  738.181 *    luồng chính bận 14.5 ms/phút; các lần quá 1,5 ms, giây(ms): 51.97(5.7) 52.47(6.5) 111.97(17.8) 112.48(6.5) 171.97(22.1) 172.39(6.2) 231.97(5.7) 232.51(4.4) 291.97(1.5) 292.47(2.3) 351.97(9.5) 352.43(6.9) 411.97(2.5) 412.43(5.1) 424.53(6.5) 471.97(5.5) 472.32(6.0) 531.97(5.9) 532.39(4.5) 591.97(3.3) 592.45(3.4)
+  738.181   @@@@ PIN 76% trạng thái 1
+  738.227   --- chụp phien-aod (46 ms)
+  741.265   nguồn: thả
+  741.447         TẤM NỀN nối
+  742.294         TẤM NỀN nối
+  743.360 * IOKit: tìm IOPMPowerSource
+  743.360 * IOKit: đọc AppleRawCurrentCapacity -> 1969
+  743.463 * lastSession sau 2.0 giây: 11 phút, hao 4% pin (168 mAh mỗi giờ)
+  743.464 * KT|HỎNG|dòng AOD gần nhất: "11 phút, hao 4% pin (168 mAh mỗi giờ)" (cần 10 phút, hao 4%, 31 mAh trong 10 phút)
+  746.474 * ################ hết

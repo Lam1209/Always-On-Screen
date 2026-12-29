@@ -1,0 +1,135 @@
+    0.024   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:04:58 +0000
+    1.716         TẤM NỀN NGẮT
+    7.055         TẤM NỀN nối
+   32.898 * ################ kịch bản nguon
+   34.907   @@@@ mở khóa
+   34.909 * đã mở khóa sau 0.00 giây
+   37.917 * cài đặt: {     enabled = 1;     notifications = 1;     pocketMode = 1; }
+   48.254 * ... cả máy giả lập dùng 140% CPU
+   58.274 * ... cả máy giả lập dùng 176% CPU
+   68.294 * ... cả máy giả lập dùng 172% CPU
+   78.320 * ... cả máy giả lập dùng 164% CPU
+   88.337 * ... cả máy giả lập dùng 91% CPU
+   98.378 * ... cả máy giả lập dùng 47% CPU
+  108.416 * ... cả máy giả lập dùng 31% CPU
+  118.436 * ... cả máy giả lập dùng 20% CPU
+  128.464 * ... cả máy giả lập dùng 44% CPU
+  138.498 * ... cả máy giả lập dùng 21% CPU
+  148.525 * ... cả máy giả lập dùng 29% CPU
+  158.561 * ... cả máy giả lập dùng 44% CPU
+  168.597 * ... cả máy giả lập dùng 26% CPU
+  178.616 * ... cả máy giả lập dùng 44% CPU
+  188.632 * ... cả máy giả lập dùng 81% CPU
+  198.651 * ... cả máy giả lập dùng 81% CPU
+  208.706 * ... cả máy giả lập dùng 92% CPU
+  218.744 * ... cả máy giả lập dùng 92% CPU
+  228.768 * ... cả máy giả lập dùng 83% CPU
+  238.811 * ... cả máy giả lập dùng 70% CPU
+  248.835 * ... cả máy giả lập dùng 43% CPU
+  258.863 * ... cả máy giả lập dùng 91% CPU
+  268.886 * ... cả máy giả lập dùng 81% CPU
+  278.913 * ... cả máy giả lập dùng 83% CPU
+  288.937 * ... cả máy giả lập dùng 73% CPU
+  298.947 * ... cả máy giả lập dùng 78% CPU
+  308.966 * ... cả máy giả lập dùng 25% CPU
+  319.000 * ... cả máy giả lập dùng 44% CPU
+  329.026 * ... cả máy giả lập dùng 26% CPU
+  339.056 * ... cả máy giả lập dùng 20% CPU
+  339.056 * cả máy yên sau 301 giây
+  339.056   @@@@ NÚT NGUỒN
+  339.179   nguồn: giữ máy thức
+  339.201 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.213 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.221 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.234 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.235         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+  339.243 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.254 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.273 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.306 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.359 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.403 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  339.513 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  340.049         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4311637416)
+  340.050   IOKit: tìm IOPMPowerSource
+  340.050   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  340.089 * AOD hiện sau 0.81 giây
+  340.134         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=0)
+  340.200         TẤM NỀN nối
+  340.200         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+  340.202         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=0)
+  340.418         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=0)
+  341.300         TẤM NỀN nối
+  341.401         TẤM NỀN nối
+  369.958   == trước khi đo: AOD hiện: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  491.050 * ĐO|AOD hiện|giây=120.0|khung/phút=1.0|SB cpu ms/phút=56.6|SB cpu(getrusage) ms/phút=56.6|SB idle-wakeup/phút=4.5|SB interrupt-wakeup/phút=19.5|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=14.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=10.4|backboardd wakeup/phút=16.0|mọi tiến trình khác cpu ms/phút=43378.6|mọi tiến trình khác wakeup/phút=1053.9|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=127.1
+  491.051 *    hàm của tweak đã chạy: checkCover 2, clockTick 2, hold 2, keepProximityAwake 2, refreshContent 2, scheduleClock 2, shift 2, shiftContent 2, startSaver 2, updateClock 2, whitenClock 2
+  491.051 *    tiến trình khác (mỗi phút): diagnosticd 22274.8 ms/0 lần, apsd 14593.6 ms/655 lần, securityd 2417.7 ms/0 lần, trustd 1612.3 ms/0 lần, logd 521.8 ms/0 lần, ScreenTimeAgent 454.1 ms/5 lần, ScreenTimeWidgetExtension 358.0 ms/3 lần, launchd_sim 274.1 ms/8 lần, systemsoundserver-simd 268.8 ms/0 lần, configd_sim 195.8 ms/0 lần, notifyd 183.6 ms/0 lần, dmd 32.0 ms/3 lần
+  491.051 *    luồng chính bận 30.4 ms/phút; các lần quá 1,5 ms, giây(ms): 50.92(10.2) 51.26(18.6) 110.92(11.1) 111.39(19.5)
+  491.051   == sau khi đo: AOD hiện: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  491.135   --- chụp nguon-aod (83 ms)
+  491.147   nguồn: thả
+  491.332         TẤM NỀN nối
+  492.176         TẤM NỀN nối
+  493.215 * IOKit: tìm IOPMPowerSource
+  493.215 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  493.285   @@@@ mở khóa
+  493.446 * đã mở khóa sau 0.07 giây
+  496.449 * cài đặt: {     enabled = 0; }
+  496.751   @@@@ NÚT NGUỒN
+  496.958         TẤM NỀN NGẮT
+  496.980         TẤM NỀN NGẮT
+  497.075 * màn hình tắt sau 0.31 giây
+  549.958   == trước khi đo: khóa máy, tweak tắt: AOD=0 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050 tấm nền=0.000 NGẮT
+  670.996 * ĐO|khóa máy, tweak tắt|giây=120.0|khung/phút=0.0|SB cpu ms/phút=38.7|SB cpu(getrusage) ms/phút=38.7|SB idle-wakeup/phút=3.0|SB interrupt-wakeup/phút=22.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=15.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=4.9|backboardd wakeup/phút=14.0|mọi tiến trình khác cpu ms/phút=51558.6|mọi tiến trình khác wakeup/phút=1129.9|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=127.5
+  670.997 *    hàm của tweak đã chạy: không có
+  670.997 *    tiến trình khác (mỗi phút): diagnosticd 26564.1 ms/0 lần, apsd 16842.1 ms/672 lần, securityd 2647.8 ms/0 lần, trustd 1813.2 ms/0 lần, NewsToday2 1228.6 ms/26 lần, logd 614.4 ms/0 lần, launchd_sim 322.9 ms/6 lần, systemsoundserver-simd 253.1 ms/0 lần, configd_sim 232.2 ms/0 lần, notifyd 213.5 ms/0 lần, com.apple.MapKit.SnapshotService 193.9 ms/16 lần, GeneralMapsWidget 64.0 ms/5 lần
+  670.997 *    luồng chính bận 17.0 ms/phút; các lần quá 1,5 ms, giây(ms): 50.98(18.1) 64.25(8.9) 110.98(5.1)
+  670.998   == sau khi đo: khóa máy, tweak tắt: AOD=0 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=1050 tấm nền=0.000 NGẮT
+  671.100         TẤM NỀN nối
+  673.073   @@@@ mở khóa
+  673.192 * đã mở khóa sau 0.00 giây
+  676.205 * cài đặt: {     enabled = 1;     pocketMode = 0; }
+  676.509   @@@@ NÚT NGUỒN
+  676.514   nguồn: giữ máy thức
+  676.517 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.517         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+  676.521 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.529 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.532 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.538 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.542 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.547 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.553 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.559 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.563 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.569 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.574 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.587 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.594 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.622 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.622 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+  676.660         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4311637416)
+  676.661   IOKit: tìm IOPMPowerSource
+  676.661   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  676.666 * AOD hiện sau 0.14 giây
+  676.759         TẤM NỀN nối
+  676.759         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=206159675411)
+  677.921         TẤM NỀN nối
+  677.980         TẤM NỀN nối
+  729.952   == trước khi đo: AOD hiện, không Pocket Mode: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  790.987 * ĐO|AOD hiện, không Pocket Mode|giây=60.0|khung/phút=1.0|SB cpu ms/phút=15.0|SB cpu(getrusage) ms/phút=15.0|SB idle-wakeup/phút=9.0|SB interrupt-wakeup/phút=16.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=14.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=6.9|backboardd wakeup/phút=17.0|mọi tiến trình khác cpu ms/phút=13985.9|mọi tiến trình khác wakeup/phút=1088.8|gia tốc mẫu/phút=0.0|lệnh tấm nền=0|RAM MB=127.9
+  790.988 *    hàm của tweak đã chạy: checkCover 1, clockTick 1, hold 1, keepProximityAwake 1, refreshContent 1, scheduleClock 1, shift 1, shiftContent 1, startSaver 1, updateClock 1, whitenClock 1
+  790.988 *    tiến trình khác (mỗi phút): diagnosticd 7346.7 ms/0 lần, apsd 4523.3 ms/654 lần, securityd 818.5 ms/0 lần, trustd 534.9 ms/0 lần, systemsoundserver-simd 289.1 ms/0 lần, logd 178.1 ms/0 lần, launchd_sim 84.0 ms/8 lần, notifyd 61.9 ms/0 lần, configd_sim 58.4 ms/0 lần, identityservicesd 11.4 ms/10 lần, cfprefsd 11.0 ms/9 lần, UserEventAgent 8.4 ms/8 lần
+  790.988 *    luồng chính bận 9.8 ms/phút; các lần quá 1,5 ms, giây(ms): 50.98(5.2) 51.33(4.2)
+  790.988   == sau khi đo: AOD hiện, không Pocket Mode: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  853.051 * KHUNG|AOD hiện|giây trong phút(số khung vẽ thêm): 0.6(+1)
+  853.071   nguồn: thả
+  853.194         TẤM NỀN nối
+  854.093         TẤM NỀN nối
+  855.128   @@@@ mở khóa
+  855.134 * IOKit: tìm IOPMPowerSource
+  855.255 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  855.275 * đã mở khóa sau 0.00 giây
+  858.286 * cài đặt: {     pocketMode = 1; }
+  858.593 * ################ hết

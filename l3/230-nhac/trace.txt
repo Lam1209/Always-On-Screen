@@ -1,0 +1,86 @@
+    0.013   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:42:39 +0000
+    1.566         TẤM NỀN NGẮT
+    7.558         TẤM NỀN nối
+   33.405 * ################ kịch bản nhac
+   35.412   @@@@ mở khóa
+   35.426 * đã mở khóa sau 0.00 giây
+   38.431 * cài đặt: {     enabled = 1;     notifications = 1;     pocketMode = 1; }
+   38.746 * --- nhờ máy chủ: nhac
+   48.209 * --- máy chủ đã làm: nhac (9.5 giây)
+   56.383   --- chụp nhac-1-app (163 ms)
+   59.519   nguồn: giữ máy thức
+   59.524 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.536 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.539         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   59.545 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.552 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.555 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.563 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.566 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.573 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.575 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.583 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.594 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.595 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.603 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.623 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.629 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.657 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.682 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.703 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.727 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.755 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.836 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.854 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   60.208         TẤM NỀN nối
+   60.208         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   60.322         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4366916728)
+   60.324   gia tốc kế: bật, 1.00 giây một mẫu
+   61.574         TẤM NỀN nối
+   63.597   gia tốc kế: tắt
+   63.599   nguồn: thả
+   63.830         TẤM NỀN nối
+   64.644         TẤM NỀN nối
+   67.928   --- chụp nhac-2-man-hinh-khoa (178 ms)
+   67.928   trình phát nhạc: (null)
+   72.933 * ... SpringBoard dùng 0.6% CPU
+   77.938 * ... SpringBoard dùng 0.3% CPU
+   82.947 * ... SpringBoard dùng 0.8% CPU
+   82.947 * đã yên sau 15 giây
+   82.947   @@@@ NÚT NGUỒN
+   82.957   nguồn: giữ máy thức
+   83.000         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7413925648)
+   83.098         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   83.099         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   83.147         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   83.170         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   83.290         TẤM NỀN nối
+   83.290         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   83.357         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   83.360         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4366916728)
+   83.361   gia tốc kế: bật, 1.00 giây một mẫu
+   83.377 * AOD hiện sau 0.34 giây
+   83.381         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   84.609         TẤM NỀN nối
+   89.417   --- chụp nhac-3-aod (35 ms)
+   89.419   đồng hồ bài hát (null): display link (null) tạm dừng=0 nhịp=0
+  148.992   == trước khi đo: AOD hiện + đang phát nhạc: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  210.029 * ĐO|AOD hiện + đang phát nhạc|giây=60.0|khung/phút=4.0|SB cpu ms/phút=66.3|SB cpu(getrusage) ms/phút=66.3|SB idle-wakeup/phút=14.0|SB interrupt-wakeup/phút=85.0|SB timer-wakeup/phút=0.0|luồng chính tỉnh/phút=84.0|lệnh máy triệu/phút=0.0|năng lượng mJ/phút=0.00|backboardd cpu ms/phút=23.0|backboardd wakeup/phút=25.0|mọi tiến trình khác cpu ms/phút=52154.4|mọi tiến trình khác wakeup/phút=1260.8|gia tốc mẫu/phút=60.0|lệnh tấm nền=0|RAM MB=127.2
+  210.030 *    hàm của tweak đã chạy: clockTick 2, hold 2, refreshContent 2, scheduleClock 2, sensorTick 60, shift 1, shiftContent 1, updateClock 2, whitenClock 2
+  210.030 *    tiến trình khác (mỗi phút): diagnosticd 24943.8 ms/0 lần, apsd 15972.5 ms/828 lần, NewsToday2 2712.4 ms/28 lần, securityd 2596.9 ms/0 lần, trustd 1777.7 ms/0 lần, Nhac 599.7 ms/0 lần, logd 556.9 ms/0 lần, launchd_sim 478.5 ms/10 lần, clipserviced 375.8 ms/29 lần, AccountSubscriber 299.3 ms/9 lần, systemsoundserver-simd 260.0 ms/0 lần, MediaRemoteUI 249.5 ms/0 lần
+  210.030 *    luồng chính bận 21.4 ms/phút; các lần quá 1,5 ms, giây(ms): 50.98(7.0) 51.18(5.3) 53.66(2.0)
+  210.031   == sau khi đo: AOD hiện + đang phát nhạc: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+  210.058   --- chụp nhac-4-aod (27 ms)
+  222.141 * KHUNG|AOD + nhạc|giây trong phút(số khung vẽ thêm):
+  225.191   --- chụp nhac-5-aod (40 ms)
+  225.218   gia tốc kế: tắt
+  225.224   nguồn: thả
+  225.349         TẤM NỀN nối
+  226.269         TẤM NỀN nối
+  227.440   @@@@ mở khóa
+  227.775 * đã mở khóa sau 0.00 giây
+  230.778   sau khi mở máy: display link (null) tạm dừng=0 nhịp=0
+  230.778 * cài đặt: {     enabled = 1; }
+  231.089 * --- nhờ máy chủ: dungnhac
+  232.911 * --- máy chủ đã làm: dungnhac (1.8 giây)
+  232.912 * ################ hết

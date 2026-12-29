@@ -1,0 +1,161 @@
+    0.031   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 10:41:13 +0000
+    0.826         TẤM NỀN NGẮT
+    7.382         TẤM NỀN nối
+   33.213 * ################ kịch bản dopm
+   33.215   lớp có sẵn khi chưa nạp gì thêm: (null)
+   33.289 *   kPMLPMSourceControlCenter = (không có)
+   33.290 *   kPMLPMSourceLostMode = (không có)
+   33.290 *   kPMLPMSourceReenableBulletin = (không có)
+   33.291 *   kPMLPMSourceSettings = (không có)
+   33.291 *   kPMLPMSourceSiri = (không có)
+   33.291 *   kPMLPMSourceSpringBoardAlert = (không có)
+   33.292 *   kPMLPMSourceSystemDisable = (không có)
+   33.292 *   kPMLPMSourceWorkouts = (không có)
+   33.293 *   kPMLowPowerModeServiceName = (không có)
+   33.293 * ######## lớp _PMLowPowerMode: (null), nằm ở -
+   33.293 * giao thức XPC: (null)
+   33.293 * ######## lớp SBPocketStateMonitor: SBPocketStateMonitor, nằm ở /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+   33.294 *   +sharedInstance  @16@0:8
+   33.294 *   -init  @16@0:8
+   33.294 *   -initWithCMPocketStateManager:calloutQueue:  @32@0:8@16@24
+   33.294 *   -dealloc  v16@0:8
+   33.294 *   -addObserver:  v24@0:8@16
+   33.294 *   -removeObserver:  v24@0:8@16
+   33.294 *   -pocketStateManager:didUpdateState:  v32@0:8@16q24
+   33.294 *   -pocketState  q16@0:8
+   33.294 *   -.cxx_destruct  v16@0:8
+   33.294 * ######## lớp CMPocketStateManager: CMPocketStateManager, nằm ở /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/CoreMotion.framework/CoreMotion
+   33.294 *   +_sb_isScreenObscuredInPocketState:  B24@0:8q16
+   33.294 *   +isPocketStateAvailable  B16@0:8
+   33.294 *   -dealloc  v16@0:8
+   33.294 *   -init  @16@0:8
+   33.294 *   -.cxx_destruct  v16@0:8
+   33.294 *   -delegate  @16@0:8
+   33.294 *   -setDelegate:  v24@0:8@16
+   33.295 *   -.cxx_construct  @16@0:8
+   33.295 *   -onNotification:  v24@0:8@16
+   33.295 *   -_disableDispatcher  v16@0:8
+   33.295 *   -_prepareDispatcher  v16@0:8
+   33.295 *   -addToAggdScalarWithName:andScalar:  v32@0:8@16Q24
+   33.295 *   -externalStateToString:  @24@0:8q16
+   33.295 *   -onPocketStateUpdated:  v20@0:8i16
+   33.295 *   -queryStateOntoQueue:andMonitorFor:withTimeout:andHandler:  v48@0:8@16d24d32@?40
+   33.295 *   -queryStateOntoQueue:withTimeout:andHandler:  v40@0:8@16d24@?32
+   33.295 *   -translateInternalState:  q20@0:8i16
+   33.295 * ######## lớp MRUNowPlayingTimeControlsView: MRUNowPlayingTimeControlsView, nằm ở /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MediaControls.framework/MediaControls
+   33.295 *   -initWithFrame:  @48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+   33.295 *   -layoutSubviews  v16@0:8
+   33.295 *   -sizeThatFits:  {CGSize=dd}32@0:8{CGSize=dd}16
+   33.295 *   -setTimeControls:forPresentationInterval:  v32@0:8@16@24
+   33.295 *   -setTimeControls:  v24@0:8@16
+   33.295 *   -setStylingProvider:  v24@0:8@16
+   33.295 *   -setOnScreen:  v20@0:8B16
+   33.295 *   -setDimmed:  v20@0:8B16
+   33.295 *   -setLeftAlignLive:  v20@0:8B16
+   33.295 *   -sliderTouchDown:  v24@0:8@16
+   33.295 *   -sliderTounchUp:  v24@0:8@16
+   33.295 *   -sliderValueChanged:  v24@0:8@16
+   33.295 *   -sliderTouchCancel:  v24@0:8@16
+   33.295 *   -visualStylingProviderDidChange:  v24@0:8@16
+   33.295 *   -accessibilityTotalDuration  d16@0:8
+   33.295 *   -accessibilityElapsedDuration  d16@0:8
+   33.295 *   -acuis_wantsPriorityOverTargetOfGestureRecognizer:  B24@0:8@16
+   33.296 *   -updateVisualStyling  v16@0:8
+   33.296 *   -labelStyle  q16@0:8
+   33.296 *   -updateDisplayLink  v16@0:8
+   33.296 *   -updateDisplayLinkPaused  v16@0:8
+   33.296 *   -updateElapsedTimeOnDisplayLinkTick:  v24@0:8@16
+   33.296 *   -updateElapsedTime  v16@0:8
+   33.296 *   -updateElapsedTimeForDate:  v24@0:8@16
+   33.296 *   -updateElapsedTimeWithElapsedTime:  v24@0:8d16
+   33.296 *   -updateBackgroundMask  v16@0:8
+   33.296 *   -updateContentSizeCategory  v16@0:8
+   33.296 *   -updateVisibility  v16@0:8
+   33.296 *   -timeControls  @16@0:8
+   33.296 *   -stylingProvider  @16@0:8
+   33.296 *   -layout  q16@0:8
+   33.296 *   -setLayout:  v24@0:8q16
+   33.296 *   -isOnScreen  B16@0:8
+   33.296 *   -isDimmed  B16@0:8
+   33.296 *   -leftAlignLive  B16@0:8
+   33.296 *   -slider  @16@0:8
+   33.296 *   -setSlider:  v24@0:8@16
+   33.296 *   -elapsedTimeLabel  @16@0:8
+   33.296 *   -setElapsedTimeLabel:  v24@0:8@16
+   33.296 *   -remainingTimeLabel  @16@0:8
+   33.296 *   -setRemainingTimeLabel:  v24@0:8@16
+   33.296 *   -liveLabel  @16@0:8
+   33.296 *   -setLiveLabel:  v24@0:8@16
+   33.296 *   -liveBackground  @16@0:8
+   33.296 *   -setLiveBackground:  v24@0:8@16
+   33.297 *   -liveBackgroundMask  @16@0:8
+   33.297 *   -setLiveBackgroundMask:  v24@0:8@16
+   33.297 *   -displayLink  @16@0:8
+   33.297 *   -setDisplayLink:  v24@0:8@16
+   33.297 *   -elapsedTimeFormatter  @16@0:8
+   33.297 *   -setElapsedTimeFormatter:  v24@0:8@16
+   33.297 *   -remainingTimeFormatter  @16@0:8
+   33.297 *   -setRemainingTimeFormatter:  v24@0:8@16
+   33.297 *   -debugPreviousDisplayLinkPaused  B16@0:8
+   33.297 *   -setDebugPreviousDisplayLinkPaused:  v20@0:8B16
+   33.297 *   -.cxx_destruct  v16@0:8
+   33.297 * ######## lớp SBDefaultProximityBacklightPolicy: SBDefaultProximityBacklightPolicy, nằm ở /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+   33.297 *   -initWithConfiguration:  @24@0:8@16
+   33.297 *   -dealloc  v16@0:8
+   33.297 *   -proximitySensorManager:objectWithinProximityDidChange:  v28@0:8@16B24
+   33.297 *   -windowSceneDidConnect:  v24@0:8@16
+   33.297 *   -_scheduleBacklightFactorToZeroAfterDefaultDuration  v16@0:8
+   33.297 *   -_scheduleBacklightFactorToZeroAfterDebounceDuration:  v24@0:8d16
+   33.297 *   -_cancelScheduledBacklightFactorToZero  v16@0:8
+   33.297 *   -_restoreBacklightFactor  v16@0:8
+   33.297 *   -_backlightWillUndim:  v24@0:8@16
+   33.297 *   -_turnBacklightOff  v16@0:8
+   33.297 *   -idleTimerGlobalCoordinator  @16@0:8
+   33.297 *   -setIdleTimerGlobalCoordinator:  v24@0:8@16
+   33.297 *   -.cxx_destruct  v16@0:8
+   33.298 * ######## lớp SBProximitySensorManager: SBProximitySensorManager, nằm ở /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard
+   33.298 *   -init  @16@0:8
+   33.298 *   -initWithHIDInterface:hardwareDefaults:interfaceOrientationProvider:  @40@0:8@16@24@32
+   33.298 *   -dealloc  v16@0:8
+   33.298 *   -description  @16@0:8
+   33.298 *   -isGracePeriodDisabled  B16@0:8
+   33.298 *   -client:wantsProximityDetectionEnabled:  v28@0:8@16B24
+   33.298 *   -client:wantsProximityDetectionEnabled:disableGracePeriod:  v32@0:8@16B24B28
+   33.298 *   -resetProximityCalibration  v16@0:8
+   33.298 *   -addObserver:  v24@0:8@16
+   33.298 *   -removeObserver:  v24@0:8@16
+   33.298 *   -processHIDEvent:  v24@0:8^{__IOHIDEvent=}16
+   33.298 *   -suppressBacklightChangesForReason:  @24@0:8@16
+   33.298 *   -activeInterfaceOrientationWillChangeToOrientation:  v24@0:8q16
+   33.298 *   -activeInterfaceOrientationDidChangeToOrientation:willAnimateWithDuration:fromOrientation:  v40@0:8q16d24q32
+   33.298 *   -_setObjectInCrudeProximity:  v20@0:8B16
+   33.298 *   -_setObjectInProximity:detectionMode:  v24@0:8B16i20
+   33.298 *   -_setObjectInProximity:detectionMode:postToApps:  v28@0:8B16i20B24
+   33.298 *   -_setProximityDetectionEnabled:  v20@0:8B16
+   33.298 *   -_setProximityDetectionPermitted:  v20@0:8B16
+   33.298 *   -_destroy  v16@0:8
+   33.298 *   -_reloadDefaults  v16@0:8
+   33.298 *   -_enableProx  v16@0:8
+   33.298 *   -_disableProx  v16@0:8
+   33.298 *   -_clientsWantDetectionEnabled  B16@0:8
+   33.298 *   -_updateProxState  v16@0:8
+   33.298 *   -isObjectInProximity  B16@0:8
+   33.298 *   -isProximityDetectionEnabled  B16@0:8
+   33.298 *   -isProximityDetectionPermitted  B16@0:8
+   33.298 *   -_interfaceOrientationProvider  @16@0:8
+   33.298 *   -_setInterfaceOrientationProvider:  v24@0:8@16
+   33.298 *   -.cxx_destruct  v16@0:8
+   33.298 * _PMLowPowerMode theo 0 giao thức
+   33.299 * -setPowerMode:fromSource: kh√¥ng c√≥
+   33.299 * -setPowerMode:fromSource:withCompletion: kh√¥ng c√≥
+   33.299 * notify com.apple.system.lowpowermode lúc đầu = 0
+   33.299 * sharedInstance = (null), lowPowerModeEnabled = 0
+   33.299 * ################ kịch bản nhip
+   33.299   nhịp mặc định 0-0 (0)
+   35.309 * bộ đếm khung hình, mặc định: 117 nhịp trong 2 giây
+   35.310   đặt 1 lần mỗi giây -> 1-1 (1)
+   40.325 * bộ đếm khung hình, 1 lần mỗi giây: 5 nhịp trong 5 giây
+   40.328 * KT|đạt|đặt 1 lần mỗi giây: 5 nhịp trong 5 giây
+   42.342 * bộ đếm khung hình, trả lại nhịp cũ: 120 nhịp trong 2 giây
+   42.342 * KT|đạt|trả lại nhịp cũ: 120 nhịp trong 2 giây
+   42.342 * ################ hết

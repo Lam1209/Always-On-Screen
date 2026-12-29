@@ -1,0 +1,107 @@
+    0.011   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:02:02 +0000
+    1.896         TẤM NỀN NGẮT
+    6.641         TẤM NỀN nối
+   32.263 * ################ kịch bản nhacdo
+   33.540 * lớp MediaControlsEndpointController: setOnScreen:
+   33.540 * lớp MediaControlsActiveEndpointController: setOnScreen:
+   33.540 * lớp MediaControlsStandaloneEndpointController: (setOnScreen:)
+   33.626 * lớp MRUControlCenterViewController: setOnScreen:
+   33.626 * lớp MRURoutingViewController: setOnScreen:
+   33.626 * lớp MediaControlsEndpointsViewController: setOnScreen:
+   33.626 * lớp MRUViewServiceRoutingViewController: setOnScreen:
+   33.626 * lớp MRUWaveformViewController: setOnScreen: setDimmed:
+   33.627 * lớp MRUNowPlayingViewController: setOnScreen: setDimmed:
+   33.629 * lớp MRUNowPlayingView: setOnScreen: setDimmed:
+   33.631 * lớp MRUNowPlayingTransportControlsView: setDimmed:
+   33.631 * lớp MRUNowPlayingTimeControlsView: setOnScreen: setDimmed:
+   33.632 * lớp MediaControlsVolumeContainerView: setOnScreen:
+   33.632 * lớp MRUWaveformView: setDimmed:
+   33.632 * lớp MRUNowPlayingVolumeControlsView: setOnScreen: setDimmed:
+   33.632 * lớp MRUStepper: setDimmed:
+   33.635 * lớp MRUActivityArtworkView: setOnScreen:
+   33.635 * lớp MRUSlider: setDimmed:
+   33.635 * lớp MRUGroupSlider: (setDimmed:)
+   33.636 * lớp MRUTransportButton: setDimmed:
+   35.638   @@@@ mở khóa
+   35.640 * đã mở khóa sau 0.00 giây
+   38.642 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   38.950 * --- nhờ máy chủ: nhac
+   50.961 * --- máy chủ đã làm: nhac (12.0 giây)
+   59.092   nguồn: giữ máy thức
+   59.102 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.106         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   59.111 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.114 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.122 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.123 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.133 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.136 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.142 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.143 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.151 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.154 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.161 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.176 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.185 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.208 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.212 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.258 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.262 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.306 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.314 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.404 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.411 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   59.672         TẤM NỀN nối
+   59.673         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   59.787         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4367179176)
+   59.787   IOKit: tìm IOPMPowerSource
+   59.788   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   61.036         TẤM NỀN nối
+   64.165   ######## trình phát nhạc, AOD, khóa từ Màn hình chính khi chưa từng mở màn hình khóa
+   64.167   không thấy lớp nào có tên MRU/NowPlaying/MediaControls
+   64.220   --- chụp nhacdo-1-aod (53 ms)
+   64.245 * theo dõi MRUNowPlayingViewController setOnScreen:
+   64.252 * theo dõi MRUNowPlayingViewController setDimmed:
+   64.259 * theo dõi MRUNowPlayingTimeControlsView setOnScreen:
+   64.266 * theo dõi MRUNowPlayingTimeControlsView setDimmed:
+   64.278 * theo dõi MRUNowPlayingView setOnScreen:
+   64.285 * theo dõi MRUNowPlayingView setDimmed:
+   64.297   nguồn: thả
+   64.487         TẤM NỀN nối
+   65.334         TẤM NỀN nối
+   66.386 * IOKit: tìm IOPMPowerSource
+   66.386 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   68.455   ######## trình phát nhạc, màn hình khóa sáng
+   68.456   không thấy lớp nào có tên MRU/NowPlaying/MediaControls
+   68.581   --- chụp nhacdo-2-sang (125 ms)
+   68.588   nguồn: giữ máy thức
+   68.599         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7413925648)
+   68.649         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   68.655         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   68.751         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   68.762         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   68.882         TẤM NỀN nối
+   68.883         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   68.959         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   68.963         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4367179176)
+   68.964   IOKit: tìm IOPMPowerSource
+   68.964   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   68.964         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   70.196         TẤM NỀN nối
+   73.618   ######## trình phát nhạc, AOD, tắt từ màn hình khóa
+   73.620   không thấy lớp nào có tên MRU/NowPlaying/MediaControls
+   73.677   --- chụp nhacdo-3-aod (46 ms)
+  143.692   ######## trình phát nhạc, AOD, hơn một phút sau
+  143.697   không thấy lớp nào có tên MRU/NowPlaying/MediaControls
+  143.733   --- chụp nhacdo-4-aod (37 ms)
+  143.756   nguồn: thả
+  143.947         TẤM NỀN nối
+  144.800         TẤM NỀN nối
+  145.896 * IOKit: tìm IOPMPowerSource
+  145.899 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  147.013   ######## trình phát nhạc, mở lại
+  147.016   không thấy lớp nào có tên MRU/NowPlaying/MediaControls
+  147.087   --- chụp nhacdo-5-sang (70 ms)
+  147.111 * --- nhờ máy chủ: dungnhac
+  154.987 * --- máy chủ đã làm: dungnhac (7.9 giây)
+  154.993 * ################ hết

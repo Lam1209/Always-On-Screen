@@ -1,0 +1,24 @@
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak230Sim
+đã biên dịch Tweak240Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 240c-dopm (dopm,nhip )
+Tue Dec 29 10:41:04 UTC 2026
+xong 240c-dopm sau 47 giây
+Tue Dec 29 10:42:06 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 10:42:11
+=== 240c-nguon (nguon AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 10:42:11 UTC 2026
+xong 240c-nguon sau 598 giây
+Tue Dec 29 10:53:43 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 10:53:49
+có danh sách mới

@@ -1,0 +1,222 @@
+    0.012   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2026-12-29 11:25:34 +0000
+    1.620         TẤM NỀN NGẮT
+    6.017         TẤM NỀN nối
+   31.838 * ################ kịch bản onhac
+   33.841   @@@@ mở khóa
+   33.845 * đã mở khóa sau 0.00 giây
+   36.846 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   37.151 * --- nhờ máy chủ: nhac
+   44.784 * --- máy chủ đã làm: nhac (7.6 giây)
+   52.875   nguồn: giữ máy thức
+   52.896 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.906         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=7413925648)
+   52.908 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.915 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.918 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.925 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.929 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.938 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.938 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.946 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.949 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.954 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.967 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.967 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   52.987 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.001 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.016 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.048 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.071 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.104 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.116 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.204 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.225 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   53.444         TẤM NỀN nối
+   53.444         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   53.530         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.150 x0=1 x1=1 x2=4297956856)
+   53.530   IOKit: tìm IOPMPowerSource
+   53.530   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   54.789         TẤM NỀN nối
+   57.966   ######## ô nhạc, AOD, khóa từ Màn hình chính
+   57.967   1 ô
+   57.967   NCNotificationListCell a=1.00 (0,0 355x144)
+   57.967    UIView a=1.00 (0,0 355x144)
+   57.967     NCNotificationListSupplementaryHostingView a=1.00 (0,0 355x144) <NCNotificationListSupplementaryHostingViewController>
+   57.967      PLPlatterView a=1.00 (0,0 355x144)
+   57.967       MTMaterialView a=1.00 (0,0 355x144)
+   57.967       PLPlatterCustomContentView a=1.00 (0,0 355x144)
+   57.967        CSActivityItemContentView a=1.00 (0,0 355x144) <CSActivityItemViewController>
+   57.967         UIView a=1.00 (0,0 355x144) <ACUISActivityHostViewController>
+   57.967          UIView a=1.00 (0,0 355x144) <ActivityUIServices.ActivityListItemHostViewController>
+   57.967           UIView a=0.00 HIDDEN (0,0 355x144)
+   57.967           _UIScenePresentationView a=1.00 (0,0 355x144)
+   57.967            _UISceneLayerHostContainerView a=1.00 (0,0 355x144)
+   57.967             _UITouchPassthroughView a=1.00 (0,0 355x144)
+   57.967              _UIContextLayerHostView a=1.00 (0,0 355x144)
+   57.967      UIView a=1.00 HIDDEN (0,0 355x144)
+   57.967      lớp PLPlatterView < UIView
+   57.967        PLPlatterView: _recipeDynamic=1 _backgroundBlurred=1 _usesBackgroundView=1 _materialRecipe=1
+   57.968      lớp PLPlatterCustomContentView < UIView
+   57.968        PLPlatterCustomContentView:
+   57.968      lớp CSActivityItemContentView < UIView
+   57.968        CSActivityItemContentView:
+   57.968      lớp CSActivityItemViewController < UIViewController
+   57.968        CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   57.968         CSActivityItemViewController.activityHostViewController = <ACUISActivityHostViewController: 0x14f1eb320>
+   57.973         CSActivityItemViewController.contentVisibility = 0
+   57.973      lớp ACUISActivityHostViewController < UIViewController
+   57.973        ACUISActivityHostViewController:
+   57.973         ACUISActivityHostViewController.presentationMode = 1
+   57.973         ACUISActivityHostViewController.contentVisibility = 0
+   57.973         ACUISActivityHostViewController.visibility = 1
+   57.973         ACUISActivityHostViewController.delegate = <CSListItemActivityProvider: 0x6000031ebc00>
+   57.973      lớp ActivityUIServices.ActivityListItemHostViewController < ActivityUIServices.ActivityHostViewController
+   57.974        ActivityUIServices.ActivityListItemHostViewController:
+   57.974         ActivityUIServices.ActivityListItemHostViewController.contentVisibility = 0
+   57.974         ActivityUIServices.ActivityListItemHostViewController.delegate = <ACUISActivityHostViewController: 0x14f1eb320>
+   57.974      lớp _UIScenePresentationView < _UIVisibilityPropagationView
+   57.983        _UIScenePresentationView: _invalidated=0 _visibilityLock_enabled=1 _visibilityLock_updateEnqueued=0
+   57.983      lớp _UISceneLayerHostContainerView < UIView
+   57.983        _UISceneLayerHostContainerView: _invalidated=0
+   57.983         _UISceneLayerHostContainerView.scene = <FBScene: 0x60000205ef40; com.apple.ActivityUIServices:activity:9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444:0x15019ea00>
+   57.984         scene.settings = <ActivityUIServices.ActivitySceneSettings: 0x600003b86e80> {     displayConfiguration = "<FBSDisplayConfiguration: 0x600002af82d0; Main; mode: "375x812@3x 60Hz p3 SDR">";     frame = {{0, 0}, {355, 143.66666666666666}};     level = 0.0;     interfaceOrientation = portrait (1);     foreground = YES;     interruptionPolicy = default;     isOccluded = BSSettingFlagNotSet;     activityMode = default;     jetsamMode = default;     otherSettings = <BSSettings: 0x600001582100> {         userInterfaceStyle = light;         activityIdentifier = 9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444;         activityMetrics = <ActivityUIServices.ActivitySceneMetrics: 0x600001427f60>;         activityHostIdentifier = com.apple.CoverSheet;         activityDescriptor = {length = 937, bytes = 0x62706c69 73743030 d8010203 04050607 ... 00000000 00000303 };         metricsRequest = <ActivityUIServices.ActivityMetricsRequest: 0x6000014e2a00; listItemMetrics: <ActivityUIServices.ActivityItemMetricsRequest: 0x600001bb7ae0; width: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0300; type: fixed; minimum: 355.000000; maximum: 355.000000>; height: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0240; type: dynamic; minimum: 64.000000; maximum: 160.000000>; cornerRadius: 23.500000; insets: 0x0; clipMargin: 0.000000>; systemApertureMetrics: 0x0>;         (200000) = BSSettingFlagYes;         (200002) = <BL
+   57.985         scene.clientHandle = [osservice<com.apple.MediaRemoteUI>:42011]
+   57.985      lớp _UITouchPassthroughView < UIView
+   57.985        _UITouchPassthroughView:
+   57.985      lớp _UIContextLayerHostView < _UISceneLayerHostView
+   57.985        _UIContextLayerHostView: _inheritsSecurity=1 _resizesHostedContext=1 _stopsHitTestTransformAccumulation=1
+   58.265   --- chụp onhac-1-aod (279 ms)
+   58.300   nguồn: thả
+   58.492         TẤM NỀN nối
+   59.344         TẤM NỀN nối
+   60.372 * IOKit: tìm IOPMPowerSource
+   60.372 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   62.452   ######## ô nhạc, màn hình khóa sáng
+   62.453   1 ô
+   62.453   NCNotificationListCell a=1.00 (0,0 355x144)
+   62.453    UIView a=1.00 (0,0 355x144)
+   62.453     NCNotificationListSupplementaryHostingView a=1.00 (0,0 355x144) <NCNotificationListSupplementaryHostingViewController>
+   62.453      PLPlatterView a=1.00 (0,0 355x144)
+   62.453       MTMaterialView a=1.00 (0,0 355x144)
+   62.453       PLPlatterCustomContentView a=1.00 (0,0 355x144)
+   62.453        CSActivityItemContentView a=1.00 (0,0 355x144) <CSActivityItemViewController>
+   62.453         UIView a=1.00 (0,0 355x144) <ACUISActivityHostViewController>
+   62.453          UIView a=1.00 (0,0 355x144) <ActivityUIServices.ActivityListItemHostViewController>
+   62.453           UIView a=0.00 HIDDEN (0,0 355x144)
+   62.454           _UIScenePresentationView a=1.00 (0,0 355x144)
+   62.454            _UISceneLayerHostContainerView a=1.00 (0,0 355x144)
+   62.454             _UITouchPassthroughView a=1.00 (0,0 355x144)
+   62.454              _UIContextLayerHostView a=1.00 (0,0 355x144)
+   62.454      UIView a=1.00 HIDDEN (0,0 355x144)
+   62.454      lớp PLPlatterView < UIView
+   62.454        PLPlatterView: _recipeDynamic=1 _backgroundBlurred=1 _usesBackgroundView=1 _materialRecipe=1
+   62.454      lớp PLPlatterCustomContentView < UIView
+   62.454        PLPlatterCustomContentView:
+   62.454      lớp CSActivityItemContentView < UIView
+   62.454        CSActivityItemContentView:
+   62.454      lớp CSActivityItemViewController < UIViewController
+   62.454        CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   62.454         CSActivityItemViewController.activityHostViewController = <ACUISActivityHostViewController: 0x14f1eb320>
+   62.454         CSActivityItemViewController.contentVisibility = 0
+   62.454      lớp ACUISActivityHostViewController < UIViewController
+   62.455        ACUISActivityHostViewController:
+   62.455         ACUISActivityHostViewController.presentationMode = 1
+   62.455         ACUISActivityHostViewController.contentVisibility = 0
+   62.455         ACUISActivityHostViewController.visibility = 1
+   62.455         ACUISActivityHostViewController.delegate = <CSListItemActivityProvider: 0x6000031ebc00>
+   62.455      lớp ActivityUIServices.ActivityListItemHostViewController < ActivityUIServices.ActivityHostViewController
+   62.455        ActivityUIServices.ActivityListItemHostViewController:
+   62.455         ActivityUIServices.ActivityListItemHostViewController.contentVisibility = 0
+   62.455         ActivityUIServices.ActivityListItemHostViewController.delegate = <ACUISActivityHostViewController: 0x14f1eb320>
+   62.455      lớp _UIScenePresentationView < _UIVisibilityPropagationView
+   62.455        _UIScenePresentationView: _invalidated=0 _visibilityLock_enabled=1 _visibilityLock_updateEnqueued=0
+   62.455      lớp _UISceneLayerHostContainerView < UIView
+   62.455        _UISceneLayerHostContainerView: _invalidated=0
+   62.455         _UISceneLayerHostContainerView.scene = <FBScene: 0x60000205ef40; com.apple.ActivityUIServices:activity:9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444:0x15019ea00>
+   62.456         scene.settings = <ActivityUIServices.ActivitySceneSettings: 0x600003b92c00> {     displayConfiguration = "<FBSDisplayConfiguration: 0x600002af82d0; Main; mode: "375x812@3x 60Hz p3 SDR">";     frame = {{0, 0}, {355, 143.66666666666666}};     level = 0.0;     interfaceOrientation = portrait (1);     foreground = YES;     interruptionPolicy = default;     isOccluded = BSSettingFlagNotSet;     activityMode = default;     jetsamMode = default;     otherSettings = <BSSettings: 0x6000015cf2e0> {         userInterfaceStyle = light;         activityIdentifier = 9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444;         activityMetrics = <ActivityUIServices.ActivitySceneMetrics: 0x600001427f60>;         activityHostIdentifier = com.apple.CoverSheet;         activityDescriptor = {length = 937, bytes = 0x62706c69 73743030 d8010203 04050607 ... 00000000 00000303 };         metricsRequest = <ActivityUIServices.ActivityMetricsRequest: 0x6000014e2a00; listItemMetrics: <ActivityUIServices.ActivityItemMetricsRequest: 0x600001bb7ae0; width: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0300; type: fixed; minimum: 355.000000; maximum: 355.000000>; height: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0240; type: dynamic; minimum: 64.000000; maximum: 160.000000>; cornerRadius: 23.500000; insets: 0x0; clipMargin: 0.000000>; systemApertureMetrics: 0x0>;         (200000) = BSSettingFlagNo;         (200002) = <BLS
+   62.456         scene.clientHandle = [osservice<com.apple.MediaRemoteUI>:42011]
+   62.456      lớp _UITouchPassthroughView < UIView
+   62.456        _UITouchPassthroughView:
+   62.456      lớp _UIContextLayerHostView < _UISceneLayerHostView
+   62.456        _UIContextLayerHostView: _inheritsSecurity=1 _resizesHostedContext=1 _stopsHitTestTransformAccumulation=1
+   62.547   --- chụp onhac-2-sang (90 ms)
+   62.554   nguồn: giữ máy thức
+   62.572         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=7413925648)
+   62.630         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   62.631         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   62.720         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   62.734         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   62.848         TẤM NỀN nối
+   62.848         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   62.921         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   62.923         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=4297956856)
+   62.923   IOKit: tìm IOPMPowerSource
+   62.923   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   62.942         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=0)
+   64.171         TẤM NỀN nối
+   67.599   ######## ô nhạc, AOD, tắt từ màn hình khóa
+   67.599   1 ô
+   67.599   NCNotificationListCell a=1.00 (0,0 355x144)
+   67.599    UIView a=1.00 (0,0 355x144)
+   67.599     NCNotificationListSupplementaryHostingView a=1.00 (0,0 355x144) <NCNotificationListSupplementaryHostingViewController>
+   67.599      PLPlatterView a=1.00 (0,0 355x144)
+   67.599       MTMaterialView a=1.00 (0,0 355x144)
+   67.599       PLPlatterCustomContentView a=1.00 (0,0 355x144)
+   67.599        CSActivityItemContentView a=1.00 (0,0 355x144) <CSActivityItemViewController>
+   67.599         UIView a=1.00 (0,0 355x144) <ACUISActivityHostViewController>
+   67.599          UIView a=1.00 (0,0 355x144) <ActivityUIServices.ActivityListItemHostViewController>
+   67.599           UIView a=0.00 HIDDEN (0,0 355x144)
+   67.599           _UIScenePresentationView a=1.00 (0,0 355x144)
+   67.599            _UISceneLayerHostContainerView a=1.00 (0,0 355x144)
+   67.599             _UITouchPassthroughView a=1.00 (0,0 355x144)
+   67.599              _UIContextLayerHostView a=1.00 (0,0 355x144)
+   67.599      UIView a=1.00 HIDDEN (0,0 355x144)
+   67.599      lớp PLPlatterView < UIView
+   67.599        PLPlatterView: _recipeDynamic=1 _backgroundBlurred=1 _usesBackgroundView=1 _materialRecipe=1
+   67.599      lớp PLPlatterCustomContentView < UIView
+   67.599        PLPlatterCustomContentView:
+   67.600      lớp CSActivityItemContentView < UIView
+   67.600        CSActivityItemContentView:
+   67.600      lớp CSActivityItemViewController < UIViewController
+   67.600        CSActivityItemViewController: _screenOn=1 _listAppeared=1 _contentVisible=1
+   67.600         CSActivityItemViewController.activityHostViewController = <ACUISActivityHostViewController: 0x14f1eb320>
+   67.600         CSActivityItemViewController.contentVisibility = 0
+   67.600      lớp ACUISActivityHostViewController < UIViewController
+   67.600        ACUISActivityHostViewController:
+   67.600         ACUISActivityHostViewController.presentationMode = 1
+   67.600         ACUISActivityHostViewController.contentVisibility = 0
+   67.600         ACUISActivityHostViewController.visibility = 1
+   67.600         ACUISActivityHostViewController.delegate = <CSListItemActivityProvider: 0x6000031ebc00>
+   67.600      lớp ActivityUIServices.ActivityListItemHostViewController < ActivityUIServices.ActivityHostViewController
+   67.600        ActivityUIServices.ActivityListItemHostViewController:
+   67.600         ActivityUIServices.ActivityListItemHostViewController.contentVisibility = 0
+   67.600         ActivityUIServices.ActivityListItemHostViewController.delegate = <ACUISActivityHostViewController: 0x14f1eb320>
+   67.600      lớp _UIScenePresentationView < _UIVisibilityPropagationView
+   67.600        _UIScenePresentationView: _invalidated=0 _visibilityLock_enabled=1 _visibilityLock_updateEnqueued=0
+   67.600      lớp _UISceneLayerHostContainerView < UIView
+   67.600        _UISceneLayerHostContainerView: _invalidated=0
+   67.600         _UISceneLayerHostContainerView.scene = <FBScene: 0x60000205ef40; com.apple.ActivityUIServices:activity:9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444:0x15019ea00>
+   67.600         scene.settings = <ActivityUIServices.ActivitySceneSettings: 0x600003b2d400> {     displayConfiguration = "<FBSDisplayConfiguration: 0x600002af82d0; Main; mode: "375x812@3x 60Hz p3 SDR">";     frame = {{0, 0}, {355, 143.66666666666666}};     level = 0.0;     interfaceOrientation = portrait (1);     foreground = YES;     interruptionPolicy = default;     isOccluded = BSSettingFlagNotSet;     activityMode = default;     jetsamMode = default;     otherSettings = <BSSettings: 0x6000015c4ee0> {         userInterfaceStyle = light;         activityIdentifier = 9F40CDBB-DE4F-4F59-85FE-2BDC6B03920B.40444;         activityMetrics = <ActivityUIServices.ActivitySceneMetrics: 0x600001427f60>;         activityHostIdentifier = com.apple.CoverSheet;         activityDescriptor = {length = 937, bytes = 0x62706c69 73743030 d8010203 04050607 ... 00000000 00000303 };         metricsRequest = <ActivityUIServices.ActivityMetricsRequest: 0x6000014e2a00; listItemMetrics: <ActivityUIServices.ActivityItemMetricsRequest: 0x600001bb7ae0; width: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0300; type: fixed; minimum: 355.000000; maximum: 355.000000>; height: <ActivityUIServices.SizeDimensionRequest: 0x6000014e0240; type: dynamic; minimum: 64.000000; maximum: 160.000000>; cornerRadius: 23.500000; insets: 0x0; clipMargin: 0.000000>; systemApertureMetrics: 0x0>;         (200000) = BSSettingFlagYes;         (200002) = <BL
+   67.600         scene.clientHandle = [osservice<com.apple.MediaRemoteUI>:42011]
+   67.600      lớp _UITouchPassthroughView < UIView
+   67.600        _UITouchPassthroughView:
+   67.600      lớp _UIContextLayerHostView < _UISceneLayerHostView
+   67.600        _UIContextLayerHostView: _inheritsSecurity=1 _resizesHostedContext=1 _stopsHitTestTransformAccumulation=1
+   67.663   --- chụp onhac-3-aod (63 ms)
+   69.459 *    ACUISActivityHostViewController: initWithActivityHostViewController: dealloc activityIdentifier setShouldShareTouchesWithHost: cancelTouchesForCurrentEventInHostedContent backgroundTintColor textColor hostIgnoredTouchedRects setVisibility: presentationMode setPresentationMode: invalidate _canShowWhileLocked _preferredContentSizeDidChangeForChildViewController: viewDidLoad ensureContent:queue:completion: backlightHostEnvironment activityHostViewControllerWithViewController:requestsLaunchWithAction: activityHostViewControllerBackgroundTintColorDidChangeWithViewController: activityHostViewControllerTextColorDidChangeWithViewController: activityHostViewControllerHostShouldCancelTouchesWithViewController: activityHostViewControllerSignificantUserInteractionBeganWithViewController: activityHostViewControllerSignificantUserInteractionEndedWithViewController: swiftPresentationMode: activitySceneDescriptor delegate setDelegate: visibility .cxx_destruct
+   69.513 *    CSActivityItemViewController: initWithActivityHostViewController: dealloc loadView viewDidLoad _canShowWhileLocked _preferredContentSizeDidChangeForChildViewController: viewWillLayoutSubviews traitCollectionDidChange: activityHostTouchRestrictedRects setPresentationMode: _updatePresentationModeWithReason: _invalidateRestrictsTouchesAssertion notificationListSupplementaryViewPresentableContentWillBecomeVisible: contentSizeForContentView: setScreenOn: setListAppeared: restrictsTouchesOnHostedScene: sceneHostEnvironmentEntriesForBacklightSession isScreenOn isListAppeared sceneHostEnvironmentObserver setSceneHostEnvironmentObserver: activityHostViewController setActivityHostViewController: restrictsTouchesAssertion setRestrictsTouchesAssertion: isContentVisible setContentVisible: .cxx_destruct
+   69.589 *    CSMediaControlsViewController: init viewDidLoad viewDidDisappear: viewWillLayoutSubviews shouldAutomaticallyForwardAppearanceMethods presentationType presentationPriority handleEvent: coverSheetViewController:didReceiveInteractionEvent: coverSheetViewController:willChangeToLayout:animations:completion: setContainerSize: visualStylingProviderForCategory: requiredVisualStyleCategories setVisualStylingProvider:forCategory: _preferredMediaRemoteHeight _layoutMediaControls _updatePersistentUpdatesEnabled: _updatePreferredContentSize _suggestedFrameForMediaControls .cxx_destruct
+   69.589 *    CSCoverSheetViewControllerBase: initWithNibName:bundle: dealloc loadView viewDidLoad viewWillAppear: viewDidAppear: viewWillDisappear: viewDidDisappear: viewWillLayoutSubviews viewDidLayoutSubviews viewWillTransitionToSize:withTransitionCoordinator: _canShowWhileLocked registerView:forRole: registerView:forRole:options: unregisterView: unregisterAllViews rebuildAppearance rebuildBehavior rebuildEverythingForReason: updateAppearance: updateAppearance:completion: updateBehavior: sendAction: dismiss isDisappeared presentationCancelsTouches kitPresentedViewController willTransitionToPresented: didTransitionToPresented: updateForPresentation: aggregateAppearance: aggregateBehavior: aggregatePresentation: performCustomTransitionToVisible:withAnimationSettings:completion: handleAction:fromController: handleAppearanceUpdateFromController:animationSettings: sendAppearanceTransitionForChildViewControllers _newDisplayLayoutElement _updateDisplayLayoutElementForActivation: _setDisplayLayoutElementActive:immediately: _displayLayoutPublisher _layoutIfNeededForPresentation _rebuildAppearance _rebuildBehavior _rebuildPresentation _rebuildDisposition _displayLayoutElement _timelinesForDateInterval: _updateWithFrameSpecifier: coverSheetIdentifier participantState activeAppearance activeBehavior externalPresentation updateBehaviorForController: updateAppearanceForController: updateAppearanceForController:withAnimationSettings:completion: conformsToCSCoverSheetViewPresenting handleAction:fromSender: conformsToCSCoverSheetViewControlling _presenter presentationStyle presentationType presentationPriority presentationTransition presentationAltitude presentationPreferredFrameRateRange presentationFrameRateRangeReason conformsToCSEventHandling handleEvent: wouldHandleButtonEvent: conformsToCSAppearanceProviding appearanceIdentifier components legibilitySettings conformsToCSBehaviorProviding idleTimerDuration idleTimerMode idleWarnMode scrollingStrategy notificationBehavior restrictedCapabilities proximityDetectionMode presentationCoordinateSpace presentationRegions updateDisplayLayoutElementWithBuilder: setDisplayLayoutElementActive: isDisplayLayoutElementActive description succinctDescription succinctDescriptionBuilder descriptionWithMultilinePrefix: descriptionBuilderWithMultilinePrefix: _presentationParticipant _regionsForView: effectiveContentSizeForScrollView: isPresentation presenter setPresenter: .cxx_destruct
+   69.852 *    CSNotificationAdjunctListViewController: init viewDidLoad viewWillAppear: viewDidLayoutSubviews viewWillTransitionToSize:withTransitionCoordinator: preferredContentSizeDidChangeForChildContentContainer: stackViewContentSize isShowingMediaControls isPresentingContent isPresentingTransientContent sizeToMimicForHost: listViewContentAnimationDuration listViewContentAnimationDampingRatio handleEvent: setContentActionProvider: setRemoteContentInlineProvider: setDigestOnboardingSuggestionViewController: adjunctListModel:didAddItem: adjunctListModel:didRemoveItem: adjunctListModel:didUpdateItem:withItem: focusActivityIndicatorDidChangeToVisible: _canAnimate _insertItem:atPreferredIndex:animated: _removeItem:animated: _preferredIndexForItem: _createItemViewForHost:recipe: _updateItemsSizeToMimic _groupNameBase _didUpdateDisplay _disappearedTransformForContentWithHeight: _setIsFocusActivityIndicatorVisible: _stackView contentActionProvider remoteContentInlineProvider digestOnboardingSuggestionViewController delegate setDelegate: sizeToMimic widgetMetricsProvider setWidgetMetricsProvider: focusActivityManager setFocusActivityManager: identifiersToItems setIdentifiersToItems: nowPlayingController setNowPlayingController: actionInterpreter setActionInterpreter: respondingToSubviewLayoutChange setRespondingToSubviewLayoutChange: remoteContentInlineManager setRemoteContentInlineManager: actionManager setActionManager: allowsAddRemoveAnimations setAllowsAddRemoveAnimations: .cxx_destruct
+   69.853 *    CSCoverSheetViewControllerBase: initWithNibName:bundle: dealloc loadView viewDidLoad viewWillAppear: viewDidAppear: viewWillDisappear: viewDidDisappear: viewWillLayoutSubviews viewDidLayoutSubviews viewWillTransitionToSize:withTransitionCoordinator: _canShowWhileLocked registerView:forRole: registerView:forRole:options: unregisterView: unregisterAllViews rebuildAppearance rebuildBehavior rebuildEverythingForReason: updateAppearance: updateAppearance:completion: updateBehavior: sendAction: dismiss isDisappeared presentationCancelsTouches kitPresentedViewController willTransitionToPresented: didTransitionToPresented: updateForPresentation: aggregateAppearance: aggregateBehavior: aggregatePresentation: performCustomTransitionToVisible:withAnimationSettings:completion: handleAction:fromController: handleAppearanceUpdateFromController:animationSettings: sendAppearanceTransitionForChildViewControllers _newDisplayLayoutElement _updateDisplayLayoutElementForActivation: _setDisplayLayoutElementActive:immediately: _displayLayoutPublisher _layoutIfNeededForPresentation _rebuildAppearance _rebuildBehavior _rebuildPresentation _rebuildDisposition _displayLayoutElement _timelinesForDateInterval: _updateWithFrameSpecifier: coverSheetIdentifier participantState activeAppearance activeBehavior externalPresentation updateBehaviorForController: updateAppearanceForController: updateAppearanceForController:withAnimationSettings:completion: conformsToCSCoverSheetViewPresenting handleAction:fromSender: conformsToCSCoverSheetViewControlling _presenter presentationStyle presentationType presentationPriority presentationTransition presentationAltitude presentationPreferredFrameRateRange presentationFrameRateRangeReason conformsToCSEventHandling handleEvent: wouldHandleButtonEvent: conformsToCSAppearanceProviding appearanceIdentifier components legibilitySettings conformsToCSBehaviorProviding idleTimerDuration idleTimerMode idleWarnMode scrollingStrategy notificationBehavior restrictedCapabilities proximityDetectionMode presentationCoordinateSpace presentationRegions updateDisplayLayoutElementWithBuilder: setDisplayLayoutElementActive: isDisplayLayoutElementActive description succinctDescription succinctDescriptionBuilder descriptionWithMultilinePrefix: descriptionBuilderWithMultilinePrefix: _presentationParticipant _regionsForView: effectiveContentSizeForScrollView: isPresentation presenter setPresenter: .cxx_destruct
+   69.896 *    CSAdjunctListModel: init suspendItemHandling resumeItemHandling addOrUpdateItem: removeItemForIdentifier: _reallyAddOrUpdateItem: _replayPendingChanges delegate setDelegate: .cxx_destruct
+   70.061 *    CSNowPlayingController: init controlsViewController .cxx_destruct
+   70.293 *    CHUISWidgetHostViewController: sbh_isWidgetHostViewController sbh_underlyingAvocadoHostViewControllers pr_initWithComplicationDescriptor: initWithWidget:metrics:widgetConfigurationIdentifier: initWithWidget:metrics:widgetConfigurationIdentifier:descriptorProvider:sceneWorkspace:screenshotManager:preferences:keybag: dealloc prewarmContent requestLaunch userInfo setUserInfo: widget setWidget: presentationMode contentType setContentType: colorScheme setColorScheme: canAppearInSecureEnvironment setCanAppearInSecureEnvironment: prefersUnredactedContentInLowLuminanceEnvironment setPrefersUnredactedContentInLowLuminanceEnvironment: supportsLowLuminance setSupportsLowLuminance: setPresentationMode: visibility setVisibility: visibleBounds setVisibleBounds: areAnimationsPaused setAnimationsPaused: isContentPaused setContentPaused: tintParameters setTintParameters: setVibrancyConfiguration: inlineTextParameters setInlineTextParameters: showsWidgetLabel setShowsWidgetLabel: showsComplicationLabel setShowsComplicationLabel: isInteractionDisabled setInteractionDisabled: shouldVisibleEntrySnapshot setVisibleEntryShouldSnapshot: setShouldShareTouchesWithHost: cancelTouchesForCurrentEventInHostedContent drawSystemBackgroundMaterialIfNecessary setDrawSystemBackgroundMaterialIfNecessary: usesSystemBackgroundMaterial snapshotView _snapshotViewIgnoringVibrancyEffect: description _canShowWhileLocked loadView viewDidLoad viewWillAppear: viewDidDisappear: viewDidMoveToWindow:shouldAppearOrDisappear: viewWillLayoutSubviews setMetricsDefineSize: setWidgetPriority: backlightHostEnvironment logDebug: log: sceneSpecification willModifySceneSettings: willModifySceneClientSettings: modifySceneSettings: additionalSnapshotPresentationContext sceneDidUpdateClientSettingsWithDiff:oldClientSettings:newClientSettings:transitionContext: clientSettings handleActions: _visibilitySettings _setVisibilitySettings: _hasScene _liveSceneView _liveSnapshotView _staticImageSnapshotView _staticCAARSnapshotView _staticSnapshotContainerView _liveSceneSnapshotView _persistedWidgetSnapshotViewContainer _stateDumpDescription ensureContentWithTimeout:completion: snapshotContentWithTimeout:queue:completion: succinctDescription succinctDescriptionBuilder descriptionWithMultilinePrefix: descriptionBuilderWithMultilinePrefix: invalidate keybagStateDidChange: descriptorsDidChangeForDescriptorProvider: scene:didReceiveActions: sceneDidDeactivate:withError: sceneContentStateDidChange: scene:didUpdateClientSettingsWithDiff:oldClientSettings:transitionContext: sceneLayerManagerDidStartTrackingLayers: sceneLayerManagerDidUpdateLayers: sceneLayerManagerDidStopTrackingLayers: _persistedSnapshotContext _newPersistedSnapshotView _setCanAppearInSecureEnvironment:force: _applySecurityPolicyToLayer: _applySecurityPolicyToLayer:allowsPrivacySensitiveContent: _snapshotImageFromURL: _createWidgetSnapshotViews _updateViewsCornerRadius _updateSnapshotDebugLabelText: _canLiveSnapshot _applyLiveSnapshotContentsFromSnapshot: _ensureAndEvaluateSnapshotView _isPersistedSnapshotContentVisible _updatePersistedSnapshotContentIfNecessary _updatePersistedSnapshotContent _hideSnapshotViewsAnimated: _hideSnapshotViewsAnimated:forceCompleteTeardown: _executeSceneContentReadyOperations _containerView _effectiveCornerRadius _effectiveViewCornerRadius _inSecureEnvironmentTriState _setInSecureEnvironment:forReason: _invalidateDetachedSceneTimerForReason: _invalidateDetachedSceneTimerForReason:ignoreLogging: _scheduleEvaluationOfDetachedSceneTimerForReason: __evaluateDetachedSceneTimerForReason: _actualBackgroundViewMode _expectedBackgroundViewMode _effectiveBackgroundColor _setBackgroundViewMode: _updateBackgroundMaterialAndColor _isVibrancyEffectEnabled _updateVibrancyEffectView _updateDescriptorIfNecessary _evaluateEffectivePresentationMode _setEffectivePresentationMode: _setEffectivePresentationMode:forceExistingRebuild: _updateSceneToForeground: _tearDownScene _modifyVisibilitySettings: _updateTouchDeliveryPolicies _clearTouchDeliveryPolicies _isAppearingOrAppeared _resetLogDigests _cachedSceneLogDigest _logDigest areAnimationsDisabled setAnimationsDisabled: metricsDefineSize widgetPriority _screenshotManager _setScreenshotManager: _disableViewTransitionAnimations _setDisableViewTransitionAnimations: _scene _setScene: _scenePresenter _setScenePresenter: _detachedSceneTimerInterval _setDetachedSceneTimerInterval: delegate setDelegate: metrics widgetConfigurationIdentifier vibrancyConfiguration shouldShareTouchesWithHost .cxx_destruct
+   70.306   nguồn: thả
+   70.476         TẤM NỀN nối
+   71.352         TẤM NỀN nối
+   72.307 * IOKit: tìm IOPMPowerSource
+   72.307 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   73.745 * --- nhờ máy chủ: dungnhac
+   82.414 * --- máy chủ đã làm: dungnhac (8.7 giây)
+   82.416 * ################ hết

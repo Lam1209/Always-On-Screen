@@ -1,0 +1,102 @@
+/tmp/lib/Tweak240Sim.dylib: replacing existing signature
+/tmp/lib/Tweak230Sim.dylib: replacing existing signature
+đã biên dịch Tweak240Sim
+đã biên dịch Tweak230Sim
+/tmp/Nhac.app: replacing existing signature
+đã biên dịch app nhạc
+=== 241a-nhacmoi (nhacmoi AODX_GIALAP=tui,giatoc,pin AODX_SO_TAT=1)
+Tue Dec 29 11:19:44 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 25937
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 241a-nhacmoi sau 332 giây
+Tue Dec 29 11:25:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:25:30
+=== 240d-onhac (onhac AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 11:25:30 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 42005
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 240d-onhac sau 82 giây
+Tue Dec 29 11:27:04 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:27:10
+=== 230-nguon2 (nguon AODX_GIALAP=tui,giatoc,pin AODX_BO_TAT=1)
+Tue Dec 29 11:27:11 UTC 2026
+xong 230-nguon2 sau 543 giây
+Tue Dec 29 11:36:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:36:31
+=== 240d-nhac (nhac AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 11:36:32 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 73461
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 240d-nhac sau 342 giây
+Tue Dec 29 11:42:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:42:31
+=== 230-nhac (nhac AODX_GIALAP=tui,giatoc,pin AODX_BO_TAT=1)
+Tue Dec 29 11:42:32 UTC 2026
+nhờ: nhac
+com.aodx.nhac: 89690
+
+phiên âm thanh 1/1 (null)
+phát: 1 đang phát=1 (null)
+đã báo bài hát (MediaRemote 0/1)
+nhờ: dungnhac
+xong 230-nhac sau 238 giây
+Tue Dec 29 11:46:37 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:46:44
+=== 240d-phien (phien AODX_GIALAP=tui,giatoc,pin)
+Tue Dec 29 11:46:45 UTC 2026
+xong 240d-phien sau 750 giây
+Tue Dec 29 11:59:24 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 11:59:32
+=== 240d-bao (bao AODX_GIALAP=tui,giatoc,pin,tkpin AODX_HAT=1)
+Tue Dec 29 11:59:32 UTC 2026
+xong 240d-bao sau 264 giây
+Tue Dec 29 12:04:07 UTC 2026
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 12:04:14
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File l2/240a-nguon/trace.txt is 68.31 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File l2/240c-nguon/trace.txt is 61.87 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+đã gửi lên ket-qua-iphonex-16-macos-15-1 12:04:20
