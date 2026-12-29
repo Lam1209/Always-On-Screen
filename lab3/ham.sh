@@ -52,3 +52,9 @@ nho_heap() { local p; p=$(pgrep -f "RuntimeRoot/System/Library/CoreServices/Spri
 
 # muc <nhãn> <lệnh...>: làm một mục đúng một lần trên mỗi máy, gửi kết quả ngay, rồi nhường cho danh sách mới hơn nếu đã có
 muc() { local n="$1"; shift; [ -e "/tmp/xong-$n" ] && return 0; "$@"; touch "/tmp/xong-$n"; gui; git fetch -q --depth 1 origin thu-nghiem; if [ "$(git rev-parse FETCH_HEAD:lab3)" != "$(git rev-parse HEAD:lab3)" ]; then echo "có danh sách mới"; exit 0; fi; }
+
+# Dò phía máy chủ: kiểu của _PMLowPowerMode trên macOS, và SpringBoard của giả lập nhắc tới LowPowerMode ở đâu
+domay() { mkdir -p "$OUT/domay"; { clang -fobjc-arc -Wno-everything -framework Foundation lab3/domay.m -o /tmp/domay && /tmp/domay
+  local f=/System/Library/PrivateFrameworks/LowPowerMode.framework; ls -la $f
+  for r in /Library/Developer/CoreSimulator/Volumes/*/Library/Developer/CoreSimulator/Profiles/Runtimes/*/Contents/Resources/RuntimeRoot; do echo "### $r"; find "$r" -iname "*LowPower*" -maxdepth 8 2>/dev/null | head -20
+    for b in System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard System/Library/CoreServices/SpringBoard.app/SpringBoard System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet; do [ -e "$r/$b" ] || continue; echo "-- $b"; otool -L "$r/$b" | grep -iE "power|coreduet"; strings -a "$r/$b" | grep -iE "LowPowerMode|PMLowPower|BatterySaver" | head -20; done; done; } > "$OUT/domay/domay.txt" 2>&1; head -60 "$OUT/domay/domay.txt"; }

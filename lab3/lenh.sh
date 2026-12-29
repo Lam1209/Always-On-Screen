@@ -3,6 +3,7 @@ SO=2
 case "$MAY" in iphonex-16) tao iphonex-16 "iPhone X" 16.4;; iphone8-15) tao iphone8-15 "iPhone 8" 15.5;; esac
 [ -e "$KQ/l1/230-nguon/trace.txt" ] && touch /tmp/xong-230-nguon /tmp/xong-230-nhac
 G=AODX_GIALAP=tui,giatoc,pin
+muc domay domay
 muc 240b-dopm chay 240b-dopm Tweak240Sim dopm,nhip
 case "$OS-$LAN" in
 macos-15-1)

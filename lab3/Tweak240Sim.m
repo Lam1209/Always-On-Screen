@@ -1993,7 +1993,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		if (seconds < 600.0 || charged || began.percent < 0.0f || ended.percent < 0.0f) return;
 		long percent = lroundf((began.percent - ended.percent) * 100.0f);
 		NSString *summary = [NSString stringWithFormat:@"%@, hao %@ pin", duration, percent > 0 ? [NSString stringWithFormat:@"%ld%%", percent] : @"chưa tới 1%"];
-		if (used >= 0.0) summary = [summary stringByAppendingFormat:@" (%.0f mAh mỗi giờ)", used * 3600.0 / seconds];
+		
+		if (used >= 10.0) summary = [summary stringByAppendingFormat:@" (%.0f mAh mỗi giờ)", used * 3600.0 / seconds];
 		AODStorePreference(@"lastSession", summary);
 	});
 }
@@ -2267,7 +2268,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; 
+@class SBDefaultProximityBacklightPolicy; @class SBBacklightPlatformProvider; @class SBBacklightController; @class SpringBoard; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; 
 
 
 
@@ -2429,7 +2430,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_319a008e(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_d92eda02(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
