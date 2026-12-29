@@ -1,0 +1,50 @@
+#!/bin/bash
+# Các hàm chạy trên máy macOS, dùng chung cho mọi lệnh thử. $OUT = nơi để kết quả của lệnh đang chạy.
+SDK=$(xcrun --sdk iphonesimulator --show-sdk-path); A="$(uname -m)-apple-ios15.0-simulator"; LIB=/tmp/lib; mkdir -p "$LIB"
+printf '%s' '{"aps":{"alert":{"title":"Thử thông báo","body":"Dòng này để kiểm tra danh sách thông báo."},"sound":"default"}}' > /tmp/push.apns
+
+dich() { # biên dịch mọi bản tweak và app nhạc
+  local f n app=/tmp/Nhac.app
+  for f in lab3/Tweak*Sim.m; do n=$(basename "$f" .m)
+    ( clang -target "$A" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -DAOD_VERSION="\"$n\"" -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics -framework CoreMotion \
+        "$f" lab3/support.m lab3/BackBoardServices.tbd -o "$LIB/$n.dylib" && codesign -f -s - "$LIB/$n.dylib" && echo "đã biên dịch $n" ) & done; wait
+  rm -rf "$app"; mkdir -p "$app"; cp lab3/nhac/Info.plist "$app/"
+  clang -target "$A" -isysroot "$SDK" -fobjc-arc -Wno-everything -framework UIKit -framework Foundation -framework AVFoundation -framework MediaPlayer -framework CoreGraphics lab3/nhac/main.m -o "$app/Nhac" && codesign -f -s - "$app" && echo "đã biên dịch app nhạc"; }
+
+tao() { # tao <tên> <kiểu máy> <iOS>: dựng máy giả lập một lần, chạy trước một lượt không có tweak để iOS dựng dữ liệu
+  if [ -s "/tmp/may-$1" ]; then UDID=$(cat "/tmp/may-$1"); return 0; fi
+  UDID=$(xcrun simctl create "$1" "$2" "com.apple.CoreSimulator.SimRuntime.iOS-${3//./-}") || { echo "!!!! không tạo được $1"; xcrun simctl list runtimes; return 1; }
+  echo "=== tạo $1 $UDID"; date; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b | tail -1; sleep 20
+  xcrun simctl install "$UDID" /tmp/Nhac.app && echo "đã cài app nhạc"; sleep 5; xcrun simctl shutdown "$UDID"; sleep 2; echo "$UDID" > "/tmp/may-$1"; date; }
+
+giup() { local dir="$1"; shift; case "$1" in
+  push) xcrun simctl push "$UDID" com.apple.MobileSMS /tmp/push.apns;;
+  nhac) xcrun simctl launch "$UDID" com.aodx.nhac; sleep 3; cat "$(xcrun simctl get_app_container "$UDID" com.aodx.nhac data)/Documents/nhac.txt"; echo;;
+  dungnhac) xcrun simctl terminate "$UDID" com.aodx.nhac;;
+  quay) xcrun simctl io "$UDID" recordVideo --codec h264 --force "$dir/video.mp4" > "$dir/rec.txt" 2>&1 & VIDEO=$!; for _ in $(seq 1 160); do grep -q "Recording started" "$dir/rec.txt" && break; sleep 0.25; done; cat "$dir/rec.txt";;
+  ngungquay) kill -INT "$VIDEO"; for _ in $(seq 1 40); do kill -0 "$VIDEO" 2>/dev/null || break; sleep 0.25; done; ls -la "$dir/video.mp4";;
+  nhatky) xcrun simctl spawn "$UDID" log stream --level debug --style compact --predicate 'process == "SpringBoard" AND subsystem CONTAINS "SpringBoard"' > "$dir/log.txt" 2>&1 & STREAM=$!;;
+  ngungnhatky) kill "$STREAM";;
+  *) "$@";;
+  esac; }
+
+chay() { # chay <nhãn> <bản tweak> <kịch bản> [BIẾN=giá trị...]
+  local nhan="$1" lib="$LIB/$2.dylib" kb="$3" dir="/tmp/aodx-$1" kq="$OUT/$1" q n c e; shift 3; e=()
+  [ -e "$lib" ] || { echo "!!!! không có $lib"; return 1; }
+  rm -rf "$dir"; mkdir -p "$dir" "$kq"; echo "=== $nhan ($kb $*)"; date; for q in "$@"; do e+=("SIMCTL_CHILD_$q"); done
+  env ${e[@]+"${e[@]}"} SIMCTL_CHILD_AODX_DIR="$dir" SIMCTL_CHILD_AODX_KICHBAN="$kb" SIMCTL_CHILD_DYLD_INSERT_LIBRARIES="$lib" xcrun simctl boot "$UDID" || echo "!!!! không khởi động được máy"
+  local t=$SECONDS max=${GIOIHAN:-1500}
+  while [ $((SECONDS - t)) -lt "$max" ]; do
+    [ ! -e "$dir/trace.txt" ] && [ $((SECONDS - t)) -gt 240 ] && { echo "!!!! SpringBoard không chạy với tweak"; break; }
+    if [ -e "$dir/ask" ]; then q=$(cat "$dir/ask"); rm -f "$dir/ask"; n=${q%% *}; q=${q#* }; echo "nhờ: $q"; giup "$dir" $q; touch "$dir/tl-$n"; fi
+    [ -e "$dir/done" ] && break; sleep 0.25
+  done
+  echo "xong $nhan sau $((SECONDS - t)) giây"; [ -e "$dir/done" ] || echo "!!!! hết giờ mà chưa xong"
+  cp "$dir"/trace.txt "$dir"/nhatky*.txt "$dir"/*.jpg "$kq/" 2>/dev/null; [ -s "$dir/log.txt" ] && tail -c 4000000 "$dir/log.txt" > "$kq/log.txt"
+  for c in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -4); do echo "báo lỗi: $(basename "$c")"; case "$c" in *SpringBoard*|*backboardd*|*Nhac*) cp "$c" "$kq/";; esac; rm -f "$c"; done
+  if [ -s "$dir/video.mp4" ]; then if [ "$(stat -f %z "$dir/video.mp4")" -lt 45000000 ]; then cp "$dir/video.mp4" "$kq/"; else avconvert --preset Preset1280x720 --source "$dir/video.mp4" --output "$kq/video.mp4" 2>&1 | tail -1; fi; fi
+  xcrun simctl shutdown "$UDID"; sleep 2; date; }
+
+gui() { # đẩy mọi kết quả đang có lên nhánh ket-qua-* của máy này
+  local g=/tmp/gui; rm -rf "$g"; mkdir "$g"; cp -R /tmp/ketqua/. "$g/"; ( cd "$g" && git init -q -b "$NHANH" . && git add -A && git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm $GITHUB_RUN_NUMBER ($(date -u +%H:%M))" \
+    && git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$NHANH" && echo "đã gửi lên $NHANH $(date -u +%H:%M:%S)" ); }

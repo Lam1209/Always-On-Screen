@@ -1,4 +1,4 @@
-#line 1 "/home/claude/AODX/Tweak.x"
+
 
 
 
@@ -1977,10 +1977,10 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class SpringBoard; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
+@class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class SpringBoard; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; 
 
 
-#line 1936 "/home/claude/AODX/Tweak.x"
+
 static Class _logos_superclass$BacklightBlank$BLSHBacklightOSInterfaceProvider; static void (*_logos_orig$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$)(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST, SEL, BOOL);
 
 static void _logos_method$BacklightBlank$BLSHBacklightOSInterfaceProvider$setCABlanked$(_LOGOS_SELF_TYPE_NORMAL BLSHBacklightOSInterfaceProvider* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL blanked) {

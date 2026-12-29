@@ -8,31 +8,25 @@ concurrency:
   group: thu-nghiem-${{ github.sha }}
 jobs:
   sim:
+    name: ${{ matrix.may }} ${{ matrix.os }} ${{ matrix.lan }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { may: iphone8-15, os: macos-15, lan: 1, runtime: '15.5', plan: 'run iphone8-15 "iPhone 8" 15.5' }
-          - { may: iphone8-15, os: macos-15-intel, lan: 1, runtime: '15.5', plan: 'run iphone8-15 "iPhone 8" 15.5' }
+          - { may: iphonex-16, os: macos-15, lan: 1, runtime: '16.4' }
+          - { may: iphonex-16, os: macos-15, lan: 2, runtime: '16.4' }
+          - { may: iphone8-15, os: macos-15-intel, lan: 1, runtime: '15.5' }
+          - { may: iphonex-16, os: macos-15-intel, lan: 1, runtime: '16.4' }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 90
-    defaults:
-      run:
-        shell: bash
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v6
       - name: Chạy
-        run: bash lab2/run.sh || true
+        shell: bash
+        run: cp lab3/chu.sh /tmp/chu.sh && bash /tmp/chu.sh || true
         env:
-          RUNTIMES: ${{ matrix.runtime }}
-          PREFS: 'notifications=1 enabled=1'
-          PLAN: ${{ matrix.plan }}
-      - name: Gửi kết quả
-        if: always()
-        run: |
-          cp -R out /tmp/ketqua && cd /tmp/ketqua
-          git init -q -b ket-qua-${{ matrix.may }}-${{ matrix.os }}-${{ matrix.lan }} . && git add -A
-          git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả thử nghiệm ${GITHUB_RUN_NUMBER}"
-          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ket-qua-${{ matrix.may }}-${{ matrix.os }}-${{ matrix.lan }}
-        env:
+          MAY: ${{ matrix.may }}
+          OS: ${{ matrix.os }}
+          LAN: ${{ matrix.lan }}
+          RUNTIME: ${{ matrix.runtime }}
           GITHUB_TOKEN: ${{ github.token }}
