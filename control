@@ -1,6 +1,6 @@
 Package: com.aodx.tweak
 Name: Always On Screen
-Version: 2.4.0
+Version: 2.4.1
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Description: Always-On Display cho iPhone trên iOS 15 và 16, kể cả máy có nút Home. Khi khóa máy, đồng hồ và widget thật của màn hình khóa được giữ nguyên trên nền đen. Made with Claude.

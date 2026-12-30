@@ -88,6 +88,11 @@
 - (void)setDimmed:(BOOL)dimmed;
 @end
 
+// Khung của một "hoạt động trực tiếp" trên màn hình khóa. Từ iOS 16.1, trình phát nhạc cũng là một hoạt động trực tiếp.
+@interface CSActivityItemViewController : UIViewController
+- (void)setScreenOn:(BOOL)on;
+@end
+
 // Khung chứa hàng widget của màn hình khóa.
 @interface CSComplicationContainerViewController : UIViewController
 - (void)setScreenOff:(BOOL)off;
@@ -808,7 +813,41 @@ static MRUNowPlayingViewController *AODMusicPlayer(void) {
 	return area ? AODMusicPlayerIn(area, cls, 24) : nil;
 }
 
+// Từ iOS 16.1, trình phát nhạc của màn hình khóa do một tiến trình khác vẽ, SpringBoard chỉ giữ cái khung. Màn hình tắt thì
+// khung báo tiến trình kia ngừng vẽ: khóa từ Màn hình chính chỉ còn khung trống, khóa từ màn hình khóa thì mất tên ca sĩ và
+// thời gian. Cách giữ vẫn thế: trong lúc AOD hiện, khung được báo là màn hình vẫn bật.
+static const void *kActivityWantedOff = &kActivityWantedOff;
+
+static NSHashTable<CSActivityItemViewController *> *AODActivities(void) {
+	static NSHashTable *activities;
+	if (!activities) activities = [NSHashTable weakObjectsHashTable];
+	return activities;
+}
+
+// Gọi từ hook của -setScreenOn:. Trả về giá trị sẽ đưa cho iOS.
+static BOOL AODActivityShouldStayOn(CSActivityItemViewController *activity, BOOL on) {
+	[AODActivities() addObject:activity];
+	if (!gAdjustingWidgets) objc_setAssociatedObject(activity, kActivityWantedOff, @(!on), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+	return on || (gKeepWidgets && P.notifications);
+}
+
+static void AODTurnActivities(BOOL off) {
+	if (!off && !P.notifications) return;
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		if (!isOn || *isOn == !off) continue;
+		// Lúc tắt: chỉ tắt nếu chính iOS đã muốn thế. Lúc bật: ghi nhớ là iOS đang để tắt.
+		if (off && ![objc_getAssociatedObject(activity, kActivityWantedOff) boolValue]) continue;
+		if (!off) objc_setAssociatedObject(activity, kActivityWantedOff, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+		gAdjustingWidgets = YES;
+		[activity setScreenOn:!off];
+		gAdjustingWidgets = NO;
+		AODLog(@"hoạt động trực tiếp: %@", off ? @"trả về trạng thái tắt" : @"bật lại nội dung");
+	}
+}
+
 static void AODTurnMusic(BOOL off) {
+	AODTurnActivities(off);
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	if (!player) return;
 	const struct { const char *ivar; const void *wanted; SEL setter; BOOL asleep; } flags[] = {
@@ -1228,6 +1267,10 @@ static void AODSlowMusicRate(void) {
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	BOOL *onScreen = player ? AODBoolIvar(player, "_onScreen") : NULL, *dimmed = player ? AODBoolIvar(player, "_dimmed") : NULL;
 	[lines addObject:[NSString stringWithFormat:@"trình phát nhạc %@ onScreen=%d dimmed=%d", player ? @"có" : @"không có", onScreen ? *onScreen : -1, dimmed ? *dimmed : -1]];
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		[lines addObject:[NSString stringWithFormat:@"hoạt động trực tiếp screenOn=%d trong cây=%d", isOn ? *isOn : -1, activity.viewIfLoaded.window != nil]];
+	}
 	if (_coverWindow) [self describe:_coverWindow depth:0 into:lines];
 	_lastLayout = [lines componentsJoinedByString:@"\n"];
 }
@@ -1398,7 +1441,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		else [self forgetSaver];
 	}
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/3", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -2307,7 +2350,15 @@ static void AODCopyLogNotification(CFNotificationCenterRef center, void *observe
 %end
 %end
 
-// Trả về số hook đặt được (0 đến 2).
+%group Activities
+%hook CSActivityItemViewController
+- (void)setScreenOn:(BOOL)on {
+	%orig(AODActivityShouldStayOn(self, on));
+}
+%end
+%end
+
+// Trả về số hook đặt được (0 đến 3).
 static int AODInstallMusicHook(void) {
 	Class player = objc_getClass("MRUNowPlayingViewController");
 	int count = 0;
@@ -2317,6 +2368,11 @@ static int AODInstallMusicHook(void) {
 	}
 	if (player && class_getInstanceMethod(player, @selector(setDimmed:))) {
 		%init(MusicDim);
+		count++;
+	}
+	Class activity = objc_getClass("CSActivityItemViewController");
+	if (activity && class_getInstanceMethod(activity, @selector(setScreenOn:))) {
+		%init(Activities);
 		count++;
 	}
 	return count;

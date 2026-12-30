@@ -1,5 +1,8 @@
 # Thay đổi
 
+## 2.4.1
+- Sửa lỗi thẻ nhạc trong AOD: từ iOS 16.1 trình phát nhạc màn hình khóa do tiến trình khác vẽ, tắt màn thì mất nội dung — khóa từ Màn hình chính chỉ còn khung trống, khóa từ màn hình khóa thì mất tên ca sĩ và thời gian. Nay giữ thẻ nhạc sống trong lúc AOD.
+
 ## 2.4.0
 - Đổi tên thành Always On Screen. Cài đè lên bản cũ được, cài đặt giữ nguyên.
 - Nguồn Sileo cũ lam1209.github.io/Always-X không dùng được nữa: xóa nó rồi thêm https://lam1209.github.io/Always-On-Screen/.
