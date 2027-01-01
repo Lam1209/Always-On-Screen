@@ -76,21 +76,7 @@
 			<key>label</key>
 			<string>Hình nền (kiểu Giống Apple)</string>
 			<key>footerText</key>
-			<string>Làm mờ: hình nền ở lại trong AOD, mờ và tối đi, thay cho nền đen. Cách này tốn pin hơn nền đen. Chìm theo đồng hồ: lúc khóa máy, hình nền lùi nhẹ cùng đồng hồ và widget. Nếu không bật Làm mờ thì hình nền chìm hẳn vào đen.</string>
-		</dict>
-		<dict>
-			<key>cell</key>
-			<string>PSSwitchCell</string>
-			<key>label</key>
-			<string>Làm mờ hình nền</string>
-			<key>key</key>
-			<string>wallpaperBlur</string>
-			<key>default</key>
-			<false/>
-			<key>defaults</key>
-			<string>com.aodx.tweak</string>
-			<key>PostNotification</key>
-			<string>com.aodx.tweak/reload</string>
+			<string>Chìm theo đồng hồ: lúc khóa máy, hình nền lùi nhẹ cùng đồng hồ và widget, lúc mở máy thì trở lại cỡ ban đầu cùng lúc. Nếu không bật Làm mờ thì hình nền chìm hẳn vào đen.</string>
 		</dict>
 		<dict>
 			<key>cell</key>
@@ -108,21 +94,61 @@
 		</dict>
 		<dict>
 			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Làm mờ hình nền</string>
+			<key>key</key>
+			<string>wallpaperBlur</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>label</key>
-			<string>Độ sáng hình nền khi làm mờ (5–60%)</string>
+			<string>Độ mờ (nhẹ → nặng)</string>
 		</dict>
 		<dict>
 			<key>cell</key>
 			<string>PSSliderCell</string>
 			<key>key</key>
-			<string>wallpaperLevel</string>
+			<string>wallpaperSoftness</string>
 			<key>default</key>
-			<real>30</real>
+			<real>25</real>
 			<key>min</key>
-			<real>5</real>
+			<real>0</real>
 			<key>max</key>
-			<real>60</real>
+			<real>100</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ sáng khi có hình nền (10–70%)</string>
+			<key>footerText</key>
+			<string>Khi bật Làm mờ, hình nền ở lại trong AOD và cả màn hình dùng mức sáng này thay cho Độ sáng AOD. Càng sáng càng tốn pin.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>wallpaperLight</string>
+			<key>default</key>
+			<real>35</real>
+			<key>min</key>
+			<real>10</real>
+			<key>max</key>
+			<real>70</real>
 			<key>showValue</key>
 			<true/>
 			<key>defaults</key>

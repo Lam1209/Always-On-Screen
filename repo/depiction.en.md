@@ -2,7 +2,7 @@ Lock your iPhone and the wallpaper fades to black. The real Lock Screen clock, d
 
 ### Features
 - **Apple-like style:** real clock and widgets on true black.
-- **Wallpaper:** fully black, or kept blurred and dim. It can also sink gently together with the clock and widgets.
+- **Wallpaper:** fully black, or kept with adjustable blur and brightness. It can also sink gently together with the clock and widgets, and zoom back when you wake the phone.
 - **Minimal style:** thin clock, date and battery percentage.
 - Brightness, duration, and auto-off below 20% battery.
 - **Battery saving:** iOS Low Power Mode while the display is on, off during night hours, and the battery used by the last session.
