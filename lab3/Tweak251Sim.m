@@ -933,6 +933,8 @@ static void AODSlowMusicRate(void) {
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
 @property (nonatomic, readonly) CGPoint offset;  
+@property (nonatomic, readonly) CGFloat coverLevel;  
+@property (nonatomic) BOOL wallpaperStays;  
 @property (nonatomic, strong) UIImage *wallpaperEdge;  
 - (void)keepWidgets;
 - (void)restWidgets;
@@ -954,12 +956,17 @@ static void AODSlowMusicRate(void) {
 	CGFloat _originalLevel;
 	NSHashTable<CALayer *> *_hiddenLayers, *_shownLayers;
 	NSHashTable<UIView *> *_unhiddenViews;
+	__weak UIVisualEffectView *_wakeEffect;  
 	BOOL _lowering;
 	CADisplayLink *_wakeLink;
 	CFTimeInterval _wakeStart;
 	NSUInteger _generation;
 	NSInteger _dx, _dy;
 	NSString *_lastLayout;
+}
+
+- (CGFloat)coverLevel {
+	return _originalLevel;
 }
 
 - (instancetype)init {
@@ -1188,7 +1195,14 @@ static void AODSlowMusicRate(void) {
 	[self updateClock];
 
 	[self returnFromDistance];
-	for (CALayer *layer in _hiddenLayers.allObjects) AODRelease(layer, kHide, @"opacity", 0.25);
+	for (CALayer *layer in _hiddenLayers.allObjects) {
+		UIVisualEffectView *effect = (UIVisualEffectView *)layer.delegate;
+		if (_wallpaperStays && [effect isKindOfClass:[UIVisualEffectView class]] && CGSizeEqualToSize(effect.bounds.size, _coverWindow.bounds.size)) {
+			_wakeEffect = effect;  
+			continue;
+		}
+		AODRelease(layer, kHide, @"opacity", _wallpaperStays ? 0.4 : 0.25);
+	}
 	[_hiddenLayers removeAllObjects];
 
 	_wakeStart = CACurrentMediaTime();
@@ -1248,6 +1262,8 @@ static void AODSlowMusicRate(void) {
 	if (!_lowering) return;
 	_lowering = NO;
 	_generation++;
+	AODRelease(_wakeEffect.layer, kHide, @"opacity", _wakeEffect.effect ? 0.2 : 0.0);
+	_wakeEffect = nil;
 	[self restoreLevel];
 	[self releaseShownLayers];
 	[_unhiddenViews removeAllObjects];
@@ -1601,6 +1617,9 @@ static void AODReturnWallpaper(CGFloat zoom, CGPoint offset, UIImage *edge, CFTi
 		CGFloat x = (zoom - 1.0) * (view.center.x - middle.x) + offset.x, y = (zoom - 1.0) * (view.center.y - middle.y) + offset.y;
 		AODReturnLayer(view.layer, zoom, x, y, duration);
 	}
+	
+	UIView *floating = AODFindView(AODCoverSheet().viewIfLoaded.window, @"PBUIPosterFloatingLayerReplica", NO, 8);
+	AODReturnLayer(floating.layer, zoom, offset.x, offset.y, duration);
 	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)((duration + 0.1) * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
 		[border removeFromSuperview];
 	});
@@ -1648,6 +1667,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 @implementation AODManager {
 	AODWindow *_window;        
 	AODPaperView *_paper;      
+	__weak AODWindow *_leaving;  
 	AODFaceView *_face;        
 	AODStage *_stage;          
 	NSTimer *_clockTimer, *_stopTimer, *_napTimer;
@@ -1842,8 +1862,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)lockStateChanged:(int)token {
 	uint64_t locked = 0;
 	notify_get_state(token, &locked);
-	if (!locked) _lockedAt = 0;
-	else if (_lockedAt == 0) _lockedAt = CFAbsoluteTimeGetCurrent();
+	if (!locked) {
+		_lockedAt = 0;
+		if (_leaving.windowLevel < kBlackLevel) _leaving.hidden = YES;  
+	} else if (_lockedAt == 0) {
+		_lockedAt = CFAbsoluteTimeGetCurrent();
+	}
 }
 
 
@@ -2170,9 +2194,14 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_sinkPending = NO;
 	gWallpaperStays = NO;
 	_stage.wallpaperEdge = P.wallpaperSink ? paper.edge : nil;
+	_stage.wallpaperStays = visible && paper.stays && _stage.raised;
 	if (visible) {
 		[paper riseWithin:P.wallpaperSink ? kReturnWithWallpaper : kReturnTime];
-		[UIView animateWithDuration:paper.stays ? 0.3 : 0.2 animations:^{
+		
+		
+		if (_stage.wallpaperStays) window.windowLevel = _stage.coverLevel - 1.0;
+		_leaving = window;
+		[UIView animateWithDuration:_stage.wallpaperStays ? 0.3 : 0.2 delay:_stage.wallpaperStays ? 0.1 : 0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
 			window.alpha = 0.0;
 		} completion:^(BOOL finished) {
 			window.hidden = YES;
@@ -2685,7 +2714,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; 
+@class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; @class SpringBoard; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightController; 
 
 
 
@@ -2861,7 +2890,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_5f9fe603(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_00e73537(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
