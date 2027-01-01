@@ -982,9 +982,8 @@ static void AODSlowMusicRate(void) {
 	[self updateClock];
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
 
-	// Từ màn hình khóa: đồng hồ luôn sáng rõ. Từ nơi khác: cả cụm hiện dần.
-	if (fromLockScreen) AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
-	else AODHold(window.layer, kShow, @"opacity", @0, @1, kClockTime);
+	// Đồng hồ hiện ngay ở mức sáng đầy đủ, dù khóa từ màn hình khóa hay từ Màn hình chính; phần còn lại mới chìm vào đen sau đó.
+	AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
 	window.windowLevel = kCoverLevel;
 	return YES;
 }

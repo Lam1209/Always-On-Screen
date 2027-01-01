@@ -1,5 +1,8 @@
 # Thay đổi
 
+## 2.4.2
+- Khóa từ Màn hình chính: đồng hồ hiện ngay ở mức sáng đầy đủ rồi mới chìm vào đen, không còn quãng đen trước khi đồng hồ hiện.
+
 ## 2.4.1
 - Sửa lỗi thẻ nhạc trong AOD: từ iOS 16.1 trình phát nhạc màn hình khóa do tiến trình khác vẽ, tắt màn thì mất nội dung — khóa từ Màn hình chính chỉ còn khung trống, khóa từ màn hình khóa thì mất tên ca sĩ và thời gian. Nay giữ thẻ nhạc sống trong lúc AOD.
 
