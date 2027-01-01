@@ -984,8 +984,7 @@ static void AODSlowMusicRate(void) {
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
 
 	
-	if (fromLockScreen) AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
-	else AODHold(window.layer, kShow, @"opacity", @0, @1, kClockTime);
+	AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
 	window.windowLevel = kCoverLevel;
 	return YES;
 }
@@ -2329,7 +2328,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class MRUNowPlayingViewController; @class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class SpringBoard; 
+@class CSActivityItemViewController; @class SpringBoard; @class SBBacklightController; @class CSComplicationContainerViewController; @class BLSHBacklightOSInterfaceProvider; @class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class SBBacklightPlatformProvider; 
 
 
 
@@ -2504,7 +2503,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_f65747e9(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_f36c0a55(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

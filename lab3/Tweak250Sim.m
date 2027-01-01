@@ -17,10 +17,17 @@
 
 
 
+
+
+
+
 #import <UIKit/UIKit.h>
 #import <CoreMotion/CoreMotion.h>
 #import <QuartzCore/QuartzCore.h>
+#import <Accelerate/Accelerate.h>
 #import <objc/runtime.h>
+#import <mach/mach.h>
+#import <sys/resource.h>
 #import <sys/utsname.h>
 #import <notify.h>
 #import <os/lock.h>
@@ -85,6 +92,11 @@
 @end
 
 
+@interface CSActivityItemViewController : UIViewController
+- (void)setScreenOn:(BOOL)on;
+@end
+
+
 @interface CSComplicationContainerViewController : UIViewController
 - (void)setScreenOff:(BOOL)off;
 @end
@@ -122,6 +134,21 @@
 
 extern int IOPMAssertionCreateWithName(CFStringRef type, uint32_t level, CFStringRef name, uint32_t *assertionID);
 extern int IOPMAssertionRelease(uint32_t assertionID);
+
+
+extern CFMutableDictionaryRef IOServiceMatching(const char *name) CF_RETURNS_RETAINED;
+extern uint32_t IOServiceGetMatchingService(uint32_t port, CFDictionaryRef CF_RELEASES_ARGUMENT matching);
+extern CFTypeRef IORegistryEntryCreateCFProperty(uint32_t entry, CFStringRef key, CFAllocatorRef allocator, uint32_t options) CF_RETURNS_RETAINED;
+extern int IOObjectRelease(uint32_t object);
+
+
+
+
+@interface _PMLowPowerMode : NSObject
++ (instancetype)sharedInstance;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source;
+- (void)setPowerMode:(long long)mode fromSource:(NSString *)source withCompletion:(void (^)(BOOL done, NSError *error))completion;
+@end
 
 #pragma mark - Nhật ký trong RAM (tối đa 150 dòng, chỉ ghi sự kiện)
 
@@ -179,6 +206,9 @@ static struct {
 	BOOL enabled;
 	AODStyle style;
 	BOOL notifications;       
+	BOOL wallpaperBlur;       
+	float wallpaperLevel;     
+	BOOL wallpaperSink;       
 	NSInteger timeFormat;     
 	float brightness;         
 	NSInteger duration;       
@@ -187,6 +217,10 @@ static struct {
 	float shiftRange;         
 	NSInteger shiftInterval;  
 	BOOL pocketMode;
+	BOOL saver;               
+	BOOL nightOff;            
+	NSInteger nightFrom;      
+	NSInteger nightTo;
 } P;
 
 static double AODPreference(NSString *key, double fallback, double min, double max) {
@@ -200,6 +234,9 @@ static void AODLoadPreferences(void) {
 	P.enabled       = AODPreference(@"enabled", 1, 0, 1) > 0;
 	P.style         = (AODStyle)AODPreference(@"style", 0, 0, 1);
 	P.notifications = AODPreference(@"notifications", 0, 0, 1) > 0;
+	P.wallpaperBlur  = AODPreference(@"wallpaperBlur", 0, 0, 1) > 0;
+	P.wallpaperLevel = (float)AODPreference(@"wallpaperLevel", 30, 5, 60);
+	P.wallpaperSink  = AODPreference(@"wallpaperSink", 0, 0, 1) > 0;
 	P.timeFormat    = (NSInteger)AODPreference(@"timeFormat", 0, 0, 2);
 	P.brightness    = (float)AODPreference(@"brightness", 12, 1, 40);
 	P.duration      = (NSInteger)AODPreference(@"duration", 0, 0, 3600);
@@ -208,6 +245,16 @@ static void AODLoadPreferences(void) {
 	P.shiftRange    = (float)AODPreference(@"shiftRange", 12, 2, 40);
 	P.shiftInterval = (NSInteger)AODPreference(@"shiftInterval", 60, 15, 3600);
 	P.pocketMode    = AODPreference(@"pocketMode", 1, 0, 1) > 0;
+	P.saver         = AODPreference(@"saver", 0, 0, 1) > 0;
+	P.nightOff      = AODPreference(@"nightOff", 0, 0, 1) > 0;
+	P.nightFrom     = (NSInteger)AODPreference(@"nightFrom", 23, 0, 23);
+	P.nightTo       = (NSInteger)AODPreference(@"nightTo", 6, 0, 23);
+}
+
+
+static void AODStorePreference(NSString *key, id value) {
+	CFPreferencesSetAppValue((__bridge CFStringRef)key, (__bridge CFPropertyListRef)value, (__bridge CFStringRef)kDomain);
+	CFPreferencesAppSynchronize((__bridge CFStringRef)kDomain);
 }
 
 #pragma mark - Điều khiển tấm nền (BackBoardServices)
@@ -398,6 +445,83 @@ static BOOL AODBatteryIsTooLow(void) {
 	return P.lowBatteryOff && !AODIsCharging() && level >= 0.0f && level < 0.20f;
 }
 
+
+static BOOL AODIsNight(void) {
+	if (!P.nightOff || P.nightFrom == P.nightTo) return NO;
+	NSInteger hour = [[NSCalendar currentCalendar] component:NSCalendarUnitHour fromDate:[NSDate date]];
+	if (P.nightFrom < P.nightTo) return hour >= P.nightFrom && hour < P.nightTo;
+	return hour >= P.nightFrom || hour < P.nightTo;
+}
+
+#pragma mark - Chế độ nguồn điện thấp của iOS
+
+
+
+static BOOL AODLowPowerIsOn(void) {
+	return [NSProcessInfo processInfo].lowPowerModeEnabled;
+}
+
+
+static dispatch_queue_t AODSaverQueue(void) {
+	static dispatch_queue_t queue;
+	static dispatch_once_t once;
+	dispatch_once(&once, ^{ queue = dispatch_queue_create("com.aodx.tweak.saver", DISPATCH_QUEUE_SERIAL); });
+	return queue;
+}
+
+static void AODSetLowPower(BOOL on) {
+	dispatch_async(AODSaverQueue(), ^{
+		if (on) AODStorePreference(@"saverOn", @YES);  
+		Class cls = objc_getClass("_PMLowPowerMode");
+		_PMLowPowerMode *control = [cls respondsToSelector:@selector(sharedInstance)] ? [cls sharedInstance] : nil;
+		if ([control respondsToSelector:@selector(setPowerMode:fromSource:)]) {
+			[control setPowerMode:on fromSource:@"SpringBoard"];
+		} else if ([control respondsToSelector:@selector(setPowerMode:fromSource:withCompletion:)]) {
+			[control setPowerMode:on fromSource:@"SpringBoard" withCompletion:^(BOOL done, NSError *error) {}];
+		}
+	});
+}
+
+#pragma mark - Đo lượng pin đã dùng
+
+
+typedef struct {
+	CFAbsoluteTime time;  
+	float percent;        
+	double charge;        
+	double cpu;           
+	uint64_t wakeups;     
+} AODMeter;
+
+static AODMeter AODReadMeter(void) {
+	AODMeter meter = {0};
+	meter.time = CFAbsoluteTimeGetCurrent();
+	meter.percent = [UIDevice currentDevice].batteryLevel;
+	struct rusage usage = {0};
+	getrusage(RUSAGE_SELF, &usage);
+	meter.cpu = usage.ru_utime.tv_sec + usage.ru_stime.tv_sec + (usage.ru_utime.tv_usec + usage.ru_stime.tv_usec) / 1e6;
+	task_power_info_data_t power = {0};
+	mach_msg_type_number_t count = TASK_POWER_INFO_COUNT;
+	if (task_info(mach_task_self(), TASK_POWER_INFO, (task_info_t)&power, &count) == KERN_SUCCESS) meter.wakeups = power.task_interrupt_wakeups;
+	return meter;
+}
+
+static double AODBatteryCharge(void) {
+	uint32_t battery = IOServiceGetMatchingService(0, IOServiceMatching("IOPMPowerSource"));
+	if (!battery) return 0.0;
+	id charge = CFBridgingRelease(IORegistryEntryCreateCFProperty(battery, CFSTR("AppleRawCurrentCapacity"), kCFAllocatorDefault, 0));
+	IOObjectRelease(battery);
+	return [charge isKindOfClass:[NSNumber class]] ? [charge doubleValue] : 0.0;
+}
+
+static NSString *AODDurationText(double seconds) {
+	long minutes = (long)(seconds / 60.0);
+	if (minutes < 1) return [NSString stringWithFormat:@"%.0f giây", seconds];
+	if (minutes < 60) return [NSString stringWithFormat:@"%ld phút", minutes];
+	NSString *hours = [NSString stringWithFormat:@"%ld giờ", minutes / 60];
+	return minutes % 60 ? [hours stringByAppendingFormat:@" %ld phút", minutes % 60] : hours;
+}
+
 #pragma mark - Mặt đồng hồ
 
 @interface AODFaceView : UIView
@@ -555,7 +679,7 @@ static const CGFloat kClockZoom = 0.97;
 static CFTimeInterval gSinkTime = 0.5;         
 static const CFTimeInterval kFrontTime = 0.2;  
 static const CFTimeInterval kReturnTime = 0.35; 
-static const CFTimeInterval kClockTime = 0.15; 
+static const CFTimeInterval kClockTime = 0.45; 
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
 
@@ -698,7 +822,41 @@ static MRUNowPlayingViewController *AODMusicPlayer(void) {
 	return area ? AODMusicPlayerIn(area, cls, 24) : nil;
 }
 
+
+
+
+static const void *kActivityWantedOff = &kActivityWantedOff;
+
+static NSHashTable<CSActivityItemViewController *> *AODActivities(void) {
+	static NSHashTable *activities;
+	if (!activities) activities = [NSHashTable weakObjectsHashTable];
+	return activities;
+}
+
+
+static BOOL AODActivityShouldStayOn(CSActivityItemViewController *activity, BOOL on) {
+	[AODActivities() addObject:activity];
+	if (!gAdjustingWidgets) objc_setAssociatedObject(activity, kActivityWantedOff, @(!on), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+	return on || (gKeepWidgets && P.notifications);
+}
+
+static void AODTurnActivities(BOOL off) {
+	if (!off && !P.notifications) return;
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		if (!isOn || *isOn == !off) continue;
+		
+		if (off && ![objc_getAssociatedObject(activity, kActivityWantedOff) boolValue]) continue;
+		if (!off) objc_setAssociatedObject(activity, kActivityWantedOff, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+		gAdjustingWidgets = YES;
+		[activity setScreenOn:!off];
+		gAdjustingWidgets = NO;
+		AODLog(@"hoạt động trực tiếp: %@", off ? @"trả về trạng thái tắt" : @"bật lại nội dung");
+	}
+}
+
 static void AODTurnMusic(BOOL off) {
+	AODTurnActivities(off);
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	if (!player) return;
 	const struct { const char *ivar; const void *wanted; SEL setter; BOOL asleep; } flags[] = {
@@ -722,8 +880,42 @@ static void AODTurnMusic(BOOL off) {
 	}
 }
 
+
+
+static __weak CADisplayLink *gMusicLink;  
+static CAFrameRateRange gMusicRate;       
+
+static UIView *AODSubviewOfClass(UIView *view, Class cls, NSInteger depth) {
+	if ([view isKindOfClass:cls]) return view;
+	if (depth <= 0) return nil;
+	for (UIView *subview in view.subviews) {
+		UIView *found = AODSubviewOfClass(subview, cls, depth - 1);
+		if (found) return found;
+	}
+	return nil;
+}
+
+static void AODRestoreMusicRate(void) {
+	gMusicLink.preferredFrameRateRange = gMusicRate;
+	gMusicLink = nil;
+}
+
+
+static void AODSlowMusicRate(void) {
+	Class cls = objc_getClass("MRUNowPlayingTimeControlsView");
+	UIView *timeView = cls ? AODSubviewOfClass(AODMusicPlayer().viewIfLoaded, cls, 12) : nil;
+	CADisplayLink *link = AODPart(timeView, @selector(displayLink), "_displayLink", [CADisplayLink class]);
+	if (!link || link.preferredFrameRateRange.preferred == 1.0f) return;
+	AODRestoreMusicRate();
+	gMusicLink = link;
+	gMusicRate = link.preferredFrameRateRange;
+	link.preferredFrameRateRange = CAFrameRateRangeMake(1.0f, 1.0f, 1.0f);
+	AODLog(@"trình phát nhạc: phần thời gian vẽ 1 lần mỗi giây");
+}
+
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
+@property (nonatomic, readonly) CGPoint offset;  
 - (void)keepWidgets;
 - (void)restWidgets;
 - (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen;
@@ -770,6 +962,7 @@ static void AODTurnMusic(BOOL off) {
 
 
 - (void)restWidgets {
+	AODRestoreMusicRate();
 	if (!gKeepWidgets) return;
 	gKeepWidgets = NO;
 	AODTurnWidgets(YES);
@@ -796,12 +989,12 @@ static void AODTurnMusic(BOOL off) {
 	_originalLevel = window.windowLevel;
 	[self keepWidgets];
 	_dx = _dy = 0;
+	_offset = CGPointZero;
 	[self updateClock];
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
 
 	
-	if (fromLockScreen) AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
-	else AODHold(window.layer, kShow, @"opacity", @0, @1, kClockTime);
+	AODHold(window.layer, kShow, @"opacity", @1, @1, 0.0);
 	window.windowLevel = kCoverLevel;
 	return YES;
 }
@@ -847,6 +1040,7 @@ static void AODTurnMusic(BOOL off) {
 	if (gKeepWidgets) {
 		AODTurnWidgets(NO);
 		AODTurnMusic(NO);
+		AODSlowMusicRate();
 	}
 	if (window.windowLevel != kCoverLevel) {
 		AODLog(@"iOS đổi mức cửa sổ màn hình khóa thành %.0f, đưa lên lại", window.windowLevel);
@@ -959,13 +1153,15 @@ static void AODTurnMusic(BOOL off) {
 	_dx = dx;
 	_dy = dy;
 	CGFloat scale = [UIScreen mainScreen].scale;
-	_coverWindow.layer.sublayerTransform = CATransform3DMakeTranslation(dx / scale, dy / scale, 0.0);
+	_offset = CGPointMake(dx / scale, dy / scale);
+	_coverWindow.layer.sublayerTransform = CATransform3DMakeTranslation(_offset.x, _offset.y, 0.0);
 }
 
 #pragma mark Trả lại
 
 
 - (void)lowerForWake {
+	AODRestoreMusicRate();
 	gKeepWidgets = NO;  
 	if (!_raised) return;
 	_raised = NO;
@@ -1082,6 +1278,10 @@ static void AODTurnMusic(BOOL off) {
 	MRUNowPlayingViewController *player = AODMusicPlayer();
 	BOOL *onScreen = player ? AODBoolIvar(player, "_onScreen") : NULL, *dimmed = player ? AODBoolIvar(player, "_dimmed") : NULL;
 	[lines addObject:[NSString stringWithFormat:@"trình phát nhạc %@ onScreen=%d dimmed=%d", player ? @"có" : @"không có", onScreen ? *onScreen : -1, dimmed ? *dimmed : -1]];
+	for (CSActivityItemViewController *activity in AODActivities().allObjects) {
+		BOOL *isOn = AODBoolIvar(activity, "_screenOn");
+		[lines addObject:[NSString stringWithFormat:@"hoạt động trực tiếp screenOn=%d trong cây=%d", isOn ? *isOn : -1, activity.viewIfLoaded.window != nil]];
+	}
 	if (_coverWindow) [self describe:_coverWindow depth:0 into:lines];
 	_lastLayout = [lines componentsJoinedByString:@"\n"];
 }
@@ -1102,6 +1302,157 @@ static void AODTurnMusic(BOOL off) {
 - (NSString *)layoutDescription {
 	if (_raised) [self recordLayout];
 	return _lastLayout ?: @"(chưa có)";
+}
+
+@end
+
+#pragma mark - Hình nền trong AOD
+
+
+static UIWindow *AODWallpaperWindow(void) {
+	if (![UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) return nil;
+	UIWindow *found = nil;
+	for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
+		if (window.screen != [UIScreen mainScreen] || ![NSStringFromClass([window class]) containsString:@"Wallpaper"]) continue;
+		if (!found || window.windowLevel > found.windowLevel) found = window;
+	}
+	return found;
+}
+
+
+static CGContextRef AODSmallBitmap(UIImage *image, size_t width, size_t height) {
+	CGColorSpaceRef space = CGColorSpaceCreateWithName(kCGColorSpaceSRGB);
+	CGContextRef context = CGBitmapContextCreate(NULL, width, height, 8, 0, space, (CGBitmapInfo)kCGImageAlphaPremultipliedFirst | kCGBitmapByteOrder32Little);
+	CGColorSpaceRelease(space);
+	if (!context) return NULL;
+	CGContextSetInterpolationQuality(context, kCGInterpolationMedium);
+	CGContextDrawImage(context, CGRectMake(0.0, 0.0, width, height), image.CGImage);
+	return context;
+}
+
+
+static BOOL AODImageIsBlack(UIImage *image) {
+	CGContextRef context = AODSmallBitmap(image, 24, 48);
+	if (!context) return YES;
+	const uint8_t *pixels = CGBitmapContextGetData(context);
+	size_t stride = CGBitmapContextGetBytesPerRow(context);
+	BOOL black = YES;
+	for (size_t y = 0; y < 48 && black; y++) {
+		for (size_t x = 0; x < 24 && black; x++) {
+			const uint8_t *pixel = pixels + y * stride + x * 4;
+			black = pixel[0] < 10 && pixel[1] < 10 && pixel[2] < 10;
+		}
+	}
+	CGContextRelease(context);
+	return black;
+}
+
+
+
+static UIImage *AODBlurredImage(UIImage *image) {
+	size_t width = (size_t)lround(image.size.width / 2.0), height = (size_t)lround(image.size.height / 2.0);
+	CGContextRef context = width > 0 && height > 0 ? AODSmallBitmap(image, width, height) : NULL;
+	if (!context) return nil;
+	vImage_Buffer source = { CGBitmapContextGetData(context), height, width, CGBitmapContextGetBytesPerRow(context) };
+	vImage_Buffer target = { malloc(source.rowBytes * height), height, width, source.rowBytes };
+	UIImage *result = nil;
+	if (target.data) {
+		uint32_t kernel = (uint32_t)(width / 9) | 1;  
+		vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&target, &source, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		memcpy(source.data, target.data, source.rowBytes * height);
+		CGImageRef blurred = CGBitmapContextCreateImage(context);
+		if (blurred) result = [UIImage imageWithCGImage:blurred];
+		CGImageRelease(blurred);
+	}
+	free(target.data);
+	CGContextRelease(context);
+	return result;
+}
+
+static UIImage *AODWallpaperImage(BOOL blurred) {
+	UIWindow *window = AODWallpaperWindow();
+	if (!window) {
+		AODLog(@"hình nền: không thấy cửa sổ hình nền");
+		return nil;
+	}
+	CFTimeInterval start = CACurrentMediaTime();
+	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
+	format.opaque = YES;
+	format.scale = blurred ? 1.0 : [UIScreen mainScreen].scale;
+	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
+	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:window.bounds.size format:format];
+	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
+		[window drawViewHierarchyInRect:window.bounds afterScreenUpdates:NO];
+	}];
+	BOOL black = AODImageIsBlack(image);
+	if (!black && blurred) image = AODBlurredImage(image);
+	AODLog(@"hình nền: %@ từ %@ trong %.0f ms", black ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", [window class], (CACurrentMediaTime() - start) * 1000.0);
+	return black ? nil : image;
+}
+
+
+
+@interface AODPaperView : UIView
++ (instancetype)paperWithFrame:(CGRect)frame;
+@property (nonatomic, readonly) BOOL stays;  
+- (void)sinkWithin:(CFTimeInterval)duration;
+- (void)riseWithin:(CFTimeInterval)duration;
+- (void)moveBy:(CGPoint)offset;
+@end
+
+static const CGFloat kPaperMargin = 24.0;  
+
+@implementation AODPaperView {
+	UIImageView *_back, *_front;
+	UIView *_shade;
+}
+
++ (instancetype)paperWithFrame:(CGRect)frame {
+	if (!P.wallpaperBlur && !P.wallpaperSink) return nil;
+	UIImage *image = AODWallpaperImage(P.wallpaperBlur);
+	return image ? [[self alloc] initWithFrame:frame image:image] : nil;
+}
+
+- (instancetype)initWithFrame:(CGRect)frame image:(UIImage *)image {
+	if (!(self = [super initWithFrame:frame])) return nil;
+	_stays = P.wallpaperBlur;
+	self.userInteractionEnabled = NO;
+	self.clipsToBounds = YES;
+	if (!_stays) {
+		
+		_back = [[UIImageView alloc] initWithImage:image];
+		_back.frame = self.bounds;
+		[self addSubview:_back];
+	}
+	_front = [[UIImageView alloc] initWithImage:image];
+	_front.frame = _stays ? CGRectInset(self.bounds, -kPaperMargin, -kPaperMargin) : self.bounds;
+	[self addSubview:_front];
+	_shade = [[UIView alloc] initWithFrame:self.bounds];
+	_shade.backgroundColor = [UIColor blackColor];
+	_shade.alpha = _stays ? 1.0 - P.wallpaperLevel / 100.0 : 0.0;
+	[self addSubview:_shade];
+	return self;
+}
+
+- (void)sinkWithin:(CFTimeInterval)duration {
+	[UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
+		if (P.wallpaperSink) self->_front.transform = CGAffineTransformMakeScale(kClockZoom, kClockZoom);
+		if (!self->_stays) self->_shade.alpha = 1.0;
+	} completion:^(BOOL finished) {
+		if (!self->_stays) [self removeFromSuperview];  
+	}];
+}
+
+- (void)riseWithin:(CFTimeInterval)duration {
+	[UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
+		self->_front.transform = CGAffineTransformIdentity;
+	} completion:nil];
+}
+
+- (void)moveBy:(CGPoint)offset {
+	if (_stays) _front.center = CGPointMake(CGRectGetMidX(self.bounds) + offset.x, CGRectGetMidY(self.bounds) + offset.y);
 }
 
 @end
@@ -1129,6 +1480,7 @@ static int AODInstallMusicHook(void);
 - (void)prepareForSleep;
 - (void)checkWake;
 - (void)displayModeChanged;
+- (void)proximityChanged;
 - (void)preferencesChanged;
 - (void)sendReport;
 - (void)copyLog;
@@ -1146,9 +1498,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 @implementation AODManager {
 	AODWindow *_window;        
+	AODPaperView *_paper;      
 	AODFaceView *_face;        
 	AODStage *_stage;          
-	NSTimer *_clockTimer, *_sensorTimer, *_stopTimer, *_napTimer;
+	NSTimer *_clockTimer, *_stopTimer, *_napTimer;
+	NSTimer *_coverTimer;      
+	NSTimer *_faceDownTimer;   
 	NSUInteger _session;       
 	NSUInteger _attempts;
 	NSUInteger _relights;      
@@ -1156,6 +1511,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _pendingSince;     
 	CFAbsoluteTime _turningOffSince;  
 	BOOL _touchedPanel;        
+	BOOL _restUntilWake;       
 	BOOL _seamless;            
 	BOOL _sinkPending;         
 	BOOL _nativeAOD;           
@@ -1165,10 +1521,16 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	CFAbsoluteTime _lockedAt;  
 	int _blankToken, _lockToken;
 
+	AODMeter _began;           
+	BOOL _charged;             
+	CFAbsoluteTime _steadySince;  
+	BOOL _saverOn;             
+	BOOL _saverSeen;           
+	BOOL _saverTried;          
+
 	CMMotionManager *_motion;
 	SBPocketStateMonitor *_pocketMonitor;
 	SBProximitySensorManager *_proximity;
-	NSUInteger _coveredSamples;
 }
 
 + (instancetype)shared {
@@ -1233,8 +1595,16 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryLevelDidChangeNotification object:nil];
 	[center addObserver:self selector:@selector(batteryChanged) name:UIDeviceBatteryStateDidChangeNotification object:nil];
+	BOOL lowPower = AODLowPowerIsOn();  
+	[center addObserver:self selector:@selector(lowPowerChanged) name:NSProcessInfoPowerStateDidChangeNotification object:nil];
+	if (AODPreference(@"saverOn", 0, 0, 1) > 0) {
+		
+		_saverOn = _saverSeen = YES;
+		if (lowPower) [self endSaver];
+		else [self forgetSaver];
+	}
 
-	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/2", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
+	AODLog(@"khởi động: backlight=%d quan sát=%d tấm nền=%d hook=%@ widget=%d nhạc=%d/3", backlight != nil, observing, AODPanelAvailable(), hooks, widgets, music);
 }
 
 #pragma mark iOS báo màn hình bật/tắt
@@ -1290,7 +1660,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 
 - (void)checkWake {
-	if (_state == AODStateIdle && !_touchedPanel) return;
+	if (_state == AODStateIdle && !_touchedPanel && !_restUntilWake) return;
 	[self after:0.1 run:^{
 		if (AODScreenIsOn()) [self screenTurnedOn];
 	}];
@@ -1316,6 +1686,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!AODPanelAvailable()) return @"không điều khiển được tấm nền";
 	if (AODCallIsActive()) return @"đang có cuộc gọi";
 	if (AODBatteryIsTooLow()) return @"pin dưới 20%";
+	if (AODIsNight()) return @"đang trong giờ nghỉ đêm";
 	return nil;
 }
 
@@ -1335,6 +1706,8 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)screenWillTurnOff {
 	if (_state != AODStateIdle) return;
+	if (AODScreenIsOn()) _restUntilWake = NO;  
+	else if (_restUntilWake) return;
 	_session++;  
 	if ([self reasonToStayOff]) return;
 	if (Sys.objectNear && Sys.objectNear()) return;  
@@ -1363,7 +1736,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		
 		gPanelFade = 0.4f;
 		[self keepPanelLit];
-		[self showBlackWindowWithFade:gSinkTime];
+		AODPaperView *paper = P.style == AODStyleApple && fromLockScreen ? [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds] : nil;
+		
+		[self showBlackWindowWithFade:paper && !paper.stays ? gSinkTime * 0.4 : gSinkTime];
+		[self layPaper:paper];
+		[paper sinkWithin:gSinkTime];
 		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:gSinkTime];
 		
 		for (NSNumber *delay in @[@0.02, @0.06, @0.12, @0.2]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
@@ -1382,12 +1759,31 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!_sinkPending) return;
 	_sinkPending = NO;
 	if (_state != AODStatePending && _state != AODStateShowing) return;
+	AODPaperView *paper = _stage.raised ? [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds] : nil;
 	[self keepPanelLit];
 	gPanelFade = kClockTime;
 	AODReclaimPanel(gPanelFade);
 	[_stage stepBackWithin:kClockTime];
 	AODWindow *window = _window;
-	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
+	[UIView animateWithDuration:kFrontTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
+	[self raisePaper:paper];
+}
+
+
+- (void)raisePaper:(AODPaperView *)paper {
+	if (!paper) return;
+	[self layPaper:paper];
+	paper.alpha = 0.0;
+	[UIView animateWithDuration:kFrontTime delay:0.0 options:UIViewAnimationOptionCurveEaseOut animations:^{ paper.alpha = 1.0; } completion:nil];
+	[paper sinkWithin:kClockTime];
+}
+
+- (void)layPaper:(AODPaperView *)paper {
+	[_paper removeFromSuperview];
+	_paper = paper;
+	UIView *root = _window.rootViewController.view;
+	if (paper) [root insertSubview:paper atIndex:0];
+	[paper moveBy:_stage.offset];
 }
 
 #pragma mark iOS đã tắt hoặc bật xong
@@ -1396,15 +1792,19 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	if (_state == AODStateShowing) {
 		
+		[self keepProximityAwake];
 		[self lightPanelWithFade:kClockTime];
 		[self after:1.2 run:^{ [self verifyPanel]; }];
 	} else if (_state == AODStatePending && gKeepPanelLit) {
 		
 		[self lightPanelWithFade:0.2f];
-	} else if (_state == AODStateIdle) {
+	} else if (_state == AODStateIdle && !_restUntilWake) {
 		NSString *reason = [self reasonToStayOff];
 		if (reason) {
 			AODLog(@"không hiện AOD: %@", reason);
+			
+			
+			_restUntilWake = YES;
 			if (Sys.setBlanked && !_nativeAOD && !AODScreenIsOn()) Sys.setBlanked(true);  
 			return;
 		}
@@ -1426,6 +1826,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	gQuickSleep = NO;
 	_turningOffSince = 0;
 	_nativeAOD = NO;
+	_restUntilWake = NO;
 	if (_state != AODStateIdle) [self removeOverlay];
 	if (!_touchedPanel) return;
 	_touchedPanel = NO;
@@ -1494,7 +1895,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	_relights = 0;
 	if (!_window) [self showBlackWindowWithFade:0.0];
-	if (!_stage.raised) [self showFaceAnimated:panelIsLit];
+	if (!_stage.raised) {
+		[self showFaceAnimated:panelIsLit];
+		[_stage restWidgets];  
+	}
 	[self refreshContent];
 	_lastShift = CFAbsoluteTimeGetCurrent();
 	if (P.pixelShift) [self shiftContent];
@@ -1504,6 +1908,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", CFAbsoluteTimeGetCurrent() - _pendingSince);
 		[self sink];
 	} else {
+		if (!_paper && _stage.raised && P.wallpaperBlur) {
+			
+			AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
+			[self raisePaper:paper];
+		}
 		[_stage stepBackWithin:gSinkTime];
 		[self keepPanelLit];
 		if (panelIsLit) AODReclaimPanel(0.3f);
@@ -1515,6 +1924,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		[self->_stage hold];
 		[self->_stage recordLayout];
 		[self verifyPanel];
+		[self checkCover];  
 	}];
 
 	[self scheduleClock];
@@ -1522,6 +1932,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (P.duration > 0) {
 		_stopTimer = [NSTimer scheduledTimerWithTimeInterval:P.duration target:self selector:@selector(durationElapsed) userInfo:nil repeats:NO];
 	}
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	_saverTried = NO;
+	_charged = AODIsCharging();
+	_began = AODReadMeter();
+	_began.charge = AODBatteryCharge();
 	AODLog(@"hiện AOD: %@, %@, hệ số sáng %.3f, thời lượng %lds", _stage.raised ? @"màn hình khóa thật" : @"đồng hồ tối giản",
 		panelIsLit ? @"liền mạch" : @"bật lại sau khi tắt", gPanelFactor, (long)P.duration);
 }
@@ -1558,6 +1973,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)showFaceAnimated:(BOOL)animated {
 	if (P.style == AODStyleApple) AODLog(@"chưa lấy được màn hình khóa thật, dùng đồng hồ tối giản");
+	[self layPaper:nil];
 	UIView *root = _window.rootViewController.view;
 	AODFaceView *face = [[AODFaceView alloc] initWithFrame:[UIScreen mainScreen].bounds];
 	face.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
@@ -1578,6 +1994,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)shiftContent {
 	[_face shift];
 	[_stage shift];
+	[_paper moveBy:_stage.offset];
 }
 
 
@@ -1588,11 +2005,16 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	_session++;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:2.0];  
 	AODWindow *window = _window;
+	AODPaperView *paper = _paper;
 	_window = nil;
+	_paper = nil;
 	_face = nil;
 	_sinkPending = NO;
 	if (visible) {
+		[paper riseWithin:kReturnTime];
 		[UIView animateWithDuration:0.2 animations:^{
 			window.alpha = 0.0;
 		} completion:^(BOOL finished) {
@@ -1612,14 +2034,18 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if ([self systemIsOn]) return [self screenTurnedOn];
 	if (_state == AODStatePending && !gKeepPanelLit) return [self cancelPending:reason];
 	AODLog(@"tắt AOD: %@", reason);
+	if (_state != AODStatePending) _restUntilWake = YES;  
 	_state = AODStateClosing;
 	[self stopTimers];
 	[self stopSensors];
+	[self endSaver];
+	[self reportSessionAfter:0.0];  
 	[self holdPower];  
 	[self darkenPanelThen:^{
 		self->_state = AODStateIdle;
 		self->_window.hidden = YES;
 		self->_window = nil;
+		self->_paper = nil;
 		self->_face = nil;
 		self->_sinkPending = NO;
 		[self->_stage lowerSilently];
@@ -1695,24 +2121,31 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 #pragma mark Đồng hồ và chống lưu ảnh
 
 
+
+- (CFTimeInterval)clockStep {
+	return P.pixelShift && P.shiftInterval < 60 ? P.shiftInterval : 60.0;
+}
+
 - (void)scheduleClock {
-	CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
-	CFAbsoluteTime next = (floor(now / 60.0) + 1.0) * 60.0;
-	if (P.pixelShift) next = MIN(next, MAX(now + 1.0, _lastShift + P.shiftInterval));
+	CFAbsoluteTime now = CFAbsoluteTimeGetCurrent(), minute = floor(now / 60.0) * 60.0;
+	CFTimeInterval step = [self clockStep];
+	CFAbsoluteTime next = MIN(minute + 60.0, minute + (floor((now - minute) / step) + 1.0) * step);
 	NSDate *fire = [NSDate dateWithTimeIntervalSinceReferenceDate:next + 0.05];
 	[_clockTimer invalidate];
 	_clockTimer = [[NSTimer alloc] initWithFireDate:fire interval:0 target:self selector:@selector(clockTick) userInfo:nil repeats:NO];
-	_clockTimer.tolerance = 0.2;
+	_clockTimer.tolerance = 0.5;  
 	[[NSRunLoop mainRunLoop] addTimer:_clockTimer forMode:NSRunLoopCommonModes];
 }
 
 - (void)clockTick {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
 	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	if (_state == AODStateShowing) {
+		[self startSaver];
 		[self refreshContent];
 		CFAbsoluteTime now = CFAbsoluteTimeGetCurrent();
-		if (P.pixelShift && now - _lastShift >= P.shiftInterval - 0.5) {
+		if (P.pixelShift && now - _lastShift >= P.shiftInterval - [self clockStep] / 2.0) {  
 			_lastShift = now;
 			[self shiftContent];
 		}
@@ -1723,18 +2156,105 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		}
 	}
 	[self scheduleClock];
+	[self keepProximityAwake];
+	[self checkCover];  
 }
 
 - (void)batteryChanged {
 	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if (AODBatteryIsTooLow()) [self stop:@"pin dưới 20%"];
-	else [_face refresh];
+	if (AODBatteryIsTooLow()) return [self stop:@"pin dưới 20%"];
+	[_face refresh];
+	if (!AODIsCharging()) return;
+	_charged = YES;
+	_steadySince = CFAbsoluteTimeGetCurrent();
+	if (!_saverOn) return;
+	_saverTried = NO;  
+	[self endSaver];
+}
+
+#pragma mark Tiết kiệm pin
+
+
+- (void)startSaver {
+	if (_saverOn) {
+		_saverSeen = AODLowPowerIsOn();
+		if (_saverSeen) return;
+		AODLog(@"iOS không giữ Chế độ nguồn điện thấp: thôi");
+		return [self forgetSaver];
+	}
+	if (!P.saver || _saverTried || AODIsCharging() || !objc_getClass("_PMLowPowerMode")) return;
+	if (CFAbsoluteTimeGetCurrent() - _steadySince < 60.0) return;
+	_saverTried = YES;
+	if (AODLowPowerIsOn()) return;  
+	_saverOn = YES;
+	_saverSeen = NO;
+	AODLog(@"bật Chế độ nguồn điện thấp");
+	AODSetLowPower(YES);
+}
+
+
+- (void)endSaver {
+	[self endSaverTrying:5];
+}
+
+- (void)endSaverTrying:(NSInteger)tries {
+	if (!_saverOn) return;
+	AODSetLowPower(NO);
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)NSEC_PER_SEC), dispatch_get_main_queue(), ^{
+		if (!self->_saverOn) return;
+		if (!AODLowPowerIsOn()) return [self forgetSaver];
+		AODLog(@"iOS chưa tắt Chế độ nguồn điện thấp: %@", tries > 1 ? @"nhắc lại" : @"để lần sau");
+		if (tries > 1) [self endSaverTrying:tries - 1];
+	});
+}
+
+
+- (void)forgetSaver {
+	_saverOn = NO;
+	dispatch_async(AODSaverQueue(), ^{ AODStorePreference(@"saverOn", nil); });
+}
+
+
+- (void)lowPowerChanged {
+	[self onMain:^{
+		if (!self->_saverOn) return;
+		if (AODLowPowerIsOn()) {
+			self->_saverSeen = YES;
+		} else if (self->_saverSeen) {
+			AODLog(@"Chế độ nguồn điện thấp đã tắt");
+			[self forgetSaver];
+		}
+	}];
+}
+
+
+- (void)reportSessionAfter:(NSTimeInterval)delay {
+	if (_began.time <= 0) return;
+	AODMeter began = _began, ended = AODReadMeter();
+	BOOL charged = _charged;
+	_began.time = 0;
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delay * NSEC_PER_SEC)), dispatch_get_global_queue(QOS_CLASS_UTILITY, 0), ^{
+		double seconds = ended.time - began.time, charge = AODBatteryCharge();
+		double used = began.charge > 0.0 && charge > 0.0 ? began.charge - charge : -1.0;
+		NSString *duration = AODDurationText(seconds);
+		AODLog(@"phiên AOD: %@%@, pin %.0f%% -> %.0f%%, hao %@, SpringBoard dùng %.1f giây CPU và thức %llu lần", duration, charged ? @" (có sạc)" : @"",
+			began.percent * 100.0f, ended.percent * 100.0f, used >= 0.0 ? [NSString stringWithFormat:@"%.0f mAh", used] : @"không rõ mAh",
+			ended.cpu - began.cpu, (unsigned long long)(ended.wakeups - began.wakeups));
+
+		
+		if (seconds < 600.0 || charged || began.percent < 0.0f || ended.percent < 0.0f) return;
+		long percent = lroundf((began.percent - ended.percent) * 100.0f);
+		NSString *summary = [NSString stringWithFormat:@"%@, hao %@ pin", duration, percent > 0 ? [NSString stringWithFormat:@"%ld%%", percent] : @"chưa tới 1%"];
+		
+		if (used >= 10.0) summary = [summary stringByAppendingFormat:@" (%.0f mAh mỗi giờ)", used * 3600.0 / seconds];
+		AODStorePreference(@"lastSession", summary);
+	});
 }
 
 #pragma mark Túi quần / úp mặt
 
+
 - (void)startSensors {
-	_coveredSamples = 0;
 	if (!P.pocketMode) return;
 
 	
@@ -1749,24 +2269,26 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		}
 	}
 
-	
-	if (!_pocketMonitor) [self startProximity];
+	if (!_pocketMonitor) {
+		
+		[self startProximity];
 
-	
-	_motion = [CMMotionManager new];
-	if (_motion.accelerometerAvailable) {
-		_motion.accelerometerUpdateInterval = 1.0;
-		[_motion startAccelerometerUpdates];
+		
+		_motion = [CMMotionManager new];
+		if (_motion.accelerometerAvailable) {
+			_motion.accelerometerUpdateInterval = 4.0;
+			[_motion startAccelerometerUpdates];
+			_faceDownTimer = [NSTimer scheduledTimerWithTimeInterval:4.0 target:self selector:@selector(checkCover) userInfo:nil repeats:YES];
+			_faceDownTimer.tolerance = 1.5;
+		}
 	}
-
-	_sensorTimer = [NSTimer scheduledTimerWithTimeInterval:1.0 target:self selector:@selector(sensorTick) userInfo:nil repeats:YES];
-	_sensorTimer.tolerance = 0.2;
 	AODLog(@"Pocket Mode: iOS=%d tiệm cận=%d gia tốc=%d", _pocketMonitor != nil, _proximity != nil, _motion.accelerometerActive);
 }
 
 - (void)stopSensors {
-	[_sensorTimer invalidate];
-	_sensorTimer = nil;
+	[_coverTimer invalidate];
+	[_faceDownTimer invalidate];
+	_coverTimer = _faceDownTimer = nil;
 	[_motion stopAccelerometerUpdates];
 	_motion = nil;
 	[_pocketMonitor removeObserver:self];
@@ -1777,31 +2299,48 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)pocketStateMonitor:(id)monitor pocketStateDidChangeFrom:(long long)oldState to:(long long)newState {
 	dispatch_async(dispatch_get_main_queue(), ^{
 		AODLog(@"trạng thái túi: %lld -> %lld", oldState, newState);
-		[self sensorTick];
+		[self checkCover];
 	});
 }
 
-- (void)sensorTick {
-	if (_state != AODStateShowing && _state != AODStateCovered) return;
-	if ([self systemIsOn]) return [self screenTurnedOn];
+- (void)proximityChanged {
+	dispatch_async(dispatch_get_main_queue(), ^{
+		[self checkCover];
+	});
+}
 
-	BOOL pocket = NO, near = NO, faceDown = NO;
+
+- (NSString *)currentCover {
 	if (_pocketMonitor) {
 		long long state = [_pocketMonitor pocketState];
-		pocket = Sys.pocketStateIsObscured ? Sys.pocketStateIsObscured(state) : (state >= 1 && state <= 3);
+		BOOL covered = Sys.pocketStateIsObscured ? Sys.pocketStateIsObscured(state) : (state >= 1 && state <= 3);
+		return covered ? [NSString stringWithFormat:@"túi=%lld", state] : nil;
 	}
-	if (_proximity) near = [_proximity isObjectInProximity] || (Sys.objectNear && Sys.objectNear());
-	CMAccelerometerData *data = _motion.accelerometerData;
-	if (data) faceDown = data.acceleration.z > 0.80;
+	if (_proximity && ([_proximity isObjectInProximity] || (Sys.objectNear && Sys.objectNear()))) return @"tiệm cận";
+	return _motion.accelerometerData.acceleration.z > 0.80 ? @"úp mặt" : nil;
+}
 
-	
-	if (!(pocket || near || faceDown)) {
-		_coveredSamples = 0;
+
+- (void)checkCover {
+	if (_state != AODStateShowing && _state != AODStateCovered) return;
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	if (![self currentCover]) {
+		[_coverTimer invalidate];
+		_coverTimer = nil;
 		if (_state == AODStateCovered) [self uncover];
-	} else if (++_coveredSamples >= 2 && _state == AODStateShowing) {
-		AODLog(@"bị che: túi=%d tiệm cận=%d úp mặt=%d", pocket, near, faceDown);
-		[self cover];
+	} else if (_state == AODStateShowing && !_coverTimer) {
+		_coverTimer = [NSTimer scheduledTimerWithTimeInterval:1.0 target:self selector:@selector(coverHeld) userInfo:nil repeats:NO];
+		_coverTimer.tolerance = 0.2;
 	}
+}
+
+- (void)coverHeld {
+	_coverTimer = nil;
+	NSString *what = [self currentCover];
+	if (_state != AODStateShowing || !what) return;
+	if ([self systemIsOn]) return [self screenTurnedOn];
+	AODLog(@"bị che: %@", what);
+	[self cover];
 }
 
 - (void)cover {
@@ -1814,9 +2353,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 }
 
 - (void)uncover {
+	if (AODIsNight()) return [self stop:@"tới giờ nghỉ đêm"];
 	_state = AODStateShowing;
 	_session++;
 	_relights = 0;
+	_steadySince = CFAbsoluteTimeGetCurrent();
 	[_napTimer invalidate];
 	_napTimer = nil;
 	[self holdPower];
@@ -1837,7 +2378,12 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (![manager respondsToSelector:@selector(client:wantsProximityDetectionEnabled:)] || ![manager respondsToSelector:@selector(isObjectInProximity)]) return;
 	_proximity = manager;
 	[manager client:self wantsProximityDetectionEnabled:YES];
-	[self setProximitySuspended:NO];
+	[self keepProximityAwake];
+}
+
+
+- (void)keepProximityAwake {
+	if (_proximity) [self setProximitySuspended:NO];
 }
 
 - (void)stopProximity {
@@ -1887,18 +2433,20 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)preferencesChanged {
 	AODLoadPreferences();
 	if (!P.enabled) [self stop:@"đã tắt trong Cài đặt"];
+	if (!P.saver) [self endSaver];
 }
 
 - (NSString *)report {
 	struct utsname machine = {0};
 	uname(&machine);
-	NSMutableString *report = [NSMutableString stringWithFormat:@"AOD X " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
+	NSMutableString *report = [NSMutableString stringWithFormat:@"Always On Screen " AOD_VERSION " " AOD_FLAVOR " - %s - iOS %@ - trạng thái %ld\n",
 		machine.machine, [UIDevice currentDevice].systemVersion, (long)_state];
-	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d\n",
+	[report appendFormat:@"API: blank=%d unblank=%d hệ số=%d/%d đọc=%d sáng=%d trạng thái=%d túi=%d tiệm cận=%d AOD gốc=%d nguồn thấp=%d\n",
 		Sys.setBlanked != NULL, Sys.willUnblank != NULL, Sys.setFactor != NULL, Sys.setFactorSilently != NULL, Sys.getFactor != NULL,
-		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported()];
-	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d\n\n",
-		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode];
+		Sys.getBrightness != NULL, Sys.stateIsActive != NULL, Sys.pocketStateIsObscured != NULL, gProximityGuardInstalled, AODNativeIsSupported(), objc_getClass("_PMLowPowerMode") != Nil];
+	[report appendFormat:@"Cài đặt: bật=%d kiểu=%ld thông báo=%d sáng=%.0f%% thời lượng=%ld pin yếu=%d dịch=%d/%.0fpx/%lds túi=%d nguồn thấp=%d nghỉ đêm=%d/%ld-%ld giờ\n\n",
+		P.enabled, (long)P.style, P.notifications, P.brightness, (long)P.duration, P.lowBatteryOff, P.pixelShift, P.shiftRange, (long)P.shiftInterval, P.pocketMode,
+		P.saver, P.nightOff, (long)P.nightFrom, (long)P.nightTo];
 	[report appendString:AODLogText()];
 	[report appendFormat:@"\n\nMàn hình khóa lúc hiện AOD gần nhất:\n%@", [_stage layoutDescription]];
 	return report;
@@ -1977,7 +2525,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBBacklightController; @class CSComplicationContainerViewController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; 
+@class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SBBacklightController; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SpringBoard; 
 
 
 
@@ -2046,6 +2594,14 @@ static void _logos_method$MusicDim$MRUNowPlayingViewController$setDimmed$(_LOGOS
 
 
 
+static Class _logos_superclass$Activities$CSActivityItemViewController; static void (*_logos_orig$Activities$CSActivityItemViewController$setScreenOn$)(_LOGOS_SELF_TYPE_NORMAL CSActivityItemViewController* _LOGOS_SELF_CONST, SEL, BOOL);
+
+static void _logos_method$Activities$CSActivityItemViewController$setScreenOn$(_LOGOS_SELF_TYPE_NORMAL CSActivityItemViewController* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, BOOL on) {
+	_logos_orig$Activities$CSActivityItemViewController$setScreenOn$(self, _cmd, AODActivityShouldStayOn(self, on));
+}
+
+
+
 
 static int AODInstallMusicHook(void) {
 	Class player = objc_getClass("MRUNowPlayingViewController");
@@ -2056,6 +2612,11 @@ static int AODInstallMusicHook(void) {
 	}
 	if (player && class_getInstanceMethod(player, @selector(setDimmed:))) {
 		{Class _logos_class$MusicDim$MRUNowPlayingViewController = objc_getClass("MRUNowPlayingViewController"); _logos_superclass$MusicDim$MRUNowPlayingViewController = class_getSuperclass(_logos_class$MusicDim$MRUNowPlayingViewController); { _logos_register_hook(_logos_class$MusicDim$MRUNowPlayingViewController, @selector(setDimmed:), (IMP)&_logos_method$MusicDim$MRUNowPlayingViewController$setDimmed$, (IMP *)&_logos_orig$MusicDim$MRUNowPlayingViewController$setDimmed$);}}
+		count++;
+	}
+	Class activity = objc_getClass("CSActivityItemViewController");
+	if (activity && class_getInstanceMethod(activity, @selector(setScreenOn:))) {
+		{Class _logos_class$Activities$CSActivityItemViewController = objc_getClass("CSActivityItemViewController"); _logos_superclass$Activities$CSActivityItemViewController = class_getSuperclass(_logos_class$Activities$CSActivityItemViewController); { _logos_register_hook(_logos_class$Activities$CSActivityItemViewController, @selector(setScreenOn:), (IMP)&_logos_method$Activities$CSActivityItemViewController$setScreenOn$, (IMP *)&_logos_orig$Activities$CSActivityItemViewController$setScreenOn$);}}
 		count++;
 	}
 	return count;
@@ -2131,7 +2692,7 @@ static Class _logos_superclass$ProximityGuard$SBDefaultProximityBacklightPolicy;
 
 
 static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proximitySensorManager$objectWithinProximityDidChange$(_LOGOS_SELF_TYPE_NORMAL SBDefaultProximityBacklightPolicy* _LOGOS_SELF_CONST __unused self, SEL __unused _cmd, id manager, BOOL near) {
-	if ([AODManager shared].ownsProximity) return;
+	if ([AODManager shared].ownsProximity) return [[AODManager shared] proximityChanged];
 	_logos_orig$ProximityGuard$SBDefaultProximityBacklightPolicy$proximitySensorManager$objectWithinProximityDidChange$(self, _cmd, manager, near);
 }
 
@@ -2139,7 +2700,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_2c499b01(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_1178011a(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

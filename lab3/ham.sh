@@ -6,7 +6,7 @@ printf '%s' '{"aps":{"alert":{"title":"Thử thông báo","body":"Dòng này đ�
 dich() { # biên dịch mọi bản tweak và app nhạc
   local f n app=/tmp/Nhac.app
   for f in lab3/Tweak*Sim.m; do n=$(basename "$f" .m)
-    ( clang -target "$A" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -DAOD_VERSION="\"$n $(cat lab3/phienban 2>/dev/null)\"" -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics -framework CoreMotion \
+    ( clang -target "$A" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -DAOD_VERSION="\"$n $(cat lab3/phienban 2>/dev/null)\"" -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics -framework CoreMotion -framework Accelerate \
         "$f" lab3/support.m lab3/BackBoardServices.tbd -o "$LIB/$n.dylib" && codesign -f -s - "$LIB/$n.dylib" && echo "đã biên dịch $n" ) & done; wait
   rm -rf "$app"; mkdir -p "$app"; cp lab3/nhac/Info.plist "$app/"
   clang -target "$A" -isysroot "$SDK" -fobjc-arc -Wno-everything -framework UIKit -framework Foundation -framework AVFoundation -framework MediaPlayer -framework CoreGraphics lab3/nhac/main.m -o "$app/Nhac" && codesign -f -s - "$app" && echo "đã biên dịch app nhạc"; }

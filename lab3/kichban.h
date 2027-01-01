@@ -177,5 +177,25 @@ static void kbNhacMoi(void) {
 	if (getenv("AODX_SO_TAT")) { caiDat(@{@"enabled": @0}); khoa(NO); cho(8); choDenGiay(8); doDien(@"khóa máy, tweak tắt + đang phát nhạc", 60); xemHoatDong(@"khóa máy, tweak tắt"); moMay(); caiDat(@{@"enabled": @1}); }
 	nho(@"dungnhac", 20); report(@"nhatky-nhacmoi.txt"); }
 
+
+#pragma mark - 2.5.0: hình nền trong AOD
+static UIWindow *cuaSoNen(void) { UIWindow *r = nil; for (UIWindow *w in allWindows()) if ([NSStringFromClass([w class]) containsString:@"Wallpaper"] && (!r || w.windowLevel > r.windowLevel)) r = w; return r; }
+static void luuAnh(UIImage *i, NSString *n) { [UIImageJPEGRepresentation(i, 0.8) writeToFile:[dir stringByAppendingPathComponent:[n stringByAppendingString:@".jpg"]] atomically:YES]; }
+static void chupNen(NSString *n) { chinh(^{ UIWindow *w = cuaSoNen(); if (!w) { L(@"(không có cửa sổ hình nền lúc %@)", n); return; } double t = now(); UIGraphicsImageRendererFormat *f = [UIGraphicsImageRendererFormat preferredFormat]; f.scale = 1; __block BOOL ok = NO;
+	UIImage *i = [[[UIGraphicsImageRenderer alloc] initWithSize:w.bounds.size format:f] imageWithActions:^(UIGraphicsImageRendererContext *c) { ok = [w drawViewHierarchyInRect:w.bounds afterScreenUpdates:NO]; }]; L(@"chụp riêng cửa sổ hình nền %@ mức %.0f: %d, %.0f ms (%@)", [w class], w.windowLevel, ok, (now() - t) * 1000, n); luuAnh(i, [@"nen-" stringByAppendingString:n]); }); }
+static void theoTamNen(NSString *n, double giay) { double b = now(); dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INTERACTIVE, 0), ^{ NSMutableString *s = [NSMutableString string]; float cu = -1; while (now() - b < giay) { float f = tamNenNgat ? 0 : realGet(); if (fabsf(f - cu) > 0.004f) { [s appendFormat:@" %.0f:%.2f", (now() - b) * 1000, f]; cu = f; } usleep(7000); } L(@"TẤM NỀN %@ (ms:hệ số)%@", n, s); }); }
+static void kbNen(void) {
+	BOOL moi = [(objc_getClass("AODPaperView") ? @"1" : @"0") boolValue]; L(@"bản có phần hình nền: %d", moi);
+	moMay(); chinh(^{ UIWindow *w = cuaSoNen(); int left = 60; L(@"cây cửa sổ hình nền:"); if (w) tree(w, 0, &left); windows(@"Màn hình chính"); }); chupNen(@"0-home");
+	NSArray *ca = moi ? @[@[@0, @0], @[@1, @0], @[@0, @1], @[@1, @1]] : @[@[@0, @0]];
+	for (NSArray *c in ca) { NSString *t = [NSString stringWithFormat:@"mo%@-chim%@", c[0], c[1]]; L(@"################ %@", t); caiDat(cung(@{@"wallpaperBlur": c[0], @"wallpaperSink": c[1], @"wallpaperLevel": @30})); cho(1);
+		for (int l = 0; l < 2; l++) { theoTamNen([t stringByAppendingString:@" khóa từ Home"], 2); chinh(^{ press([NSString stringWithFormat:@"%@-%d-home", t, l]); }); cho(4); chinh(^{ shot([NSString stringWithFormat:@"%@-%d-aod-tu-home", t, l]); }); if (!l) chupNen([t stringByAppendingString:@"-aod"]);
+			chinh(^{ press([NSString stringWithFormat:@"%@-%d-mo", t, l]); }); cho(4); if (!l) chupNen([t stringByAppendingString:@"-khoa"]);
+			theoTamNen([t stringByAppendingString:@" tắt từ màn hình khóa"], 2); chinh(^{ press([NSString stringWithFormat:@"%@-%d-khoa", t, l]); }); cho(4); chinh(^{ shot([NSString stringWithFormat:@"%@-%d-aod-tu-khoa", t, l]); });
+			chinh(^{ press([NSString stringWithFormat:@"%@-%d-mo2", t, l]); }); cho(3); moMay(); } }
+	report(@"nhatky-nen.txt");
+	if (moi) { chupLoat = NO; for (int i = 0; i < 4; i++) { khoa(YES); cho(1.6); chinh(^{ nutNguon(); }); cho(1.6); } double r = ramMB(); for (int i = 0; i < 20; i++) { khoa(YES); cho(1.6); chinh(^{ nutNguon(); }); cho(1.6); } cho(3); L(@"KT|%@|RAM sau 20 lần khóa mở có hình nền: %.1f -> %.1f MB", ramMB() - r < 25 ? @"đạt" : @"HỎNG", r, ramMB());
+		moMay(); khoa(YES); cho(70); chinh(^{ shot(@"sau-70-giay"); }); moMay(); chinh(^{ int n = 0; for (UIWindow *w in allWindows()) if ([w isKindOfClass:objc_getClass("AODWindow")]) n++; L(@"KT|%@|mở máy xong còn %d cửa sổ của tweak", n ? @"HỎNG" : @"đạt", n); }); chupLoat = YES; }
+}
 static NSDictionary *kichBanThem(void) { BOOL sau = [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"respring"]]; if (sau) return @{@"tietkiem": ^{ }, @"respring": ^{ }, @"saurespring": ^{ kbSauRespring(); }};
-	return @{@"tui": ^{ kbTui(); }, @"tiemcan": ^{ kbTiemCan(); }, @"tietkiem": ^{ kbTietKiem(); }, @"respring": ^{ kbRespring(); }, @"saurespring": ^{ }, @"dem": ^{ kbDem(); }, @"phien": ^{ kbPhien(); }, @"nghi": ^{ kbNghi(); }, @"nhacdo": ^{ kbNhacDo(); }, @"nhacmoi": ^{ kbNhacMoi(); }, @"onhac": ^{ kbONhac(); }, @"onhac2": ^{ kbONhac2(); }, @"bao": ^{ kbBao(); }, @"ro": ^{ kbRo(); }}; }
+	return @{@"nen": ^{ kbNen(); }, @"tui": ^{ kbTui(); }, @"tiemcan": ^{ kbTiemCan(); }, @"tietkiem": ^{ kbTietKiem(); }, @"respring": ^{ kbRespring(); }, @"saurespring": ^{ }, @"dem": ^{ kbDem(); }, @"phien": ^{ kbPhien(); }, @"nghi": ^{ kbNghi(); }, @"nhacdo": ^{ kbNhacDo(); }, @"nhacmoi": ^{ kbNhacMoi(); }, @"onhac": ^{ kbONhac(); }, @"onhac2": ^{ kbONhac2(); }, @"bao": ^{ kbBao(); }, @"ro": ^{ kbRo(); }}; }
