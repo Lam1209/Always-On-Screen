@@ -1373,15 +1373,21 @@ static UIImage *AODBlurredImage(UIImage *image) {
 
 
 
-static UIView *AODFloatingWallpaper(UIView *view, NSInteger depth) {
-	if (view.hidden || view.alpha < 0.01) return nil;
-	if ([NSStringFromClass([view class]) hasPrefix:@"PBUIPosterFloating"]) return view;
+static UIView *AODFindView(UIView *view, NSString *name, BOOL visible, NSInteger depth) {
+	if (visible && (view.hidden || view.alpha < 0.01)) return nil;
+	if ([NSStringFromClass([view class]) isEqualToString:name]) return view;
 	if (depth <= 0) return nil;
 	for (UIView *subview in view.subviews) {
-		UIView *found = AODFloatingWallpaper(subview, depth - 1);
+		UIView *found = AODFindView(subview, name, visible, depth - 1);
 		if (found) return found;
 	}
 	return nil;
+}
+
+static UIView *AODFloatingWallpaper(UIWindow *wallpaper) {
+	UIWindow *cover = AODCoverSheet().viewIfLoaded.window;
+	if (!cover || cover == wallpaper || !AODFindView(cover, @"PBUIPosterFloatingLayerReplica", YES, 8)) return nil;
+	return AODFindView(wallpaper, @"PBUIPosterFloatingView", NO, 14);
 }
 
 static UIImage *AODWallpaperImage(BOOL blurred) {
@@ -1395,8 +1401,7 @@ static UIImage *AODWallpaperImage(BOOL blurred) {
 	format.opaque = YES;
 	format.scale = blurred ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);  
 	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
-	UIWindow *cover = AODCoverSheet().viewIfLoaded.window;
-	UIView *floating = AODDeviceIsLocked() && !cover.hidden ? AODFloatingWallpaper(cover, 8) : nil;
+	UIView *floating = AODFloatingWallpaper(window);
 	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:window.bounds.size format:format];
 	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
 		[window drawViewHierarchyInRect:window.bounds afterScreenUpdates:NO];
@@ -2543,7 +2548,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBBacklightPlatformProvider; @class SpringBoard; @class CSComplicationContainerViewController; @class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; 
+@class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class SBBacklightPlatformProvider; @class SpringBoard; @class CSActivityItemViewController; @class SBDefaultProximityBacklightPolicy; 
 
 
 
@@ -2718,7 +2723,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_5551b9f8(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_61543976(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
