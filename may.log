@@ -1,0 +1,178 @@
+Fri Jan  1 10:16:28 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Fri Jan  1 10:16:38 UTC 2027
+Deleting Archive
+Finished
+Fri Jan  1 10:20:06 UTC 2027
+remote: 
+remote: Create a pull request for 'ket-qua-iphonex-16-macos-15-intel-2' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-iphonex-16-macos-15-intel-2        
+remote: 
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:20:16
+=== lệnh 1 (2caeef16cc9540617f2edc222cb269e30a30b69c)
+Fri Jan  1 10:20:17 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== tạo iphonex-16 BF4DC562-6F7E-4A6B-BE4F-5EADC6BD5243
+Fri Jan  1 10:20:39 UTC 2027
+
+đã cài app nhạc
+Fri Jan  1 10:26:35 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:26:38
+=== xong lệnh 1
+Fri Jan  1 10:26:38 UTC 2027
+=== lệnh 2 (6bc37d693a4e67b579839660ea59e02c4dc25761)
+Fri Jan  1 10:26:46 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+=== 251a-mocham (mo AODX_GIALAP=tui,giatoc,pin AODX_DAIMO=3)
+Fri Jan  1 10:27:11 UTC 2027
+xong 251a-mocham sau 215 giây
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 10:31:09 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:31:13
+=== 251a-domo (domo AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 10:31:14 UTC 2027
+xong 251a-domo sau 197 giây
+Fri Jan  1 10:34:44 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:34:46
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:34:49
+=== xong lệnh 2
+Fri Jan  1 10:34:49 UTC 2027
+=== lệnh 3 (47ccd308ec0ed414015a904f8442ea94299eeec2)
+Fri Jan  1 10:35:41 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch app nhạc
+=== 251b-mocham (mo AODX_GIALAP=tui,giatoc,pin AODX_DAIMO=8 AODX_LOAT=8 AODX_CHICHIM=1)
+Fri Jan  1 10:35:52 UTC 2027
+xong 251b-mocham sau 173 giây
+Fri Jan  1 10:39:01 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:39:04
+có danh sách mới
+=== xong lệnh 3
+Fri Jan  1 10:39:04 UTC 2027
+=== lệnh 5 (58d3d0e6bb55335dad1c4a3d285f52b50697247e)
+Fri Jan  1 10:39:13 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== 251d-mocham (mo AODX_GIALAP=tui,giatoc,pin AODX_DAIMO=8 AODX_LOAT=8 AODX_CHICHIM=1)
+Fri Jan  1 10:39:26 UTC 2027
+xong 251d-mocham sau 153 giây
+Fri Jan  1 10:42:10 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:42:14
+=== 251d-domo (domo AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 10:42:14 UTC 2027
+xong 251d-domo sau 190 giây
+Fri Jan  1 10:45:34 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:45:37
+có danh sách mới
+=== xong lệnh 5
+Fri Jan  1 10:45:37 UTC 2027
+=== lệnh 6 (d02871109227150320d8c57bda66d24974c070ca)
+Fri Jan  1 10:45:46 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== 251e-lop (lop AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 10:46:00 UTC 2027
+xong 251e-lop sau 113 giây
+Fri Jan  1 10:48:03 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:48:06
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:48:10
+=== xong lệnh 6
+Fri Jan  1 10:48:10 UTC 2027
+=== lệnh 7 (ea6adbc8dae19b19e48bc4280c901203fc29559d)
+Fri Jan  1 10:49:45 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== 251f-mocham (mo AODX_GIALAP=tui,giatoc,pin AODX_DAIMO=8 AODX_LOAT=8 AODX_CHICHIM=1)
+Fri Jan  1 10:49:51 UTC 2027
+xong 251f-mocham sau 126 giây
+Fri Jan  1 10:52:24 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:52:29
+=== 251f-domo (domo AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 10:52:29 UTC 2027
+xong 251f-domo sau 186 giây
+Fri Jan  1 10:55:46 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:55:49
+có danh sách mới
+=== xong lệnh 7
+Fri Jan  1 10:55:50 UTC 2027
+=== lệnh 9 (88785da0570c76399118c4c04472cccebc2d2f26)
+Fri Jan  1 10:55:59 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== 251h-anh (anh AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 10:56:11 UTC 2027
+xong 251h-anh sau 106 giây
+Fri Jan  1 10:58:06 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:58:09
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 10:58:12
+=== xong lệnh 9
+Fri Jan  1 10:58:12 UTC 2027
+=== lệnh 10 (9e3e0d7a79fa0f3430b483a6d094c0ef58189c5c)
+Fri Jan  1 11:00:55 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch app nhạc
+=== 251i-mocham (mo AODX_GIALAP=tui,giatoc,pin AODX_DAIMO=8 AODX_LOAT=8 AODX_CHICHIM=1)
+Fri Jan  1 11:01:00 UTC 2027
+xong 251i-mocham sau 126 giây
+Fri Jan  1 11:03:26 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 11:03:30
+có danh sách mới
+=== xong lệnh 10
+Fri Jan  1 11:03:30 UTC 2027
+=== lệnh 11 (610c6980da099ac13cbcee3c59dc0621897ea150)
+Fri Jan  1 11:03:39 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+=== 251i-cuoi (cuoi AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 11:03:44 UTC 2027
+xong 251i-cuoi sau 267 giây
+Fri Jan  1 11:08:21 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 11:08:25
+có danh sách mới
+=== xong lệnh 11
+Fri Jan  1 11:08:26 UTC 2027
+=== lệnh 12 (85885780592018ea1a7ee392f1099fb6c42625f0)
+Fri Jan  1 11:08:34 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+=== 251k-cuoi (cuoi AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 11:08:42 UTC 2027
+xong 251k-cuoi sau 266 giây
+Fri Jan  1 11:13:18 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-2 11:13:23
+=== 251k-mo (mo AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 11:13:23 UTC 2027
+xong 251k-mo sau 157 giây
+Fri Jan  1 11:16:09 UTC 2027

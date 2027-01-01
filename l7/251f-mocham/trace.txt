@@ -1,0 +1,364 @@
+    0.024   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2027-01-01 10:49:56 +0000
+    2.051         TẤM NỀN NGẮT
+   10.885         TẤM NỀN nối
+   38.301 * ################ kịch bản mo
+   40.303   @@@@ mở khóa
+   40.304 * đã mở khóa sau 0.00 giây
+   43.305   @@@@ NÚT NGUỒN
+   43.320   nguồn: giữ máy thức
+   43.328 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.335         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=2975864931)
+   43.338 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.348 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.358 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.368 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.378 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.399 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.429 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.480 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.531 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.545 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.555 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.567 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.575 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.585 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.595 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.615 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.638 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.645 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.700 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.751 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   43.848 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   44.385         TẤM NỀN nối
+   44.386         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   44.400 * màn hình tắt sau 1.04 giây
+   44.466         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   44.467   IOKit: tìm IOPMPowerSource
+   44.467   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   45.702         TẤM NỀN nối
+   46.416   nguồn: thả
+   46.567         TẤM NỀN nối
+   47.449         TẤM NỀN nối
+   48.489 * IOKit: tìm IOPMPowerSource
+   48.489 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   51.832   @@@@ mở khóa
+   52.536 * đã mở khóa sau 0.29 giây
+   56.650 * hình nền thật tải xong sau 18 giây: 1
+   56.653 * ################ m-mo0-chim1
+   56.657 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 0;     wallpaperSink = 1; }
+   57.963   @@@@ NÚT NGUỒN
+   57.978   nguồn: giữ máy thức
+   58.155 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.157         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3229626378)
+   58.165 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.169 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.177 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.179 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.185 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.189 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.197 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.199 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.206 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.210 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.220 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.226 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.240 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.256 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.269 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.306 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.319 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.357 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.369 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.455 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.475 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   58.660         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   58.662   IOKit: tìm IOPMPowerSource
+   58.663   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   58.663 * AOD hiện sau 0.50 giây
+   59.041         TẤM NỀN nối
+   59.041         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   59.864         TẤM NỀN nối
+   60.243         TẤM NỀN nối
+   62.228   --- chụp m-mo0-chim1-aod (65 ms)
+   62.229   cửa sổ hình nền lúc AOD có 2 lớp: UIView(0,0 375x812) UIView(0,0 375x812)
+   62.229   == m-mo0-chim1-mo: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   62.230   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   62.230   @@@@ NÚT NGUỒN (m-mo0-chim1-mo)
+   62.268   nguồn: thả
+   62.485   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   62.533         TẤM NỀN nối
+   62.679   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050 tấm nền=1.000
+   63.273         TẤM NỀN nối
+   64.272 * IOKit: tìm IOPMPowerSource
+   64.272 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   70.237   MỞ m-mo0-chim1 mở, khóa từ Home
+        122 ms  đồng hồ 0.9700  nền thật 1.0000  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.12
+        302 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 0.74  tấm nền 0.12
+        424 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 0.00  tấm nền 0.12
+        462 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+        974 ms  đồng hồ 0.9707  nền thật 0.9707  phần nổi 0.9707  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1258 ms  đồng hồ 0.9713  nền thật 0.9713  phần nổi 0.9713  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1647 ms  đồng hồ 0.9725  nền thật 0.9725  phần nổi 0.9725  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1807 ms  đồng hồ 0.9731  nền thật 0.9731  phần nổi 0.9731  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1956 ms  đồng hồ 0.9738  nền thật 0.9738  phần nổi 0.9738  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2089 ms  đồng hồ 0.9744  nền thật 0.9744  phần nổi 0.9744  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2224 ms  đồng hồ 0.9751  nền thật 0.9751  phần nổi 0.9751  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2340 ms  đồng hồ 0.9757  nền thật 0.9757  phần nổi 0.9757  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2456 ms  đồng hồ 0.9763  nền thật 0.9763  phần nổi 0.9763  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2573 ms  đồng hồ 0.9770  nền thật 0.9770  phần nổi 0.9770  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2673 ms  đồng hồ 0.9776  nền thật 0.9776  phần nổi 0.9776  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2774 ms  đồng hồ 0.9783  nền thật 0.9783  phần nổi 0.9783  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2873 ms  đồng hồ 0.9789  nền thật 0.9789  phần nổi 0.9789  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2973 ms  đồng hồ 0.9796  nền thật 0.9796  phần nổi 0.9796  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3073 ms  đồng hồ 0.9802  nền thật 0.9802  phần nổi 0.9802  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3174 ms  đồng hồ 0.9809  nền thật 0.9809  phần nổi 0.9809  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3274 ms  đồng hồ 0.9817  nền thật 0.9817  phần nổi 0.9817  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3537 ms  đồng hồ 0.9836  nền thật 0.9836  phần nổi 0.9836  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3623 ms  đồng hồ 0.9842  nền thật 0.9842  phần nổi 0.9842  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3706 ms  đồng hồ 0.9848  nền thật 0.9848  phần nổi 0.9848  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3792 ms  đồng hồ 0.9855  nền thật 0.9855  phần nổi 0.9855  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3874 ms  đồng hồ 0.9861  nền thật 0.9861  phần nổi 0.9861  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3973 ms  đồng hồ 0.9868  nền thật 0.9868  phần nổi 0.9868  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4058 ms  đồng hồ 0.9874  nền thật 0.9874  phần nổi 0.9874  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4157 ms  đồng hồ 0.9881  nền thật 0.9881  phần nổi 0.9881  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4240 ms  đồng hồ 0.9887  nền thật 0.9887  phần nổi 0.9887  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4340 ms  đồng hồ 0.9894  nền thật 0.9894  phần nổi 0.9894  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4440 ms  đồng hồ 0.9901  nền thật 0.9901  phần nổi 0.9901  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4540 ms  đồng hồ 0.9908  nền thật 0.9908  phần nổi 0.9908  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4641 ms  đồng hồ 0.9914  nền thật 0.9914  phần nổi 0.9914  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4741 ms  đồng hồ 0.9921  nền thật 0.9921  phần nổi 0.9921  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4839 ms  đồng hồ 0.9927  nền thật 0.9927  phần nổi 0.9927  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4940 ms  đồng hồ 0.9933  nền thật 0.9933  phần nổi 0.9933  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5057 ms  đồng hồ 0.9940  nền thật 0.9940  phần nổi 0.9940  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5173 ms  đồng hồ 0.9946  nền thật 0.9946  phần nổi 0.9946  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5290 ms  đồng hồ 0.9952  nền thật 0.9952  phần nổi 0.9952  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5424 ms  đồng hồ 0.9959  nền thật 0.9959  phần nổi 0.9959  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5573 ms  đồng hồ 0.9965  nền thật 0.9965  phần nổi 0.9965  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5724 ms  đồng hồ 0.9971  nền thật 0.9971  phần nổi 0.9971  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5890 ms  đồng hồ 0.9978  nền thật 0.9978  phần nổi 0.9978  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6090 ms  đồng hồ 0.9984  nền thật 0.9984  phần nổi 0.9984  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6323 ms  đồng hồ 0.9990  nền thật 0.9990  phần nổi 0.9990  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6657 ms  đồng hồ 0.9996  nền thật 0.9996  phần nổi 0.9996  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+   70.286 * --- loạt m-mo0-chim1-mo: 36 ảnh
+   71.447   --- chụp m-mo0-chim1-sau (96 ms)
+   71.448   cửa sổ hình nền sau khi mở có 2 lớp: UIView(0,0 375x812) UIView(0,0 375x812)
+   71.457   nguồn: giữ máy thức
+   71.724         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=2675980327)
+   72.030         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.032         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.034         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.036         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.280         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.288         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=259)
+   72.291   IOKit: tìm IOPMPowerSource
+   72.291   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   72.291         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   72.365         TẤM NỀN nối
+   72.365         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   73.495         TẤM NỀN nối
+   73.566         TẤM NỀN nối
+   75.302   --- chụp m-mo0-chim1-aodkhoa (65 ms)
+   75.303   == m-mo0-chim1-mokhoa: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   75.303   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   75.303   @@@@ NÚT NGUỒN (m-mo0-chim1-mokhoa)
+   75.318   nguồn: thả
+   75.441   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.120
+   75.483         TẤM NỀN nối
+   75.643   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050 tấm nền=1.000
+   76.322         TẤM NỀN nối
+   77.411 * IOKit: tìm IOPMPowerSource
+   77.411 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   83.320   MỞ m-mo0-chim1 mở, tắt từ màn hình khóa
+         82 ms  đồng hồ 0.9700  nền thật 1.0000  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.12
+        176 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 0.91  tấm nền 0.12
+        325 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 0.00  tấm nền 0.12
+        354 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+        886 ms  đồng hồ 0.9707  nền thật 0.9707  phần nổi 0.9707  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1167 ms  đồng hồ 0.9713  nền thật 0.9713  phần nổi 0.9713  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1540 ms  đồng hồ 0.9725  nền thật 0.9725  phần nổi 0.9725  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1703 ms  đồng hồ 0.9731  nền thật 0.9731  phần nổi 0.9731  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1851 ms  đồng hồ 0.9737  nền thật 0.9737  phần nổi 0.9737  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1983 ms  đồng hồ 0.9743  nền thật 0.9743  phần nổi 0.9743  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2118 ms  đồng hồ 0.9750  nền thật 0.9750  phần nổi 0.9750  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2232 ms  đồng hồ 0.9756  nền thật 0.9756  phần nổi 0.9756  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2350 ms  đồng hồ 0.9763  nền thật 0.9763  phần nổi 0.9763  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2466 ms  đồng hồ 0.9770  nền thật 0.9770  phần nổi 0.9770  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2567 ms  đồng hồ 0.9776  nền thật 0.9776  phần nổi 0.9776  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2668 ms  đồng hồ 0.9782  nền thật 0.9782  phần nổi 0.9782  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2767 ms  đồng hồ 0.9788  nền thật 0.9788  phần nổi 0.9788  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2867 ms  đồng hồ 0.9795  nền thật 0.9795  phần nổi 0.9795  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2966 ms  đồng hồ 0.9802  nền thật 0.9802  phần nổi 0.9802  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3067 ms  đồng hồ 0.9809  nền thật 0.9809  phần nổi 0.9809  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3166 ms  đồng hồ 0.9816  nền thật 0.9816  phần nổi 0.9816  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3249 ms  đồng hồ 0.9822  nền thật 0.9822  phần nổi 0.9822  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3349 ms  đồng hồ 0.9829  nền thật 0.9829  phần nổi 0.9829  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3433 ms  đồng hồ 0.9835  nền thật 0.9835  phần nổi 0.9835  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3518 ms  đồng hồ 0.9841  nền thật 0.9841  phần nổi 0.9841  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3600 ms  đồng hồ 0.9848  nền thật 0.9848  phần nổi 0.9848  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3699 ms  đồng hồ 0.9855  nền thật 0.9855  phần nổi 0.9855  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3784 ms  đồng hồ 0.9861  nền thật 0.9861  phần nổi 0.9861  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3866 ms  đồng hồ 0.9867  nền thật 0.9867  phần nổi 0.9867  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3962 ms  đồng hồ 0.9874  nền thật 0.9874  phần nổi 0.9874  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4050 ms  đồng hồ 0.9881  nền thật 0.9881  phần nổi 0.9881  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4150 ms  đồng hồ 0.9888  nền thật 0.9888  phần nổi 0.9888  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4250 ms  đồng hồ 0.9895  nền thật 0.9895  phần nổi 0.9895  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4349 ms  đồng hồ 0.9901  nền thật 0.9901  phần nổi 0.9901  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4449 ms  đồng hồ 0.9908  nền thật 0.9908  phần nổi 0.9908  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4551 ms  đồng hồ 0.9915  nền thật 0.9915  phần nổi 0.9915  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4649 ms  đồng hồ 0.9921  nền thật 0.9921  phần nổi 0.9921  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4749 ms  đồng hồ 0.9927  nền thật 0.9927  phần nổi 0.9927  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4851 ms  đồng hồ 0.9934  nền thật 0.9934  phần nổi 0.9934  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4967 ms  đồng hồ 0.9940  nền thật 0.9940  phần nổi 0.9940  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5084 ms  đồng hồ 0.9946  nền thật 0.9946  phần nổi 0.9946  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5216 ms  đồng hồ 0.9953  nền thật 0.9953  phần nổi 0.9953  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5350 ms  đồng hồ 0.9960  nền thật 0.9960  phần nổi 0.9960  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5500 ms  đồng hồ 0.9966  nền thật 0.9966  phần nổi 0.9966  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5649 ms  đồng hồ 0.9972  nền thật 0.9972  phần nổi 0.9972  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5816 ms  đồng hồ 0.9978  nền thật 0.9978  phần nổi 0.9978  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6016 ms  đồng hồ 0.9985  nền thật 0.9985  phần nổi 0.9985  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6266 ms  đồng hồ 0.9991  nền thật 0.9991  phần nổi 0.9991  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6618 ms  đồng hồ 0.9997  nền thật 0.9997  phần nổi 0.9997  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+   83.387 * --- loạt m-mo0-chim1-mokhoa: 36 ảnh
+   86.408   @@@@ mở khóa
+   86.543 * đã mở khóa sau 0.01 giây
+   89.544 * ################ m-mo1-chim1
+   89.547 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 1;     wallpaperSink = 1; }
+   90.855   @@@@ NÚT NGUỒN
+   90.864   nguồn: giữ máy thức
+   90.945 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.953         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3254794279)
+   90.955 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.963 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.965 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.974 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.975 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.985 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.985 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.994 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   90.996 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.004 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.013 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.019 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.033 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.045 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.065 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.095 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.118 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.149 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.168 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.249 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   91.251         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   91.252   IOKit: tìm IOPMPowerSource
+   91.252   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   91.358 * AOD hiện sau 0.40 giây
+   91.845         TẤM NỀN nối
+   91.846         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   92.472         TẤM NỀN nối
+   93.051         TẤM NỀN nối
+   94.929   --- chụp m-mo1-chim1-aod (63 ms)
+   94.929   cửa sổ hình nền lúc AOD có 2 lớp: UIView(0,0 375x812) UIView(0,0 375x812)
+   94.929   == m-mo1-chim1-mo: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+   94.929   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+   94.929   @@@@ NÚT NGUỒN (m-mo1-chim1-mo)
+   94.948   nguồn: thả
+   95.103   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+   95.137         TẤM NỀN nối
+   95.411   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050 tấm nền=1.000
+   95.950         TẤM NỀN nối (từ đây thôi ghi các lần giống nhau)
+   97.046 * IOKit: tìm IOPMPowerSource
+   97.110 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  102.937   MỞ m-mo1-chim1 mở, khóa từ Home
+        108 ms  đồng hồ 0.9700  nền thật 1.0000  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.70
+        204 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.70
+        468 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.23  tấm nền 1.00
+        490 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.14  tấm nền 1.00
+        507 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.07  tấm nền 1.00
+        523 ms  đồng hồ 0.9702  nền thật 0.9702  phần nổi 0.9702  ảnh AOD 0.9702  cửa sổ AOD 0.04  tấm nền 1.00
+        559 ms  đồng hồ 0.9702  nền thật 0.9702  phần nổi 0.9702  ảnh AOD 0.9702  cửa sổ AOD 0.00  tấm nền 1.00
+        635 ms  đồng hồ 0.9703  nền thật 0.9703  phần nổi 0.9703  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1007 ms  đồng hồ 0.9709  nền thật 0.9709  phần nổi 0.9709  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       1273 ms  đồng hồ 0.9715  nền thật 0.9715  phần nổi 0.9715  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2538 ms  đồng hồ 0.9772  nền thật 0.9772  phần nổi 0.9772  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2636 ms  đồng hồ 0.9778  nền thật 0.9778  phần nổi 0.9778  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2739 ms  đồng hồ 0.9784  nền thật 0.9784  phần nổi 0.9784  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2840 ms  đồng hồ 0.9791  nền thật 0.9791  phần nổi 0.9791  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       2939 ms  đồng hồ 0.9798  nền thật 0.9798  phần nổi 0.9798  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3039 ms  đồng hồ 0.9805  nền thật 0.9805  phần nổi 0.9805  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3140 ms  đồng hồ 0.9812  nền thật 0.9812  phần nổi 0.9812  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3239 ms  đồng hồ 0.9819  nền thật 0.9819  phần nổi 0.9819  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3339 ms  đồng hồ 0.9826  nền thật 0.9826  phần nổi 0.9826  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3423 ms  đồng hồ 0.9832  nền thật 0.9832  phần nổi 0.9832  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3508 ms  đồng hồ 0.9838  nền thật 0.9838  phần nổi 0.9838  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3606 ms  đồng hồ 0.9846  nền thật 0.9846  phần nổi 0.9846  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3689 ms  đồng hồ 0.9852  nền thật 0.9852  phần nổi 0.9852  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3773 ms  đồng hồ 0.9858  nền thật 0.9858  phần nổi 0.9858  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3856 ms  đồng hồ 0.9864  nền thật 0.9864  phần nổi 0.9864  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       3939 ms  đồng hồ 0.9870  nền thật 0.9870  phần nổi 0.9870  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4023 ms  đồng hồ 0.9876  nền thật 0.9876  phần nổi 0.9876  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4123 ms  đồng hồ 0.9883  nền thật 0.9883  phần nổi 0.9883  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4223 ms  đồng hồ 0.9890  nền thật 0.9890  phần nổi 0.9890  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4363 ms  đồng hồ 0.9900  nền thật 0.9900  phần nổi 0.9900  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4457 ms  đồng hồ 0.9907  nền thật 0.9907  phần nổi 0.9907  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4556 ms  đồng hồ 0.9913  nền thật 0.9913  phần nổi 0.9913  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4655 ms  đồng hồ 0.9919  nền thật 0.9919  phần nổi 0.9919  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4757 ms  đồng hồ 0.9926  nền thật 0.9926  phần nổi 0.9926  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4874 ms  đồng hồ 0.9933  nền thật 0.9933  phần nổi 0.9933  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4991 ms  đồng hồ 0.9940  nền thật 0.9940  phần nổi 0.9940  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5106 ms  đồng hồ 0.9946  nền thật 0.9946  phần nổi 0.9946  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5222 ms  đồng hồ 0.9952  nền thật 0.9952  phần nổi 0.9952  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5356 ms  đồng hồ 0.9958  nền thật 0.9958  phần nổi 0.9958  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5490 ms  đồng hồ 0.9964  nền thật 0.9964  phần nổi 0.9964  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5640 ms  đồng hồ 0.9971  nền thật 0.9971  phần nổi 0.9971  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5807 ms  đồng hồ 0.9977  nền thật 0.9977  phần nổi 0.9977  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6007 ms  đồng hồ 0.9983  nền thật 0.9983  phần nổi 0.9983  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6240 ms  đồng hồ 0.9990  nền thật 0.9990  phần nổi 0.9990  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6556 ms  đồng hồ 0.9996  nền thật 0.9996  phần nổi 0.9996  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+  103.051 * --- loạt m-mo1-chim1-mo: 31 ảnh
+  104.146   --- chụp m-mo1-chim1-sau (108 ms)
+  104.146   cửa sổ hình nền sau khi mở có 2 lớp: UIView(0,0 375x812) UIView(0,0 375x812)
+  104.159   nguồn: giữ máy thức
+  104.363         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=2676011099)
+  104.542         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.550         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.555         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.565         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.823         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.833         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.300 x0=1 x1=1 x2=259)
+  104.834   IOKit: tìm IOPMPowerSource
+  104.834   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  104.834         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+  104.891         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+  107.949   --- chụp m-mo1-chim1-aodkhoa (69 ms)
+  107.950   == m-mo1-chim1-mokhoa: AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+  107.950   ~ AOD=2 khóa=1 bật=0 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+  107.950   @@@@ NÚT NGUỒN (m-mo1-chim1-mokhoa)
+  107.970   nguồn: thả
+  108.199   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=100000 tấm nền=0.700
+  108.445   ~ AOD=0 khóa=1 bật=1 cửa sổ khóa ẩn=0 mức=1050 tấm nền=0.700
+  108.447         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+  110.055 * IOKit: tìm IOPMPowerSource
+  110.057 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  115.953   MỞ m-mo1-chim1 mở, tắt từ màn hình khóa
+        103 ms  đồng hồ 0.9700  nền thật 1.0000  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.70
+        255 ms  đồng hồ 0.9700  nền thật 0.9700  phần nổi 0.9700  ảnh AOD 0.9700  cửa sổ AOD 1.00  tấm nền 0.70
+        465 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.68  tấm nền 0.70
+        507 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.43  tấm nền 1.00
+        542 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.23  tấm nền 1.00
+        569 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.14  tấm nền 1.00
+        587 ms  đồng hồ 0.9701  nền thật 0.9701  phần nổi 0.9701  ảnh AOD 0.9701  cửa sổ AOD 0.08  tấm nền 1.00
+        618 ms  đồng hồ 0.9702  nền thật 0.9702  phần nổi 0.9702  ảnh AOD 0.9702  cửa sổ AOD 0.02  tấm nền 1.00
+        687 ms  đồng hồ 0.9702  nền thật 0.9702  phần nổi 0.9702  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       4686 ms  đồng hồ 0.9916  nền thật 0.9916  phần nổi 0.9916  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5329 ms  đồng hồ 0.9953  nền thật 0.9953  phần nổi 0.9953  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5469 ms  đồng hồ 0.9960  nền thật 0.9960  phần nổi 0.9960  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5616 ms  đồng hồ 0.9967  nền thật 0.9967  phần nổi 0.9967  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5769 ms  đồng hồ 0.9973  nền thật 0.9973  phần nổi 0.9973  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       5953 ms  đồng hồ 0.9979  nền thật 0.9979  phần nổi 0.9979  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6152 ms  đồng hồ 0.9985  nền thật 0.9985  phần nổi 0.9985  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6403 ms  đồng hồ 0.9991  nền thật 0.9991  phần nổi 0.9991  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+       6787 ms  đồng hồ 0.9997  nền thật 0.9997  phần nổi 0.9997  ảnh AOD 0.0000  cửa sổ AOD -1.00  tấm nền 1.00
+  115.989 * --- loạt m-mo1-chim1-mokhoa: 17 ảnh
+  119.053   @@@@ mở khóa
+  119.296 * đã mở khóa sau 0.06 giây
+  122.299 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+  122.602 * ################ hết

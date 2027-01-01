@@ -1,0 +1,1343 @@
+    0.035   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2027-01-01 10:46:07 +0000
+    3.537         TẤM NỀN NGẮT
+   14.354         TẤM NỀN nối
+   41.559 * ################ kịch bản lop
+   43.559   @@@@ mở khóa
+   43.561 * đã mở khóa sau 0.00 giây
+   46.565   @@@@ NÚT NGUỒN
+   46.590   nguồn: giữ máy thức
+   46.597 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.607 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.608         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=1686110214)
+   46.618 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.625 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.629 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.636 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.638 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.647 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.650 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.656 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.666 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.668 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.676 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.698 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.698 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.728 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.748 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.781 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.804 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.826 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.899 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   46.926 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   47.735         TẤM NỀN nối
+   47.735         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   47.741 * màn hình tắt sau 1.12 giây
+   47.792         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   47.793   IOKit: tìm IOPMPowerSource
+   47.793   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   48.997         TẤM NỀN nối
+   49.806   nguồn: thả
+   50.236         TẤM NỀN nối
+   50.237         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   50.313         TẤM NỀN nối
+   50.851         TẤM NỀN nối
+   51.833 * IOKit: tìm IOPMPowerSource
+   51.833 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   55.159   @@@@ mở khóa
+   55.301 * đã mở khóa sau 0.03 giây
+   59.458 * hình nền thật tải xong sau 18 giây: 1
+   59.466 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 1;     wallpaperSink = 1; }
+   60.771   SOI trước khi khóa
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.35 0.53 0.50 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,-812 375x812)
+            SBFTouchPassThroughView mờ 0.00 (thật 0.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,812 375x812)
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,-812 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   60.771   @@@@ NÚT NGUỒN
+   60.786   nguồn: giữ máy thức
+   60.867 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.870         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3160424488)
+   60.876 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.878 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.888 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.888 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.898 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.898 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.906 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.910 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.916 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.919 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.927 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.938 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.947 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.970 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   60.977 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.023 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.026 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.069 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.079 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.179 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.179 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   61.279         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   61.280   IOKit: tìm IOPMPowerSource
+   61.280   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   61.294 * AOD hiện sau 0.42 giây
+   61.623         TẤM NỀN nối
+   61.623         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   62.501         TẤM NỀN nối
+   62.858         TẤM NỀN nối
+   65.312   nguồn: thả
+   65.480         TẤM NỀN nối
+   66.362         TẤM NỀN nối
+   67.378 * IOKit: tìm IOPMPowerSource
+   67.378 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   69.424   SOI màn hình khóa sáng
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   69.451   nguồn: giữ máy thức
+   70.057         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=3462406182)
+   70.377         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.380         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.383         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.385         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.681         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.700         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.300 x0=1 x1=1 x2=259)
+   70.705   IOKit: tìm IOPMPowerSource
+   70.706   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   70.706         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   70.811         TẤM NỀN nối
+   70.811         TẤM NỀN hệ số 0.700 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   71.915         TẤM NỀN nối
+   72.020         TẤM NỀN nối
+   74.091   SOI đang AOD
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show,aodx.zoom
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.106   nguồn: thả
+   74.272   SOI mở máy +99 ms (hẹn 0)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.03 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.03 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.274   SOI mở máy +101 ms (hẹn 30)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.03 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.03 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.03 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.278   SOI mở máy +106 ms (hẹn 80)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.04 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.04 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.280         TẤM NỀN nối
+   74.385   SOI mở máy +213 ms (hẹn 150)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.04 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.04 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.04 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.426   SOI mở máy +253 ms (hẹn 250)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.86 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.86 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.86 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.86 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.86 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.86 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.612   SOI mở máy +440 ms (hẹn 400)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   74.906   SOI mở máy +734 ms (hẹn 700)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   75.116         TẤM NỀN nối
+   75.410   SOI mở máy +1211 ms (hẹn 1200)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   76.191 * IOKit: tìm IOPMPowerSource
+   76.191 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   80.173   @@@@ mở khóa
+   80.377 * đã mở khóa sau 0.04 giây
+   83.384 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 0;     wallpaperSink = 1; }
+   84.697   SOI trước khi khóa
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.35 0.53 0.50 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,-812 375x812)
+            SBFTouchPassThroughView mờ 0.00 (thật 0.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,812 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,-812 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   84.697   @@@@ NÚT NGUỒN
+   84.715   nguồn: giữ máy thức
+   84.890 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.896         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=2223007861)
+   84.902 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.906 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.912 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.917 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.922 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.927 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.932 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.938 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.942 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.947 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.957 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.961 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.978 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.994 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.006 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.044 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.059 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.092 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.108 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.192 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.220 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   85.538         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   85.539   IOKit: tìm IOPMPowerSource
+   85.539   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   85.539 * AOD hiện sau 0.64 giây
+   85.785         TẤM NỀN nối
+   85.785         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   86.752         TẤM NỀN nối
+   87.011         TẤM NỀN nối
+   89.558   nguồn: thả
+   89.750         TẤM NỀN nối (từ đây thôi ghi các lần giống nhau)
+   91.636 * IOKit: tìm IOPMPowerSource
+   91.636 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   93.659   SOI màn hình khóa sáng
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   93.671   nguồn: giữ máy thức
+   94.824         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=3955255318)
+   94.977         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   94.979         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   94.983         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   95.033         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   95.304         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   95.337         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.300 x0=1 x1=1 x2=259)
+   95.341   IOKit: tìm IOPMPowerSource
+   95.341   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   95.341         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.400 x0=1 x1=1 x2=8447)
+   95.400         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   98.835   SOI đang AOD
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show,aodx.zoom
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   98.849   nguồn: thả
+   98.977   SOI mở máy +73 ms (hẹn 0)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.02 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.02 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   98.978   SOI mở máy +74 ms (hẹn 30)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.02 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.02 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.02 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   99.053   SOI mở máy +148 ms (hẹn 80)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.33 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.33 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.33 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.33 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.33 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.33 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   99.057   SOI mở máy +152 ms (hẹn 150)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.36 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.36 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.36 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.36 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.36 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.36 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   99.163   SOI mở máy +257 ms (hẹn 250)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 0.95 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 0.95 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 0.95 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 0.95 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.95 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 0.95 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   99.323   SOI mở máy +417 ms (hẹn 400)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIImageView mờ 1.00 (thật 1.00) (-30,-30 435x872) chạy=aodx.zoom,aodx.x,aodx.y
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController> chạy=aodx.zoom,aodx.x,aodx.y
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.zoom,aodx.x,aodx.y
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController> chạy=aodx.show
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController> chạy=aodx.show
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.show
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController> chạy=aodx.hide
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ] chạy=aodx.hide
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) chạy=aodx.hide
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) chạy=aodx.hide
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30) chạy=aodx.hide
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+   99.635   SOI mở máy +730 ms (hẹn 700)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+  100.164   SOI mở máy +1259 ms (hẹn 1200)
+   -- hình nền
+      _SBWallpaperSecureWindow mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.00 1.00 ]
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812) nền[0.36 0.54 0.51 1.00 ] <PBUIPosterWallpaperRemoteViewController>
+          UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+            UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterWallpaperViewController>
+              UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterViewController>
+                UIView mờ 1.00 (thật 1.00) (0,0 375x812) <PBUIPosterLockViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      _UISceneLayerHostContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UITouchPassthroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIView mờ 0.00 (thật 0.00) (0,0 375x812)
+                      PBUIPosterFloatingView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIScenePresentationView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIPosterFloatingLayerReplica mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                      _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                UIView mờ 1.00 (thật 1.00) ẨN (0,0 375x812) <PBUIPosterHomeViewController>
+                  PBUISnapshotReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                  UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+                    PBUIEffectTrackingReplicaView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUISnapshotReplicaView mờ 1.00 (thật 1.00) ẨN (0,0 375x812)
+                        UIImageView mờ 1.00 (thật 1.00) (0,0 375x812)
+                      PBUIPortalReplicaEffectView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIPortalView mờ 1.00 (thật 1.00) (0,0 375x812)
+                        _UIBackdropView mờ 1.00 (thật 1.00) (0,0 375x812)
+        UIView mờ 1.00 (thật 1.00) (0,0 375x812)
+   -- màn hình khóa
+      SBCoverSheetWindow mờ 1.00 (thật 1.00) (0,0 375x812)
+        SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) <SBCoverSheetPrimarySlidingViewController>
+          SBCoverSheetPanelBackgroundContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,812 375x812) nền[0.00 0.20 ]
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              SBCoverSheetParallaxContainerView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBCoverSheetBlurView mờ 0.00 (thật 0.00) (0,0 375x812) lọc=gaussianBlur/(null) lọc=colorSaturate/1
+          SBCoverSheetPositionView mờ 1.00 (thật 1.00) (0,0 375x812)
+            SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+              CSCoverSheetView mờ 1.00 (thật 1.00) (0,0 375x812) <CSCoverSheetViewController>
+                SBUIBackgroundView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFStatusBarLegibilityView mờ 1.00 (thật 1.00) (0,0 375x812)
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSQuickActionsView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null) <CSQuickActionsViewController>
+                SBFTouchPassThroughView mờ 0.00 (thật 0.00) ẨN (0,0 375x812) nền[0.00 1.00 ]
+                SBFTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812)
+                CSPropertyAnimatingTouchPassThroughView mờ 1.00 (thật 1.00) (0,0 375x812) lọc=coverSheetBlurContents/(null)
+          UIView mờ 0.00 (thật 0.00) (0,0 96x30)
+            _UIBackdropView mờ 1.00 (thật 1.00) (0,0 96x30)
+              _UIBackdropEffectView mờ 1.00 (thật 1.00) (0,0 96x30) lọc=gaussianBlur/(null) lọc=colorSaturate/1.8 lọc=colorMatrix/(null)
+              UIView mờ 1.00 (thật 1.00) ẨN (0,0 96x30) nền[1.00 0.30 ]
+            UIImageView mờ 1.00 (thật 1.00) (0,-0 22x5)
+  100.900 * IOKit: tìm IOPMPowerSource
+  100.900 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  104.912   @@@@ mở khóa
+  105.116 * đã mở khóa sau 0.04 giây
+  108.124 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 0;     wallpaperSink = 0; }
+  108.453 * ################ hết

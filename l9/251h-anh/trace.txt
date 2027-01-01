@@ -1,0 +1,150 @@
+    0.397   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2027-01-01 10:56:18 +0000
+    2.700         TẤM NỀN NGẮT
+   15.278         TẤM NỀN nối
+   43.402 * ################ kịch bản anh
+   45.403   @@@@ mở khóa
+   45.433 * đã mở khóa sau 0.00 giây
+   48.434   @@@@ NÚT NGUỒN
+   48.454   nguồn: giữ máy thức
+   48.462 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.468         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=4120915977)
+   48.473 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.484 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.492 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.503 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.513 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.534 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.566 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.617 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.664 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.717 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.727 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.737 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.747 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.758 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.763 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.768 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.787 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.819 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.870 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   48.917 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.017 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.445         TẤM NỀN nối
+   49.445         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   49.446 * màn hình tắt sau 0.96 giây
+   49.548         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   49.550   IOKit: tìm IOPMPowerSource
+   49.550   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   50.807         TẤM NỀN nối
+   51.460   nguồn: thả
+   51.973         TẤM NỀN nối
+   51.977         TẤM NỀN nối
+   51.978         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   52.779         TẤM NỀN nối
+   53.502 * IOKit: tìm IOPMPowerSource
+   53.502 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   56.708   @@@@ mở khóa
+   56.941 * đã mở khóa sau 0.05 giây
+   61.221 * hình nền thật tải xong sau 18 giây: 1
+   63.547   ẢNH home khóa 0: <UIImage:0x600003e25710 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   63.706   ẢNH home home 1: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   63.760   ẢNH home home 2: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   63.790   PBUISnapshotReplicaView: _providerToken _sourceToken _imageView _legibilitySettings _invalidated _shouldMatchWallpaperPosition _subscribed _observer _transformOptions _zoomScale _debugView _provider _reason _effectiveStyle _source | initWithFrame: offsetWallpaperBy: requestStyle: setEffectiveStyle: dealloc setShouldMatchWallpaperPosition: setFullscreen: isFullscreen setProvider: setNeedsSourceUpdate isValid setReason: layoutSubviews setNeedsProviderUpdate setSubscribed: invalidate willMoveToSuperview: didMoveToSuperview didMoveToWindow willMoveToWindow: observer setObserver: transformOptions setTransformOptions: zoomScale setZoomScale: debugView shouldMatchWallpaperPosition provider reason effectiveStyle source isSubscribed .cxx_destruct
+   63.893   --- chụp a-home-manhinh (102 ms)
+   63.912   @@@@ NÚT NGUỒN
+   63.927   nguồn: giữ máy thức
+   63.938 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.942         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=4123179064)
+   63.948 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.950 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.960 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.962 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.969 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.971 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.980 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.981 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.989 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   63.991 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.001 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.008 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.021 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.040 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.053 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.088 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.101 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.139 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.152 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.238 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.257 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   64.496         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   64.497   IOKit: tìm IOPMPowerSource
+   64.497   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   64.497 * màn hình tắt sau 0.55 giây
+   64.828         TẤM NỀN nối
+   64.829         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   65.715         TẤM NỀN nối
+   66.057         TẤM NỀN nối
+   66.803   ẢNH tat khóa 0: <UIImage:0x600003e25710 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   66.826   ẢNH tat home 1: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   66.847   ẢNH tat home 2: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   66.872   PBUISnapshotReplicaView: _providerToken _sourceToken _imageView _legibilitySettings _invalidated _shouldMatchWallpaperPosition _subscribed _observer _transformOptions _zoomScale _debugView _provider _reason _effectiveStyle _source | initWithFrame: offsetWallpaperBy: requestStyle: setEffectiveStyle: dealloc setShouldMatchWallpaperPosition: setFullscreen: isFullscreen setProvider: setNeedsSourceUpdate isValid setReason: layoutSubviews setNeedsProviderUpdate setSubscribed: invalidate willMoveToSuperview: didMoveToSuperview didMoveToWindow willMoveToWindow: observer setObserver: transformOptions setTransformOptions: zoomScale setZoomScale: debugView shouldMatchWallpaperPosition provider reason effectiveStyle source isSubscribed .cxx_destruct
+   66.887   nguồn: thả
+   67.427         TẤM NỀN nối
+   67.429         TẤM NỀN nối
+   67.429         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   67.929         TẤM NỀN nối
+   68.968 * IOKit: tìm IOPMPowerSource
+   68.969 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   70.410   ẢNH khoa khóa 0: <UIImage:0x600003e25710 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   70.443   ẢNH khoa home 1: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   70.475   ẢNH khoa home 2: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   70.503   PBUISnapshotReplicaView: _providerToken _sourceToken _imageView _legibilitySettings _invalidated _shouldMatchWallpaperPosition _subscribed _observer _transformOptions _zoomScale _debugView _provider _reason _effectiveStyle _source | initWithFrame: offsetWallpaperBy: requestStyle: setEffectiveStyle: dealloc setShouldMatchWallpaperPosition: setFullscreen: isFullscreen setProvider: setNeedsSourceUpdate isValid setReason: layoutSubviews setNeedsProviderUpdate setSubscribed: invalidate willMoveToSuperview: didMoveToSuperview didMoveToWindow willMoveToWindow: observer setObserver: transformOptions setTransformOptions: zoomScale setZoomScale: debugView shouldMatchWallpaperPosition provider reason effectiveStyle source isSubscribed .cxx_destruct
+   70.614   --- chụp a-khoa-manhinh (111 ms)
+   73.616   @@@@ mở khóa
+   73.759 * đã mở khóa sau 0.02 giây
+   78.438 * mở Cài đặt: 1
+   82.156   ẢNH app khóa 0: <UIImage:0x600003e25710 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   82.178   ẢNH app home 1: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   82.198   ẢNH app home 2: <UIImage:0x600003e25ef0 anonymous {1125, 2436} renderingMode=automatic(original)> cỡ 1125x2436 x1.0 kiểu đặt 0 khung 375x812 nhà cung cấp PBUISnapshotReplicaView
+   82.220   PBUISnapshotReplicaView: _providerToken _sourceToken _imageView _legibilitySettings _invalidated _shouldMatchWallpaperPosition _subscribed _observer _transformOptions _zoomScale _debugView _provider _reason _effectiveStyle _source | initWithFrame: offsetWallpaperBy: requestStyle: setEffectiveStyle: dealloc setShouldMatchWallpaperPosition: setFullscreen: isFullscreen setProvider: setNeedsSourceUpdate isValid setReason: layoutSubviews setNeedsProviderUpdate setSubscribed: invalidate willMoveToSuperview: didMoveToSuperview didMoveToWindow willMoveToWindow: observer setObserver: transformOptions setTransformOptions: zoomScale setZoomScale: debugView shouldMatchWallpaperPosition provider reason effectiveStyle source isSubscribed .cxx_destruct
+   83.221 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60;     wallpaperBlur = 0;     wallpaperSink = 0; }
+   84.543   nguồn: giữ máy thức
+   84.550 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.558         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3959601186)
+   84.560 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.568 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.570 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.579 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.581 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.590 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.590 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.598 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.601 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.609 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.618 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.621 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.639 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.651 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.670 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.704 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.718 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.750 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.768 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.853 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.869 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   84.899         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   84.902   IOKit: tìm IOPMPowerSource
+   84.902   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   87.665         TẤM NỀN nối
+   88.416         TẤM NỀN nối
+   88.416         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   89.593   nguồn: thả
+   90.008         TẤM NỀN nối
+   90.008         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   90.013         TẤM NỀN nối
+   91.024         TẤM NỀN nối
+   91.606 * IOKit: tìm IOPMPowerSource
+   91.606 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   94.853   @@@@ mở khóa
+   95.434 * đã mở khóa sau 0.25 giây
+  100.577 * ################ hết
