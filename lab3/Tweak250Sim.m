@@ -37,6 +37,7 @@
 #pragma mark - API riêng của iOS
 
 @interface SpringBoard : UIApplication
+- (id)_accessibilityFrontMostApplication;
 - (id)proximitySensorManager;
 @end
 
@@ -1373,9 +1374,12 @@ static UIImage *AODBlurredImage(UIImage *image) {
 
 
 
+
 static UIView *AODFindView(UIView *view, NSString *name, BOOL visible, NSInteger depth) {
 	if (visible && (view.hidden || view.alpha < 0.01)) return nil;
+	UIResponder *owner = view.nextResponder;
 	if ([NSStringFromClass([view class]) isEqualToString:name]) return view;
+	if ([owner isKindOfClass:[UIViewController class]] && [NSStringFromClass([owner class]) isEqualToString:name]) return view;
 	if (depth <= 0) return nil;
 	for (UIView *subview in view.subviews) {
 		UIView *found = AODFindView(subview, name, visible, depth - 1);
@@ -1390,6 +1394,24 @@ static UIView *AODFloatingWallpaper(UIWindow *wallpaper) {
 	return AODFindView(wallpaper, @"PBUIPosterFloatingView", NO, 14);
 }
 
+static UIImage *AODDrawWallpaper(UIView *view, UIView *floating, BOOL blurred) {
+	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
+	format.opaque = YES;
+	format.scale = blurred ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);  
+	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
+	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:view.bounds.size format:format];
+	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
+		[view drawViewHierarchyInRect:view.bounds afterScreenUpdates:NO];
+		[floating drawViewHierarchyInRect:[floating convertRect:floating.bounds toView:view] afterScreenUpdates:NO];
+	}];
+	return AODImageIsBlack(image) ? nil : image;
+}
+
+static BOOL AODAppIsOpen(void) {
+	SpringBoard *board = (SpringBoard *)[UIApplication sharedApplication];
+	return [board respondsToSelector:@selector(_accessibilityFrontMostApplication)] && [board _accessibilityFrontMostApplication];
+}
+
 static UIImage *AODWallpaperImage(BOOL blurred) {
 	UIWindow *window = AODWallpaperWindow();
 	if (!window) {
@@ -1397,20 +1419,33 @@ static UIImage *AODWallpaperImage(BOOL blurred) {
 		return nil;
 	}
 	CFTimeInterval start = CACurrentMediaTime();
-	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
-	format.opaque = YES;
-	format.scale = blurred ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);  
-	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
-	UIView *floating = AODFloatingWallpaper(window);
-	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:window.bounds.size format:format];
-	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
-		[window drawViewHierarchyInRect:window.bounds afterScreenUpdates:NO];
-		[floating drawViewHierarchyInRect:[floating convertRect:floating.bounds toView:nil] afterScreenUpdates:NO];
-	}];
-	BOOL black = AODImageIsBlack(image);
-	if (!black && blurred) image = AODBlurredImage(image);
-	AODLog(@"hình nền: %@ từ %@%@ trong %.0f ms", black ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", [window class], floating ? @" + phần nổi" : @"", (CACurrentMediaTime() - start) * 1000.0);
-	return black ? nil : image;
+	UIImage *image = nil;
+	NSString *source = @"màn hình khóa";
+	
+	UIView *lock = blurred && !AODDeviceIsLocked() ? AODFindView(window, @"PBUIPosterLockViewController", YES, 8) : nil;
+	if (lock) {
+		BOOL complete = AODFindView(lock, @"PBUIPosterFloatingLayerReplica", YES, 4) != nil;
+		image = AODDrawWallpaper(lock, complete ? nil : AODFindView(lock, @"PBUIPosterFloatingView", NO, 6), blurred);
+	}
+	if (!image) {
+		UIView *floating = AODFloatingWallpaper(window);
+		image = AODDrawWallpaper(window, floating, blurred);
+		source = floating ? @"cửa sổ hình nền + phần nổi" : @"cửa sổ hình nền";
+	}
+	if (image && blurred) image = AODBlurredImage(image);
+	if (@available(iOS 16.0, *)) {
+	} else if (blurred) {
+		
+		static UIImage *last = nil;
+		if (image) {
+			last = image;
+		} else if (AODAppIsOpen()) {
+			image = last;
+			source = @"lần trước";
+		}
+	}
+	AODLog(@"hình nền: %@ từ %@ trong %.0f ms", !image ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", source, (CACurrentMediaTime() - start) * 1000.0);
+	return image;
 }
 
 
@@ -1797,6 +1832,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)raisePaperLate {
 	if (_paper || !_stage.raised || !P.wallpaperBlur) return;
+	if (@available(iOS 16.0, *)) {} else return;  
 	AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
 	if (!paper) return;
 	[self layPaper:paper];
@@ -2548,7 +2584,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBBacklightController; @class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class MRUNowPlayingViewController; @class SBBacklightPlatformProvider; @class SpringBoard; @class CSActivityItemViewController; @class SBDefaultProximityBacklightPolicy; 
+@class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SBBacklightController; @class SBBacklightPlatformProvider; 
 
 
 
@@ -2723,7 +2759,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_61543976(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_ec9e4265(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
