@@ -1,5 +1,8 @@
 # Thay đổi
 
+## 2.6.0
+- Thêm nút bật/tắt AOD trong Trung tâm điều khiển. Cần cài CCSupport, rồi vào Cài đặt → Trung tâm điều khiển và thêm Always On Screen. Không có CCSupport thì tweak vẫn chạy như trước, chỉ không có nút.
+
 ## 2.5.1
 - Làm mờ hình nền: hình nền sáng rõ hơn nhiều, không còn tối như tắt máy. Có thanh chỉnh độ sáng riêng, không phụ thuộc Độ sáng AOD.
 - Thêm thanh trượt "Độ mờ" từ nhẹ đến nặng, mặc định mờ nhẹ. Mức nặng nhất cũng bớt nhòe hơn trước.

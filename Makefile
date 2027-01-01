@@ -27,5 +27,5 @@ AOD_WEAK_FRAMEWORKS = LowPowerMode
 
 include $(THEOS_MAKE_PATH)/tweak.mk
 
-SUBPROJECTS += Prefs
+SUBPROJECTS += Prefs Toggle
 include $(THEOS_MAKE_PATH)/aggregate.mk

@@ -108,11 +108,15 @@ jobs:
                         Library/MobileSubstrate/DynamicLibraries/AOD.plist \
                         Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
                         Library/PreferenceBundles/AODPrefs.bundle/Root.plist \
-                        Library/PreferenceLoader/Preferences/AODPrefs.plist; do
+                        Library/PreferenceLoader/Preferences/AODPrefs.plist \
+                        Library/ControlCenter/Bundles/AODToggle.bundle/AODToggle \
+                        Library/ControlCenter/Bundles/AODToggle.bundle/Info.plist \
+                        Library/ControlCenter/Bundles/AODToggle.bundle/SettingsIcon@3x.png; do
               test -s "$root$2/$file" || { echo "::error::Gói thiếu $2/$file"; exit 1; }
             done
             for binary in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
-                          Library/PreferenceBundles/AODPrefs.bundle/AODPrefs; do
+                          Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
+                          Library/ControlCenter/Bundles/AODToggle.bundle/AODToggle; do
               archs=$(lipo -archs "$root$2/$binary")
               echo "$binary: $archs"
               test "$archs" = "arm64 arm64e" || { echo "::error::$binary thiếu kiến trúc"; exit 1; }

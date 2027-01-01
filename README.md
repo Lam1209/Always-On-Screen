@@ -36,6 +36,15 @@ Hoặc cài bằng file:
 
 Không dùng chung với tweak AOD khác. Sileo sẽ đề nghị gỡ NativeAOD và ForceAOD khi cài; các tweak như SimpleAOD thì bạn tự gỡ. Nếu AOD gốc của Apple vẫn đang bật, tweak tự nhường và không hiện gì.
 
+## Nút trong Trung tâm điều khiển
+
+Nút bật/tắt AOD, dùng chung công tắc với trang Cài đặt. iOS không tự nạp nút của bên thứ ba nên cần CCSupport:
+
+1. Cài **CCSupport** trong Sileo. RootHide: có trong nguồn `roothide.github.io`. Rootless: nguồn của opa334.
+2. Respring, rồi vào **Cài đặt → Trung tâm điều khiển** và thêm **Always On Screen**.
+
+Không có CCSupport thì tweak vẫn chạy bình thường, chỉ không có nút.
+
 ## Máy nào dùng được
 
 | Máy | iOS | Tình trạng |
@@ -98,6 +107,7 @@ Prefs/                       mục Always On Screen trong ứng dụng Cài đ�
   Makefile, Info.plist, Root.plist, entry.plist
   AODRootListController.h/.m
   icon*.png
+Toggle/                      nút bật/tắt trong Trung tâm điều khiển (cần CCSupport)
 CHANGELOG.md                 thay đổi của từng bản, hiện trong Sileo
 repo/                        repo Sileo: build.py dựng trang, index.html, phần mô tả, biểu tượng
 .github/workflows/build.yml  tự build hai bản trên macOS và đưa lên Releases

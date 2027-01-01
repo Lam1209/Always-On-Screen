@@ -47,6 +47,14 @@ static CFStringRef const kDomain = CFSTR("com.aodx.tweak");
 - (void)viewDidLoad {
 	[super viewDidLoad];
 	[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(refreshLastSession) name:UIApplicationDidBecomeActiveNotification object:nil];
+	[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(refreshSwitch) name:UIApplicationDidBecomeActiveNotification object:nil];
+}
+
+// Nút trong Trung tâm điều khiển đổi cùng công tắc này, và trang này có thể đang mở ở phía dưới.
+- (void)refreshSwitch {
+	CFPreferencesAppSynchronize(kDomain);
+	PSSpecifier *row = [self specifierForID:@"enabled"];
+	if (row) [self reloadSpecifier:row];
 }
 
 - (void)viewWillAppear:(BOOL)animated {

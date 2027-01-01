@@ -3,6 +3,7 @@ Khóa máy, hình nền chìm vào đen. Đồng hồ, ngày và widget thật c
 ### Tính năng
 - **Giống Apple:** giữ đồng hồ và widget thật trên nền đen tuyệt đối.
 - **Hình nền:** đen hẳn, hoặc ở lại với độ mờ và độ sáng chỉnh được. Có thể cho hình nền lùi nhẹ cùng đồng hồ và widget, mở máy thì zoom về cỡ ban đầu.
+- **Trung tâm điều khiển:** có nút bật/tắt AOD. Cần cài thêm CCSupport.
 - **Tối giản:** đồng hồ mảnh, ngày và phần trăm pin.
 - Chỉnh độ sáng, thời lượng, tự tắt khi pin dưới 20%.
 - **Tiết kiệm pin:** bật Chế độ nguồn điện thấp của iOS khi AOD hiện, tắt AOD ban đêm theo khung giờ, xem lần AOD gần nhất hao bao nhiêu pin.

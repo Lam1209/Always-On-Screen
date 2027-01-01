@@ -10,7 +10,9 @@
 			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>footerText</key>
-			<string>Khóa máy để hiện AOD. Bấm nút nguồn, nhấc máy hoặc chạm màn hình để về màn hình khóa. Máy có nút Home thì bấm nút Home thay cho chạm.</string>
+			<string>Khóa máy để hiện AOD. Bấm nút nguồn, nhấc máy hoặc chạm màn hình để về màn hình khóa. Máy có nút Home thì bấm nút Home thay cho chạm.
+
+Muốn có nút bật/tắt trong Trung tâm điều khiển: cài CCSupport, rồi vào Cài đặt → Trung tâm điều khiển và thêm Always On Screen.</string>
 		</dict>
 		<dict>
 			<key>cell</key>
@@ -18,6 +20,8 @@
 			<key>label</key>
 			<string>Bật AOD</string>
 			<key>key</key>
+			<string>enabled</string>
+			<key>id</key>
 			<string>enabled</string>
 			<key>default</key>
 			<true/>
