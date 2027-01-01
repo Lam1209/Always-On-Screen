@@ -1364,16 +1364,26 @@ static BOOL AODImageIsBlack(UIImage *image) {
 }
 
 
-static BOOL AODBlurBitmap(CGContextRef context, CGFloat radius) {
-	vImage_Buffer source = { CGBitmapContextGetData(context), CGBitmapContextGetHeight(context), CGBitmapContextGetWidth(context), CGBitmapContextGetBytesPerRow(context) };
-	vImage_Buffer target = { malloc(source.rowBytes * source.height), source.height, source.width, source.rowBytes };
+
+static BOOL AODBlurBitmap(CGContextRef context, double radius) {
+	size_t height = CGBitmapContextGetHeight(context), stride = CGBitmapContextGetBytesPerRow(context);
+	vImage_Buffer source = { CGBitmapContextGetData(context), height, CGBitmapContextGetWidth(context), stride }, target = source;
+	target.data = malloc(stride * height);
 	if (!target.data) return NO;
-	uint32_t kernel = (uint32_t)lround(sqrt(4.0 * radius * radius + 1.0)) | 1;
-	vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
-	vImageBoxConvolve_ARGB8888(&target, &source, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
-	vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
-	memcpy(source.data, target.data, source.rowBytes * source.height);
-	free(target.data);
+	void *spare = target.data;
+	uint32_t box = (uint32_t)floor(sqrt(4.0 * radius * radius + 1.0));
+	if (box % 2 == 0) box--;
+	long smaller = lround((12.0 * radius * radius - 3.0 * box * box - 12.0 * box - 9.0) / (-4.0 * box - 4.0));
+	for (long pass = 0; pass < 3; pass++) {
+		uint32_t kernel = pass < smaller ? box : box + 2;
+		if (kernel < 3) continue;
+		vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		vImage_Buffer swap = source;
+		source = target;
+		target = swap;
+	}
+	if (source.data == spare) memcpy(target.data, source.data, stride * height);
+	free(spare);
 	return YES;
 }
 
@@ -1383,21 +1393,23 @@ static const CGFloat kPaperMargin = 30.0;
 
 
 static UIImage *AODPaperImage(UIImage *image, CGFloat blur, CGFloat scale) {
-	CGFloat width = image.size.width, height = image.size.height;
-	size_t columns = (size_t)lround((width + 2.0 * kPaperMargin) * scale), rows = (size_t)lround((height + 2.0 * kPaperMargin) * scale);
-	CGContextRef context = AODCreateBitmap(columns, rows);
+	size_t margin = (size_t)lround(kPaperMargin * scale), width = (size_t)lround(image.size.width * scale), height = (size_t)lround(image.size.height * scale);
+	size_t columns = width + 2 * margin, rows = height + 2 * margin;
+	CGContextRef context = width > 0 && height > 0 ? AODCreateBitmap(columns, rows) : NULL;
 	if (!context) return nil;
-	CGContextDrawImage(context, CGRectMake(0.0, 0.0, columns, rows), image.CGImage);  
-	CGContextScaleCTM(context, columns / (width + 2.0 * kPaperMargin), rows / (height + 2.0 * kPaperMargin));
-	CGContextTranslateCTM(context, kPaperMargin, kPaperMargin);
-	for (NSInteger row = -1; row <= 1; row++) {
-		for (NSInteger column = -1; column <= 1; column++) {
-			CGContextSaveGState(context);
-			CGContextTranslateCTM(context, (column ? column + 1 : 0) * width, (row ? row + 1 : 0) * height);
-			CGContextScaleCTM(context, column ? -1.0 : 1.0, row ? -1.0 : 1.0);
-			CGContextDrawImage(context, CGRectMake(0.0, 0.0, width, height), image.CGImage);
-			CGContextRestoreGState(context);
+	CGContextDrawImage(context, CGRectMake(margin, margin, width, height), image.CGImage);
+	uint8_t *pixels = CGBitmapContextGetData(context);
+	size_t stride = CGBitmapContextGetBytesPerRow(context);
+	for (size_t y = margin; y < margin + height; y++) {
+		uint32_t *line = (uint32_t *)(pixels + y * stride);
+		for (size_t x = 0; x < margin; x++) {
+			line[x] = line[margin];
+			line[columns - 1 - x] = line[margin + width - 1];
 		}
+	}
+	for (size_t y = 0; y < margin; y++) {
+		memcpy(pixels + y * stride, pixels + margin * stride, stride);
+		memcpy(pixels + (rows - 1 - y) * stride, pixels + (margin + height - 1) * stride, stride);
 	}
 	UIImage *result = nil;
 	if (blur <= 0.0 || AODBlurBitmap(context, blur * scale)) {
@@ -1516,8 +1528,9 @@ static CGFloat AODPaperShade(void) {
 	if (!P.wallpaperBlur && !P.wallpaperSink) return nil;
 	CFTimeInterval start = CACurrentMediaTime();
 	
-	CGFloat blur = P.wallpaperBlur ? AODPaperBlur() : 0.0, sharp = MIN(2.0, [UIScreen mainScreen].scale);
-	CGFloat scale = blur > 0.0 ? MAX(0.5, MIN(sharp, 3.46 / blur)) : sharp;
+	
+	CGFloat blur = P.wallpaperBlur ? AODPaperBlur() : 0.0;
+	CGFloat scale = blur >= 6.0 ? 0.5 : blur >= 2.0 ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);
 	UIImage *image = AODWallpaperImage(P.wallpaperBlur, MAX(1.0, scale)), *picture = image ? AODPaperImage(image, blur, scale) : nil;
 	if (!picture) return nil;
 	AODPaperView *paper = [[self alloc] initWithFrame:frame picture:picture];
@@ -2672,7 +2685,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightPlatformProvider; @class CSActivityItemViewController; @class CSComplicationContainerViewController; @class SpringBoard; @class SBBacklightController; 
+@class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; @class SBBacklightController; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class SpringBoard; 
 
 
 
@@ -2848,7 +2861,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_8f867f9b(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_5f9fe603(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
