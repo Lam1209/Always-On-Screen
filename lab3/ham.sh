@@ -58,3 +58,7 @@ domay() { mkdir -p "$OUT/domay"; { clang -fobjc-arc -Wno-everything -framework F
   local f=/System/Library/PrivateFrameworks/LowPowerMode.framework; ls -la $f
   for r in /Library/Developer/CoreSimulator/Volumes/*/Library/Developer/CoreSimulator/Profiles/Runtimes/*/Contents/Resources/RuntimeRoot; do echo "### $r"; find "$r" -iname "*LowPower*" -maxdepth 8 2>/dev/null | head -20
     for b in System/Library/PrivateFrameworks/SpringBoard.framework/SpringBoard System/Library/CoreServices/SpringBoard.app/SpringBoard System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet; do [ -e "$r/$b" ] || continue; echo "-- $b"; otool -L "$r/$b" | grep -iE "power|coreduet"; strings -a "$r/$b" | grep -iE "LowPowerMode|PMLowPower|BatterySaver" | head -20; done; done; } > "$OUT/domay/domay.txt" 2>&1; head -60 "$OUT/domay/domay.txt"; }
+
+dichnut() { # bản giả lập của nút Trung tâm điều khiển
+  local b=/tmp/nutcc/AODToggle.bundle; mkdir -p "$b"; cp lab3/nut/Info.plist lab3/nut/SettingsIcon*.png "$b/"; /usr/libexec/PlistBuddy -c "Set :CFBundleSupportedPlatforms:0 iPhoneSimulator" "$b/Info.plist"
+  clang -target "$A" -isysroot "$SDK" -fobjc-arc -bundle -undefined dynamic_lookup -Wno-everything -Ilab3/nut/include -framework UIKit -framework Foundation -framework CoreGraphics lab3/nut/AODToggle.m -o "$b/AODToggle" && codesign -f -s - "$b" && echo "đã biên dịch nút"; }
