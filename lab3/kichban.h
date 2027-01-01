@@ -199,6 +199,25 @@ static void kbNoi(void) { moMay(); cho(2); khoa(NO); cho(3); chinh(^{ nutNguon()
 		if (cong) { [cong setValue:@NO forKey:@"hidesSourceView"]; veThu(@"7-khong-giau", k, ^{ return [goc drawViewHierarchyInRect:b afterScreenUpdates:YES]; }); [cong setValue:@YES forKey:@"hidesSourceView"]; }
 		CGFloat cu = goc.superview.alpha; goc.superview.alpha = 1; veThu(@"8-cua-so-cha-ro", k, ^{ return [w drawViewHierarchyInRect:b afterScreenUpdates:YES]; }); goc.superview.alpha = cu; }
 	}); cho(2); chinh(^{ shot(@"noi-sau-cung"); int left = 90; tree(cuaSoNen(), 0, &left); nutNguon(); }); cho(3); moMay(); report(@"nhatky-noi.txt"); }
+static UIView *khungWidget(void) { UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"), *k = nil; @try { k = [c valueForKey:@"_complicationContainerViewController"]; } @catch (id e) {} return k.viewIfLoaded; }
+static BOOL dungWidget = NO; static NSInteger soLanGan = 0;
+static void ganWidget(void) { UIView *v = khungWidget(); if (!v || [v viewWithTag:9911]) return; soLanGan++; UIView *h = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 327, 72)]; h.tag = 9911; NSArray *x = @[@0, @85, @170];
+	for (NSNumber *n in x) { UIView *o = [[UIView alloc] initWithFrame:CGRectMake(n.doubleValue, 0, n.intValue == 170 ? 157 : 72, 72)]; o.layer.cornerRadius = n.intValue == 170 ? 16 : 36; o.layer.borderWidth = 5; o.layer.borderColor = [UIColor whiteColor].CGColor; UILabel *l = [[UILabel alloc] initWithFrame:o.bounds]; l.text = n.intValue == 0 ? @"21°" : n.intValue == 85 ? @"85%" : @"Widget thử"; l.textAlignment = NSTextAlignmentCenter; l.font = [UIFont boldSystemFontOfSize:20]; l.textColor = [UIColor whiteColor]; [o addSubview:l]; [h addSubview:o]; }
+	[v addSubview:h]; }
+static void giuWidget(void) { if (dungWidget) return; ganWidget(); dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(0.01 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{ giuWidget(); }); }
+static double coLop(CALayer *l) { return [[(l.presentationLayer ?: l) valueForKeyPath:@"transform.scale"] doubleValue]; }
+@interface SoCo : NSObject { @public double b; NSMutableString *s; NSString *ten; CADisplayLink *k; double cu1, cu2, cu3; } @end
+@implementation SoCo
+- (void)nhip { double t = now() - b; UIViewController *c = msg(shared("SBLockScreenManager"), "coverSheetViewController"); UIWindow *w = c.viewIfLoaded.window; UIView *g = nil; NSMutableArray *m = [NSMutableArray array]; for (UIWindow *x in allWindows()) timLop(x, @"AODPaperView", m, 0); g = m.lastObject; double a = w ? coLop(w.layer) : 0, p = 0, d = 0; if (g) { UIView *f = [g valueForKey:@"_front"], *toi = [g valueForKey:@"_shade"]; p = coLop(f.layer); d = (toi.layer.presentationLayer ?: toi.layer).opacity; }
+	if (fabs(a - cu1) > 0.0005 || fabs(p - cu2) > 0.0005 || fabs(d - cu3) > 0.01) { [s appendFormat:@" %.0f:%.3f/%.3f/%.2f", t * 1000, a, p, d]; cu1 = a; cu2 = p; cu3 = d; } if (t > 3) { [k invalidate]; L(@"CỠ %@ (ms:đồng hồ+widget/hình nền/độ tối)%@", ten, s); } }
+@end
+static void theoCo(NSString *n) { chinh(^{ SoCo *o = [SoCo new]; o->b = now(); o->s = [NSMutableString string]; o->ten = n; o->k = [CADisplayLink displayLinkWithTarget:o selector:@selector(nhip)]; [o->k addToRunLoop:[NSRunLoop mainRunLoop] forMode:NSRunLoopCommonModes]; }); }
+static void kbWid(void) { moMay(); cho(2); dungWidget = NO; chinh(^{ giuWidget(); });
+	for (NSArray *c in @[@[@1, @1], @[@0, @1], @[@1, @0], @[@0, @0]]) { NSString *t = [NSString stringWithFormat:@"w-mo%@-chim%@", c[0], c[1]]; L(@"################ %@", t); caiDat(cung(@{@"wallpaperBlur": c[0], @"wallpaperSink": c[1], @"wallpaperLevel": @30})); cho(1);
+		theoCo([t stringByAppendingString:@" khóa từ Home"]); chinh(^{ press([t stringByAppendingString:@"-home"]); }); cho(4); chinh(^{ shot([t stringByAppendingString:@"-aod-tu-home"]); });
+		chinh(^{ press([t stringByAppendingString:@"-mo"]); }); cho(4); chinh(^{ shot([t stringByAppendingString:@"-man-hinh-khoa"]); });
+		theoCo([t stringByAppendingString:@" tắt từ màn hình khóa"]); chinh(^{ press([t stringByAppendingString:@"-khoa"]); }); cho(4); chinh(^{ shot([t stringByAppendingString:@"-aod-tu-khoa"]); }); chinh(^{ nutNguon(); }); cho(3); moMay(); }
+	dungWidget = YES; L(@"gắn widget thử %ld lần", (long)soLanGan); caiDat(cung(@{})); report(@"nhatky-wid.txt"); }
 static void kbNen(void) {
 	BOOL moi = [(objc_getClass("AODPaperView") ? @"1" : @"0") boolValue]; L(@"bản có phần hình nền: %d", moi);
 	moMay(); chinh(^{ UIWindow *w = cuaSoNen(); int left = 60; L(@"cây cửa sổ hình nền:"); if (w) tree(w, 0, &left); windows(@"Màn hình chính"); }); chupNen(@"0-home");
@@ -216,4 +235,4 @@ static void kbNen(void) {
 		moMay(); khoa(YES); cho(70); chinh(^{ shot(@"sau-70-giay"); }); moMay(); chinh(^{ int n = 0; for (UIWindow *w in allWindows()) if ([w isKindOfClass:objc_getClass("AODWindow")]) n++; L(@"KT|%@|mở máy xong còn %d cửa sổ của tweak", n ? @"HỎNG" : @"đạt", n); }); chupLoat = YES; }
 }
 static NSDictionary *kichBanThem(void) { BOOL sau = [[NSFileManager defaultManager] fileExistsAtPath:[dir stringByAppendingPathComponent:@"respring"]]; if (sau) return @{@"tietkiem": ^{ }, @"respring": ^{ }, @"saurespring": ^{ kbSauRespring(); }};
-	return @{@"nen": ^{ kbNen(); }, @"noi": ^{ kbNoi(); }, @"tui": ^{ kbTui(); }, @"tiemcan": ^{ kbTiemCan(); }, @"tietkiem": ^{ kbTietKiem(); }, @"respring": ^{ kbRespring(); }, @"saurespring": ^{ }, @"dem": ^{ kbDem(); }, @"phien": ^{ kbPhien(); }, @"nghi": ^{ kbNghi(); }, @"nhacdo": ^{ kbNhacDo(); }, @"nhacmoi": ^{ kbNhacMoi(); }, @"onhac": ^{ kbONhac(); }, @"onhac2": ^{ kbONhac2(); }, @"bao": ^{ kbBao(); }, @"ro": ^{ kbRo(); }}; }
+	return @{@"nen": ^{ kbNen(); }, @"noi": ^{ kbNoi(); }, @"wid": ^{ kbWid(); }, @"tui": ^{ kbTui(); }, @"tiemcan": ^{ kbTiemCan(); }, @"tietkiem": ^{ kbTietKiem(); }, @"respring": ^{ kbRespring(); }, @"saurespring": ^{ }, @"dem": ^{ kbDem(); }, @"phien": ^{ kbPhien(); }, @"nghi": ^{ kbNghi(); }, @"nhacdo": ^{ kbNhacDo(); }, @"nhacmoi": ^{ kbNhacMoi(); }, @"onhac": ^{ kbONhac(); }, @"onhac2": ^{ kbONhac2(); }, @"bao": ^{ kbBao(); }, @"ro": ^{ kbRo(); }}; }
