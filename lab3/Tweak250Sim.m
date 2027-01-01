@@ -1371,6 +1371,19 @@ static UIImage *AODBlurredImage(UIImage *image) {
 	return result;
 }
 
+
+
+static UIView *AODFloatingWallpaper(UIView *view, NSInteger depth) {
+	if (view.hidden || view.alpha < 0.01) return nil;
+	if ([NSStringFromClass([view class]) hasPrefix:@"PBUIPosterFloating"]) return view;
+	if (depth <= 0) return nil;
+	for (UIView *subview in view.subviews) {
+		UIView *found = AODFloatingWallpaper(subview, depth - 1);
+		if (found) return found;
+	}
+	return nil;
+}
+
 static UIImage *AODWallpaperImage(BOOL blurred) {
 	UIWindow *window = AODWallpaperWindow();
 	if (!window) {
@@ -1380,15 +1393,18 @@ static UIImage *AODWallpaperImage(BOOL blurred) {
 	CFTimeInterval start = CACurrentMediaTime();
 	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
 	format.opaque = YES;
-	format.scale = blurred ? 1.0 : [UIScreen mainScreen].scale;
+	format.scale = blurred ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);  
 	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
+	UIWindow *cover = AODCoverSheet().viewIfLoaded.window;
+	UIView *floating = AODDeviceIsLocked() && !cover.hidden ? AODFloatingWallpaper(cover, 8) : nil;
 	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:window.bounds.size format:format];
 	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
 		[window drawViewHierarchyInRect:window.bounds afterScreenUpdates:NO];
+		[floating drawViewHierarchyInRect:[floating convertRect:floating.bounds toView:nil] afterScreenUpdates:NO];
 	}];
 	BOOL black = AODImageIsBlack(image);
 	if (!black && blurred) image = AODBlurredImage(image);
-	AODLog(@"hình nền: %@ từ %@ trong %.0f ms", black ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", [window class], (CACurrentMediaTime() - start) * 1000.0);
+	AODLog(@"hình nền: %@ từ %@%@ trong %.0f ms", black ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", [window class], floating ? @" + phần nổi" : @"", (CACurrentMediaTime() - start) * 1000.0);
 	return black ? nil : image;
 }
 
@@ -1431,7 +1447,7 @@ static const CGFloat kPaperMargin = 24.0;
 	[self addSubview:_front];
 	_shade = [[UIView alloc] initWithFrame:self.bounds];
 	_shade.backgroundColor = [UIColor blackColor];
-	_shade.alpha = _stays ? 1.0 - P.wallpaperLevel / 100.0 : 0.0;
+	_shade.alpha = 0.0;
 	[self addSubview:_shade];
 	return self;
 }
@@ -1439,7 +1455,7 @@ static const CGFloat kPaperMargin = 24.0;
 - (void)sinkWithin:(CFTimeInterval)duration {
 	[UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
 		if (P.wallpaperSink) self->_front.transform = CGAffineTransformMakeScale(kClockZoom, kClockZoom);
-		if (!self->_stays) self->_shade.alpha = 1.0;
+		self->_shade.alpha = self->_stays ? 1.0 - P.wallpaperLevel / 100.0 : 1.0;
 	} completion:^(BOOL finished) {
 		if (!self->_stays) [self removeFromSuperview];  
 	}];
@@ -1725,7 +1741,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  
 		gPanelFade = 0.03f;
 		[self keepPanelLit];
+		
+		AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
 		[self showBlackWindowWithFade:kFrontTime];
+		[self layPaper:paper];
 		[self after:0.03 run:^{
 			[CATransaction flush];  
 			[AODSleepCoordinator() _performLock];
@@ -1738,7 +1757,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		[self keepPanelLit];
 		AODPaperView *paper = P.style == AODStyleApple && fromLockScreen ? [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds] : nil;
 		
-		[self showBlackWindowWithFade:paper && !paper.stays ? gSinkTime * 0.4 : gSinkTime];
+		[self showBlackWindowWithFade:paper ? gSinkTime * 0.4 : gSinkTime];
 		[self layPaper:paper];
 		[paper sinkWithin:gSinkTime];
 		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:gSinkTime];
@@ -1759,23 +1778,26 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	if (!_sinkPending) return;
 	_sinkPending = NO;
 	if (_state != AODStatePending && _state != AODStateShowing) return;
-	AODPaperView *paper = _stage.raised ? [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds] : nil;
 	[self keepPanelLit];
 	gPanelFade = kClockTime;
 	AODReclaimPanel(gPanelFade);
 	[_stage stepBackWithin:kClockTime];
 	AODWindow *window = _window;
 	[UIView animateWithDuration:kFrontTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
-	[self raisePaper:paper];
+	if (_paper) [_paper sinkWithin:kClockTime];
+	else [self raisePaperLate];
 }
 
 
-- (void)raisePaper:(AODPaperView *)paper {
+
+- (void)raisePaperLate {
+	if (_paper || !_stage.raised || !P.wallpaperBlur) return;
+	AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
 	if (!paper) return;
 	[self layPaper:paper];
+	[paper sinkWithin:0.0];
 	paper.alpha = 0.0;
-	[UIView animateWithDuration:kFrontTime delay:0.0 options:UIViewAnimationOptionCurveEaseOut animations:^{ paper.alpha = 1.0; } completion:nil];
-	[paper sinkWithin:kClockTime];
+	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{ paper.alpha = 1.0; } completion:nil];
 }
 
 - (void)layPaper:(AODPaperView *)paper {
@@ -1908,11 +1930,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", CFAbsoluteTimeGetCurrent() - _pendingSince);
 		[self sink];
 	} else {
-		if (!_paper && _stage.raised && P.wallpaperBlur) {
-			
-			AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
-			[self raisePaper:paper];
-		}
+		[self raisePaperLate];
 		[_stage stepBackWithin:gSinkTime];
 		[self keepPanelLit];
 		if (panelIsLit) AODReclaimPanel(0.3f);
@@ -2525,7 +2543,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SBBacklightController; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SpringBoard; 
+@class SBBacklightPlatformProvider; @class SpringBoard; @class CSComplicationContainerViewController; @class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; 
 
 
 
@@ -2700,7 +2718,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_1178011a(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_5551b9f8(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;

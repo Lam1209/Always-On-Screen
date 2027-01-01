@@ -193,6 +193,9 @@ static void kbNen(void) {
 			chinh(^{ press([NSString stringWithFormat:@"%@-%d-mo", t, l]); }); cho(4); if (!l) chupNen([t stringByAppendingString:@"-khoa"]);
 			theoTamNen([t stringByAppendingString:@" tắt từ màn hình khóa"], 2); chinh(^{ press([NSString stringWithFormat:@"%@-%d-khoa", t, l]); }); cho(4); chinh(^{ shot([NSString stringWithFormat:@"%@-%d-aod-tu-khoa", t, l]); });
 			chinh(^{ press([NSString stringWithFormat:@"%@-%d-mo2", t, l]); }); cho(3); moMay(); } }
+	if (moi) for (NSArray *c in @[@[@1, @1], @[@0, @1]]) { NSString *t = [NSString stringWithFormat:@"app-mo%@-chim%@", c[0], c[1]]; L(@"################ %@", t); caiDat(cung(@{@"wallpaperBlur": c[0], @"wallpaperSink": c[1], @"wallpaperLevel": @30})); chinh(^{ openSettings(); }); cho(5); chupNen([t stringByAppendingString:@"-truoc"]);
+		chinh(^{ press([t stringByAppendingString:@"-0-home"]); }); cho(4); chinh(^{ shot([t stringByAppendingString:@"-aod"]); nutNguon(); }); cho(3); moMay(); chinh(^{ nutHome(); }); cho(3); }
+	caiDat(cung(@{@"wallpaperBlur": @1, @"wallpaperSink": @1, @"wallpaperLevel": @30}));
 	report(@"nhatky-nen.txt");
 	if (moi) { chupLoat = NO; for (int i = 0; i < 4; i++) { khoa(YES); cho(1.6); chinh(^{ nutNguon(); }); cho(1.6); } double r = ramMB(); for (int i = 0; i < 20; i++) { khoa(YES); cho(1.6); chinh(^{ nutNguon(); }); cho(1.6); } cho(3); L(@"KT|%@|RAM sau 20 lần khóa mở có hình nền: %.1f -> %.1f MB", ramMB() - r < 25 ? @"đạt" : @"HỎNG", r, ramMB());
 		moMay(); khoa(YES); cho(70); chinh(^{ shot(@"sau-70-giay"); }); moMay(); chinh(^{ int n = 0; for (UIWindow *w in allWindows()) if ([w isKindOfClass:objc_getClass("AODWindow")]) n++; L(@"KT|%@|mở máy xong còn %d cửa sổ của tweak", n ? @"HỎNG" : @"đạt", n); }); chupLoat = YES; }
