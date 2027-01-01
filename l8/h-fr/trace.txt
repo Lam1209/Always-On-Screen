@@ -1,0 +1,115 @@
+SpringBoard khởi động 2027-01-01 17:54:01 +0000
+  sáng 1 khóa 0
+  sáng 0 khóa 1
+  sáng 1 khóa 1
+iOS 15.5 ngôn ngữ (
+    "fr-FR"
+) vùng fr_FR tweak 1
+không có lớp CSProminentSubtitleDateView
+không có lớp CSProminentTextElementView
+LỚP SBFLockScreenDateSubtitleDateView : SBFLockScreenDateSubtitleView = setString: dealloc .cxx_destruct date initWithDate: setDate: layoutSubviews sizeThatFits: traitCollectionDidChange: setLegibilitySettings: setStrength: _setupAlternateDateLabel _overlayCalendarDidChange _setDate:inTimeZone: _updateDateLabelForCompact alternateDateLabelFrame _lunarDateLabelYOffsetFromDateLabel subtitleLabelFrame setAlignmentPercent: setUseCompactDateFormat: alternateDateLabel setAlternateDateLabel: alignmentPercent useCompactDateFormat
+LỚP SBFLockScreenDateSubtitleView : UIView = string dealloc init setString: .cxx_destruct baselineOffsetFromBottom layoutSubviews sizeThatFits: setFont: font setAccessoryView: accessoryView interItemSpacing legibilitySettings setLegibilitySettings: setStrength: strength initWithString:accessoryView: subtitleLabelFrame subtitleLabelCharacterOverflowInsets baselineOffsetFromOrigin _updateForCurrentSizeCategory accessoryViewFrame
+MẪU vi_VN: CN, 20 thg 9 | Chủ Nhật, 20 tháng 9 | Th 7, 19 thg 9 | Thứ Bảy, 19 tháng 9 | Th 2, 21 thg 9 | Thứ Hai, 21 tháng 9
+MẪU en_US: Sun, Sep 20 | Sunday, September 20 | Sat, Sep 19 | Saturday, September 19 | Mon, Sep 21 | Monday, September 21
+MẪU en_VN: Sun, 20 Sep | Sunday, 20 September | Sat, 19 Sep | Saturday, 19 September | Mon, 21 Sep | Monday, 21 September
+MẪU en_GB: Sun 20 Sep | Sunday 20 September | Sat 19 Sep | Saturday 19 September | Mon 21 Sep | Monday 21 September
+MẪU fr_FR: dim. 20 sept. | dimanche 20 septembre | sam. 19 sept. | samedi 19 septembre | lun. 21 sept. | lundi 21 septembre
+MẪU de_DE: So. 20. Sept. | Sonntag, 20. September | Sa. 19. Sept. | Samstag, 19. September | Mo. 21. Sept. | Montag, 21. September
+MẪU ja_JP: 9月20日(日) | 9月20日 日曜日 | 9月19日(土) | 9月19日 土曜日 | 9月21日(月) | 9月21日 月曜日
+MẪU ko_KR: 9월 20일 (일) | 9월 20일 일요일 | 9월 19일 (토) | 9월 19일 토요일 | 9월 21일 (월) | 9월 21일 월요일
+MẪU zh_CN: 9月20日 周日 | 9月20日 星期日 | 9月19日 周六 | 9月19日 星期六 | 9月21日 周一 | 9月21日 星期一
+MẪU ar_SA: أحد، ٩ ربيع٢ | الأحد، ٩ ربيع الآخر | سبت، ٨ ربيع٢ | السبت، ٨ ربيع الآخر | اثنين، ١٠ ربيع٢ | الاثنين، ١٠ ربيع الآخر
+MẪU th_TH: อา. 20 ก.ย. | วันอาทิตย์ที่ 20 กันยายน | ส. 19 ก.ย. | วันเสาร์ที่ 19 กันยายน | จ. 21 ก.ย. | วันจันทร์ที่ 21 กันยายน
+DÒNG SBFLockScreenDateSubtitleDateView cha SBFLockScreenDateView cửa sổ SBCoverSheetWindow ngày 2027-01-01 17:54:41 +0000 định dạng (null) (null)
+CHỮ|màn hình khóa|Ven. 1 janv.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (136.0,155.0 103.5x26.5)
+CHỮ|màn hình khóa|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|màn hình khóa|Ven. 1 janv.|UILabel trong SBUILegibilityLabel (136.0,155.0 103.5x26.5) chữ rộng 103.5
+CHỮ|màn hình khóa|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|màn hình khóa|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|màn hình khóa|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|màn hình khóa|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|màn hình khóa|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|màn hình khóa|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngôn ngữ=1|Th 6, 1 thg 1|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (130.5,155.0 114.5x26.5)
+CHỮ|ngôn ngữ=1|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|ngôn ngữ=1|Th 6, 1 thg 1|UILabel trong SBUILegibilityLabel (130.5,155.0 114.5x26.5) chữ rộng 114.5
+CHỮ|ngôn ngữ=1|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngôn ngữ=1|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngôn ngữ=1|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngôn ngữ=1|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngôn ngữ=1|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngôn ngữ=1|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngôn ngữ=2|Fri Jan 1|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (148.5,155.0 78.0x26.5)
+CHỮ|ngôn ngữ=2|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|ngôn ngữ=2|Fri Jan 1|UILabel trong SBUILegibilityLabel (148.5,155.0 78.0x26.5) chữ rộng 78.0
+CHỮ|ngôn ngữ=2|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngôn ngữ=2|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngôn ngữ=2|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngôn ngữ=2|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngôn ngữ=2|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngôn ngữ=2|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngôn ngữ=0|Ven. 1 janv.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (136.0,155.0 103.5x26.5)
+CHỮ|ngôn ngữ=0|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|ngôn ngữ=0|Ven. 1 janv.|UILabel trong SBUILegibilityLabel (136.0,155.0 103.5x26.5) chữ rộng 103.5
+CHỮ|ngôn ngữ=0|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngôn ngữ=0|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngôn ngữ=0|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngôn ngữ=0|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngôn ngữ=0|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngôn ngữ=0|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|tắt tweak|Vendredi 1 janvier|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (104.0,155.0 167.0x26.5)
+CHỮ|tắt tweak|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|tắt tweak|Vendredi 1 janvier|UILabel trong SBUILegibilityLabel (104.0,155.0 167.0x26.5) chữ rộng 167.0
+CHỮ|tắt tweak|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|tắt tweak|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|tắt tweak|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|tắt tweak|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|tắt tweak|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|tắt tweak|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|bật lại|Ven. 1 janv.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (136.0,155.0 103.5x26.5)
+CHỮ|bật lại|17:54|UILabel trong SBUILegibilityLabel (107.5,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|bật lại|Ven. 1 janv.|UILabel trong SBUILegibilityLabel (136.0,155.0 103.5x26.5) chữ rộng 103.5
+CHỮ|bật lại|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|bật lại|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|bật lại|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|bật lại|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|bật lại|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|bật lại|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+  sáng 0 khóa 1
+  sáng 1 khóa 1
+CHỮ|tắt rồi sáng màn hình|Ven. 1 janv.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (136.0,155.0 103.5x26.5)
+CHỮ|tắt rồi sáng màn hình|17:55|UILabel trong SBUILegibilityLabel (108.0,73.0 159.5x84.5) chữ rộng 159.5
+CHỮ|tắt rồi sáng màn hình|Ven. 1 janv.|UILabel trong SBUILegibilityLabel (136.0,155.0 103.5x26.5) chữ rộng 103.5
+CHỮ|tắt rồi sáng màn hình|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|tắt rồi sáng màn hình|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|tắt rồi sáng màn hình|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|tắt rồi sáng màn hình|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|tắt rồi sáng màn hình|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|tắt rồi sáng màn hình|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngày 20/9/2026|Dim. 20 sept.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (124.5,155.0 126.0x26.5)
+CHỮ|ngày 20/9/2026|12:00|UILabel trong SBUILegibilityLabel (106.0,73.0 163.5x84.5) chữ rộng 163.5
+CHỮ|ngày 20/9/2026|Dim. 20 sept.|UILabel trong SBUILegibilityLabel (124.5,155.0 126.0x26.5) chữ rộng 126.0
+CHỮ|ngày 20/9/2026|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngày 20/9/2026|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngày 20/9/2026|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngày 20/9/2026|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngày 20/9/2026|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngày 20/9/2026|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngày 21/9/2026|Lun. 21 sept.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (127.5,155.0 120.0x26.5)
+CHỮ|ngày 21/9/2026|12:00|UILabel trong SBUILegibilityLabel (106.0,73.0 163.5x84.5) chữ rộng 163.5
+CHỮ|ngày 21/9/2026|Lun. 21 sept.|UILabel trong SBUILegibilityLabel (127.5,155.0 120.0x26.5) chữ rộng 120.0
+CHỮ|ngày 21/9/2026|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngày 21/9/2026|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngày 21/9/2026|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngày 21/9/2026|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngày 21/9/2026|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngày 21/9/2026|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0
+CHỮ|ngày 25/9/2026|Ven. 25 sept.|SBFLockScreenDateSubtitleDateView trong SBFLockScreenDateView (125.5,155.0 124.0x26.5)
+CHỮ|ngày 25/9/2026|12:00|UILabel trong SBUILegibilityLabel (106.0,73.0 163.5x84.5) chữ rộng 163.5
+CHỮ|ngày 25/9/2026|Ven. 25 sept.|UILabel trong SBUILegibilityLabel (125.5,155.0 124.0x26.5) chữ rộng 124.0
+CHỮ|ngày 25/9/2026|Centre de notifications|UILabel trong SBUILegibilityLabel (20.0,229.5 272.5x33.5) chữ rộng 272.5
+CHỮ|ngày 25/9/2026|Effacer|UILabel trong NCToggleControl (298.0,229.0 67.5x34.0) chữ rộng 43.5
+CHỮ|ngày 25/9/2026|Thử thông báo|UILabel trong UIView (68.0,281.5 208.0x18.0) chữ rộng 104.0
+CHỮ|ngày 25/9/2026|Dòng này để kiểm tra danh sách thông báo.|UILabel trong UIView (68.0,299.5 283.0x36.0) chữ rộng 298.0
+CHỮ|ngày 25/9/2026|il y a 6 min|BSUIRelativeDateLabel trong NCNotificationSeamlessContentView (286.0,283.5 65.0x16.0) chữ rộng 65.0
+CHỮ|ngày 25/9/2026|Opérateur|_UIStatusBarStringView trong _UIStatusBarForegroundView (6.5,3.5 66.0x17.0) chữ rộng 66.0

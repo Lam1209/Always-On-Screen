@@ -1,0 +1,167 @@
+Fri Jan  1 17:08:58 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 15.5
+Fri Jan  1 17:09:55 UTC 2027
+Deleting Archive
+Finished
+Fri Jan  1 17:26:28 UTC 2027
+remote: 
+remote: Create a pull request for 'ket-qua-ngay-ip15' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-ngay-ip15        
+remote: 
+đã gửi 17:28:07
+=== lệnh 3 (9e29e2a0b2f24ea13de97b364f26c059e387d1b5)
+Fri Jan  1 17:28:08 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+
+Fri Jan  1 17:33:53 UTC 2027
+=== d-vi d-vi goc vi-VN vi_VN
+Fri Jan  1 17:33:53 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l3/d-vi/khoa.jpg
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 17:35:01 UTC 2027
+đã gửi 17:35:03
+có danh sách mới
+=== xong lệnh 3
+Fri Jan  1 17:35:03 UTC 2027
+=== lệnh 4 (7d017b418c4d8d1e8252e82a661b0ac272a0d9b7)
+Fri Jan  1 17:35:12 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== d-en d-en goc en-US en_US
+Fri Jan  1 17:35:18 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l4/d-en/khoa.jpg
+Fri Jan  1 17:36:16 UTC 2027
+đã gửi 17:36:18
+đã gửi 17:36:20
+=== xong lệnh 4
+Fri Jan  1 17:36:20 UTC 2027
+=== lệnh 5 (be992b8f505bebdea96a3926ae0ec98796d79240)
+Fri Jan  1 17:39:22 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== e-vi e-vi tweak vi-VN vi_VN
+Fri Jan  1 17:39:26 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l5/e-vi/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-vi/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-vi/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-vi/tat.jpg
+Fri Jan  1 17:40:46 UTC 2027
+đã gửi 17:40:48
+=== e-en e-en tweak en-US en_US
+Fri Jan  1 17:40:48 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l5/e-en/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-en/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-en/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-en/tat.jpg
+Fri Jan  1 17:42:07 UTC 2027
+đã gửi 17:42:09
+=== e-envn e-envn tweak en-VN en_VN
+Fri Jan  1 17:42:10 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l5/e-envn/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-envn/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-envn/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-envn/tat.jpg
+Fri Jan  1 17:43:32 UTC 2027
+đã gửi 17:43:34
+có danh sách mới
+=== xong lệnh 5
+Fri Jan  1 17:43:34 UTC 2027
+=== lệnh 6 (b10d724b4d9d4165d84a68f7fb39d270fd7f2a8c)
+Fri Jan  1 17:43:43 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== f-vi f-vi tweak vi-VN vi_VN
+Fri Jan  1 17:43:46 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l6/f-vi/ngay25.jpg
+Fri Jan  1 17:45:09 UTC 2027
+đã gửi 17:45:11
+có danh sách mới
+=== xong lệnh 6
+Fri Jan  1 17:45:11 UTC 2027
+=== lệnh 7 (6f1396cb4b504cf77b901b9ca3b1eab3ffede1e7)
+Fri Jan  1 17:45:20 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== f-en f-en tweak en-US en_US
+Fri Jan  1 17:45:25 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l7/f-en/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay25.jpg
+Fri Jan  1 17:46:42 UTC 2027
+đã gửi 17:46:44
+đã biên dịch chung
+=== g-aod (hinh AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 17:46:49 UTC 2027
+nhờ: quay
+Recording started
+nhờ: push
+Notification sent to 'com.apple.MobileSMS'
+nhờ: ngungquay
+-rw-r--r--@ 1 runner  wheel  9809272 Jan  1 17:49 /tmp/aodx-g-aod/video.mp4
+xong g-aod sau 147 giây
+Fri Jan  1 17:49:29 UTC 2027
+đã gửi 17:49:36
+=== f-envn f-envn tweak en-VN en_VN
+Fri Jan  1 17:49:36 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-envn/ngay25.jpg
+Fri Jan  1 17:50:56 UTC 2027
+đã gửi 17:50:59
+có danh sách mới
+=== xong lệnh 7
+Fri Jan  1 17:50:59 UTC 2027
+=== lệnh 8 (f66d30a6993d5dcf5a078c467707af82e043949b)
+Fri Jan  1 17:51:08 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== h-vi h-vi tweak vi-VN vi_VN
+Fri Jan  1 17:51:11 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay25.jpg
+Fri Jan  1 17:52:30 UTC 2027
+đã gửi 17:52:34
+=== h-en h-en tweak en-US en_US
+Fri Jan  1 17:52:34 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l8/h-en/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-en/ngay25.jpg
+Fri Jan  1 17:53:53 UTC 2027
+đã gửi 17:53:56
+=== h-fr h-fr tweak fr-FR fr_FR
+Fri Jan  1 17:53:57 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-fr/ngay25.jpg
+Fri Jan  1 17:55:15 UTC 2027
+đã gửi 17:55:18
