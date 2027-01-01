@@ -678,6 +678,7 @@ static const CGFloat kBlackLevel = 99999.0;
 static const CGFloat kCoverLevel = 100000.0;  
 static const CGFloat kClockZoom = 0.97;        
 static CFTimeInterval gSinkTime = 0.5;         
+static BOOL gWallpaperVanishes = NO;           
 static const CFTimeInterval kFrontTime = 0.2;  
 static const CFTimeInterval kReturnTime = 0.35; 
 static const CFTimeInterval kClockTime = 0.45; 
@@ -1433,8 +1434,7 @@ static UIImage *AODWallpaperImage(BOOL blurred) {
 		source = floating ? @"cửa sổ hình nền + phần nổi" : @"cửa sổ hình nền";
 	}
 	if (image && blurred) image = AODBlurredImage(image);
-	if (@available(iOS 16.0, *)) {
-	} else if (blurred) {
+	if (gWallpaperVanishes && blurred) {
 		
 		static UIImage *last = nil;
 		if (image) {
@@ -1831,8 +1831,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 
 - (void)raisePaperLate {
-	if (_paper || !_stage.raised || !P.wallpaperBlur) return;
-	if (@available(iOS 16.0, *)) {} else return;  
+	if (_paper || !_stage.raised || !P.wallpaperBlur || gWallpaperVanishes) return;
 	AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
 	if (!paper) return;
 	[self layPaper:paper];
@@ -2584,7 +2583,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class MRUNowPlayingViewController; @class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SpringBoard; @class SBDefaultProximityBacklightPolicy; @class CSComplicationContainerViewController; @class SBBacklightController; @class SBBacklightPlatformProvider; 
+@class SBBacklightPlatformProvider; @class SBBacklightController; @class SBDefaultProximityBacklightPolicy; @class BLSHBacklightOSInterfaceProvider; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SpringBoard; @class CSActivityItemViewController; 
 
 
 
@@ -2716,6 +2715,7 @@ static NSString *AODInstallBacklightHooks(BOOL *seamless) {
 	BOOL blank = animate && AODHookFunction("BKSDisplayServicesSetScreenBlanked", (void *)AODBlankFromSystem, (void **)&gSystemSetBlanked);
 	if (animate) {Class _logos_class$Backlight15$SBBacklightController = objc_getClass("SBBacklightController"); _logos_superclass$Backlight15$SBBacklightController = class_getSuperclass(_logos_class$Backlight15$SBBacklightController); { _logos_register_hook(_logos_class$Backlight15$SBBacklightController, @selector(_animateBacklightToFactor:duration:source:silently:completion:), (IMP)&_logos_method$Backlight15$SBBacklightController$_animateBacklightToFactor$duration$source$silently$completion$, (IMP *)&_logos_orig$Backlight15$SBBacklightController$_animateBacklightToFactor$duration$source$silently$completion$);}}
 	if (blank) Sys.setBlanked = gSystemSetBlanked;  
+	gWallpaperVanishes = YES;
 	gSinkTime = 0.2;  
 	*seamless = blank;
 	return [NSString stringWithFormat:@"%d/%d kiểu iOS 15", blank, animate];
