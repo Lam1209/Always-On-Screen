@@ -1,0 +1,27 @@
+SpringBoard khởi động 2027-01-01 17:35:13 +0000
+  sáng 1 khóa 0
+  sáng 0 khóa 1
+  sáng 1 khóa 1
+iOS 26.2 ngôn ngữ (
+    "fr-FR"
+) vùng fr_FR tweak kh√¥ng
+LỚP CSProminentSubtitleDateView : CSProminentTextElementView = .cxx_destruct formatter setFormatter: setDate: _dateString _updateLabel timeView canShowSensitiveUI setCanShowSensitiveUI: _alternateDateString setAlternateCalendarIdentifier:locale: setSpacerLabel: spacerLabel setAlternateCalendarIdentifier: _compactTimeFont _wantsCompactForOrientation alternateCalendarIdentifier alternateCalendarLocale alternateDateFormatter initWithDate:font:textColor: initWithDate:textColor: overrideString setAlternateCalendarLocale: setAlternateDateFormatter: setShowsTime: setShowsTime:alpha:animated: setShowsTime:animated: setSupportsAlternateDate: showsTime supportsAlternateDate
+LỚP CSProminentTextElementView : CSProminentElementView = .cxx_destruct date setDate: contentView displayString layoutSubviews textLabel primaryTextColor setPrimaryTextColor: setPrimaryFont: primaryFont frostLevel initWithDate:font:textColor: insertPrefixViews:animated: overrideString setFrostLevel: setOverrideString: setUsesGlassMaterial: usesGlassMaterial
+LỚP SBFLockScreenDateSubtitleDateView : SBFLockScreenDateSubtitleView = dealloc .cxx_destruct date initWithDate: setDate: layoutSubviews setLegibilitySettings: setStrength: sizeThatFits: traitCollectionDidChange: _lunarDateLabelYOffsetFromDateLabel _overlayCalendarDidChange _setDate:inTimeZone: _setupAlternateDateLabel _updateDateLabelForCompact alignmentPercent alternateDateLabel alternateDateLabelFrame setAlignmentPercent: setAlternateDateLabel: setUseCompactDateFormat: subtitleLabelFrame useCompactDateFormat
+LỚP SBFLockScreenDateSubtitleView : UIView = dealloc init string .cxx_destruct setString: strength baselineOffsetFromBottom accessoryView font interItemSpacing layoutSubviews legibilitySettings setAccessoryView: setFont: setLegibilitySettings: setStrength: sizeThatFits: _updateForCurrentSizeCategory accessoryViewFrame baselineOffsetFromOrigin initWithString:accessoryView: subtitleLabelCharacterOverflowInsets subtitleLabelFrame
+MẪU vi_VN: CN, 20 thg 9 | Chủ Nhật, 20 tháng 9 | Th 7, 19 thg 9 | Thứ Bảy, 19 tháng 9 | Th 2, 21 thg 9 | Thứ Hai, 21 tháng 9
+MẪU en_US: Sun, Sep 20 | Sunday, September 20 | Sat, Sep 19 | Saturday, September 19 | Mon, Sep 21 | Monday, September 21
+MẪU en_VN: Sun, 20 Sep | Sunday, 20 September | Sat, 19 Sep | Saturday, 19 September | Mon, 21 Sep | Monday, 21 September
+MẪU en_GB: Sun 20 Sep | Sunday 20 September | Sat 19 Sep | Saturday 19 September | Mon 21 Sep | Monday 21 September
+MẪU fr_FR: dim. 20 sept. | dimanche 20 septembre | sam. 19 sept. | samedi 19 septembre | lun. 21 sept. | lundi 21 septembre
+MẪU de_DE: So. 20. Sept. | Sonntag, 20. September | Sa. 19. Sept. | Samstag, 19. September | Mo. 21. Sept. | Montag, 21. September
+MẪU ja_JP: 9月20日(日) | 9月20日 日曜日 | 9月19日(土) | 9月19日 土曜日 | 9月21日(月) | 9月21日 月曜日
+MẪU ko_KR: 9월 20일 (일) | 9월 20일 일요일 | 9월 19일 (토) | 9월 19일 토요일 | 9월 21일 (월) | 9월 21일 월요일
+MẪU zh_CN: 9月20日 周日 | 9月20日 星期日 | 9月19日 周六 | 9月19日 星期六 | 9月21日 周一 | 9月21日 星期一
+MẪU ar_SA: أحد، ٩ ربيع الآخر | الأحد، ٩ ربيع الآخر | سبت، ٨ ربيع الآخر | السبت، ٨ ربيع الآخر | اثنين، ١٠ ربيع الآخر | الاثنين، ١٠ ربيع الآخر
+MẪU th_TH: อา. 20 ก.ย. | วันอาทิตย์ที่ 20 กันยายน | ส. 19 ก.ย. | วันเสาร์ที่ 19 กันยายน | จ. 21 ก.ย. | วันจันทร์ที่ 21 กันยายน
+DÒNG CSProminentSubtitleDateView cha UIView cửa sổ SBCoverSheetWindow ngày 2027-01-01 17:36:02 +0000 định dạng EEE d MMM fr_FR
+CHỮ|màn hình khóa|Annuler|UIButtonLabel trong UIButton (1254.0,93.3 59.0x21.0) chữ rộng 59.0
+CHỮ|màn hình khóa|Bibliothèque d’apps|UISearchBarTextFieldLabel trong SBHSearchTextField (909.0,92.0 173.0x24.0) chữ rộng 173.0
+CHỮ|màn hình khóa|Recherche|UILabel trong UIView (26.0,7.7 61.7x14.3) chữ rộng 61.7
+CHỮ|màn hình khóa|Ven. 1 janv.|_UIAnimatingLabel trong CSProminentSubtitleDateView (142.3,79.0 108.7x26.3) chữ rộng 108.7

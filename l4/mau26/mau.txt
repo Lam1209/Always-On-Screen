@@ -1,0 +1,116 @@
+/System/Library/CoreServices/SpringBoard.app/de.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ur.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/he.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/en_AU.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ar.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEEE
+/System/Library/CoreServices/SpringBoard.app/el.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEE
+/System/Library/CoreServices/SpringBoard.app/ja.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/mr.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/en.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/uk.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEddMMM
+/System/Library/CoreServices/SpringBoard.app/es_419.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/gu.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/zh_CN.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/kn.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/pa.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/es.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEMMMMd
+/System/Library/CoreServices/SpringBoard.app/sl.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEE d. M. y.
+/System/Library/CoreServices/SpringBoard.app/or.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/da.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEdMMM
+/System/Library/CoreServices/SpringBoard.app/it.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEE
+/System/Library/CoreServices/SpringBoard.app/bg.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEEE, d MMM
+/System/Library/CoreServices/SpringBoard.app/sk.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEdMMM
+/System/Library/CoreServices/SpringBoard.app/kk.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/pt_PT.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEE, d 'de' MMMM
+/System/Library/CoreServices/SpringBoard.app/ms.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ta.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ml.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/sv.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEdMMM
+/System/Library/CoreServices/SpringBoard.app/te.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/cs.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/en_IN.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEE
+/System/Library/CoreServices/SpringBoard.app/ko.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEMMMd
+/System/Library/CoreServices/SpringBoard.app/no.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/hu.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | MMM d., EEE
+/System/Library/CoreServices/SpringBoard.app/zh_HK.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/tr.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/pl.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/zh_TW.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/es_US.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/en_GB.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEE
+/System/Library/CoreServices/SpringBoard.app/vi.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEdMMM
+/System/Library/CoreServices/SpringBoard.app/lt.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ru.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEEE, d MMM
+/System/Library/CoreServices/SpringBoard.app/fr_CA.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEE d MMM
+/System/Library/CoreServices/SpringBoard.app/fr.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEdMMMM
+/System/Library/CoreServices/SpringBoard.app/id.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEdMMM
+/System/Library/CoreServices/SpringBoard.app/nl.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/th.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dMMMEEE
+/System/Library/CoreServices/SpringBoard.app/pt.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEdMMMM
+/System/Library/CoreServices/SpringBoard.app/bn.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/ro.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/hr.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEMMMd
+/System/Library/CoreServices/SpringBoard.app/hi.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | dEEEMMM
+/System/Library/CoreServices/SpringBoard.app/ca.lproj/SpringBoard.strings | STATUS_BAR_DATE_FORMAT_STRING | EEEEMMMd
+### CoverSheetKit
+EEE MMM d
+DATE_FORMAT_CHARACTERS_TO_OMIT
+EEEEMMMMd
+UMMMd
+T@"NSDateFormatter",&,N,V_alternateDateFormatter
+T@"NSDateFormatter",&,N,V_formatter
+_alternateDateFormatter
+alternateDateFormatter
+setAlternateDateFormatter:
+setDateFormat:
+setLocalizedDateFormatFromTemplate:
+@"NSDateFormatter"
+### SpringBoardFoundation
+EEEMMMd
+EEEEMMMMd
+UMMMd
+TB,N,V_useCompactDateFormat
+_updateUsesCompactDateFormat
+_useCompactDateFormat
+setDateFormat:
+setLocalizedDateFormatFromTemplate:
+setUseCompactDateFormat:
+useCompactDateFormat
+### CoverSheet
+formatAbbreviatedTimerDuration:
+setUseCompactDateFormat:
+### BaseBoard
+EEEjmm
+EEEMMMd
+MMMd
+MMMdjmm
+EEEEMMMMd
+EEEE 
+EEEE
+EEEE, 
+EEEE,
+, EEEE
+EEEE
+ EEEE
+EEEE
+EEEE
+BSDateFormatterCache.m
+BSDateFormatterCache
+formatAbbreviatedTimerDuration:
+_relativeDateFormatter
+formatDateAsAbbreviatedDayMonthStyle:
+formatDateAsAbbreviatedDayMonthWithTimeStyle:
+formatDateAsAbbreviatedDayOfWeekMonthDayStyle:
+formatDateAsAbbreviatedDayOfWeekWithTime:
+setDateFormat:
+setDoesRelativeDateFormatting:
+setLocalizedDateFormatFromTemplate:
+@"NSDateFormatter"
+### PosterBoardUI
+### PosterKit
+UMMMd
+EEE MMM d
+DATE_FORMAT_CHARACTERS_TO_OMIT
+setDateFormat:
+setLocalizedDateFormatFromTemplate:
+### SpringBoardUIServices

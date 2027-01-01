@@ -1,0 +1,119 @@
+Fri Jan  1 17:09:03 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 remote: 
+remote: Create a pull request for 'ket-qua-ngay-ip26i' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-ngay-ip26i        
+remote: 
+đã gửi 17:09:09
+=== lệnh 1 (1ed07f0f1a09019c41a83622f96171825aa50897)
+Fri Jan  1 17:09:09 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+== Runtimes ==
+iOS 18.5 (18.5 - 22F77) - com.apple.CoreSimulator.SimRuntime.iOS-18-5
+iOS 18.6 (18.6 - 22G86) - com.apple.CoreSimulator.SimRuntime.iOS-18-6
+iOS 26.0 (26.0.1 - 23A8464) - com.apple.CoreSimulator.SimRuntime.iOS-26-0
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+iPhone 8 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-8-Plus)
+iPhone 7 (com.apple.CoreSimulator.SimDeviceType.iPhone-7)
+iPhone 7 Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-7-Plus)
+iPhone SE (1st generation) (com.apple.CoreSimulator.SimDeviceType.iPhone-SE)
+iPhone 6s (com.apple.CoreSimulator.SimDeviceType.iPhone-6s)
+iPhone 6s Plus (com.apple.CoreSimulator.SimDeviceType.iPhone-6s-Plus)
+
+Fri Jan  1 17:17:15 UTC 2027
+=== a-vi a-vi goc vi-VN vi_VN
+Fri Jan  1 17:17:15 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l1/a-vi/khoa.jpg
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 17:22:07 UTC 2027
+đã gửi 17:22:10
+=== a-en a-en goc en-US en_US
+Fri Jan  1 17:22:10 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l1/a-en/khoa.jpg
+Fri Jan  1 17:26:34 UTC 2027
+đã gửi 17:26:36
+=== a-envn a-envn goc en-VN en_VN
+Fri Jan  1 17:26:37 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l1/a-envn/khoa.jpg
+Fri Jan  1 17:29:37 UTC 2027
+đã gửi 17:29:40
+có danh sách mới
+=== xong lệnh 1
+Fri Jan  1 17:29:41 UTC 2027
+=== lệnh 3 (9e29e2a0b2f24ea13de97b364f26c059e387d1b5)
+Fri Jan  1 17:29:50 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+/Library/Developer/CoreSimulator/Volumes/watchOS_23S36/Library/Developer/CoreSimulator/Profiles/Runtimes/watchOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+      30 /tmp/ketqua/l3/mau26/mau.txt
+đã gửi 17:30:19
+đã gửi 17:30:21
+=== xong lệnh 3
+Fri Jan  1 17:30:21 UTC 2027
+=== lệnh 4 (7d017b418c4d8d1e8252e82a661b0ac272a0d9b7)
+Fri Jan  1 17:30:48 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+     116 /tmp/ketqua/l4/mau26/mau.txt
+đã gửi 17:31:16
+=== a-de a-de goc de-DE de_DE
+Fri Jan  1 17:31:17 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l4/a-de/khoa.jpg
+báo lỗi: WidgetRenderer_Default-2027-01-01-173025.ips
+Fri Jan  1 17:34:53 UTC 2027
+đã gửi 17:35:03
+=== a-fr a-fr goc fr-FR fr_FR
+Fri Jan  1 17:35:04 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l4/a-fr/khoa.jpg
+Fri Jan  1 17:38:31 UTC 2027
+đã gửi 17:38:33
+=== a-ja a-ja goc ja-JP ja_JP
+Fri Jan  1 17:38:34 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l4/a-ja/khoa.jpg
+Fri Jan  1 17:41:43 UTC 2027
+đã gửi 17:41:45
+có danh sách mới
+=== xong lệnh 4
+Fri Jan  1 17:41:45 UTC 2027
+=== lệnh 5 (be992b8f505bebdea96a3926ae0ec98796d79240)
+Fri Jan  1 17:41:54 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+      53 /tmp/ketqua/l5/boky/boky.txt
+đã gửi 17:42:09
+đã gửi 17:42:12
+=== xong lệnh 5
+Fri Jan  1 17:42:12 UTC 2027
+=== lệnh 6 (b10d724b4d9d4165d84a68f7fb39d270fd7f2a8c)
+Fri Jan  1 17:43:38 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== a-zh a-zh goc zh-Hans-CN zh_CN
+Fri Jan  1 17:43:45 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l6/a-zh/khoa.jpg
+Fri Jan  1 17:47:19 UTC 2027
+đã gửi 17:47:21
+có danh sách mới
+=== xong lệnh 6
+Fri Jan  1 17:47:22 UTC 2027
+=== lệnh 7 (6f1396cb4b504cf77b901b9ca3b1eab3ffede1e7)
+Fri Jan  1 17:47:30 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã gửi 17:47:39
+=== xong lệnh 7
+Fri Jan  1 17:47:39 UTC 2027
+=== lệnh 8 (f66d30a6993d5dcf5a078c467707af82e043949b)
+Fri Jan  1 17:50:40 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
