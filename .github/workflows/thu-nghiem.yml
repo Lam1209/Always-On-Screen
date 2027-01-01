@@ -14,6 +14,7 @@ jobs:
       matrix:
         include:
           - { may: iphonex-16, os: macos-15-intel, lan: 1, runtime: '16.4' }
+          - { may: iphonex-16, os: macos-15-intel, lan: 2, runtime: '16.4' }
           - { may: iphone8-15, os: macos-15-intel, lan: 1, runtime: '15.5' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 150
