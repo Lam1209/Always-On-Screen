@@ -1,5 +1,11 @@
 # Thay đổi
 
+## 2.5.0
+- Khóa từ Màn hình chính: đồng hồ chìm chậm hơn, êm hơn.
+- Thêm "Làm mờ hình nền" trong Cài đặt: hình nền của màn hình khóa ở lại trong AOD, mờ và tối đi, thay cho nền đen. Có thanh chỉnh độ sáng của hình nền. Cách này tốn pin hơn nền đen.
+- Thêm "Hình nền chìm theo đồng hồ": lúc khóa máy, hình nền lùi nhẹ cùng đồng hồ và widget.
+- Hai mục này mặc định tắt, dùng cho kiểu Giống Apple.
+
 ## 2.4.2
 - Khóa từ Màn hình chính: đồng hồ hiện ngay ở mức sáng đầy đủ rồi mới chìm vào đen, không còn quãng đen trước khi đồng hồ hiện.
 

@@ -21,7 +21,7 @@ AOD_VERSION := $(shell sed -n 's/^Version: *//p' control)
 TWEAK_NAME = AOD
 AOD_FILES = Tweak.x
 AOD_CFLAGS = -fobjc-arc -DAOD_VERSION='"$(AOD_VERSION)"'
-AOD_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore CoreMotion IOKit
+AOD_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore Accelerate CoreMotion IOKit
 # Chế độ nguồn điện thấp của iOS. Liên kết "weak": máy nào không có thì tweak vẫn nạp được.
 AOD_WEAK_FRAMEWORKS = LowPowerMode
 

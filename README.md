@@ -8,7 +8,7 @@ Tác giả: **Law**. Made with Claude.
 
 Có hai kiểu, chọn trong **Cài đặt → Always On Screen**:
 
-- **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
+- **Giống Apple** (mặc định): khi khóa máy, hình nền chìm vào đen, còn đồng hồ, ngày và widget thật của màn hình khóa lùi rất nhẹ và ở lại. Khóa từ Màn hình chính thì biểu tượng vừa mất là đồng hồ hiện ngay rồi chìm dần xuống. Trong Cài đặt có thể cho hình nền ở lại thật mờ thay cho nền đen, hoặc lùi nhẹ cùng đồng hồ và widget. Đồng hồ do tweak khác vẽ, như Liquid (Gl)ass, cũng được giữ.
 - **Tối giản**: đồng hồ mảnh, ngày và phần trăm pin trên nền đen.
 
 Nút nguồn, nút Home, Face ID, Touch ID, mật khẩu và chạm để đánh thức vẫn là cơ chế gốc của iOS.
@@ -131,7 +131,7 @@ repo/                        repo Sileo: build.py dựng trang, index.html, ph�
 
 ## English
 
-**Always On Screen** is an always-on display tweak for iPhones on iOS 15 and 16, including models with a Home button, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. A minimal clock style is also included. The buttons, Face ID, Touch ID, tap to wake and the passcode stay stock.
+**Always On Screen** is an always-on display tweak for iPhones on iOS 15 and 16, including models with a Home button, for RootHide and rootless jailbreaks. When you lock the phone, the wallpaper fades to black while the real Lock Screen clock, date and widgets step back slightly and stay visible. Optionally, the wallpaper can stay, blurred and dim, or sink gently together with the clock. A minimal clock style is also included. The buttons, Face ID, Touch ID, tap to wake and the passcode stay stock.
 
 Add https://lam1209.github.io/Always-On-Screen/ to Sileo, or download one `.deb` from **Releases** (`RootHide` or `Rootless`), open it in Sileo, install and respring. Settings are in **Settings → Always On Screen** (in Vietnamese). Requires ElleKit and PreferenceLoader. Do not use it together with NativeAOD, ForceAOD or another always-on tweak.
 

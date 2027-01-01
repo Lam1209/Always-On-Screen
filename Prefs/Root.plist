@@ -74,6 +74,66 @@
 			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>label</key>
+			<string>Hình nền (kiểu Giống Apple)</string>
+			<key>footerText</key>
+			<string>Làm mờ: hình nền ở lại trong AOD, mờ và tối đi, thay cho nền đen. Cách này tốn pin hơn nền đen. Chìm theo đồng hồ: lúc khóa máy, hình nền lùi nhẹ cùng đồng hồ và widget. Nếu không bật Làm mờ thì hình nền chìm hẳn vào đen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Làm mờ hình nền</string>
+			<key>key</key>
+			<string>wallpaperBlur</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Hình nền chìm theo đồng hồ</string>
+			<key>key</key>
+			<string>wallpaperSink</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ sáng hình nền khi làm mờ (5–60%)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>wallpaperLevel</string>
+			<key>default</key>
+			<real>30</real>
+			<key>min</key>
+			<real>5</real>
+			<key>max</key>
+			<real>60</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
 			<string>Kiểu giờ của Tối giản</string>
 		</dict>
 		<dict>

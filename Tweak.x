@@ -6,6 +6,7 @@
 //    2. Một cửa sổ đen tuyệt đối (#000000) hiện dần ngay phía sau màn hình khóa thật. Hình nền chìm
 //       vào đen, còn đồng hồ, ngày, widget thật lùi rất nhẹ và ở lại, kể cả đồng hồ do tweak khác
 //       vẽ. Khóa từ Màn hình chính: biểu tượng vừa mất là đồng hồ hiện lên và chìm vào đen cùng lúc.
+//       Nếu được bật trong Cài đặt, hình nền ở lại thật mờ thay cho nền đen, hoặc lùi nhẹ cùng đồng hồ.
 //    3. iOS bật màn hình: nền đen tan đi, hình nền hiện lại.
 //  Kiểu "Tối giản": đồng hồ mảnh, ngày và phần trăm pin do tweak tự vẽ trên nền đen.
 //
@@ -22,6 +23,7 @@
 #import <UIKit/UIKit.h>
 #import <CoreMotion/CoreMotion.h>
 #import <QuartzCore/QuartzCore.h>
+#import <Accelerate/Accelerate.h>
 #import <objc/runtime.h>
 #import <mach/mach.h>
 #import <sys/resource.h>
@@ -34,6 +36,7 @@
 #pragma mark - API riêng của iOS
 
 @interface SpringBoard : UIApplication
+- (id)_accessibilityFrontMostApplication;
 - (id)proximitySensorManager;
 @end
 
@@ -203,6 +206,9 @@ static struct {
 	BOOL enabled;
 	AODStyle style;
 	BOOL notifications;       // kiểu Giống Apple: giữ cả danh sách thông báo và trình phát nhạc
+	BOOL wallpaperBlur;       // kiểu Giống Apple: hình nền ở lại, làm mờ và tối đi, thay cho nền đen
+	float wallpaperLevel;     // 5...60 (% độ sáng của hình nền khi ở lại)
+	BOOL wallpaperSink;       // kiểu Giống Apple: hình nền lùi nhẹ cùng đồng hồ lúc chìm
 	NSInteger timeFormat;     // kiểu Tối giản: 0 = theo máy, 1 = 24 giờ, 2 = 12 giờ
 	float brightness;         // 1...40 (% độ sáng hiện tại của máy)
 	NSInteger duration;       // giây, 0 = luôn bật
@@ -228,6 +234,9 @@ static void AODLoadPreferences(void) {
 	P.enabled       = AODPreference(@"enabled", 1, 0, 1) > 0;
 	P.style         = (AODStyle)AODPreference(@"style", 0, 0, 1);
 	P.notifications = AODPreference(@"notifications", 0, 0, 1) > 0;
+	P.wallpaperBlur  = AODPreference(@"wallpaperBlur", 0, 0, 1) > 0;
+	P.wallpaperLevel = (float)AODPreference(@"wallpaperLevel", 30, 5, 60);
+	P.wallpaperSink  = AODPreference(@"wallpaperSink", 0, 0, 1) > 0;
 	P.timeFormat    = (NSInteger)AODPreference(@"timeFormat", 0, 0, 2);
 	P.brightness    = (float)AODPreference(@"brightness", 12, 1, 40);
 	P.duration      = (NSInteger)AODPreference(@"duration", 0, 0, 3600);
@@ -668,9 +677,10 @@ static const CGFloat kBlackLevel = 99999.0;   // cửa sổ đen: trên mọi c�
 static const CGFloat kCoverLevel = 100000.0;  // màn hình khóa: ngay trên cửa sổ đen
 static const CGFloat kClockZoom = 0.97;        // cụm đồng hồ lùi rất nhẹ khi màn hình chìm vào đen
 static CFTimeInterval gSinkTime = 0.5;         // tắt từ màn hình khóa: mọi thứ sau đồng hồ chìm vào đen
+static BOOL gWallpaperVanishes = NO;           // iOS 15: hình nền bị gỡ đi khi mở ứng dụng và khi tắt màn hình
 static const CFTimeInterval kFrontTime = 0.2;  // khóa từ Màn hình chính: thời gian tối đa để mọi thứ mờ hết
 static const CFTimeInterval kReturnTime = 0.35; // mở máy: cụm đồng hồ trở lại cỡ cũ
-static const CFTimeInterval kClockTime = 0.15; // màn hình khóa vừa sẵn sàng: đồng hồ hiện lên, phần còn lại chìm vào đen
+static const CFTimeInterval kClockTime = 0.45; // khóa từ Màn hình chính: đồng hồ vừa hiện thì cả cụm chìm xuống trong chừng này
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
 
@@ -906,6 +916,7 @@ static void AODSlowMusicRate(void) {
 
 @interface AODStage : NSObject
 @property (nonatomic, readonly) BOOL raised;
+@property (nonatomic, readonly) CGPoint offset;  // độ dịch chống lưu ảnh hiện tại
 - (void)keepWidgets;
 - (void)restWidgets;
 - (BOOL)raiseFromLockScreen:(BOOL)fromLockScreen;
@@ -979,6 +990,7 @@ static void AODSlowMusicRate(void) {
 	_originalLevel = window.windowLevel;
 	[self keepWidgets];
 	_dx = _dy = 0;
+	_offset = CGPointZero;
 	[self updateClock];
 	[self holdWithFade:fromLockScreen ? 0.25 : 0.0];
 
@@ -1142,7 +1154,8 @@ static void AODSlowMusicRate(void) {
 	_dx = dx;
 	_dy = dy;
 	CGFloat scale = [UIScreen mainScreen].scale;
-	_coverWindow.layer.sublayerTransform = CATransform3DMakeTranslation(dx / scale, dy / scale, 0.0);
+	_offset = CGPointMake(dx / scale, dy / scale);
+	_coverWindow.layer.sublayerTransform = CATransform3DMakeTranslation(_offset.x, _offset.y, 0.0);
 }
 
 #pragma mark Trả lại
@@ -1294,6 +1307,211 @@ static void AODSlowMusicRate(void) {
 
 @end
 
+#pragma mark - Hình nền trong AOD
+
+// Cửa sổ hình nền của iOS: iOS 15 dùng _SBWallpaperWindow, iOS 16 dùng _SBWallpaperSecureWindow.
+static UIWindow *AODWallpaperWindow(void) {
+	if (![UIWindow respondsToSelector:@selector(allWindowsIncludingInternalWindows:onlyVisibleWindows:)]) return nil;
+	UIWindow *found = nil;
+	for (UIWindow *window in [UIWindow allWindowsIncludingInternalWindows:YES onlyVisibleWindows:YES]) {
+		if (window.screen != [UIScreen mainScreen] || ![NSStringFromClass([window class]) containsString:@"Wallpaper"]) continue;
+		if (!found || window.windowLevel > found.windowLevel) found = window;
+	}
+	return found;
+}
+
+// Vẽ ảnh nhỏ lại để làm mờ hoặc để xem ảnh có gì không. Trả về NULL nếu không tạo được.
+static CGContextRef AODSmallBitmap(UIImage *image, size_t width, size_t height) {
+	CGColorSpaceRef space = CGColorSpaceCreateWithName(kCGColorSpaceSRGB);
+	CGContextRef context = CGBitmapContextCreate(NULL, width, height, 8, 0, space, (CGBitmapInfo)kCGImageAlphaPremultipliedFirst | kCGBitmapByteOrder32Little);
+	CGColorSpaceRelease(space);
+	if (!context) return NULL;
+	CGContextSetInterpolationQuality(context, kCGInterpolationMedium);
+	CGContextDrawImage(context, CGRectMake(0.0, 0.0, width, height), image.CGImage);
+	return context;
+}
+
+// Chụp không được thì iOS trả về ảnh đen tuyền.
+static BOOL AODImageIsBlack(UIImage *image) {
+	CGContextRef context = AODSmallBitmap(image, 24, 48);
+	if (!context) return YES;
+	const uint8_t *pixels = CGBitmapContextGetData(context);
+	size_t stride = CGBitmapContextGetBytesPerRow(context);
+	BOOL black = YES;
+	for (size_t y = 0; y < 48 && black; y++) {
+		for (size_t x = 0; x < 24 && black; x++) {
+			const uint8_t *pixel = pixels + y * stride + x * 4;
+			black = pixel[0] < 10 && pixel[1] < 10 && pixel[2] < 10;
+		}
+	}
+	CGContextRelease(context);
+	return black;
+}
+
+// Làm mờ một lần rồi dùng ảnh tĩnh, không dùng lớp kính mờ của iOS: lớp đó phải tính lại mỗi khi màn hình vẽ. Ảnh đã mờ
+// thì không còn chi tiết nhỏ, nên một ảnh bé phóng to lên là đủ và hầu như không tốn bộ nhớ.
+static UIImage *AODBlurredImage(UIImage *image) {
+	size_t width = (size_t)lround(image.size.width / 2.0), height = (size_t)lround(image.size.height / 2.0);
+	CGContextRef context = width > 0 && height > 0 ? AODSmallBitmap(image, width, height) : NULL;
+	if (!context) return nil;
+	vImage_Buffer source = { CGBitmapContextGetData(context), height, width, CGBitmapContextGetBytesPerRow(context) };
+	vImage_Buffer target = { malloc(source.rowBytes * height), height, width, source.rowBytes };
+	UIImage *result = nil;
+	if (target.data) {
+		uint32_t kernel = (uint32_t)(width / 9) | 1;  // ba lượt làm mờ kiểu hộp cho kết quả gần như kiểu Gauss
+		vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&target, &source, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&source, &target, NULL, 0, 0, kernel, kernel, NULL, kvImageEdgeExtend);
+		memcpy(source.data, target.data, source.rowBytes * height);
+		CGImageRef blurred = CGBitmapContextCreateImage(context);
+		if (blurred) result = [UIImage imageWithCGImage:blurred];
+		CGImageRelease(blurred);
+	}
+	free(target.data);
+	CGContextRelease(context);
+	return result;
+}
+
+// iOS 16 tách phần nổi của hình nền (chủ thể đứng trước đồng hồ) ra một lớp riêng, ở màn hình khóa thì cửa sổ của màn
+// hình khóa chiếu lớp đó lên nên ảnh chụp cửa sổ hình nền bị thiếu. Bản gốc vẫn nằm ẩn trong cửa sổ hình nền, vẽ thêm từ đó.
+// Tìm theo tên lớp của view, hoặc của view controller giữ nó.
+static UIView *AODFindView(UIView *view, NSString *name, BOOL visible, NSInteger depth) {
+	if (visible && (view.hidden || view.alpha < 0.01)) return nil;
+	UIResponder *owner = view.nextResponder;
+	if ([NSStringFromClass([view class]) isEqualToString:name]) return view;
+	if ([owner isKindOfClass:[UIViewController class]] && [NSStringFromClass([owner class]) isEqualToString:name]) return view;
+	if (depth <= 0) return nil;
+	for (UIView *subview in view.subviews) {
+		UIView *found = AODFindView(subview, name, visible, depth - 1);
+		if (found) return found;
+	}
+	return nil;
+}
+
+static UIView *AODFloatingWallpaper(UIWindow *wallpaper) {
+	UIWindow *cover = AODCoverSheet().viewIfLoaded.window;
+	if (!cover || cover == wallpaper || !AODFindView(cover, @"PBUIPosterFloatingLayerReplica", YES, 8)) return nil;
+	return AODFindView(wallpaper, @"PBUIPosterFloatingView", NO, 14);
+}
+
+static UIImage *AODDrawWallpaper(UIView *view, UIView *floating, BOOL blurred) {
+	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
+	format.opaque = YES;
+	format.scale = blurred ? 1.0 : MIN(2.0, [UIScreen mainScreen].scale);  // ảnh nét chỉ hiện nửa giây trong lúc chìm
+	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
+	UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:view.bounds.size format:format];
+	UIImage *image = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
+		[view drawViewHierarchyInRect:view.bounds afterScreenUpdates:NO];
+		[floating drawViewHierarchyInRect:[floating convertRect:floating.bounds toView:view] afterScreenUpdates:NO];
+	}];
+	return AODImageIsBlack(image) ? nil : image;
+}
+
+static BOOL AODAppIsOpen(void) {
+	SpringBoard *board = (SpringBoard *)[UIApplication sharedApplication];
+	return [board respondsToSelector:@selector(_accessibilityFrontMostApplication)] && [board _accessibilityFrontMostApplication];
+}
+
+static UIImage *AODWallpaperImage(BOOL blurred) {
+	UIWindow *window = AODWallpaperWindow();
+	if (!window) {
+		AODLog(@"hình nền: không thấy cửa sổ hình nền");
+		return nil;
+	}
+	CFTimeInterval start = CACurrentMediaTime();
+	UIImage *image = nil;
+	NSString *source = @"màn hình khóa";
+	// Hình nền ở lại trong AOD là hình nền của màn hình khóa, kể cả khi Màn hình chính dùng hình nền khác.
+	UIView *lock = blurred && !AODDeviceIsLocked() ? AODFindView(window, @"PBUIPosterLockViewController", YES, 8) : nil;
+	if (lock) {
+		BOOL complete = AODFindView(lock, @"PBUIPosterFloatingLayerReplica", YES, 4) != nil;
+		image = AODDrawWallpaper(lock, complete ? nil : AODFindView(lock, @"PBUIPosterFloatingView", NO, 6), blurred);
+	}
+	if (!image) {
+		UIView *floating = AODFloatingWallpaper(window);
+		image = AODDrawWallpaper(window, floating, blurred);
+		source = floating ? @"cửa sổ hình nền + phần nổi" : @"cửa sổ hình nền";
+	}
+	if (image && blurred) image = AODBlurredImage(image);
+	if (gWallpaperVanishes && blurred) {
+		// Đang mở ứng dụng thì không có gì để chụp: dùng lại ảnh mờ của lần trước, ảnh này rất nhỏ.
+		static UIImage *last = nil;
+		if (image) {
+			last = image;
+		} else if (AODAppIsOpen()) {
+			image = last;
+			source = @"lần trước";
+		}
+	}
+	AODLog(@"hình nền: %@ từ %@ trong %.0f ms", !image ? @"ảnh đen" : blurred ? @"chụp và làm mờ" : @"chụp", source, (CACurrentMediaTime() - start) * 1000.0);
+	return image;
+}
+
+// Hình nền nằm ngay sau đồng hồ, trong cửa sổ đen của tweak. Đây là ảnh chụp, vì hình nền thật có thể bị iOS gỡ đi lúc nào
+// không hay khi màn hình đã tắt.
+@interface AODPaperView : UIView
++ (instancetype)paperWithFrame:(CGRect)frame;
+@property (nonatomic, readonly) BOOL stays;  // ở lại trong AOD, không chìm hẳn vào đen
+- (void)sinkWithin:(CFTimeInterval)duration;
+- (void)riseWithin:(CFTimeInterval)duration;
+- (void)moveBy:(CGPoint)offset;
+@end
+
+static const CGFloat kPaperMargin = 24.0;  // ảnh mờ rộng hơn màn hình chừng này mỗi bên, để lùi và dịch chống lưu ảnh mà không hở mép
+
+@implementation AODPaperView {
+	UIImageView *_back, *_front;
+	UIView *_shade;
+}
+
++ (instancetype)paperWithFrame:(CGRect)frame {
+	if (!P.wallpaperBlur && !P.wallpaperSink) return nil;
+	UIImage *image = AODWallpaperImage(P.wallpaperBlur);
+	return image ? [[self alloc] initWithFrame:frame image:image] : nil;
+}
+
+- (instancetype)initWithFrame:(CGRect)frame image:(UIImage *)image {
+	if (!(self = [super initWithFrame:frame])) return nil;
+	_stays = P.wallpaperBlur;
+	self.userInteractionEnabled = NO;
+	self.clipsToBounds = YES;
+	if (!_stays) {
+		// Ảnh nét lùi lại thì hở mép: thêm một ảnh đứng yên phía sau.
+		_back = [[UIImageView alloc] initWithImage:image];
+		_back.frame = self.bounds;
+		[self addSubview:_back];
+	}
+	_front = [[UIImageView alloc] initWithImage:image];
+	_front.frame = _stays ? CGRectInset(self.bounds, -kPaperMargin, -kPaperMargin) : self.bounds;
+	[self addSubview:_front];
+	_shade = [[UIView alloc] initWithFrame:self.bounds];
+	_shade.backgroundColor = [UIColor blackColor];
+	_shade.alpha = 0.0;
+	[self addSubview:_shade];
+	return self;
+}
+
+- (void)sinkWithin:(CFTimeInterval)duration {
+	[UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
+		if (P.wallpaperSink) self->_front.transform = CGAffineTransformMakeScale(kClockZoom, kClockZoom);
+		self->_shade.alpha = self->_stays ? 1.0 - P.wallpaperLevel / 100.0 : 1.0;
+	} completion:^(BOOL finished) {
+		if (!self->_stays) [self removeFromSuperview];  // đã đen hẳn, trả lại bộ nhớ của ảnh
+	}];
+}
+
+- (void)riseWithin:(CFTimeInterval)duration {
+	[UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{
+		self->_front.transform = CGAffineTransformIdentity;
+	} completion:nil];
+}
+
+- (void)moveBy:(CGPoint)offset {
+	if (_stays) _front.center = CGPointMake(CGRectGetMidX(self.bounds) + offset.x, CGRectGetMidY(self.bounds) + offset.y);
+}
+
+@end
+
 #pragma mark - Bộ điều phối
 
 typedef NS_ENUM(NSInteger, AODState) {
@@ -1335,6 +1553,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 @implementation AODManager {
 	AODWindow *_window;        // nền đen
+	AODPaperView *_paper;      // hình nền, nằm trên nền đen; nil = nền đen
 	AODFaceView *_face;        // đồng hồ tối giản, nằm trên nền đen
 	AODStage *_stage;          // màn hình khóa thật, nằm trên nền đen
 	NSTimer *_clockTimer, *_stopTimer, *_napTimer;
@@ -1561,7 +1780,10 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		gPanelFactor = MAX(AODPanelFactor(), Sys.getFactor ? Sys.getFactor() : 1.0f);  // giữ độ sáng đang có
 		gPanelFade = 0.03f;
 		[self keepPanelLit];
+		// Có hình nền thì biểu tượng tan đi trên chính hình nền đó, không qua quãng đen nào.
+		AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
 		[self showBlackWindowWithFade:kFrontTime];
+		[self layPaper:paper];
 		[self after:0.03 run:^{
 			[CATransaction flush];  // nền đen phải tới nơi trước khi iOS chiếm luồng chính
 			[AODSleepCoordinator() _performLock];
@@ -1572,7 +1794,11 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		// Ở màn hình khóa: đồng hồ và widget ở lại, mọi thứ phía sau chìm vào đen.
 		gPanelFade = 0.4f;
 		[self keepPanelLit];
-		[self showBlackWindowWithFade:gSinkTime];
+		AODPaperView *paper = P.style == AODStyleApple && fromLockScreen ? [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds] : nil;
+		// Ảnh chụp giống thứ đang hiện, nên thay vào thật nhanh rồi cho chính ảnh đó chìm.
+		[self showBlackWindowWithFade:paper ? gSinkTime * 0.4 : gSinkTime];
+		[self layPaper:paper];
+		[paper sinkWithin:gSinkTime];
 		if (P.style == AODStyleApple && fromLockScreen && [_stage raiseFromLockScreen:YES]) [_stage stepBackWithin:gSinkTime];
 		// Vừa mở máy đã tắt lại ngay: iOS cho đồng hồ mờ đi giữa chừng, nên giữ lại vài lần trong lúc chờ.
 		for (NSNumber *delay in @[@0.02, @0.06, @0.12, @0.2]) [self after:delay.doubleValue run:^{ [self->_stage hold]; }];
@@ -1596,7 +1822,29 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	AODReclaimPanel(gPanelFade);
 	[_stage stepBackWithin:kClockTime];
 	AODWindow *window = _window;
-	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
+	[UIView animateWithDuration:kFrontTime delay:0.0 options:UIViewAnimationOptionBeginFromCurrentState animations:^{ window.alpha = 1.0; } completion:nil];
+	if (_paper) [_paper sinkWithin:kClockTime];
+	else [self raisePaperLate];
+}
+
+// Lúc đầu chưa chụp được hình nền (ví dụ iOS giấu nó đi sau ứng dụng), hoặc màn hình đã tắt hẳn rồi AOD mới hiện: nền
+// đang đen, nên hình nền mờ dần hiện ra, ở sẵn mức sáng cuối cùng.
+- (void)raisePaperLate {
+	if (_paper || !_stage.raised || !P.wallpaperBlur || gWallpaperVanishes) return;
+	AODPaperView *paper = [AODPaperView paperWithFrame:[UIScreen mainScreen].bounds];
+	if (!paper) return;
+	[self layPaper:paper];
+	[paper sinkWithin:0.0];
+	paper.alpha = 0.0;
+	[UIView animateWithDuration:kClockTime delay:0.0 options:UIViewAnimationOptionCurveEaseInOut animations:^{ paper.alpha = 1.0; } completion:nil];
+}
+
+- (void)layPaper:(AODPaperView *)paper {
+	[_paper removeFromSuperview];
+	_paper = paper;
+	UIView *root = _window.rootViewController.view;
+	if (paper) [root insertSubview:paper atIndex:0];
+	[paper moveBy:_stage.offset];
 }
 
 #pragma mark iOS đã tắt hoặc bật xong
@@ -1721,6 +1969,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		AODLog(@"khóa từ ngoài màn hình khóa: đồng hồ hiện sau %.2fs", CFAbsoluteTimeGetCurrent() - _pendingSince);
 		[self sink];
 	} else {
+		[self raisePaperLate];
 		[_stage stepBackWithin:gSinkTime];
 		[self keepPanelLit];
 		if (panelIsLit) AODReclaimPanel(0.3f);
@@ -1781,6 +2030,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 
 - (void)showFaceAnimated:(BOOL)animated {
 	if (P.style == AODStyleApple) AODLog(@"chưa lấy được màn hình khóa thật, dùng đồng hồ tối giản");
+	[self layPaper:nil];
 	UIView *root = _window.rootViewController.view;
 	AODFaceView *face = [[AODFaceView alloc] initWithFrame:[UIScreen mainScreen].bounds];
 	face.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
@@ -1801,6 +2051,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 - (void)shiftContent {
 	[_face shift];
 	[_stage shift];
+	[_paper moveBy:_stage.offset];
 }
 
 // iOS đang bật màn hình: gỡ nền đen và trả lại màn hình khóa, không đụng tới tấm nền nữa.
@@ -1814,10 +2065,13 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 	[self endSaver];
 	[self reportSessionAfter:2.0];  // chờ hiệu ứng mở máy chạy xong
 	AODWindow *window = _window;
+	AODPaperView *paper = _paper;
 	_window = nil;
+	_paper = nil;
 	_face = nil;
 	_sinkPending = NO;
 	if (visible) {
+		[paper riseWithin:kReturnTime];
 		[UIView animateWithDuration:0.2 animations:^{
 			window.alpha = 0.0;
 		} completion:^(BOOL finished) {
@@ -1848,6 +2102,7 @@ static void AODDisplayModeChanged(long long mode, double duration) {
 		self->_state = AODStateIdle;
 		self->_window.hidden = YES;
 		self->_window = nil;
+		self->_paper = nil;
 		self->_face = nil;
 		self->_sinkPending = NO;
 		[self->_stage lowerSilently];
@@ -2412,6 +2667,7 @@ static NSString *AODInstallBacklightHooks(BOOL *seamless) {
 	BOOL blank = animate && AODHookFunction("BKSDisplayServicesSetScreenBlanked", (void *)AODBlankFromSystem, (void **)&gSystemSetBlanked);
 	if (animate) %init(Backlight15);
 	if (blank) Sys.setBlanked = gSystemSetBlanked;  // tweak luôn gọi thẳng bản gốc
+	gWallpaperVanishes = YES;
 	gSinkTime = 0.2;  // iOS 15 bỏ hẳn hình nền ngay khi tắt xong màn hình, nên phải chìm hết trước lúc đó
 	*seamless = blank;
 	return [NSString stringWithFormat:@"%d/%d kiểu iOS 15", blank, animate];
