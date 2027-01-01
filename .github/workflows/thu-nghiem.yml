@@ -8,23 +8,24 @@ concurrency:
   group: thu-nghiem-${{ github.sha }}
 jobs:
   sim:
-    name: ${{ matrix.may }} ${{ matrix.os }} ${{ matrix.lan }}
+    name: ${{ matrix.may }} ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { may: iphonex-16, os: macos-15-intel, lan: 1, runtime: '16.4' }
-          - { may: iphone8-15, os: macos-15-intel, lan: 1, runtime: '15.5' }
+          - { may: ip16, os: macos-15-intel, runtime: '16.4' }
+          - { may: ip15, os: macos-15-intel, runtime: '15.5' }
+          - { may: ip26, os: macos-26, runtime: '' }
+          - { may: ip26i, os: macos-15-intel, runtime: '' }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 150
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
       - name: Chạy
         shell: bash
-        run: cp lab3/chu.sh /tmp/chu.sh && bash /tmp/chu.sh || true
+        run: cp lab4/chu.sh /tmp/chu.sh && bash /tmp/chu.sh || true
         env:
           MAY: ${{ matrix.may }}
           OS: ${{ matrix.os }}
-          LAN: ${{ matrix.lan }}
           RUNTIME: ${{ matrix.runtime }}
           GITHUB_TOKEN: ${{ github.token }}

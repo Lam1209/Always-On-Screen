@@ -1,0 +1,14 @@
+SDK=$(xcrun --sdk iphonesimulator --show-sdk-path); A="$(uname -m)-apple-ios15.0-simulator"; LIB=/tmp/lib4; mkdir -p "$LIB"
+dich() { rm -f "$LIB"/*.dylib; clang -target "$A" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -framework UIKit -framework Foundation lab4/thu.m -o "$LIB/goc.dylib" && codesign -f -s - "$LIB/goc.dylib" && echo "đã biên dịch gốc"
+  [ -e lab4/TweakSim.m ] && clang -target "$A" -isysroot "$SDK" -fobjc-arc -dynamiclib -Wno-everything -Ilab4 -framework UIKit -framework Foundation lab4/thu.m lab4/TweakSim.m -o "$LIB/tweak.dylib" && codesign -f -s - "$LIB/tweak.dylib" && echo "đã biên dịch tweak"; }
+tao() { [ -s "/tmp/may-$1" ] && { UDID=$(cat "/tmp/may-$1"); return 0; }; UDID=$(xcrun simctl create "$1" "$2" "$3") || { echo "!!!! không tạo được $1"; return 1; }; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b | tail -1; sleep 15; xcrun simctl shutdown "$UDID"; echo "$UDID" > "/tmp/may-$1"; date; }
+chay() { # chay <nhãn> <goc|tweak> <ngôn ngữ> <vùng>
+  local dir="/tmp/sd-$1" kq="$OUT/$1" g t=$SECONDS q n e=(); rm -rf "$dir"; mkdir -p "$dir" "$kq"; echo "=== $1 $*"; date
+  g=~/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences/.GlobalPreferences.plist; [ -e "$g" ] || { mkdir -p "$(dirname "$g")"; plutil -create binary1 "$g"; }
+  plutil -replace AppleLanguages -json "[\"$3\"]" "$g"; plutil -replace AppleLocale -string "$4" "$g"; rm -f "$(dirname "$g")/com.law.shortdate.plist"
+  [ "$2" = tweak ] && e=(SIMCTL_CHILD_SD_TWEAK=1)
+  env ${e[@]+"${e[@]}"} SIMCTL_CHILD_SD_DIR="$dir" SIMCTL_CHILD_DYLD_INSERT_LIBRARIES="$LIB/$2.dylib" xcrun simctl boot "$UDID"
+  while [ $((SECONDS - t)) -lt 420 ]; do if [ -e "$dir/ask" ]; then q=$(cat "$dir/ask"); rm -f "$dir/ask"; n=${q%% *}; q=${q##* }; xcrun simctl io "$UDID" screenshot --type=jpeg "$kq/$q.jpg" 2>&1 | tail -1; touch "$dir/tl-$n"; fi; [ -e "$dir/done" ] && break; sleep 0.25; done
+  [ -e "$dir/done" ] || { echo "!!!! hết giờ"; xcrun simctl io "$UDID" screenshot --type=jpeg "$kq/hetgio.jpg"; }; cp "$dir/trace.txt" "$kq/" 2>/dev/null; for c in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -4); do echo "báo lỗi: $(basename "$c")"; case "$c" in *SpringBoard*) cp "$c" "$kq/";; esac; rm -f "$c"; done; xcrun simctl shutdown "$UDID"; sleep 2; date; }
+gui() { local g=/tmp/gui4; rm -rf "$g"; mkdir "$g"; cp -R /tmp/ketqua/. "$g/"; ( cd "$g" && git init -q -b "$NHANH" . && git add -A && git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Kết quả $(date -u +%H:%M)" && git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$NHANH" && echo "đã gửi $(date -u +%H:%M:%S)" ); }
+muc() { local n="$1"; shift; [ -e "/tmp/xong-$n" ] && return 0; "$@"; touch "/tmp/xong-$n"; gui; git fetch -q --depth 1 origin thu-nghiem; [ "$(git rev-parse FETCH_HEAD:lab4)" = "$(git rev-parse HEAD:lab4)" ] || { echo "có danh sách mới"; exit 0; }; }
