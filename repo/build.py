@@ -18,28 +18,37 @@ source = f"https://github.com/{github}"
 (site / "debs").mkdir(parents=True)
 
 # --- Packages: thông tin của từng gói, cộng thêm phần chỉ repo mới biết
-entries, files, version = [], {}, ""
+# Mỗi tweak: thư mục chứa icon, banner, mô tả; nơi đặt trên trang; màu; điều kiện.
+TWEAKS = {
+    "com.aodx.tweak": {"repo": HERE, "changelog": HERE.parent / "CHANGELOG.md", "to": "", "icon": "CydiaIcon.png",
+                       "web": "", "tint": "#2F5BE7", "code": ""},
+    "com.law.shortdate": {"repo": HERE.parent / "ShortDate/repo", "changelog": HERE.parent / "ShortDate/CHANGELOG.md", "to": "shortdate/",
+                          "icon": "icon.png", "web": "#short-date", "tint": "#2F6FC4", "code": "/tree/main/ShortDate"},
+}
+entries, files, version = [], {package: {} for package in TWEAKS}, {}
 for deb in sorted(debs.glob("*.deb")):
     data = deb.read_bytes()
     control = subprocess.run(["dpkg-deb", "-f", str(deb)], capture_output=True, check=True).stdout.decode().strip()
     fields = dict(line.split(": ", 1) for line in control.splitlines() if re.match(r"[A-Za-z-]+: ", line))
     shutil.copy(deb, site / "debs" / deb.name)
-    files[fields["Architecture"]] = deb.name
-    version = fields["Version"]
+    package = fields["Package"]
+    tweak = TWEAKS[package]
+    files[package][fields["Architecture"]] = deb.name
+    version[package] = fields["Version"]
     entries.append("\n".join([
         control,
         f"Filename: ./debs/{deb.name}",
         f"Size: {len(data)}",
         f"MD5sum: {hashlib.md5(data).hexdigest()}",
         f"SHA256: {hashlib.sha256(data).hexdigest()}",
-        f"Homepage: {source}",
-        f"Icon: {url}CydiaIcon.png",
-        f"Depiction: {url}",
-        f"SileoDepiction: {url}depiction.json",
+        f"Homepage: {source}{tweak['code']}",
+        f"Icon: {url}{tweak['to']}{tweak['icon']}",
+        f"Depiction: {url}{tweak['web']}",
+        f"SileoDepiction: {url}{tweak['to']}depiction.json",
     ]))
-missing = {"iphoneos-arm64e", "iphoneos-arm64"} - files.keys()
+missing = [f"{package} ({arch})" for package in TWEAKS for arch in ("iphoneos-arm64e", "iphoneos-arm64") if arch not in files[package]]
 if missing:
-    sys.exit(f"Thiếu gói cho {', '.join(sorted(missing))}")
+    sys.exit(f"Thiếu gói {', '.join(missing)}")
 packages = ("\n\n".join(entries) + "\n").encode()
 index = {
     "Packages": packages,
@@ -59,24 +68,13 @@ release = [
     "Codename: ios",
     "Architectures: iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
-    "Description: Always-On Display cho iPhone trên iOS 15 và 16, của Law.",
+    "Description: Tweak cho iPhone trên iOS 15 và 16, của Law: Always On Screen, Short Date.",
     f"Date: {email.utils.formatdate(usegmt=True).replace('GMT', 'UTC')}",
 ]
 for title, algorithm in (("MD5Sum", hashlib.md5), ("SHA256", hashlib.sha256)):
     release.append(f"{title}:")
     release += [f" {algorithm(data).hexdigest()} {len(data)} {file}" for file, data in index.items()]
 (site / "Release").write_text("\n".join(release) + "\n", encoding="utf-8")
-
-# --- Nhật ký thay đổi
-changes = [(v, re.findall(r"^- (.+)$", body, re.M)) for v, body in
-           re.findall(r"^## (\S+)\n(.*?)(?=^## |\Z)", (HERE.parent / "CHANGELOG.md").read_text(encoding="utf-8"), re.M | re.S)]
-
-# Bản mới có thể đã ghi trong CHANGELOG.md nhưng chưa build xong: chỉ kể tới bản đang phát hành.
-names = [v for v, _ in changes]
-if version in names:
-    changes = changes[names.index(version):]
-else:
-    print(f"::warning::CHANGELOG.md chưa có mục cho bản {version}")
 
 # --- Trang mô tả trong Sileo
 def text(title, value): return {"class": "DepictionTableTextView", "title": title, "text": value}
@@ -85,32 +83,46 @@ def markdown(value): return {"class": "DepictionMarkdownView", "markdown": value
 def page(tab, views): return {"class": "DepictionStackView", "tabname": tab, "views": views}
 line = {"class": "DepictionSeparatorView"}
 
-depiction = {
-    "class": "DepictionTabView",
-    "minVersion": "0.4",
-    "headerImage": f"{url}banner.png",
-    "tintColor": "#2F5BE7",
-    "tabs": [
-        page("Chi tiết", [
-            markdown((HERE / "depiction.vi.md").read_text(encoding="utf-8")),
-            line,
-            text("Phiên bản", version), text("Yêu cầu", "iOS 15 hoặc 16"), text("Tác giả", "Law"),
-            link("Mã nguồn trên GitHub", source), link("Báo lỗi", f"{source}/issues"),
-        ]),
-        page("Thay đổi", [markdown("\n\n".join(f"### {v}\n" + "\n".join(f"- {c}" for c in items) for v, items in changes))]),
-        page("English", [markdown((HERE / "depiction.en.md").read_text(encoding="utf-8")), line, link("Source code on GitHub", source)]),
-    ],
-}
-(site / "depiction.json").write_text(json.dumps(depiction, ensure_ascii=False, indent=1), encoding="utf-8")
+latest = {}
+for package, tweak in TWEAKS.items():
+    changes = [(v, re.findall(r"^- (.+)$", body, re.M)) for v, body in
+               re.findall(r"^## (\S+)\n(.*?)(?=^## |\Z)", tweak["changelog"].read_text(encoding="utf-8"), re.M | re.S)]
+    # Bản mới có thể đã ghi trong CHANGELOG.md nhưng chưa build xong: chỉ kể tới bản đang phát hành.
+    names = [v for v, _ in changes]
+    if version[package] in names:
+        changes = changes[names.index(version[package]):]
+    else:
+        print(f"::warning::{tweak['changelog'].relative_to(HERE.parent)} chưa có mục cho bản {version[package]}")
+    latest[package] = "\n".join(f"<li>{html.escape(item)}</li>" for item in changes[0][1])
+    code, folder = source + tweak["code"], site / tweak["to"]
+    folder.mkdir(exist_ok=True)
+    (folder / "depiction.json").write_text(json.dumps({
+        "class": "DepictionTabView",
+        "minVersion": "0.4",
+        "headerImage": f"{url}{tweak['to']}banner.png",
+        "tintColor": tweak["tint"],
+        "tabs": [
+            page("Chi tiết", [
+                markdown((tweak["repo"] / "depiction.vi.md").read_text(encoding="utf-8")),
+                line,
+                text("Phiên bản", version[package]), text("Yêu cầu", "iOS 15 hoặc 16"), text("Tác giả", "Law"),
+                link("Mã nguồn trên GitHub", code), link("Báo lỗi", f"{source}/issues"),
+            ]),
+            page("Thay đổi", [markdown("\n\n".join(f"### {v}\n" + "\n".join(f"- {c}" for c in items) for v, items in changes))]),
+            page("English", [markdown((tweak["repo"] / "depiction.en.md").read_text(encoding="utf-8")), line, link("Source code on GitHub", code)]),
+        ],
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    shutil.copy(tweak["repo"] / "icon.png", folder / tweak["icon"])
+    shutil.copy(tweak["repo"] / "banner.png", folder / "banner.png")
 
 # --- Trang giới thiệu
 content = (HERE / "index.html").read_text(encoding="utf-8")
-latest = "\n".join(f"<li>{html.escape(item)}</li>" for item in changes[0][1])
-for key, value in {"URL": url, "SOURCE": source, "VERSION": version, "CHANGES": latest,
-                   "ROOTHIDE": f"debs/{files['iphoneos-arm64e']}", "ROOTLESS": f"debs/{files['iphoneos-arm64']}"}.items():
+aod, short = "com.aodx.tweak", "com.law.shortdate"
+for key, value in {"URL": url, "SOURCE": source, "VERSION": version[aod], "CHANGES": latest[aod],
+                   "ROOTHIDE": f"debs/{files[aod]['iphoneos-arm64e']}", "ROOTLESS": f"debs/{files[aod]['iphoneos-arm64']}",
+                   "SD_VERSION": version[short],
+                   "SD_ROOTHIDE": f"debs/{files[short]['iphoneos-arm64e']}", "SD_ROOTLESS": f"debs/{files[short]['iphoneos-arm64']}"}.items():
     content = content.replace("{{" + key + "}}", value)
 (site / "index.html").write_text(content, encoding="utf-8")
-for image, target in (("icon.png", "CydiaIcon.png"), ("banner.png", "banner.png")):
-    shutil.copy(HERE / image, site / target)
 
-print(f"Đã dựng repo {url} với Always On Screen {version}")
+print(f"Đã dựng repo {url} với Always On Screen {version[aod]} và Short Date {version[short]}")

@@ -1,4 +1,4 @@
-# Build Always On Screen thành hai file .deb trên máy chủ của GitHub, không cần máy tính:
+# Build Always On Screen và Short Date, mỗi tweak hai file .deb, trên máy chủ của GitHub, không cần máy tính:
 #   RootHide  (Dopamine RootHide)
 #   Rootless  (Dopamine, palera1n rootless)
 # Mỗi file chạy được cả trên chip A11 (arm64) lẫn A12 trở lên (arm64e). Phần arm64e của iOS 14+ chỉ
@@ -90,43 +90,49 @@ jobs:
         run: |
           for scheme in roothide rootless; do
             make clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
+            make -C ShortDate clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
           done
-          ls -l packages
+          ls -l packages ShortDate/packages
 
       - name: Kiểm tra và đặt tên gói
         run: |
           version=$(sed -n 's/^Version: *//p' control)
+          short=$(sed -n 's/^Version: *//p' ShortDate/control)
           mkdir -p out
 
-          check() {  # check <kiến trúc gói> <thư mục gốc trong gói> <tên file>
-            deb=$(ls packages/*_"$1".deb)
+          check() {  # check <thư mục của tweak> <kiến trúc gói> <thư mục gốc trong gói> <tên file> <file phải có...>; file ghi *tên là file chạy, phải đủ hai kiến trúc
+            deb=$(ls "$1"/packages/*_"$2".deb) top=$3 name=$4
+            root="$RUNNER_TEMP/$name"
+            shift 4
             echo "== $deb"
-            root="$RUNNER_TEMP/$1"
             mkdir -p "$root"
             (cd "$root" && ar x "$GITHUB_WORKSPACE/$deb" && tar -xOf control.tar.* ./control && tar -xf data.tar.*)
-            for file in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
-                        Library/MobileSubstrate/DynamicLibraries/AOD.plist \
-                        Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
-                        Library/PreferenceBundles/AODPrefs.bundle/Root.plist \
-                        Library/PreferenceLoader/Preferences/AODPrefs.plist \
-                        Library/ControlCenter/Bundles/AODToggle.bundle/AODToggle \
-                        Library/ControlCenter/Bundles/AODToggle.bundle/Info.plist \
-                        Library/ControlCenter/Bundles/AODToggle.bundle/SettingsIcon@3x.png; do
-              test -s "$root$2/$file" || { echo "::error::Gói thiếu $2/$file"; exit 1; }
+            for file in "$@"; do
+              path="$root$top/Library/${file#\*}"
+              test -s "$path" || { echo "::error::Gói thiếu $top/Library/${file#\*}"; exit 1; }
+              case "$file" in \**)
+                archs=$(lipo -archs "$path")
+                echo "${file#\*}: $archs"
+                test "$archs" = "arm64 arm64e" || { echo "::error::$file thiếu kiến trúc"; exit 1; }
+                case "$file" in *.dylib) otool -L "$path";; esac ;;
+              esac
             done
-            for binary in Library/MobileSubstrate/DynamicLibraries/AOD.dylib \
-                          Library/PreferenceBundles/AODPrefs.bundle/AODPrefs \
-                          Library/ControlCenter/Bundles/AODToggle.bundle/AODToggle; do
-              archs=$(lipo -archs "$root$2/$binary")
-              echo "$binary: $archs"
-              test "$archs" = "arm64 arm64e" || { echo "::error::$binary thiếu kiến trúc"; exit 1; }
-            done
-            otool -L "$root$2/Library/MobileSubstrate/DynamicLibraries/AOD.dylib"
-            cp "$deb" "out/$3"
+            cp "$deb" "out/$name"
           }
-          check iphoneos-arm64e ""        "Always-On-Screen_${version}_RootHide.deb"
-          check iphoneos-arm64  "/var/jb" "Always-On-Screen_${version}_Rootless.deb"
+          aod=('*MobileSubstrate/DynamicLibraries/AOD.dylib' MobileSubstrate/DynamicLibraries/AOD.plist
+               '*PreferenceBundles/AODPrefs.bundle/AODPrefs' PreferenceBundles/AODPrefs.bundle/Root.plist
+               PreferenceLoader/Preferences/AODPrefs.plist
+               '*ControlCenter/Bundles/AODToggle.bundle/AODToggle' ControlCenter/Bundles/AODToggle.bundle/Info.plist
+               ControlCenter/Bundles/AODToggle.bundle/SettingsIcon@3x.png)
+          date=('*MobileSubstrate/DynamicLibraries/ShortDate.dylib' MobileSubstrate/DynamicLibraries/ShortDate.plist
+                '*PreferenceBundles/ShortDatePrefs.bundle/ShortDatePrefs' PreferenceBundles/ShortDatePrefs.bundle/Root.plist
+                PreferenceBundles/ShortDatePrefs.bundle/icon@3x.png PreferenceLoader/Preferences/ShortDatePrefs.plist)
+          check .         iphoneos-arm64e ""        "Always-On-Screen_${version}_RootHide.deb" "${aod[@]}"
+          check .         iphoneos-arm64  "/var/jb" "Always-On-Screen_${version}_Rootless.deb" "${aod[@]}"
+          check ShortDate iphoneos-arm64e ""        "Short-Date_${short}_RootHide.deb" "${date[@]}"
+          check ShortDate iphoneos-arm64  "/var/jb" "Short-Date_${short}_Rootless.deb" "${date[@]}"
           echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "SHORT=$short" >> "$GITHUB_ENV"
 
       - name: Lưu vào Artifacts
         uses: actions/upload-artifact@v7
@@ -144,7 +150,10 @@ jobs:
             "Chọn đúng một file theo kiểu jailbreak, mở bằng Sileo rồi cài. Cần iOS 15 hoặc 16." "" \
             "- **Always-On-Screen_${VERSION}_RootHide.deb**: Dopamine bản RootHide" \
             "- **Always-On-Screen_${VERSION}_Rootless.deb**: Dopamine, palera1n rootless" "" \
-            "Mới chạy thật trên iPhone X, iOS 16.7.16. iOS 15 mới thử trong iOS Simulator." > notes.md
+            "Ngày trên màn hình khóa viết ngắn (tweak riêng, chọn cùng cách):" "" \
+            "- **Short-Date_${SHORT}_RootHide.deb**" \
+            "- **Short-Date_${SHORT}_Rootless.deb**" "" \
+            "Always On Screen mới chạy thật trên iPhone X, iOS 16.7.16; iOS 15 mới thử trong iOS Simulator. Short Date mới thử trong iOS Simulator." > notes.md
           gh release create "$tag" out/*.deb --target "$GITHUB_SHA" \
-            --title "Always On Screen $VERSION (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
+            --title "Always On Screen $VERSION, Short Date $SHORT (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
             || gh release upload "$tag" out/*.deb --clobber

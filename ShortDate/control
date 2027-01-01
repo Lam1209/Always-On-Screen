@@ -1,0 +1,9 @@
+Package: com.law.shortdate
+Name: Short Date
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Description: Ngày trên màn hình khóa viết ngắn như iOS 26, ví dụ "Sat Sep 20" hoặc "Th 7, 20 thg 9". Cho iOS 15 và 16. Made with Claude.
+Maintainer: Law
+Author: Law
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
