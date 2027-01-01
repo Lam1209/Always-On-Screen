@@ -1,0 +1,55 @@
+SpringBoard khởi động 2027-01-01 17:49:36 +0000
+  sáng 1 khóa 0
+  sáng 0 khóa 1
+  sáng 1 khóa 1
+iOS 16.4 ngôn ngữ (
+    "en-US"
+) vùng en_US tweak 1
+LỚP CSProminentSubtitleDateView : CSProminentTextElementView = initWithDate:font:textColor: initWithDate:textColor: setAlternateCalendarIdentifier:locale: setDate: _updateLabel overrideString _dateString _alternateDateString _wantsCompactForOrientation formatter setFormatter: alternateDateFormatter setAlternateDateFormatter: alternateCalendarIdentifier setAlternateCalendarIdentifier: alternateCalendarLocale setAlternateCalendarLocale: .cxx_destruct
+LỚP CSProminentTextElementView : CSProminentElementView = initWithDate:font:textColor: displayString setPrimaryFont: setPrimaryTextColor: setOverrideString: layoutSubviews date setDate: overrideString primaryFont primaryTextColor textLabel .cxx_destruct
+LỚP SBFLockScreenDateSubtitleDateView : SBFLockScreenDateSubtitleView = setString: initWithDate: _overlayCalendarDidChange _setupAlternateDateLabel dealloc setDate: _setDate:inTimeZone: setAlignmentPercent: setUseCompactDateFormat: setLegibilitySettings: setStrength: layoutSubviews sizeThatFits: subtitleLabelFrame alternateDateLabelFrame _updateDateLabelForCompact _lunarDateLabelYOffsetFromDateLabel traitCollectionDidChange: date alternateDateLabel setAlternateDateLabel: alignmentPercent useCompactDateFormat .cxx_destruct
+LỚP SBFLockScreenDateSubtitleView : UIView = init initWithString:accessoryView: dealloc string setString: setAccessoryView: setLegibilitySettings: setStrength: font setFont: _updateForCurrentSizeCategory layoutSubviews sizeThatFits: accessoryViewFrame subtitleLabelFrame subtitleLabelCharacterOverflowInsets interItemSpacing baselineOffsetFromOrigin baselineOffsetFromBottom accessoryView legibilitySettings strength .cxx_destruct
+MẪU vi_VN: CN, 20 thg 9 | Chủ Nhật, 20 tháng 9 | Th 7, 19 thg 9 | Thứ Bảy, 19 tháng 9 | Th 2, 21 thg 9 | Thứ Hai, 21 tháng 9
+MẪU en_US: Sun, Sep 20 | Sunday, September 20 | Sat, Sep 19 | Saturday, September 19 | Mon, Sep 21 | Monday, September 21
+MẪU en_VN: Sun, 20 Sep | Sunday, 20 September | Sat, 19 Sep | Saturday, 19 September | Mon, 21 Sep | Monday, 21 September
+MẪU en_GB: Sun 20 Sep | Sunday 20 September | Sat 19 Sep | Saturday 19 September | Mon 21 Sep | Monday 21 September
+MẪU fr_FR: dim. 20 sept. | dimanche 20 septembre | sam. 19 sept. | samedi 19 septembre | lun. 21 sept. | lundi 21 septembre
+MẪU de_DE: So. 20. Sept. | Sonntag, 20. September | Sa. 19. Sept. | Samstag, 19. September | Mo. 21. Sept. | Montag, 21. September
+MẪU ja_JP: 9月20日(日) | 9月20日 日曜日 | 9月19日(土) | 9月19日 土曜日 | 9月21日(月) | 9月21日 月曜日
+MẪU ko_KR: 9월 20일 (일) | 9월 20일 일요일 | 9월 19일 (토) | 9월 19일 토요일 | 9월 21일 (월) | 9월 21일 월요일
+MẪU zh_CN: 9月20日 周日 | 9月20日 星期日 | 9月19日 周六 | 9月19日 星期六 | 9月21日 周一 | 9月21日 星期一
+MẪU ar_SA: أحد، ٩ ربيع٢ | الأحد، ٩ ربيع الآخر | سبت، ٨ ربيع٢ | السبت، ٨ ربيع الآخر | اثنين، ١٠ ربيع٢ | الاثنين، ١٠ ربيع الآخر
+MẪU th_TH: อา. 20 ก.ย. | วันอาทิตย์ที่ 20 กันยายน | ส. 19 ก.ย. | วันเสาร์ที่ 19 กันยายน | จ. 21 ก.ย. | วันจันทร์ที่ 21 กันยายน
+DÒNG CSProminentSubtitleDateView cha UIView cửa sổ SBCoverSheetWindow ngày 2027-01-01 17:50:19 +0000 định dạng EEEE, MMMM d en_US
+CHỮ|màn hình khóa|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|màn hình khóa|5:50|_UIAnimatingLabel trong CSProminentTimeView (87.0,105.0 201.3x119.3) chữ rộng 201.3
+CHỮ|màn hình khóa|Fri Jan 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (147.3,87.0 80.3x26.3) chữ rộng 80.3
+CHỮ|ngôn ngữ=1|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngôn ngữ=1|5:50|_UIAnimatingLabel trong CSProminentTimeView (87.0,105.0 201.3x119.3) chữ rộng 201.3
+CHỮ|ngôn ngữ=1|Th 6, 1 thg 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (129.3,87.0 116.7x26.3) chữ rộng 116.7
+CHỮ|ngôn ngữ=2|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngôn ngữ=2|5:51|_UIAnimatingLabel trong CSProminentTimeView (98.7,105.0 177.5x119.3) chữ rộng 177.7
+CHỮ|ngôn ngữ=2|Fri Jan 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (147.3,87.0 80.3x26.3) chữ rộng 80.3
+CHỮ|ngôn ngữ=0|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngôn ngữ=0|5:51|_UIAnimatingLabel trong CSProminentTimeView (98.7,105.0 177.5x119.3) chữ rộng 177.7
+CHỮ|ngôn ngữ=0|Fri Jan 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (147.3,87.0 80.3x26.3) chữ rộng 80.3
+CHỮ|tắt tweak|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|tắt tweak|5:51|_UIAnimatingLabel trong CSProminentTimeView (98.7,105.0 177.5x119.3) chữ rộng 177.7
+CHỮ|tắt tweak|Friday, January 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (106.3,87.0 162.7x26.3) chữ rộng 162.7
+CHỮ|bật lại|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|bật lại|5:51|_UIAnimatingLabel trong CSProminentTimeView (98.7,105.0 177.5x119.3) chữ rộng 177.7
+CHỮ|bật lại|Fri Jan 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (147.3,87.0 80.3x26.3) chữ rộng 80.3
+  sáng 0 khóa 1
+  sáng 1 khóa 1
+CHỮ|tắt rồi sáng màn hình|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|tắt rồi sáng màn hình|5:52|_UIAnimatingLabel trong CSProminentTimeView (90.0,105.0 194.9x119.3) chữ rộng 195.0
+CHỮ|tắt rồi sáng màn hình|Fri Jan 1|_UIAnimatingLabel trong CSProminentSubtitleDateView (147.3,87.0 80.3x26.3) chữ rộng 80.3
+CHỮ|ngày 20/9/2026|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngày 20/9/2026|5:52|_UIAnimatingLabel trong CSProminentTimeView (90.0,105.0 194.9x119.3) chữ rộng 195.0
+CHỮ|ngày 20/9/2026|Sun Sep 20|_UIAnimatingLabel trong CSProminentSubtitleDateView (131.0,87.0 113.0x26.3) chữ rộng 113.0
+CHỮ|ngày 21/9/2026|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngày 21/9/2026|5:52|_UIAnimatingLabel trong CSProminentTimeView (90.0,105.0 194.9x119.3) chữ rộng 195.0
+CHỮ|ngày 21/9/2026|Mon Sep 21|_UIAnimatingLabel trong CSProminentSubtitleDateView (130.3,87.0 114.7x26.3) chữ rộng 114.7
+CHỮ|ngày 25/9/2026|Search|UILabel trong UIView (-13.0,-7.3 40.3x14.3) chữ rộng 40.3
+CHỮ|ngày 25/9/2026|5:52|_UIAnimatingLabel trong CSProminentTimeView (90.0,105.0 194.9x119.3) chữ rộng 195.0
+CHỮ|ngày 25/9/2026|Fri Sep 25|_UIAnimatingLabel trong CSProminentSubtitleDateView (138.0,87.0 99.3x26.3) chữ rộng 99.3

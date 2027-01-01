@@ -1,0 +1,134 @@
+Fri Jan  1 17:08:21 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Fri Jan  1 17:08:35 UTC 2027
+Deleting Archive
+Finished
+Fri Jan  1 17:13:44 UTC 2027
+remote: 
+remote: Create a pull request for 'ket-qua-ngay-ip16' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-ngay-ip16        
+remote: 
+đã gửi 17:13:51
+=== lệnh 1 (1ed07f0f1a09019c41a83622f96171825aa50897)
+Fri Jan  1 17:13:52 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+
+Fri Jan  1 17:22:06 UTC 2027
+=== a-vi a-vi goc vi-VN vi_VN
+Fri Jan  1 17:22:06 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l1/a-vi/khoa.jpg
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 17:25:45 UTC 2027
+đã gửi 17:25:47
+=== a-en a-en goc en-US en_US
+Fri Jan  1 17:25:48 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l1/a-en/khoa.jpg
+Fri Jan  1 17:27:19 UTC 2027
+đã gửi 17:27:21
+có danh sách mới
+=== xong lệnh 1
+Fri Jan  1 17:27:21 UTC 2027
+=== lệnh 3 (9e29e2a0b2f24ea13de97b364f26c059e387d1b5)
+Fri Jan  1 17:27:30 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== d-vi d-vi goc vi-VN vi_VN
+Fri Jan  1 17:27:40 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l3/d-vi/khoa.jpg
+báo lỗi: MobileCal-2027-01-01-172722.ips
+báo lỗi: MTLCompilerService-2027-01-01-172719.000.ips
+báo lỗi: MTLCompilerService-2027-01-01-172719.ips
+báo lỗi: MTLCompilerService-2027-01-01-172715.ips
+Fri Jan  1 17:30:06 UTC 2027
+đã gửi 17:30:08
+=== d-en d-en goc en-US en_US
+Fri Jan  1 17:30:09 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l3/d-en/khoa.jpg
+báo lỗi: MTLCompilerService-2027-01-01-172715.000.ips
+Fri Jan  1 17:32:03 UTC 2027
+đã gửi 17:32:06
+có danh sách mới
+=== xong lệnh 3
+Fri Jan  1 17:32:06 UTC 2027
+=== lệnh 4 (7d017b418c4d8d1e8252e82a661b0ac272a0d9b7)
+Fri Jan  1 17:32:15 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã gửi 17:32:23
+=== xong lệnh 4
+Fri Jan  1 17:32:23 UTC 2027
+=== lệnh 5 (be992b8f505bebdea96a3926ae0ec98796d79240)
+Fri Jan  1 17:38:48 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== e-vi e-vi tweak vi-VN vi_VN
+Fri Jan  1 17:38:55 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l5/e-vi/khoa.jpg
+Fri Jan  1 17:42:00 UTC 2027
+đã gửi 17:42:05
+=== e-en e-en tweak en-US en_US
+Fri Jan  1 17:42:06 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l5/e-en/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-en/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l5/e-en/tat.jpg
+Fri Jan  1 17:45:29 UTC 2027
+đã gửi 17:45:32
+có danh sách mới
+=== xong lệnh 5
+Fri Jan  1 17:45:32 UTC 2027
+=== lệnh 7 (6f1396cb4b504cf77b901b9ca3b1eab3ffede1e7)
+Fri Jan  1 17:45:41 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== f-vi f-vi tweak vi-VN vi_VN
+Fri Jan  1 17:45:47 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-vi/ngay25.jpg
+Fri Jan  1 17:49:24 UTC 2027
+đã gửi 17:49:27
+=== f-en f-en tweak en-US en_US
+Fri Jan  1 17:49:28 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l7/f-en/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngonngu1.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l7/f-en/ngay25.jpg
+Fri Jan  1 17:52:58 UTC 2027
+đã gửi 17:53:02
+có danh sách mới
+=== xong lệnh 7
+Fri Jan  1 17:53:02 UTC 2027
+=== lệnh 8 (f66d30a6993d5dcf5a078c467707af82e043949b)
+Fri Jan  1 17:53:11 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã biên dịch chung
+=== g-aod (hinh AODX_GIALAP=tui,giatoc,pin)
+Fri Jan  1 17:53:30 UTC 2027
+nhờ: quay
+Recording started
+nhờ: push
+Notification sent to 'com.apple.MobileSMS'
+nhờ: ngungquay
+-rw-r--r--@ 1 runner  wheel  5459225 Jan  1 17:57 /tmp/aodx-g-aod/video.mp4
+xong g-aod sau 218 giây
+Fri Jan  1 17:57:25 UTC 2027
+đã gửi 17:57:30
+=== h-vi h-vi tweak vi-VN vi_VN
+Fri Jan  1 17:57:30 UTC 2027
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/khoa.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngonngu2.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/tat.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay20.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay21.jpg
+Wrote screenshot to: /tmp/ketqua/l8/h-vi/ngay25.jpg
+Fri Jan  1 18:01:05 UTC 2027
