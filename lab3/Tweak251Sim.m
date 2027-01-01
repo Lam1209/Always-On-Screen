@@ -1478,6 +1478,27 @@ static BOOL AODAppIsOpen(void) {
 }
 
 
+
+static UIImage *AODLockWallpaperPicture(UIWindow *wallpaper, CGFloat scale) {
+	UIView *lock = AODFindView(wallpaper, @"PBUIPosterLockViewController", NO, 8);
+	UIView *holder = lock ? AODFindView(lock, @"PBUISnapshotReplicaView", NO, 4) : nil;
+	UIImage *picture = nil;
+	for (UIImageView *view in holder.subviews) {
+		if ([view isKindOfClass:[UIImageView class]] && view.image) picture = view.image;
+	}
+	CGSize size = wallpaper.bounds.size;
+	if (!picture || fabs(picture.size.width / picture.size.height - size.width / size.height) > 0.01) return nil;
+	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
+	format.opaque = YES;
+	format.scale = scale;
+	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
+	UIImage *image = [[[UIGraphicsImageRenderer alloc] initWithSize:size format:format] imageWithActions:^(UIGraphicsImageRendererContext *context) {
+		[picture drawInRect:(CGRect){ CGPointZero, size }];
+	}];
+	return AODImageIsBlack(image) ? nil : image;
+}
+
+
 static UIImage *AODWallpaperImage(BOOL locked, CGFloat scale) {
 	UIWindow *window = AODWallpaperWindow();
 	if (!window) {
@@ -1485,13 +1506,8 @@ static UIImage *AODWallpaperImage(BOOL locked, CGFloat scale) {
 		return nil;
 	}
 	CFTimeInterval start = CACurrentMediaTime();
-	UIImage *image = nil;
-	NSString *source = @"màn hình khóa";
-	UIView *lock = locked && !AODDeviceIsLocked() ? AODFindView(window, @"PBUIPosterLockViewController", YES, 8) : nil;
-	if (lock) {
-		BOOL complete = AODFindView(lock, @"PBUIPosterFloatingLayerReplica", YES, 4) != nil;
-		image = AODDrawWallpaper(lock, complete ? nil : AODFindView(lock, @"PBUIPosterFloatingView", NO, 6), scale);
-	}
+	NSString *source = @"ảnh iOS giữ sẵn";
+	UIImage *image = locked && !AODDeviceIsLocked() ? AODLockWallpaperPicture(window, scale) : nil;
 	if (!image) {
 		UIView *floating = AODFloatingWallpaper(window);
 		image = AODDrawWallpaper(window, floating, scale);
@@ -1507,7 +1523,7 @@ static UIImage *AODWallpaperImage(BOOL locked, CGFloat scale) {
 			source = @"lần trước";
 		}
 	}
-	AODLog(@"hình nền: %@ từ %@, cỡ %.2f, %.0f ms", image ? @"chụp" : @"ảnh đen", source, scale, (CACurrentMediaTime() - start) * 1000.0);
+	AODLog(@"hình nền: %@ từ %@, cỡ %.2f, %.0f ms", image ? @"lấy" : @"ảnh đen", source, scale, (CACurrentMediaTime() - start) * 1000.0);
 	return image;
 }
 
@@ -2714,7 +2730,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class SBDefaultProximityBacklightPolicy; @class CSActivityItemViewController; @class BLSHBacklightOSInterfaceProvider; @class SpringBoard; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; @class CSComplicationContainerViewController; @class SBBacklightController; 
+@class SpringBoard; @class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SBDefaultProximityBacklightPolicy; @class SBBacklightController; @class CSComplicationContainerViewController; @class SBBacklightPlatformProvider; @class MRUNowPlayingViewController; 
 
 
 
@@ -2890,7 +2906,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_00e73537(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_ffe21f15(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
