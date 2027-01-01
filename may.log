@@ -1,0 +1,65 @@
+Fri Jan  1 13:20:55 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Fri Jan  1 13:21:04 UTC 2027
+Deleting Archive
+Finished
+Fri Jan  1 13:24:16 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:24:20
+=== lệnh 3 (04ff004b0efe9f36777f2bbbf5f9d88b5c20cf7f)
+Fri Jan  1 13:24:21 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak250Sim
+đã biên dịch app nhạc
+=== tạo iphonex-16 211533AA-116B-4606-8544-E7556A16408B
+Fri Jan  1 13:24:48 UTC 2027
+
+đã cài app nhạc
+Fri Jan  1 13:32:59 UTC 2027
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260b-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:33:09 UTC 2027
+xong 260b-nut sau 211 giây
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 13:36:59 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:37:03
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:37:06
+=== xong lệnh 3
+Fri Jan  1 13:37:06 UTC 2027
+=== lệnh 4 (ba1c2082de39456e2ef1d89634b607eb4d366702)
+Fri Jan  1 13:40:04 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260c-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:40:33 UTC 2027
+xong 260c-nut sau 135 giây
+báo lỗi: searchd-2027-01-01-133715.ips
+báo lỗi: MobileCal-2027-01-01-133711.ips
+Fri Jan  1 13:43:22 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:43:24
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:43:26
+=== xong lệnh 4
+Fri Jan  1 13:43:26 UTC 2027
+=== lệnh 5 (e8b6f9fe99956eeb050ca04e4f7a0959b6a11927)
+Fri Jan  1 13:44:11 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260d-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:44:21 UTC 2027
+xong 260d-nut sau 205 giây
+Fri Jan  1 13:49:08 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:49:11

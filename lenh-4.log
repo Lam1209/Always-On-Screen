@@ -1,0 +1,15 @@
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch Tweak251Sim
+đã biên dịch app nhạc
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260c-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:40:33 UTC 2027
+xong 260c-nut sau 135 giây
+báo lỗi: searchd-2027-01-01-133715.ips
+báo lỗi: MobileCal-2027-01-01-133711.ips
+Fri Jan  1 13:43:22 UTC 2027
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:43:24
+đã gửi lên ket-qua-iphonex-16-macos-15-intel-1 13:43:26

@@ -1,0 +1,182 @@
+    0.043   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) iphonex-16, giờ 2027-01-01 13:40:49 +0000
+    2.167         TẤM NỀN NGẮT
+   15.514         TẤM NỀN nối
+   44.143 * ################ kịch bản nut
+   46.153   @@@@ mở khóa
+   46.159 * đã mở khóa sau 0.00 giây
+   49.165   @@@@ NÚT NGUỒN
+   49.198   nguồn: giữ máy thức
+   49.207 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.220 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.227 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.231         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3380768842)
+   49.239 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.248 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.259 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.278 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.311 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.365 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.415 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.519 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.611 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.623 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.634 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.644 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.654 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.663 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.683 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.714 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.769 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.817 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   49.913 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   51.505         TẤM NỀN nối
+   51.505         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   51.575         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   51.576   IOKit: tìm IOPMPowerSource
+   51.576   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   51.577 * màn hình tắt sau 2.33 giây
+   52.792         TẤM NỀN nối
+   53.592   nguồn: thả
+   54.370         TẤM NỀN nối
+   54.371         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   54.377         TẤM NỀN nối
+   55.078         TẤM NỀN nối
+   57.423 * IOKit: tìm IOPMPowerSource
+   57.423 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   59.932   @@@@ mở khóa
+   60.110 * đã mở khóa sau 0.04 giây
+   64.302 * hình nền thật tải xong sau 20 giây: 1
+   64.303   KHO quản lý CCUIModuleInstanceManager kho CCSModuleRepository móc thư mục 1 móc cập nhật 1
+   64.304   KHO thư mục (
+    "file:///Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2016.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/",
+    "file:///Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2016.4.simruntime/Contents/Resources/RuntimeRoot/System/Cryptexes/App/System/Library/ControlCenter/Bundles",
+    "file:///tmp/nutcc/"
+) cho phép 44 bỏ qua 1
+   64.304   KHO mọi nút  có sẵn {(
+)} nạp được {(
+)}
+   64.305   KHO loại máy 1, thông tin nút <CCSModuleMetadata: 0x600003949a40; Module Identifier: com.aodx.tweak.toggle; Supported Device Families: {(
+    1,
+    2
+)}; Required Device Capabilities: {(
+)}; Associated Bundle Identifier: 0x0; Associated Bundle Minimum Version: 0x0; Visibility Preference: unsupported; Module Bundle URL: file:///tmp/nutcc/AODToggle.bundle/>
+   64.659   KHO /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles: 39
+   64.660 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   65.973   KT|HỎNG|iOS nhận ra nút (có 0 nút)
+   65.974   đang có (
+    "com.aodx.tweak.toggle",
+    "com.apple.control-center.MuteModule",
+    "com.apple.control-center.FlashlightModule",
+    "com.apple.mobiletimer.controlcenter.timer",
+    "com.apple.control-center.CalculatorModule",
+    "com.apple.control-center.CameraModule",
+    "com.apple.BarcodeSupport.NFCControlCenterModule",
+    "com.apple.springboard.SensitiveUIModule"
+)
+   68.979   KHO quản lý CCUIModuleInstanceManager kho CCSModuleRepository móc thư mục 1 móc cập nhật 1
+   68.979   KHO thư mục (
+    "file:///Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2016.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/",
+    "file:///Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2016.4.simruntime/Contents/Resources/RuntimeRoot/System/Cryptexes/App/System/Library/ControlCenter/Bundles",
+    "file:///tmp/nutcc/"
+) cho phép 44 bỏ qua 1
+   68.979   KHO mọi nút  có sẵn {(
+)} nạp được {(
+)}
+   68.980   KHO loại máy 1, thông tin nút <CCSModuleMetadata: 0x600003697e80; Module Identifier: com.aodx.tweak.toggle; Supported Device Families: {(
+    1,
+    2
+)}; Required Device Capabilities: {(
+)}; Associated Bundle Identifier: 0x0; Associated Bundle Minimum Version: 0x0; Visibility Preference: unsupported; Module Bundle URL: file:///tmp/nutcc/AODToggle.bundle/>
+   68.981   KHO /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles: 39
+   71.614   Trung tâm điều khiển không có nút, dựng nút riêng
+   71.681   LỖI -[AODToggle contentViewController]: unrecognized selector sent to instance 0x600002da69d0
+   72.687   KT|HỎNG|nút có mặt trong Trung tâm điều khiển (0,0 0x0)
+   74.276   --- chụp cc-bat (1589 ms)
+   74.280   bấm tắt: VC (null) nút (null) có hàm bấm 0
+   75.282   KT|HỎNG|bấm nút tắt: cài đặt 1 nút 0 hiện 0
+   77.129   --- chụp cc-tat (847 ms)
+   79.648   @@@@ NÚT NGUỒN
+   79.663   nguồn: giữ máy thức
+   79.673 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.682         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=1826619497)
+   79.683 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.693 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.693 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.703 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.704 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.713 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.715 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.724 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.725 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.734 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.744 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.746 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.766 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.774 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.795 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.829 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.849 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.878 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.896 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.978 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   80.003 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   80.109         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   80.109   IOKit: tìm IOPMPowerSource
+   80.109   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   80.261 * AOD hiện sau 0.57 giây
+   80.387         TẤM NỀN nối
+   80.515         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+   81.346         TẤM NỀN nối
+   81.765         TẤM NỀN nối
+   84.263 * KT|HỎNG|nút tắt thì khóa máy không hiện AOD
+   84.319   --- chụp khoa-khi-tat (55 ms)
+   84.327   nguồn: thả
+   84.448         TẤM NỀN nối
+   85.331         TẤM NỀN nối
+   86.408 * IOKit: tìm IOPMPowerSource
+   86.409 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   90.379   --- chụp cc-tren-man-hinh-khoa (383 ms)
+   90.380   bấm bật lại ở màn hình khóa: VC (null) nút (null) có hàm bấm 0
+   91.385   KT|HỎNG|bấm nút bật lại ở màn hình khóa: cài đặt 1 nút 0 hiện 0
+   95.902   @@@@ mở khóa
+   96.170 * đã mở khóa sau 0.04 giây
+   99.193   @@@@ NÚT NGUỒN
+   99.238   nguồn: giữ máy thức
+   99.271 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.283 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.292 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.300         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=2619344999)
+   99.302 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.312 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.322 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.342 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.372 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.422 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.474 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.573 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   99.853         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   99.854   IOKit: tìm IOPMPowerSource
+   99.855   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   99.857 * AOD hiện sau 0.52 giây
+   99.958         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=8447)
+  100.144         TẤM NỀN nối
+  100.144         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+  100.147         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=8447)
+  100.460         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=8447)
+  101.105         TẤM NỀN nối
+  101.402         TẤM NỀN nối
+  103.858 * KT|đạt|nút bật thì khóa máy hiện AOD
+  103.926   --- chụp khoa-khi-bat (68 ms)
+  103.938   nguồn: thả
+  104.130         TẤM NỀN nối
+  104.952         TẤM NỀN nối
+  106.033 * IOKit: tìm IOPMPowerSource
+  106.034 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  109.007   @@@@ mở khóa
+  109.211 * đã mở khóa sau 0.04 giây
+  115.351 * cài đặt: {     enabled = 0; }
+  116.660   KT|HỎNG|tắt trong Cài đặt thì nút đổi theo
+  117.845   --- chụp cc-tat-tu-caidat (1184 ms)
+  117.852 * cài đặt: {     enabled = 1; }
+  119.168   KT|HỎNG|bật trong Cài đặt thì nút đổi theo
+  121.696 * ################ hết
