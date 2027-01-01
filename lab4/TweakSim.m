@@ -19,6 +19,10 @@
 - (void)_updateDateLabelForCompact;
 @end
 
+@interface SBFLockScreenDateView : UIView
+- (void)updateFormat;
+@end
+
 static BOOL gEnabled = YES;
 static SDLanguage gLanguage = SDLanguageSystem;
 static NSHashTable<UIView *> *gViews;  
@@ -33,10 +37,12 @@ static void SDLoad(void) {
 
 static void SDRefresh(void) {
 	for (UIView *view in gViews.allObjects) {
+		UIView *clock = view.superview;
 		if ([view respondsToSelector:@selector(_updateLabel)]) [(CSProminentSubtitleDateView *)view _updateLabel];
-		else if ([view respondsToSelector:@selector(_updateDateLabelForCompact)]) [(SBFLockScreenDateSubtitleDateView *)view _updateDateLabelForCompact];
+		if ([view respondsToSelector:@selector(_updateDateLabelForCompact)]) [(SBFLockScreenDateSubtitleDateView *)view _updateDateLabelForCompact];
+		if ([clock respondsToSelector:@selector(updateFormat)]) [(SBFLockScreenDateView *)clock updateFormat];
 		[view setNeedsLayout];
-		[view.superview setNeedsLayout];
+		[clock setNeedsLayout];
 	}
 }
 
@@ -112,7 +118,7 @@ static void _logos_method$Classic$SBFLockScreenDateSubtitleDateView$setString$(_
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_c16daf74(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_75581c0b(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	gViews = [NSHashTable weakObjectsHashTable];
 	SDLoad();
 	dlopen("/System/Library/PrivateFrameworks/CoverSheetKit.framework/CoverSheetKit", RTLD_LAZY);  

@@ -1,7 +1,6 @@
-SO=5
+SO=6
 case "$MAY" in ip16) tao ip16 "iPhone X" com.apple.CoreSimulator.SimRuntime.iOS-16-4;; ip15) tao ip15 "iPhone 8" com.apple.CoreSimulator.SimRuntime.iOS-15-5;;
   *) R=$(xcrun simctl list runtimes | grep -o 'com.apple.CoreSimulator.SimRuntime.iOS-2[67]-[0-9-]*' | tail -1); tao ip26 "$(xcrun simctl list devicetypes | grep -oE '^iPhone 1[67]( Pro)? ' | tail -1 | sed 's/ $//')" "$R";; esac
 [ -n "$UDID" ] || exit 0
-. lab4/mau26.sh
-case "$MAY" in ip26*) muc c-boky boky; muc a-vi chay a-vi goc vi-VN vi_VN; muc a-en chay a-en goc en-US en_US; muc a-envn chay a-envn goc en-VN en_VN; muc a-de chay a-de goc de-DE de_DE; muc a-fr chay a-fr goc fr-FR fr_FR; muc a-ja chay a-ja goc ja-JP ja_JP;;
-*) muc e-vi chay e-vi tweak vi-VN vi_VN; muc e-en chay e-en tweak en-US en_US; muc e-envn chay e-envn tweak en-VN en_VN;; esac
+case "$MAY" in ip26*) muc a-envn chay a-envn goc en-VN en_VN; muc a-ja chay a-ja goc ja-JP ja_JP; muc a-zh chay a-zh goc zh-Hans-CN zh_CN;;
+*) muc f-vi chay f-vi tweak vi-VN vi_VN; muc f-en chay f-en tweak en-US en_US; muc f-envn chay f-envn tweak en-VN en_VN; muc f-fr chay f-fr tweak fr-FR fr_FR; muc f-ja chay f-ja tweak ja-JP ja_JP; muc f-zh chay f-zh tweak zh-Hans-CN zh_CN;; esac
