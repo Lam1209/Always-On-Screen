@@ -685,8 +685,8 @@ static const CGFloat kClockZoom = 0.97;
 static CFTimeInterval gSinkTime = 0.5;         
 static BOOL gWallpaperVanishes = NO;           
 static const CFTimeInterval kFrontTime = 0.2;  
-static const CFTimeInterval kReturnTime = 2.2; 
-static const CFTimeInterval kReturnWithWallpaper = 2.2; 
+static const CFTimeInterval kReturnTime = 7.0; 
+static const CFTimeInterval kReturnWithWallpaper = 7.0; 
 static const CFTimeInterval kClockTime = 0.45; 
 
 static NSString *const kHide = @"aodx.hide", *const kShow = @"aodx.show", *const kZoom = @"aodx.zoom";
@@ -1195,7 +1195,7 @@ static void AODSlowMusicRate(void) {
 	_wakeLink = [CADisplayLink displayLinkWithTarget:self selector:@selector(wakeTick)];
 	[_wakeLink addToRunLoop:[NSRunLoop mainRunLoop] forMode:NSRunLoopCommonModes];
 	NSUInteger generation = _generation;
-	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(2.6 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(7.6 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
 		if (self->_generation == generation) [self finishLowering];
 	});
 }
@@ -1239,7 +1239,7 @@ static void AODSlowMusicRate(void) {
 
 - (void)wakeTick {
 	CFTimeInterval elapsed = CACurrentMediaTime() - _wakeStart;
-	if (elapsed >= 2.4) return [self finishLowering];
+	if (elapsed >= 7.4) return [self finishLowering];
 	if (elapsed >= 0.3) [self restoreLevel];
 	for (CALayer *layer in _shownLayers.allObjects) [self keepVisible:layer];
 }
