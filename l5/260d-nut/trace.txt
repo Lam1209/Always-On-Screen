@@ -1,0 +1,231 @@
+    0.285   SpringBoard khởi động, iOS Version 15.5 (Build 19F70) iphone8-15, giờ 2027-01-01 13:48:30 +0000
+    8.458         TẤM NỀN nối
+   10.472   MSHookFunction myBlank (0x1064f1790)
+   34.946 * ################ kịch bản nut
+   36.947   @@@@ mở khóa
+   36.949 * đã mở khóa sau 0.00 giây
+   39.950   @@@@ NÚT NGUỒN
+   39.965   nguồn: giữ máy thức
+   39.969 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8192)
+   39.971         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=2527117416)
+   39.976 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8192)
+   39.980 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   39.986 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   39.990 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   39.996 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.000 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.006 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.010 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.017 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.020 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.030 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.040 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.050 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.053         TẤM NỀN nối
+   40.053         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   40.072 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.077 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.129 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.129 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.178 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.178 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.265 * màn hình tắt sau 0.29 giây
+   40.283 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.284 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   40.290         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   40.298   IOKit: tìm IOPMPowerSource
+   40.298   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   41.554         TẤM NỀN nối
+   42.268         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=4047638562)
+   42.274   nguồn: thả
+   42.280         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=0)
+   42.304         TẤM NỀN nối
+   43.345         TẤM NỀN nối
+   44.445 * IOKit: tìm IOPMPowerSource
+   44.445 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+   47.336   @@@@ mở khóa
+   47.422 * đã mở khóa sau 0.01 giây
+   51.479 * hình nền thật tải xong sau 17 giây: 1
+   51.480   KHO quản lý CCUIModuleInstanceManager kho CCSModuleRepository móc thư mục 1 móc cập nhật 1
+   51.480   KHO thư mục (
+    "file:///Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2015.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/",
+    "file:///tmp/nutcc/"
+) cho phép 42 bỏ qua 1
+   51.481   KHO mọi nút com.apple.donotdisturb.DoNotDisturbModule com.apple.Home.CompactControlCenter com.apple.sleep.controlcenter.sleepmode com.apple.control-center.QRCodeModule com.apple.control-center.LowPowerModule com.apple.TelephonyUtilities.SilenceCallsCCWidget com.apple.Home.ControlCenter com.apple.control-center.MagnifierModule com.apple.control-center.CameraModule com.apple.BarcodeSupport.NFCControlCenterModule com.apple.mobilenotes.SystemPaperControlCenterModule com.aodx.tweak.toggle com.apple.control-center.QuickNoteModule com.apple.control-center.ConnectivityModule com.apple.control-center.PerformanceTraceModule com.apple.control-center.CarModeModule com.apple.control-center.VoiceMemosModule com.apple.control-center.AppearanceModule com.apple.control-center.OrientationLockModule com.apple.control-center.CalculatorModule com.apple.siri.SpokenNotificationsModule com.apple.control-center.WalletModule com.apple.shazamkit.controlcenter.ShazamModule com.apple.mobiletimer.controlcenter.timer com.apple.control-center.FeedbackAssistantModule com.apple.mediaremote.controlcenter.airplaymirroring com.apple.mediaremote.controlcenter.audio com.apple.control-center.FlashlightModule com.apple.keyboard.KeyboardBrightnessModule com.apple.control-center.AlarmModule com.apple.FocusUIModule com.apple.mediaremote.controlcenter.nowplaying com.apple.control-center.DisplayModule com.apple.control-center.stopwatch com.apple.control-center.MuteModule có sẵn {(
+    "com.apple.mediaremote.controlcenter.audio",
+    "com.apple.donotdisturb.DoNotDisturbModule",
+    "com.apple.shazamkit.controlcenter.ShazamModule",
+    "com.apple.control-center.FlashlightModule",
+    "com.apple.control-center.LowPowerModule",
+    "com.apple.control-center.WalletModule",
+    "com.apple.sleep.controlcenter.sleepmode",
+    "com.apple.control-center.OrientationLockModule",
+    "com.apple.control-center.AppearanceModule",
+    "com.apple.TelephonyUtilities.SilenceCallsCCWidget",
+    "com.apple.control-center.MagnifierModule",
+    "com.apple.BarcodeSupport.NFCControlCenterModule",
+    "com.apple.mobilenotes.SystemPaperControlCenterModule",
+    "com.apple.keyboard.KeyboardBrightnessModule",
+    "com.apple.control-center.DisplayModule",
+    "com.apple.FocusUIModule",
+    "com.apple.control-center.QRCodeModule",
+    "com.aodx.tweak.toggle",
+    "com.apple.mediaremote.controlcenter.nowplaying",
+    "com.apple.control-center.CarModeModule",
+    "com.apple.control-center.ConnectivityModule",
+    "com.apple.mediaremote.controlcenter.airplaymirroring"
+)} nạp được {(
+    "com.apple.mediaremote.controlcenter.audio",
+    "com.apple.sleep.controlcenter.sleepmode",
+    "com.apple.donotdisturb.DoNotDisturbModule",
+    "com.apple.control-center.AppearanceModule",
+    "com.apple.control-center.WalletModule",
+    "com.apple.control-center.ConnectivityModule",
+    "com.apple.shazamkit.controlcenter.ShazamModule",
+    "com.apple.FocusUIModule",
+    "com.apple.control-center.MagnifierModule",
+    "com.apple.control-center.OrientationLockModule",
+    "com.apple.mediaremote.controlcenter.airplaymirroring",
+    "com.apple.TelephonyUtilities.SilenceCallsCCWidget",
+    "com.apple.keyboard.KeyboardBrightnessModule",
+    "com.apple.mediaremote.controlcenter.nowplaying",
+    "com.apple.control-center.QRCodeModule",
+    "com.aodx.tweak.toggle",
+    "com.apple.control-center.DisplayModule",
+    "com.apple.control-center.LowPowerModule"
+)}
+   51.482   KHO loại máy 1, thông tin nút <CCSModuleMetadata: 0x6000016b3e80; Module Identifier: com.aodx.tweak.toggle; Supported Device Families: {(
+    1,
+    2
+)}; Required Device Capabilities: {(
+)}; Associated Bundle Identifier: 0x0; Associated Bundle Minimum Version: 0x0; Visibility Preference: unsupported; Module Bundle URL: file:///tmp/nutcc/AODToggle.bundle/>
+   51.484   KHO /Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 15.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles: 41
+   51.484 * cài đặt: {     duration = 0;     enabled = 1;     lowBatteryOff = 1;     nightOff = 0;     notifications = 1;     pixelShift = 1;     pocketMode = 1;     saver = 0;     shiftInterval = 60; }
+   52.792   KT|đạt|iOS nhận ra nút (có 18 nút)
+   52.793   đang có (
+    "com.aodx.tweak.toggle",
+    "com.apple.control-center.MuteModule",
+    "com.apple.control-center.FlashlightModule",
+    "com.apple.mobiletimer.controlcenter.timer",
+    "com.apple.control-center.CalculatorModule",
+    "com.apple.control-center.CameraModule",
+    "com.apple.BarcodeSupport.NFCControlCenterModule"
+)
+   55.805   KHO quản lý CCUIModuleInstanceManager kho CCSModuleRepository móc thư mục 1 móc cập nhật 1
+   55.805   KHO thư mục (
+    "file:///Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2015.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles/",
+    "file:///tmp/nutcc/"
+) cho phép 42 bỏ qua 1
+   55.805   KHO mọi nút com.apple.donotdisturb.DoNotDisturbModule com.apple.Home.CompactControlCenter com.apple.sleep.controlcenter.sleepmode com.apple.control-center.QRCodeModule com.apple.control-center.LowPowerModule com.apple.TelephonyUtilities.SilenceCallsCCWidget com.apple.Home.ControlCenter com.apple.control-center.MagnifierModule com.apple.control-center.CameraModule com.apple.BarcodeSupport.NFCControlCenterModule com.apple.mobilenotes.SystemPaperControlCenterModule com.aodx.tweak.toggle com.apple.control-center.QuickNoteModule com.apple.control-center.ConnectivityModule com.apple.control-center.PerformanceTraceModule com.apple.control-center.CarModeModule com.apple.control-center.VoiceMemosModule com.apple.control-center.AppearanceModule com.apple.control-center.OrientationLockModule com.apple.control-center.CalculatorModule com.apple.siri.SpokenNotificationsModule com.apple.control-center.WalletModule com.apple.shazamkit.controlcenter.ShazamModule com.apple.mobiletimer.controlcenter.timer com.apple.control-center.FeedbackAssistantModule com.apple.mediaremote.controlcenter.airplaymirroring com.apple.mediaremote.controlcenter.audio com.apple.control-center.FlashlightModule com.apple.keyboard.KeyboardBrightnessModule com.apple.control-center.AlarmModule com.apple.FocusUIModule com.apple.mediaremote.controlcenter.nowplaying com.apple.control-center.DisplayModule com.apple.control-center.stopwatch com.apple.control-center.MuteModule có sẵn {(
+    "com.apple.mediaremote.controlcenter.audio",
+    "com.apple.donotdisturb.DoNotDisturbModule",
+    "com.apple.shazamkit.controlcenter.ShazamModule",
+    "com.apple.control-center.FlashlightModule",
+    "com.apple.control-center.LowPowerModule",
+    "com.apple.control-center.WalletModule",
+    "com.apple.sleep.controlcenter.sleepmode",
+    "com.apple.control-center.OrientationLockModule",
+    "com.apple.control-center.AppearanceModule",
+    "com.apple.TelephonyUtilities.SilenceCallsCCWidget",
+    "com.apple.control-center.MagnifierModule",
+    "com.apple.BarcodeSupport.NFCControlCenterModule",
+    "com.apple.mobilenotes.SystemPaperControlCenterModule",
+    "com.apple.keyboard.KeyboardBrightnessModule",
+    "com.apple.control-center.DisplayModule",
+    "com.apple.FocusUIModule",
+    "com.apple.control-center.QRCodeModule",
+    "com.aodx.tweak.toggle",
+    "com.apple.mediaremote.controlcenter.nowplaying",
+    "com.apple.control-center.CarModeModule",
+    "com.apple.control-center.ConnectivityModule",
+    "com.apple.mediaremote.controlcenter.airplaymirroring"
+)} nạp được {(
+    "com.apple.mediaremote.controlcenter.audio",
+    "com.apple.sleep.controlcenter.sleepmode",
+    "com.apple.donotdisturb.DoNotDisturbModule",
+    "com.apple.control-center.AppearanceModule",
+    "com.apple.control-center.WalletModule",
+    "com.apple.control-center.ConnectivityModule",
+    "com.apple.shazamkit.controlcenter.ShazamModule",
+    "com.apple.FocusUIModule",
+    "com.apple.control-center.MagnifierModule",
+    "com.apple.control-center.OrientationLockModule",
+    "com.apple.mediaremote.controlcenter.airplaymirroring",
+    "com.apple.TelephonyUtilities.SilenceCallsCCWidget",
+    "com.apple.keyboard.KeyboardBrightnessModule",
+    "com.apple.mediaremote.controlcenter.nowplaying",
+    "com.apple.control-center.QRCodeModule",
+    "com.aodx.tweak.toggle",
+    "com.apple.control-center.DisplayModule",
+    "com.apple.control-center.LowPowerModule"
+)}
+   55.805   KHO loại máy 1, thông tin nút <CCSModuleMetadata: 0x6000019adf80; Module Identifier: com.aodx.tweak.toggle; Supported Device Families: {(
+    1,
+    2
+)}; Required Device Capabilities: {(
+)}; Associated Bundle Identifier: 0x0; Associated Bundle Minimum Version: 0x0; Visibility Preference: unsupported; Module Bundle URL: file:///tmp/nutcc/AODToggle.bundle/>
+   55.805   KHO /Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 15.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ControlCenter/Bundles: 41
+   59.351   KT|đạt|nút có mặt trong Trung tâm điều khiển (111,571 69x69)
+   59.441   --- chụp cc-bat (89 ms)
+   59.441   bấm tắt: VC CCUIToggleViewController nút CCUIButtonModuleView có hàm bấm 1
+   60.445   KT|đạt|bấm nút tắt: cài đặt 0 nút 0 hiện 0
+   61.493   --- chụp cc-tat (48 ms)
+   64.002   @@@@ NÚT NGUỒN
+   64.190         TẤM NỀN NGẮT
+   64.191         TẤM NỀN NGẮT
+   74.014 * AOD hiện sau -1.00 giây
+   78.015 * KT|đạt|nút tắt thì khóa máy không hiện AOD
+   78.066   --- chụp khoa-khi-tat (51 ms)
+   78.090         TẤM NỀN nối
+   83.698   --- chụp cc-tren-man-hinh-khoa (62 ms)
+   83.699   bấm bật lại ở màn hình khóa: VC CCUIToggleViewController nút CCUIButtonModuleView có hàm bấm 1
+   84.713   KT|đạt|bấm nút bật lại ở màn hình khóa: cài đặt 1 nút 1 hiện 1
+   89.282   @@@@ mở khóa
+   89.371 * đã mở khóa sau 0.01 giây
+   92.372   @@@@ NÚT NGUỒN
+   92.376   nguồn: giữ máy thức
+   92.382 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8192)
+   92.383         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3632279662)
+   92.388 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8192)
+   92.392 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.398 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.402 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.408 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.412 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.419 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.423 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.428 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.432 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.441 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.454 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.462 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.483 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.498 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.501         TẤM NỀN nối
+   92.502         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=154620067859)
+   92.533 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.542 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.588 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.588 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=0)
+   92.641         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   92.643   IOKit: tìm IOPMPowerSource
+   92.643   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   92.662 * AOD hiện sau 0.28 giây
+   93.865         TẤM NỀN nối
+   96.671 * KT|đạt|nút bật thì khóa máy hiện AOD
+   96.771   --- chụp khoa-khi-bat (100 ms)
+   96.771         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=4064323687)
+   96.778   nguồn: thả
+   96.784         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.000 x0=1 x1=1 x2=0)
+   96.804         TẤM NỀN nối
+   97.862         TẤM NỀN nối
+   98.847 * IOKit: tìm IOPMPowerSource
+   98.847 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  101.812   @@@@ mở khóa
+  101.950 * đã mở khóa sau 0.01 giây
+  107.566 * cài đặt: {     enabled = 0; }
+  108.874   KT|đạt|tắt trong Cài đặt thì nút đổi theo
+  109.422   --- chụp cc-tat-tu-caidat (548 ms)
+  109.436 * cài đặt: {     enabled = 1; }
+  110.824   KT|đạt|bật trong Cài đặt thì nút đổi theo
+  113.422 * ################ hết

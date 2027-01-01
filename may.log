@@ -1,0 +1,46 @@
+Fri Jan  1 13:20:58 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   104Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 15.5
+Fri Jan  1 13:21:40 UTC 2027
+Deleting Archive
+Finished
+Fri Jan  1 13:39:33 UTC 2027
+đã gửi lên ket-qua-iphone8-15-macos-15-intel-1 13:40:19
+=== lệnh 4 (ba1c2082de39456e2ef1d89634b607eb4d366702)
+Fri Jan  1 13:40:19 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch app nhạc
+=== tạo iphone8-15 0658DCDE-AD99-41B0-B819-2927E6044FD3
+Fri Jan  1 13:40:42 UTC 2027
+
+đã cài app nhạc
+Fri Jan  1 13:45:46 UTC 2027
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260c-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:45:50 UTC 2027
+xong 260c-nut sau 115 giây
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Fri Jan  1 13:47:56 UTC 2027
+đã gửi lên ket-qua-iphone8-15-macos-15-intel-1 13:47:58
+có danh sách mới
+=== xong lệnh 4
+Fri Jan  1 13:47:59 UTC 2027
+=== lệnh 5 (e8b6f9fe99956eeb050ca04e4f7a0959b6a11927)
+Fri Jan  1 13:48:08 UTC 2027
+đã biên dịch Tweak242Sim
+đã biên dịch Tweak250Sim
+đã biên dịch Tweak251Sim
+đã biên dịch Tweak251ChamSim
+đã biên dịch app nhạc
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch nút
+=== 260d-nut (nut AODX_GIALAP=tui,giatoc,pin AODX_CC=/tmp/nutcc)
+Fri Jan  1 13:48:24 UTC 2027
+xong 260d-nut sau 106 giây
+Fri Jan  1 13:50:31 UTC 2027
+đã gửi lên ket-qua-iphone8-15-macos-15-intel-1 13:50:33
