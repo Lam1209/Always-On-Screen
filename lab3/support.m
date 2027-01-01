@@ -91,8 +91,8 @@ static void watch(double t, NSString *last) {
 static BOOL chupLoat = YES;
 static void nutNguon(void) { ((void (*)(id, SEL))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateLockButtonPress")); }
 static void nutHome(void) { ((void (*)(id, SEL, id))objc_msgSend)([UIApplication sharedApplication], sel_registerName("_simulateHomeButtonPressWithCompletion:"), nil); }
-static void press(NSString *why) { say(why); if (chupLoat) { burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); } L(@"@@@@ NÚT NGUỒN (%@)", why); nutNguon(); }
-static void home(NSString *why) { say(why); if (chupLoat) { burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], 2.6); watch(now() + 2, nil); } L(@"@@@@ NÚT HOME (%@)", why); nutHome(); }
+static void press(NSString *why) { say(why); if (chupLoat) { burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], [@(getenv("AODX_LOAT") ?: "2.6") doubleValue]); watch(now() + 2, nil); } L(@"@@@@ NÚT NGUỒN (%@)", why); nutNguon(); }
+static void home(NSString *why) { say(why); if (chupLoat) { burst([why stringByReplacingOccurrencesOfString:@" " withString:@"_"], [@(getenv("AODX_LOAT") ?: "2.6") doubleValue]); watch(now() + 2, nil); } L(@"@@@@ NÚT HOME (%@)", why); nutHome(); }
 static void unlock(void) { L(@"@@@@ mở khóa"); ((BOOL (*)(id, SEL, int, id))objc_msgSend)(shared("SBLockScreenManager"), sel_registerName("unlockUIFromSource:withOptions:"), 17, nil); }
 static void report(NSString *name) { NSString *r = msg(manager(), "report"); [r writeToFile:[dir stringByAppendingPathComponent:name] atomically:YES encoding:NSUTF8StringEncoding error:nil]; }
 static void tree(UIView *v, int d, int *left) { if (d > 22 || --*left < 0) return; CGRect f = v.frame; UIResponder *r = v.nextResponder;
