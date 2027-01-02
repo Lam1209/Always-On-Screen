@@ -316,3 +316,5 @@ __attribute__((constructor)) static void start(void) {
 	dispatch_async(dispatch_get_main_queue(), ^{ theoDoiLuongChinh(); demHam("AODManager"); demHam("AODStage");
 		dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0), ^{ NSThread *t = [[NSThread alloc] initWithBlock:^{ cho(atof(getenv("AODX_CHO") ?: "25")); tepTrong(@"dachay"); chayKichBan(); }]; t.name = @"thu nghiem"; t.stackSize = 4 << 20; [t start]; }); });
 }
+
+__attribute__((weak)) void lrGiaMatMa(BOOL co) {}  // chỉ có thật trong bản thử của Lock Recorder
