@@ -53,6 +53,15 @@ static void AODPaintCell(UITableViewCell *cell) {
 	cell.backgroundColor = AODSeaCell();
 }
 
+// Số cạnh thanh trượt có phần lẻ nên dài hơn chỗ dành cho nó: cho chữ nhỏ lại thay vì bị cắt mất nửa số.
+static void AODFitNumbers(UIView *view) {
+	if ([view isKindOfClass:[UILabel class]]) {
+		((UILabel *)view).adjustsFontSizeToFitWidth = YES;
+		((UILabel *)view).minimumScaleFactor = 0.6;
+	}
+	for (UIView *subview in view.subviews) AODFitNumbers(subview);
+}
+
 static void AODPaintGroupText(UIView *view) {
 	if ([view isKindOfClass:[UITableViewHeaderFooterView class]]) ((UITableViewHeaderFooterView *)view).textLabel.textColor = AODSeaSubtext();
 }
@@ -167,9 +176,6 @@ static void AODPaintGroupText(UIView *view) {
 	if (!_sliders) _sliders = [NSMapTable weakToStrongObjectsMapTable];
 	[_sliders setObject:[self specifierAtIndexPath:path] forKey:slider];
 	slider.continuous = YES;
-	for (UIView *view in slider.subviews) {
-		if ([view isKindOfClass:[UILabel class]]) ((UILabel *)view).adjustsFontSizeToFitWidth = YES;  // số có phần lẻ dài hơn chỗ của nó
-	}
 	[slider addTarget:self action:@selector(sliderMoved:) forControlEvents:UIControlEventValueChanged];
 	[slider addTarget:self action:@selector(sliderReleased:) forControlEvents:UIControlEventTouchUpInside | UIControlEventTouchUpOutside | UIControlEventTouchCancel];
 	return cell;
@@ -178,6 +184,11 @@ static void AODPaintGroupText(UIView *view) {
 - (void)tableView:(UITableView *)table willDisplayCell:(UITableViewCell *)cell forRowAtIndexPath:(NSIndexPath *)path {
 	if ([PSListController instancesRespondToSelector:_cmd]) [super tableView:table willDisplayCell:cell forRowAtIndexPath:path];
 	AODPaintCell(cell);
+	UIControl *control = [cell respondsToSelector:@selector(control)] ? ((PSControlTableCell *)cell).control : nil;
+	if ([control isKindOfClass:[UISlider class]]) {
+		[cell layoutIfNeeded];
+		AODFitNumbers(control);
+	}
 }
 
 - (void)tableView:(UITableView *)table willDisplayHeaderView:(UIView *)view forSection:(NSInteger)section {

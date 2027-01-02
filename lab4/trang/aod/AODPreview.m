@@ -28,6 +28,11 @@ static UIFont *AODFont(CGFloat size, UIFontWeight weight, CGFloat maximum) {
 	return [[UIFontMetrics defaultMetrics] scaledFontForFont:[UIFont monospacedDigitSystemFontOfSize:size weight:weight] maximumPointSize:maximum];
 }
 
+// iOS 15 chưa có widget trên màn hình khóa.
+static BOOL AODHasWidgets(void) {
+	return [[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:(NSOperatingSystemVersion){16, 0, 0}];
+}
+
 static UIImage *AODSymbol(NSString *name, CGFloat size, UIImageSymbolWeight weight) {
 	return [UIImage systemImageNamed:name withConfiguration:[UIImageSymbolConfiguration configurationWithPointSize:size weight:weight]];
 }
@@ -171,7 +176,7 @@ static const CGFloat kZoom = 0.97;  // cùng mức lùi với tweak
 
 	_clock = [[UIView alloc] initWithFrame:_screen.bounds];
 	[_screen addSubview:_clock];
-	BOOL modern = [[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:(NSOperatingSystemVersion){16, 0, 0}];
+	BOOL modern = AODHasWidgets();
 	_date = [self labelWithSize:21 weight:modern ? UIFontWeightMedium : UIFontWeightRegular alpha:0.95 in:_clock];
 	_time = [self labelWithSize:modern ? 96 : 84 weight:modern ? UIFontWeightSemibold : UIFontWeightThin alpha:1.0 in:_clock];
 	_date.frame = [self rectWithX:0 y:modern ? 88 : 196 width:width height:26];
@@ -864,7 +869,7 @@ static const float kLowLevel = 0.15f, kUsualLevel = 0.8f;
 	else if (_note) [parts addObject:_note];
 	else if (_v.style == 1) [parts addObject:[NSString stringWithFormat:@"Đồng hồ tối giản, sáng %.0f%%.", _v.brightness]];
 	else if (stays) [parts addObject:[NSString stringWithFormat:@"Hình nền mờ ở lại, sáng %.0f%%.", MAX(_v.brightness, _v.wallpaperLight)]];
-	else [parts addObject:[NSString stringWithFormat:_v.notifications ? @"Giữ đồng hồ, widget, nhạc và thông báo, sáng %.0f%%." : @"Giữ đồng hồ và widget, sáng %.0f%%.", _v.brightness]];
+	else [parts addObject:[NSString stringWithFormat:@"Giữ %@, sáng %.0f%%.", _v.notifications ? AODHasWidgets() ? @"đồng hồ, widget, nhạc và thông báo" : @"đồng hồ, nhạc và thông báo" : AODHasWidgets() ? @"đồng hồ và widget" : @"đồng hồ và ngày", _v.brightness]];
 	if (_v.duration > 0) {
 		NSInteger left = MAX(0, lround(_v.duration * (1.0 - (CACurrentMediaTime() - _since) / [self durationStep])));
 		[parts addObject:left < 60 ? [NSString stringWithFormat:@"Tắt sau %ld giây.", (long)left] : [NSString stringWithFormat:@"Tắt sau %ld:%02ld.", (long)left / 60, (long)left % 60]];
