@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>Lock Recorder</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Bấm xong có 3 giây để về màn hình cần quay. Khóa máy video vẫn quay tiếp. Muốn dừng thì chạm vào chấm đỏ ở góc trái phía trên, hoặc bấm lại nút này hay nút trong Trung tâm điều khiển.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>id</key>
+			<string>toggle</string>
+			<key>label</key>
+			<string>Bắt đầu quay</string>
+			<key>action</key>
+			<string>toggleRecording</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Số hình mỗi giây</string>
+			<key>footerText</key>
+			<string>60 mượt hơn nhưng nặng máy và tốn bộ nhớ hơn. Áp dụng từ lần quay sau.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>key</key>
+			<string>rate</string>
+			<key>default</key>
+			<integer>30</integer>
+			<key>validTitles</key>
+			<array>
+				<string>30</string>
+				<string>60</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>30</integer>
+				<integer>60</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.law.lockrecorder</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>id</key>
+			<string>lastGroup</string>
+			<key>label</key>
+			<string>Lần quay gần nhất</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Video chưa vào được Ảnh</string>
+			<key>id</key>
+			<string>waiting</string>
+			<key>get</key>
+			<string>waiting:</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Thử lưu lại vào Ảnh</string>
+			<key>action</key>
+			<string>rescue</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Nút trong Trung tâm điều khiển cần CCSupport: vào Cài đặt, Trung tâm điều khiển, thêm “Lock Recorder”.
+
+Video không có tiếng. Chấm đỏ không lọt vào video. Lúc nhập mật mã, video đứng ở hình trước đó.
+
+Lock Recorder 1.0.0 của Law. Made with Claude.</string>
+		</dict>
+	</array>
+</dict>
+</plist>

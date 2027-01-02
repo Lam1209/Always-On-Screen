@@ -6,7 +6,10 @@ Tác giả: **Law**. Made with Claude.
 
 *English: see [below](#english).*
 
-Repo này còn có **[Short Date](ShortDate)**, tweak riêng viết ngắn ngày trên màn hình khóa như iOS 26. Hai tweak chung một nguồn Sileo, cài cái nào tùy bạn.
+Repo này còn có hai tweak riêng, chung một nguồn Sileo, cài cái nào tùy bạn:
+
+- **[Short Date](ShortDate)**: viết ngắn ngày trên màn hình khóa như iOS 26.
+- **[Lock Recorder](LockRecorder)**: quay màn hình không dừng khi khóa máy, quay được cả AOD.
 
 Có hai kiểu, chọn trong **Cài đặt → Always On Screen**:
 

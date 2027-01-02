@@ -10,7 +10,7 @@ on:
     branches: [main]
   push:
     branches: [main]
-    paths: ['repo/**', 'ShortDate/repo/**', 'CHANGELOG.md', 'ShortDate/CHANGELOG.md', '.github/workflows/sileo.yml']
+    paths: ['repo/**', 'ShortDate/repo/**', 'LockRecorder/repo/**', 'CHANGELOG.md', 'ShortDate/CHANGELOG.md', 'LockRecorder/CHANGELOG.md', '.github/workflows/sileo.yml']
 
 permissions:
   contents: read
