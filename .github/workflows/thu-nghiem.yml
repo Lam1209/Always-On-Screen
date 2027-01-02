@@ -13,6 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { may: ip16, os: macos-15-intel, runtime: '16.4' }
           - { may: ip15, os: macos-15-intel, runtime: '15.5' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 120

@@ -1,7 +1,7 @@
 #!/bin/bash
 # Vòng lặp trên máy macOS: cài iOS một lần, rồi làm lần lượt từng lệnh (lab4/lenh.sh) được đẩy lên nhánh thu-nghiem.
 # Đợi quá NGHI giây mà không có lệnh mới thì trả máy.
-export NHANH="ket-qua-quay-$MAY"; KQ=/tmp/ketqua; mkdir -p "$KQ"; exec > >(tee -a "$KQ/may.log") 2>&1
+export NHANH="ket-qua-kinh-$MAY"; KQ=/tmp/ketqua; mkdir -p "$KQ"; exec > >(tee -a "$KQ/may.log") 2>&1
 date; sw_vers | tr '\n' ' '; uname -m; sysctl -n hw.ncpu hw.memsize | tr '\n' ' '; df -h / | tail -1; xcodebuild -version | tr '\n' ' '
 have() { xcrun simctl list runtimes | grep -q "iOS $1 "; }
 command -v xcodes >/dev/null || { curl -fsSL -o /tmp/xcodes.zip "$(curl -fsSL https://api.github.com/repos/XcodesOrg/xcodes/releases/latest | grep -o 'https://[^"]*xcodes.zip' | head -1)" && unzip -oq /tmp/xcodes.zip -d /tmp/xcodes && export PATH="/tmp/xcodes:$PATH"; }
