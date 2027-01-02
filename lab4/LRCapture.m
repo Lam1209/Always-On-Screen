@@ -8,6 +8,7 @@
 // khóa máy như với trình quay có sẵn.
 extern void CARenderServerRenderDisplay(mach_port_t port, CFStringRef display, IOSurfaceRef surface, int x, int y);
 extern CFIndex CARenderServerGetDirtyFrameCount(mach_port_t port);
+extern uint32_t CARenderServerGetFrameCounter(mach_port_t port);
 
 static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên vẫn chụp lại sau chừng này, phòng khi bộ đếm của iOS sót
 
@@ -23,6 +24,7 @@ static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên v�
 	CVPixelBufferRef _frame;
 	CFTimeInterval _startTime, _lastRender, _renderTime;
 	CFIndex _lastDirty;
+	uint32_t _lastShown;
 	int64_t _lastIndex;
 	NSInteger _written, _rendered, _busy;
 	NSError *_error;
@@ -121,7 +123,8 @@ static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên v�
 - (void)renderAt:(CFTimeInterval)now {
 	if (self.frozen) return;
 	CFIndex dirty = CARenderServerGetDirtyFrameCount(MACH_PORT_NULL);
-	if (_frame && dirty == _lastDirty && now - _lastRender < kLongestReuse) return;
+	uint32_t shown = CARenderServerGetFrameCounter(MACH_PORT_NULL);
+	if (_frame && dirty == _lastDirty && shown == _lastShown && now - _lastRender < kLongestReuse) return;
 	CVPixelBufferRef frame = NULL;
 	if (CVPixelBufferPoolCreatePixelBuffer(NULL, _adaptor.pixelBufferPool, &frame) != kCVReturnSuccess || !frame) return;
 	CARenderServerRenderDisplay(MACH_PORT_NULL, CFSTR("LCD"), CVPixelBufferGetIOSurface(frame), 0, 0);
@@ -130,6 +133,7 @@ static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên v�
 	CVPixelBufferRelease(_frame);
 	_frame = frame;
 	_lastDirty = dirty;
+	_lastShown = shown;
 	_lastRender = now;
 	_renderTime += CACurrentMediaTime() - now;
 	_rendered++;
