@@ -33,7 +33,7 @@ static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên v�
 	_url = url;
 	_rate = (int32_t)rate;
 	_lastIndex = -1;
-	_queue = dispatch_queue_create("com.law.lockrecorder.capture", dispatch_queue_attr_make_with_qos_class(DISPATCH_QUEUE_SERIAL, QOS_CLASS_USER_INTERACTIVE, 0));
+	_queue = dispatch_queue_create("com.law.lockrecorder.capture", dispatch_queue_attr_make_with_qos_class(DISPATCH_QUEUE_SERIAL, QOS_CLASS_USER_INITIATED, 0));
 	return self;
 }
 
@@ -172,8 +172,8 @@ static const CFTimeInterval kLongestReuse = 0.25;  // màn hình đứng yên v�
 
 - (NSString *)report {
 	double seconds = (_lastIndex + 1) / (double)_rate;
-	return [NSString stringWithFormat:@"dài %d:%02d, khổ %zu × %zu, %.1f hình mỗi giây, chụp mỗi hình %.0f ms, bỏ %ld hình", (int)seconds / 60, (int)seconds % 60, _width, _height,
-		seconds > 0 ? _written / seconds : 0, _rendered ? _renderTime / _rendered * 1000 : 0, (long)_busy];
+	return [NSString stringWithFormat:@"dài %d:%02d, khổ %zu × %zu, %.1f hình mỗi giây, chụp mới %ld hình mất %.0f ms mỗi hình, bỏ %ld hình", (int)seconds / 60, (int)seconds % 60, _width, _height,
+		seconds > 0 ? _written / seconds : 0, (long)_rendered, _rendered ? _renderTime / _rendered * 1000 : 0, (long)_busy];
 }
 
 @end
