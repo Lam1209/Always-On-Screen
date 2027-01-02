@@ -1,0 +1,14 @@
+Preferences đã nạp
+nav <UINavigationController: 0x7ff16f00ea00> trang <SDRootListController 0x7ff16f03ba00: navItem <UINavigationItem: 0x7ff16e1064c0> largeTitleDisplayMode=Never, view 0x0> bundle /tmp/trang-sd/sd.bundle
+chữ trên trang:
+  Tiếng Việt
+  Tiếng Anh
+  Theo máy
+  Hôm nay
+  Sat Jan 2
+  Bật Short Date
+  Ngày trên màn hình khóa viết ngắn như iOS 26. Đổi ở đây là màn hình khóa đổi ngay, không cần Respring.
+  NGÔN NGỮ CỦA NGÀY
+  Theo máy: dùng ngôn ngữ và vùng đang đặt trong Cài đặt của iPhone.
+  Short Date 1.0.0 của Law. Made with Claude.
+xong

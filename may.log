@@ -1,0 +1,88 @@
+Sat Jan  2 04:55:38 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   105Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 15.5
+Sat Jan  2 04:57:00 UTC 2027
+Deleting Archive
+Finished
+Sat Jan  2 05:11:47 UTC 2027
+đã gửi 05:12:01
+=== lệnh 5 (3fdc6708dbd3b3ac4a26085f679b47de49b625ac)
+Sat Jan  2 05:12:03 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+
+Sat Jan  2 05:15:27 UTC 2027
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang lr
+
+com.apple.Preferences: 40648
+Preferences đã nạp
+nav <UINavigationController: 0x7ff1a0828400> trang <LRRootListController 0x7ff1a0862a00: navItem <UINavigationItem: 0x7ff1a0716700> largeTitleDisplayMode=Never, view 0x0> bundle /tmp/trang-lr/lr.bundle
+chữ trên trang:
+  Thử lưu lại vào Ảnh
+  Video chưa vào được Ảnh
+  0
+  60
+  30
+  Bắt đầu quay
+  Bấm xong có 3 giây để về màn hình cần quay. Khóa máy video vẫn quay tiếp. Muốn dừng thì chạm vào chấm đỏ ở góc trái phía trên, hoặc bấm lại nút này hay nút trong Trung tâm điều khiển.
+  SỐ HÌNH MỖI GIÂY
+  60 mượt hơn nhưng nặng máy và tốn bộ nhớ hơn. Áp dụng từ lần quay sau.
+  LẦN QUAY GẦN NHẤT
+  Chưa quay lần nào.
+  Nút trong Trung tâm điều khiển cần CCSupport: vào Cài đặt, Trung tâm điều khiển, thêm “Lock Recorder”.
+
+Video không có tiếng. Chấm đỏ không lọt vào video. Lúc nhập mật mã, video đứng ở hình trước đó.
+
+Lock Recorder 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-lr/trang.jpg
+đã gửi 05:16:44
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang sd
+
+com.apple.Preferences: 43302
+Preferences đã nạp
+nav <UINavigationController: 0x7ff16f00ea00> trang <SDRootListController 0x7ff16f03ba00: navItem <UINavigationItem: 0x7ff16e1064c0> largeTitleDisplayMode=Never, view 0x0> bundle /tmp/trang-sd/sd.bundle
+chữ trên trang:
+  Tiếng Việt
+  Tiếng Anh
+  Theo máy
+  Hôm nay
+  Sat Jan 2
+  Bật Short Date
+  Ngày trên màn hình khóa viết ngắn như iOS 26. Đổi ở đây là màn hình khóa đổi ngay, không cần Respring.
+  NGÔN NGỮ CỦA NGÀY
+  Theo máy: dùng ngôn ngữ và vùng đang đặt trong Cài đặt của iPhone.
+  Short Date 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-sd/trang.jpg
+đã gửi 05:17:41
+đã biên dịch quay
+=== s-1 (quay AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 05:17:48 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/1-home.jpg
+Wrote screenshot to: /tmp/aodx-s-1/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-s-1/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-s-1/3-manhinhkhoa.jpg
+xong s-1 sau 109 giây
+Sat Jan  2 05:19:43 UTC 2027
+-rw-r--r--  1 runner  staff  3553364 Jan  2 05:19 /tmp/aodx-s-1/matma.mov
+-rw-r--r--  1 runner  staff  8830666 Jan  2 05:19 /tmp/aodx-s-1/quay.mov
+-rw-r--r--@ 1 runner  staff  8830666 Jan  2 05:19 /Users/runner/Library/Developer/CoreSimulator/Devices/1A77752F-6511-4647-B138-8693745BFE8F/data/Media/DCIM/100APPLE/IMG_0007.MOV
+-rw-r--r--@ 1 runner  staff  3553364 Jan  2 05:19 /Users/runner/Library/Developer/CoreSimulator/Devices/1A77752F-6511-4647-B138-8693745BFE8F/data/Media/DCIM/100APPLE/IMG_0008.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/1A77752F-6511-4647-B138-8693745BFE8F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0007.MOV:
+total 128
+drwxr-xr-x   3 runner  staff     96 Jan  2 05:19 .
+drwxr-xr-x  10 runner  staff    320 Jan  2 05:19 ..
+-rw-r--r--   1 runner  staff  65008 Jan  2 05:19 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/1A77752F-6511-4647-B138-8693745BFE8F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0008.MOV:
+total 128
+drwxr-xr-x   3 runner  staff     96 Jan  2 05:19 .
+drwxr-xr-x  10 runner  staff    320 Jan  2 05:19 ..
+-rw-r--r--   1 runner  staff  65009 Jan  2 05:19 5005.JPG
