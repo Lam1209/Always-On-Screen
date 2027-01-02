@@ -1,0 +1,2 @@
+Preferences đã nạp
+nav <UINavigationController: 0x7fcce900f800> trang <LRRootListController 0x7fcce9020600: navItem <UINavigationItem: 0x7fcce8f1c200> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-lr/lr.bundle

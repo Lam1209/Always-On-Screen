@@ -1,0 +1,392 @@
+Sat Jan  2 04:15:22 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   105Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Sat Jan  2 04:15:32 UTC 2027
+Deleting Archive
+Finished
+Sat Jan  2 04:18:31 UTC 2027
+remote: 
+remote: Create a pull request for 'ket-qua-quay-ip16' on GitHub by visiting:        
+remote:      https://github.com/Lam1209/Always-On-Screen/pull/new/ket-qua-quay-ip16        
+remote: 
+đã gửi 04:18:36
+=== lệnh 1 (b9081235f463ceee6c06ddade2dc54a5addd588f)
+Sat Jan  2 04:18:36 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+
+Sat Jan  2 04:23:36 UTC 2027
+đã biên dịch quay
+      36 /tmp/ketqua/l1/quyen/quyen.txt
+đã gửi 04:23:56
+=== q-1 (quay AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 04:23:57 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-1/1-home.jpg
+Wrote screenshot to: /tmp/aodx-q-1/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-1/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-q-1/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-1/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-q-1/3-manhinhkhoa.jpg
+xong q-1 sau 332 giây
+báo lỗi: localspeechrecognition-2026-12-15-045058.ips
+Sat Jan  2 04:29:39 UTC 2027
+-rw-r--r--  1 runner  staff  67719280 Jan  2 04:29 /tmp/aodx-q-1/matma.mov
+-rw-r--r--  1 runner  staff  25540674 Jan  2 04:26 /tmp/aodx-q-1/quay.mov
+-rw-r--r--@ 1 runner  staff  25540674 Jan  2 04:26 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0007.MOV
+-rw-r--r--@ 1 runner  staff  67719280 Jan  2 04:29 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0008.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0007.MOV:
+total 144
+drwxr-xr-x  3 runner  staff     96 Jan  2 04:26 .
+drwxr-xr-x  9 runner  staff    288 Jan  2 04:29 ..
+-rw-r--r--  1 runner  staff  70817 Jan  2 04:26 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0008.MOV:
+total 144
+drwxr-xr-x  3 runner  staff     96 Jan  2 04:29 .
+drwxr-xr-x  9 runner  staff    288 Jan  2 04:29 ..
+-rw-r--r--  1 runner  staff  70821 Jan  2 04:29 5005.JPG
+đã gửi 04:29:44
+=== q-khong (quay AODX_GIALAP=tui,giatoc,pin LR_KHONGAOD=1)
+Sat Jan  2 04:29:45 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-khong/1-home.jpg
+Wrote screenshot to: /tmp/aodx-q-khong/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-khong/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-q-khong/3-manhinhkhoa.jpg
+xong q-khong sau 161 giây
+Sat Jan  2 04:32:34 UTC 2027
+-rw-r--r--  1 runner  staff   6037913 Jan  2 04:32 /tmp/aodx-q-khong/matma.mov
+-rw-r--r--  1 runner  staff  25286157 Jan  2 04:31 /tmp/aodx-q-khong/quay.mov
+-rw-r--r--@ 1 runner  staff  25540674 Jan  2 04:26 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0007.MOV
+-rw-r--r--@ 1 runner  staff  67719280 Jan  2 04:29 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0008.MOV
+-rw-r--r--@ 1 runner  staff  25286157 Jan  2 04:31 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0009.MOV
+-rw-r--r--@ 1 runner  staff   6037913 Jan  2 04:32 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0010.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0007.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:26 .
+drwxr-xr-x  12 runner  staff    384 Jan  2 04:32 ..
+-rw-r--r--   1 runner  staff  70817 Jan  2 04:26 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0008.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:29 .
+drwxr-xr-x  12 runner  staff    384 Jan  2 04:32 ..
+-rw-r--r--   1 runner  staff  70821 Jan  2 04:29 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0009.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:31 .
+drwxr-xr-x  12 runner  staff    384 Jan  2 04:32 ..
+-rw-r--r--   1 runner  staff  70739 Jan  2 04:31 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0010.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:32 .
+drwxr-xr-x  12 runner  staff    384 Jan  2 04:32 ..
+-rw-r--r--   1 runner  staff  70771 Jan  2 04:32 5005.JPG
+đã gửi 04:32:46
+=== q-60 (quay AODX_GIALAP=tui,giatoc,pin LR_60=1)
+Sat Jan  2 04:32:47 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-60/1-home.jpg
+Wrote screenshot to: /tmp/aodx-q-60/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-60/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-q-60/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-q-60/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-q-60/3-manhinhkhoa.jpg
+xong q-60 sau 183 giây
+Sat Jan  2 04:36:00 UTC 2027
+-rw-r--r--  1 runner  staff   5866165 Jan  2 04:35 /tmp/aodx-q-60/matma.mov
+-rw-r--r--  1 runner  staff  22966841 Jan  2 04:35 /tmp/aodx-q-60/quay.mov
+-rw-r--r--@ 1 runner  staff  25540674 Jan  2 04:26 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0007.MOV
+-rw-r--r--@ 1 runner  staff  67719280 Jan  2 04:29 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0008.MOV
+-rw-r--r--@ 1 runner  staff  25286157 Jan  2 04:31 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0009.MOV
+-rw-r--r--@ 1 runner  staff   6037913 Jan  2 04:32 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0010.MOV
+-rw-r--r--@ 1 runner  staff  22966841 Jan  2 04:35 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0011.MOV
+-rw-r--r--@ 1 runner  staff   5866165 Jan  2 04:35 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0012.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0007.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:26 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70817 Jan  2 04:26 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0008.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:29 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70821 Jan  2 04:29 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0009.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:31 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70739 Jan  2 04:31 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0010.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:32 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70771 Jan  2 04:32 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0011.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:35 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70734 Jan  2 04:35 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0012.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:35 .
+drwxr-xr-x  14 runner  staff    448 Jan  2 04:35 ..
+-rw-r--r--   1 runner  staff  70766 Jan  2 04:35 5005.JPG
+đã gửi 04:36:23
+đã gửi 04:36:42
+=== xong lệnh 1
+Sat Jan  2 04:36:42 UTC 2027
+=== lệnh 2 (141a2e25fd763918238de263543d0db427b6f7fd)
+Sat Jan  2 04:39:35 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã biên dịch quay
+=== lap-1 (laplr AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 04:39:54 UTC 2027
+xong lap-1 sau 182 giây
+Sat Jan  2 04:43:22 UTC 2027
+-rw-r--r--   1 runner  staff  29951620 Jan  2 04:42 lap.mov
+đã gửi 04:43:37
+=== lap-khongquay (laplr AODX_GIALAP=tui,giatoc,pin LR_KHONGQUAY=1)
+Sat Jan  2 04:43:37 UTC 2027
+xong lap-khongquay sau 166 giây
+Sat Jan  2 04:46:42 UTC 2027
+đã gửi 04:46:57
+=== lap-khongaod (laplr AODX_GIALAP=tui,giatoc,pin LR_KHONGAOD=1)
+Sat Jan  2 04:46:57 UTC 2027
+xong lap-khongaod sau 173 giây
+Sat Jan  2 04:50:00 UTC 2027
+-rw-r--r--   1 runner  staff  38464781 Jan  2 04:49 lap.mov
+đã gửi 04:50:11
+có danh sách mới
+=== xong lệnh 2
+Sat Jan  2 04:50:11 UTC 2027
+=== lệnh 3 (8b8c90a6734b13dc85e26917c8152f05d5769007)
+Sat Jan  2 04:50:20 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã biên dịch quay
+=== r-1 (quay AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 04:50:27 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-1/1-home.jpg
+Wrote screenshot to: /tmp/aodx-r-1/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-1/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-r-1/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-1/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-r-1/3-manhinhkhoa.jpg
+xong r-1 sau 174 giây
+Sat Jan  2 04:53:31 UTC 2027
+-rw-r--r--  1 runner  staff   4293908 Jan  2 04:53 /tmp/aodx-r-1/matma.mov
+-rw-r--r--  1 runner  staff  24320493 Jan  2 04:52 /tmp/aodx-r-1/quay.mov
+-rw-r--r--@ 1 runner  staff  22966841 Jan  2 04:35 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0011.MOV
+-rw-r--r--@ 1 runner  staff   5866165 Jan  2 04:35 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0012.MOV
+-rw-r--r--@ 1 runner  staff  29951620 Jan  2 04:42 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0013.MOV
+-rw-r--r--@ 1 runner  staff  38464781 Jan  2 04:49 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0014.MOV
+-rw-r--r--@ 1 runner  staff  24320493 Jan  2 04:52 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0015.MOV
+-rw-r--r--@ 1 runner  staff   4293908 Jan  2 04:53 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0016.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0011.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:35 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70734 Jan  2 04:35 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0012.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:35 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70766 Jan  2 04:35 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0013.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:42 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70772 Jan  2 04:42 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0014.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:49 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70711 Jan  2 04:49 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0015.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:52 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70687 Jan  2 04:52 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0016.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:53 .
+drwxr-xr-x  18 runner  staff    576 Jan  2 04:53 ..
+-rw-r--r--   1 runner  staff  70772 Jan  2 04:53 5005.JPG
+đã gửi 04:53:52
+=== r-60 (quay AODX_GIALAP=tui,giatoc,pin LR_60=1)
+Sat Jan  2 04:53:53 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-60/1-home.jpg
+Wrote screenshot to: /tmp/aodx-r-60/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-60/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-r-60/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-r-60/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-r-60/3-manhinhkhoa.jpg
+xong r-60 sau 179 giây
+Sat Jan  2 04:57:00 UTC 2027
+-rw-r--r--  1 runner  staff   4588670 Jan  2 04:56 /tmp/aodx-r-60/matma.mov
+-rw-r--r--  1 runner  staff  26060446 Jan  2 04:56 /tmp/aodx-r-60/quay.mov
+-rw-r--r--@ 1 runner  staff  29951620 Jan  2 04:42 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0013.MOV
+-rw-r--r--@ 1 runner  staff  38464781 Jan  2 04:49 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0014.MOV
+-rw-r--r--@ 1 runner  staff  24320493 Jan  2 04:52 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0015.MOV
+-rw-r--r--@ 1 runner  staff   4293908 Jan  2 04:53 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0016.MOV
+-rw-r--r--@ 1 runner  staff  26060446 Jan  2 04:56 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0017.MOV
+-rw-r--r--@ 1 runner  staff   4588670 Jan  2 04:56 /Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/DCIM/100APPLE/IMG_0018.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0013.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:42 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70772 Jan  2 04:42 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0014.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:49 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70711 Jan  2 04:49 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0015.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:52 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70687 Jan  2 04:52 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0016.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:53 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70772 Jan  2 04:53 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0017.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:56 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70750 Jan  2 04:56 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/E36B6B89-300A-49FC-B069-89D6EAEB945F/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0018.MOV:
+total 144
+drwxr-xr-x   3 runner  staff     96 Jan  2 04:56 .
+drwxr-xr-x  20 runner  staff    640 Jan  2 04:56 ..
+-rw-r--r--   1 runner  staff  70808 Jan  2 04:56 5005.JPG
+đã gửi 04:57:23
+có danh sách mới
+=== xong lệnh 3
+Sat Jan  2 04:57:23 UTC 2027
+=== lệnh 4 (b0aae1eaa30348ef6a9103451e3ee7d53c15fc2c)
+Sat Jan  2 04:57:32 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+đã biên dịch quay
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang lr
+
+com.apple.Preferences: 64566
+Preferences đã nạp
+nav <UINavigationController: 0x7fcce900f800> trang <LRRootListController 0x7fcce9020600: navItem <UINavigationItem: 0x7fcce8f1c200> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-lr/lr.bundle
+Wrote screenshot to: /tmp/ketqua/l4/t-lr/trang.jpg
+đã gửi 05:01:15
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang sd
+
+com.apple.Preferences: 70953
+Preferences đã nạp
+nav <UINavigationController: 0x7ff41c009000> trang <SDRootListController 0x7ff41c82da00: navItem <UINavigationItem: 0x7ff41ab2e960> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-sd/sd.bundle
+Wrote screenshot to: /tmp/ketqua/l4/t-sd/trang.jpg
+đã gửi 05:04:17
+
+Sat Jan  2 05:06:41 UTC 2027
+=== s-1 (quay AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 05:06:41 UTC 2027
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/1-home.jpg
+Wrote screenshot to: /tmp/aodx-s-1/1-home.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/2-aod.jpg
+Wrote screenshot to: /tmp/aodx-s-1/2-aod.jpg
+nhờ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/3-manhinhkhoa.jpg
+Wrote screenshot to: /tmp/aodx-s-1/3-manhinhkhoa.jpg
+xong s-1 sau 185 giây
+Sat Jan  2 05:09:55 UTC 2027
+-rw-r--r--  1 runner  staff   3387095 Jan  2 05:09 /tmp/aodx-s-1/matma.mov
+-rw-r--r--  1 runner  staff  15888259 Jan  2 05:09 /tmp/aodx-s-1/quay.mov
+-rw-r--r--@ 1 runner  staff  15888259 Jan  2 05:09 /Users/runner/Library/Developer/CoreSimulator/Devices/9158BDFC-80E5-4AE5-A746-C97688870CF3/data/Media/DCIM/100APPLE/IMG_0007.MOV
+-rw-r--r--@ 1 runner  staff   3387095 Jan  2 05:09 /Users/runner/Library/Developer/CoreSimulator/Devices/9158BDFC-80E5-4AE5-A746-C97688870CF3/data/Media/DCIM/100APPLE/IMG_0008.MOV
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/9158BDFC-80E5-4AE5-A746-C97688870CF3/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0007.MOV:
+total 128
+drwxr-xr-x   3 runner  staff     96 Jan  2 05:09 .
+drwxr-xr-x  10 runner  staff    320 Jan  2 05:09 ..
+-rw-r--r--   1 runner  staff  62703 Jan  2 05:09 5005.JPG
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/9158BDFC-80E5-4AE5-A746-C97688870CF3/data/Media/PhotoData/Thumbnails/V2/DCIM/100APPLE/IMG_0008.MOV:
+total 128
+drwxr-xr-x   3 runner  staff     96 Jan  2 05:09 .
+drwxr-xr-x  10 runner  staff    320 Jan  2 05:09 ..
+-rw-r--r--   1 runner  staff  62747 Jan  2 05:09 5005.JPG
+đã gửi 05:10:13
+có danh sách mới
+=== xong lệnh 4
+Sat Jan  2 05:10:13 UTC 2027
+=== lệnh 5 (3fdc6708dbd3b3ac4a26085f679b47de49b625ac)
+Sat Jan  2 05:10:22 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang lr
+
+com.apple.Preferences: 85370
+Preferences đã nạp
+nav <UINavigationController: 0x7fa1ee011000> trang <LRRootListController 0x7fa1ee85a200: navItem <UINavigationItem: 0x7fa1ed335920> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-lr/lr.bundle
+chữ trên trang:
+  Thử lưu lại vào Ảnh
+  Video chưa vào được Ảnh
+  0
+  30
+  60
+  Bắt đầu quay
+  Bấm xong có 3 giây để về màn hình cần quay. Khóa máy video vẫn quay tiếp. Muốn dừng thì chạm vào chấm đỏ ở góc trái phía trên, hoặc bấm lại nút này hay nút trong Trung tâm điều khiển.
+  SỐ HÌNH MỖI GIÂY
+  60 mượt hơn nhưng nặng máy và tốn bộ nhớ hơn. Áp dụng từ lần quay sau.
+  LẦN QUAY GẦN NHẤT
+  dài 1:33, khổ 1124 × 2436, 25.5 hình mỗi giây, chụp mới 550 hình mất 23 ms mỗi hình, bỏ 2905 hình. Đã lưu vào Ảnh.
+  Nút trong Trung tâm điều khiển cần CCSupport: vào Cài đặt, Trung tâm điều khiển, thêm “Lock Recorder”.
+
+Video không có tiếng. Chấm đỏ không lọt vào video. Lúc nhập mật mã, video đứng ở hình trước đó.
+
+Lock Recorder 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-lr/trang.jpg
+đã gửi 05:12:24
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang sd
+
+com.apple.Preferences: 88397
+Preferences đã nạp
+nav <UINavigationController: 0x7fc56b00de00> trang <SDRootListController 0x7fc569055200: navItem <UINavigationItem: 0x7fc56a234580> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-sd/sd.bundle
+chữ trên trang:
+  Tiếng Việt
+  Tiếng Anh
+  Theo máy
+  Hôm nay
+  Sat Jan 2
+  Bật Short Date
+  Ngày trên màn hình khóa viết ngắn như iOS 26. Đổi ở đây là màn hình khóa đổi ngay, không cần Respring.
+  NGÔN NGỮ CỦA NGÀY
+  Theo máy: dùng ngôn ngữ và vùng đang đặt trong Cài đặt của iPhone.
+  Short Date 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-sd/trang.jpg

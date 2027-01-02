@@ -1,0 +1,36 @@
+##### /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_20E247/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 16.4.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory
+##### /Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory
+##### /Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_22G86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.6.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory
+##### /Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory
+##### /Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory
+##### /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot
+== System/Library/CoreServices/SpringBoard.app/SpringBoard
+-- đoạn __entitlements
+== Applications/Preferences.app/Preferences
+-- đoạn __entitlements
+ls: /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/replayd: No such file or directory

@@ -1,0 +1,21 @@
+đã biên dịch gốc
+đã biên dịch tweak
+đã biên dịch quay
+=== lap-1 (laplr AODX_GIALAP=tui,giatoc,pin)
+Sat Jan  2 04:39:54 UTC 2027
+xong lap-1 sau 182 giây
+Sat Jan  2 04:43:22 UTC 2027
+-rw-r--r--   1 runner  staff  29951620 Jan  2 04:42 lap.mov
+đã gửi 04:43:37
+=== lap-khongquay (laplr AODX_GIALAP=tui,giatoc,pin LR_KHONGQUAY=1)
+Sat Jan  2 04:43:37 UTC 2027
+xong lap-khongquay sau 166 giây
+Sat Jan  2 04:46:42 UTC 2027
+đã gửi 04:46:57
+=== lap-khongaod (laplr AODX_GIALAP=tui,giatoc,pin LR_KHONGAOD=1)
+Sat Jan  2 04:46:57 UTC 2027
+xong lap-khongaod sau 173 giây
+Sat Jan  2 04:50:00 UTC 2027
+-rw-r--r--   1 runner  staff  38464781 Jan  2 04:49 lap.mov
+đã gửi 04:50:11
+có danh sách mới

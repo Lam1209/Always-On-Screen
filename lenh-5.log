@@ -1,0 +1,47 @@
+đã biên dịch gốc
+đã biên dịch tweak
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang lr
+
+com.apple.Preferences: 85370
+Preferences đã nạp
+nav <UINavigationController: 0x7fa1ee011000> trang <LRRootListController 0x7fa1ee85a200: navItem <UINavigationItem: 0x7fa1ed335920> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-lr/lr.bundle
+chữ trên trang:
+  Thử lưu lại vào Ảnh
+  Video chưa vào được Ảnh
+  0
+  30
+  60
+  Bắt đầu quay
+  Bấm xong có 3 giây để về màn hình cần quay. Khóa máy video vẫn quay tiếp. Muốn dừng thì chạm vào chấm đỏ ở góc trái phía trên, hoặc bấm lại nút này hay nút trong Trung tâm điều khiển.
+  SỐ HÌNH MỖI GIÂY
+  60 mượt hơn nhưng nặng máy và tốn bộ nhớ hơn. Áp dụng từ lần quay sau.
+  LẦN QUAY GẦN NHẤT
+  dài 1:33, khổ 1124 × 2436, 25.5 hình mỗi giây, chụp mới 550 hình mất 23 ms mỗi hình, bỏ 2905 hình. Đã lưu vào Ảnh.
+  Nút trong Trung tâm điều khiển cần CCSupport: vào Cài đặt, Trung tâm điều khiển, thêm “Lock Recorder”.
+
+Video không có tiếng. Chấm đỏ không lọt vào video. Lúc nhập mật mã, video đứng ở hình trước đó.
+
+Lock Recorder 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-lr/trang.jpg
+đã gửi 05:12:24
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang sd
+
+com.apple.Preferences: 88397
+Preferences đã nạp
+nav <UINavigationController: 0x7fc56b00de00> trang <SDRootListController 0x7fc569055200: navItem <UINavigationItem: 0x7fc56a234580> style=navigator largeTitleDisplayMode=never, view 0x0> bundle /tmp/trang-sd/sd.bundle
+chữ trên trang:
+  Tiếng Việt
+  Tiếng Anh
+  Theo máy
+  Hôm nay
+  Sat Jan 2
+  Bật Short Date
+  Ngày trên màn hình khóa viết ngắn như iOS 26. Đổi ở đây là màn hình khóa đổi ngay, không cần Respring.
+  NGÔN NGỮ CỦA NGÀY
+  Theo máy: dùng ngôn ngữ và vùng đang đặt trong Cài đặt của iPhone.
+  Short Date 1.0.0 của Law. Made with Claude.
+xong
+Wrote screenshot to: /tmp/ketqua/l5/u-sd/trang.jpg

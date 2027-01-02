@@ -1,0 +1,160 @@
+    0.033   SpringBoard khởi động, iOS Version 16.4 (Build 20E247) nho, giờ 2027-01-02 05:06:47 +0000
+    3.553         TẤM NỀN NGẮT
+   14.784         TẤM NỀN nối
+   42.088 * ################ kịch bản quay
+   42.359 * lớp mật mã: CSPasscodeViewController, quyền Ảnh add 3 rw 3
+   44.365   @@@@ mở khóa
+   44.387 * đã mở khóa sau 0.00 giây
+   50.393 * cài đặt: {     enabled = 1; }
+   51.898   CHẤM|đếm ngược|2|{{6, 1}, {50, 18}} mức 100010 mask 0x12
+   53.702   nguồn: giữ máy thức
+   53.718 * pha 2
+   55.227 * file 2027-01-02 05.07.41.mov nối 0 errno 0
+   55.230   CHẤM|đang quay|● 0:01|{{6, 1}, {64, 18}} mức 100010 mask 0x12
+   55.231 * --- nhờ máy chủ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/1-home.jpg
+   75.307 * !!!! máy chủ không trả lời: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/1-home.jpg
+   78.315   @@@@ NÚT NGUỒN
+   78.325   nguồn: giữ máy thức
+   78.333 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.344 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.344         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3963617397)
+   78.355 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.364 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.374 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.384 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.404 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.433 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.489 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.534 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.637 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.842 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.853 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.863 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.872 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.882 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.892 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.913 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.943 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   78.992 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.044 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   79.152 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+   80.282         TẤM NỀN nối
+   80.282         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+   80.331         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+   80.332   IOKit: tìm IOPMPowerSource
+   80.332   IOKit: đọc AppleRawCurrentCapacity -> 2000
+   80.346 * AOD hiện sau 1.93 giây
+   81.561         TẤM NỀN nối
+   86.348 * --- nhờ máy chủ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/2-aod.jpg
+  106.397 * !!!! máy chủ không trả lời: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/2-aod.jpg
+  106.398   CHẤM|đang khóa|● 0:52|{{6, 1}, {64, 18}} mức 100010 mask 0x12
+  109.405   @@@@ NÚT NGUỒN: sáng lại
+  109.416   nguồn: thả
+  109.609         TẤM NỀN nối
+  110.417         TẤM NỀN nối
+  111.431 * IOKit: tìm IOPMPowerSource
+  111.431 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  112.545 * --- nhờ máy chủ: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/3-manhinhkhoa.jpg
+  132.653 * !!!! máy chủ không trả lời: xcrun simctl io booted screenshot --type=jpeg /tmp/aodx-s-1/3-manhinhkhoa.jpg
+  132.653   @@@@ mở khóa
+  137.096   @@@@ NÚT NGUỒN
+  137.139   nguồn: giữ máy thức
+  137.236 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.244         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=3007334471)
+  137.247 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.259 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.293 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.293 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.293 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.309 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.338 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.397 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.438 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.538 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.828 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.840 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.851 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.860 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.870 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.881 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.901 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.930 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  137.982 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  138.031 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  138.130 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  138.407         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+  138.408   IOKit: tìm IOPMPowerSource
+  138.408   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  138.419 * AOD hiện sau 1.15 giây
+  138.759         TẤM NỀN nối
+  138.760         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+  139.623         TẤM NỀN nối
+  139.962         TẤM NỀN nối
+  142.444   nguồn: thả
+  142.810         TẤM NỀN nối
+  142.810         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.200 x0=1 x1=1 x2=206159675411)
+  143.451         TẤM NỀN nối
+  143.471         TẤM NỀN nối
+  144.471 * IOKit: tìm IOPMPowerSource
+  144.471 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  144.513   @@@@ mở khóa
+  144.655 * đã mở khóa sau 0.04 giây
+  147.655 * CPU của SpringBoard lúc quay 130%
+  147.959   CHẤM|đang lưu|Đang lưu|{{6, 1}, {75, 18}} mức 100010 mask 0x12
+  153.150   nguồn: thả
+  153.158 * lưu xong sau 5.50 giây (5.20)
+  153.158   CHẤM|đã lưu|Đã lưu vào Ảnh|{{6, 1}, {113, 18}} mức 100010 mask 0x12
+  153.158 * KẾT QUẢ|dài 1:33, khổ 750 × 1334, 27.8 hình mỗi giây, chụp mới 533 hình mất 22 ms mỗi hình, bỏ 36 hình. Đã lưu vào Ảnh.|còn chờ 0
+  153.159 * thư mục còn (
+)
+  158.367   CHẤM|đếm ngược|2|{{6, 1}, {50, 18}} mức 100010 mask 0x12
+  160.170   nguồn: giữ máy thức
+  160.171 * pha 2
+  161.674 * file 2027-01-02 05.09.27.mov nối 0 errno 0
+  161.674   CHẤM|đang quay|● 0:01|{{6, 1}, {64, 18}} mức 100010 mask 0x12
+  163.675   móc mật mã 0x10067a2e0 có
+  164.701   nguồn: giữ máy thức
+  164.706 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.709         TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=4056010833)
+  164.716 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.717 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.726 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.726 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.736 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.737 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.747 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.747 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.757 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.757 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.768 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.777 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.788 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.808 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.820 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.858 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.870 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.915 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  164.922 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  165.007 *       TẤM NỀN hệ số 1.000 im lặng (d=0.000/0.030 x0=1 x1=1 x2=8447)
+  165.016         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=259)
+  165.016   IOKit: tìm IOPMPowerSource
+  165.016   IOKit: đọc AppleRawCurrentCapacity -> 2000
+  165.322         TẤM NỀN nối
+  165.322         TẤM NỀN hệ số 0.120 im lặng (d=0.000/0.450 x0=1 x1=1 x2=206159675411)
+  166.238         TẤM NỀN nối
+  166.523         TẤM NỀN nối
+  168.724   nguồn: thả
+  168.830         TẤM NỀN nối
+  169.729         TẤM NỀN nối
+  170.722 * IOKit: tìm IOPMPowerSource
+  170.722 * IOKit: đọc AppleRawCurrentCapacity -> 2000
+  170.773   @@@@ mở khóa
+  170.896 * đã mở khóa sau 0.03 giây
+  176.208   CHẤM|đang lưu|Đang lưu|{{6, 1}, {75, 18}} mức 100010 mask 0x12
+  176.234   nguồn: thả
+  176.244 * lưu xong sau 0.34 giây (0.04)
+  176.244   CHẤM|đã lưu|Đã lưu vào Ảnh|{{6, 1}, {113, 18}} mức 100010 mask 0x12
+  176.245 * KẾT QUẢ|dài 0:15, khổ 750 × 1334, 29.9 hình mỗi giây, chụp mới 24 hình mất 10 ms mỗi hình, bỏ 0 hình. Đã lưu vào Ảnh.|còn chờ 0
+  176.245 * thư mục còn (
+)
+  180.253 * ################ hết

@@ -1,0 +1,89 @@
+Always On Screen 2.6.0 khác - x86_64 - iOS 16.4 - trạng thái 0
+API: blank=1 unblank=1 hệ số=1/1 đọc=1 sáng=1 trạng thái=1 túi=1 tiệm cận=1 AOD gốc=0 nguồn thấp=0
+Hình nền: làm mờ=0 mức mờ=25 sáng=35% chìm=0
+Cài đặt: bật=1 kiểu=0 thông báo=0 sáng=12% thời lượng=0 pin yếu=1 dịch=1/12px/60s túi=1 nguồn thấp=0 nghỉ đêm=0/23-6 giờ
+
+04:24:18.015  khởi động: backlight=1 quan sát=1 tấm nền=1 hook=1/1/1 widget=1 nhạc=3/3
+04:24:19.082  iOS: màn hình -> 1 (nguồn 15)
+04:25:18.333  iOS đổi chế độ tấm nền -> 0 trong 0.18s: giữ mức AOD
+04:25:20.555  khóa từ ngoài màn hình khóa: đồng hồ hiện sau 2.26s
+04:25:20.556  Pocket Mode: iOS=1 tiệm cận=0 gia tốc=0
+04:25:20.557  hiện AOD: màn hình khóa thật, liền mạch, hệ số sáng 0.120, thời lượng 0s
+04:25:20.646  iOS ngắt tấm nền: giữ lại
+04:25:21.761  iOS: màn hình -> 4 (nguồn 3)
+04:25:21.770  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:25:22.977  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:25:49.589  trả lại màn hình khóa gốc
+04:25:50.200  iOS: màn hình -> 1 (nguồn 3)
+04:25:51.628  phiên AOD: 29 giây, pin 80% -> 80%, hao 0 mAh, SpringBoard dùng 54.0 giây CPU và thức 924 lần
+04:26:16.916  iOS đổi chế độ tấm nền -> 0 trong 0.18s: giữ mức AOD
+04:26:17.538  khóa từ ngoài màn hình khóa: đồng hồ hiện sau 0.64s
+04:26:17.539  Pocket Mode: iOS=1 tiệm cận=0 gia tốc=0
+04:26:17.539  hiện AOD: màn hình khóa thật, liền mạch, hệ số sáng 0.120, thời lượng 0s
+04:26:17.539  iOS ngắt tấm nền: giữ lại
+04:26:17.868  iOS: màn hình -> 4 (nguồn 3)
+04:26:18.740  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:26:19.078  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:26:21.550  trả lại màn hình khóa gốc
+04:26:21.964  iOS: màn hình -> 1 (nguồn 3)
+04:26:23.549  phiên AOD: 4 giây, pin 80% -> 80%, hao 0 mAh, SpringBoard dùng 6.2 giây CPU và thức 127 lần
+04:29:15.252  iOS đổi chế độ tấm nền -> 0 trong 0.18s: giữ mức AOD
+04:29:15.953  khóa từ ngoài màn hình khóa: đồng hồ hiện sau 0.72s
+04:29:15.953  Pocket Mode: iOS=1 tiệm cận=0 gia tốc=0
+04:29:15.953  hiện AOD: màn hình khóa thật, liền mạch, hệ số sáng 0.120, thời lượng 0s
+04:29:15.954  iOS ngắt tấm nền: giữ lại
+04:29:17.117  iOS: màn hình -> 4 (nguồn 3)
+04:29:17.212  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:29:18.337  tấm nền: hệ số thực tế 0.120 (mong muốn 0.120)
+04:29:19.277  trả lại màn hình khóa gốc
+04:29:20.093  iOS: màn hình -> 1 (nguồn 3)
+04:29:21.496  phiên AOD: 3 giây, pin 80% -> 80%, hao 0 mAh, SpringBoard dùng 6.7 giây CPU và thức 136 lần
+
+Màn hình khóa lúc hiện AOD gần nhất:
+cửa sổ SBHomeScreenWindow mức -2 mờ 1.00
+cửa sổ _UISystemGestureWindow mức 0 mờ 1.00
+cửa sổ SBRootSceneWindow mức 0 mờ 1.00
+cửa sổ UITextEffectsWindow mức 10 mờ 1.00
+cửa sổ UITextEffectsWindow mức 10 mờ 1.00
+cửa sổ UITextEffectsWindow mức 10 mờ 1.00
+cửa sổ _SBWallpaperSecureWindow mức 1035 mờ 1.00
+cửa sổ UIStatusBarWindow mức 1070 mờ 1.00
+cửa sổ SSScreenshotsWindow mức 1115 mờ 1.00
+cửa sổ SBRecordingIndicatorWindow mức 1125 mờ 1.00
+cửa sổ AODWindow mức 99999 mờ 1.00
+cửa sổ SBCoverSheetWindow mức 100000 mờ 1.00
+cửa sổ LRPillWindow mức 100010 mờ 1.00
+trình phát nhạc không có onScreen=-1 dimmed=-1
+SBCoverSheetWindow 1.00 [giữ] (0,0 375x812)
+ SBFTouchPassThroughView 1.00 [giữ] (0,0 375x812)
+  SBCoverSheetPanelBackgroundContainerView 1.00 [ẩn] (0,0 375x812)
+  SBCoverSheetPositionView 1.00 [giữ] (0,0 375x812)
+   SBFTouchPassThroughView 1.00 [giữ] (0,0 375x812)
+    CSCoverSheetView 1.00 [giữ] (0,0 375x812)
+     SBUIBackgroundView 1.00 [ẩn] (0,0 375x812)
+     SBFStatusBarLegibilityView 1.00 [ẩn] (0,0 375x812)
+     SBFTouchPassThroughView 1.00 [giữ] (0,0 375x812)
+      UIVisualEffectView 1.00 [ẩn] (0,0 375x812)
+      UIView 1.00 [giữ] (0,0 375x812)
+       SBFLockScreenDateView 1.00 [giữ] (0,0 375x812)
+        CSProminentDisplayView 1.00 [giữ] (0,0 375x812)
+         UIView 1.00 (0,0 375x812)
+          BSUIVibrancyShadowView 1.00 (0,0 375x812)
+         BSUIVibrancyEffectView 1.00 [giữ] (24,82 327x212)
+          UIView 0.00 (0,0 327x212)
+           CSProminentTimeView 1.00 [giữ] (0,23 327x119)
+            _UIAnimatingLabel 1.00 (63,0 201x119)
+           CSProminentSubtitleDateView 1.00 [giữ] (0,0 327x36)
+            _UIAnimatingLabel 1.00 (67,5 193x26)
+           CSProminentEmptyElementView 1.00 (0,140 327x72)
+            CSCoverSheetViewBase 1.00 (0,0 327x72)
+          BSUIVibrancyBackdropView 1.00 (0,0 327x212)
+          BSUIVibrancyAnimatingPortalView 1.00 (0,0 327x212)
+      SBFTouchPassThroughView 1.00 [ẩn] (0,0 375x812)
+      CSScrollView 1.00 [ẩn] (0,0 375x812)
+      CSFixedFooterView 1.00 [ẩn] (0,0 375x812)
+     CSQuickActionsView 1.00 [ẩn] (0,0 375x812)
+     SBFTouchPassThroughView 0.00 hidden [ẩn] (0,0 375x812)
+     SBFTouchPassThroughView 1.00 [ẩn] (0,0 375x812)
+     CSPropertyAnimatingTouchPassThroughView 1.00 [ẩn] (0,0 375x812)
+  UIView 0.00 [ẩn] (0,0 96x30)

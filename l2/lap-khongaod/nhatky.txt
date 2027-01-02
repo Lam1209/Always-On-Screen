@@ -1,0 +1,46 @@
+Always On Screen 2.6.0 khác - x86_64 - iOS 16.4 - trạng thái 0
+API: blank=1 unblank=1 hệ số=1/1 đọc=1 sáng=1 trạng thái=1 túi=1 tiệm cận=1 AOD gốc=0 nguồn thấp=0
+Hình nền: làm mờ=0 mức mờ=25 sáng=35% chìm=0
+Cài đặt: bật=0 kiểu=0 thông báo=0 sáng=12% thời lượng=0 pin yếu=1 dịch=1/12px/60s túi=1 nguồn thấp=0 nghỉ đêm=0/23-6 giờ
+
+04:47:22.173  khởi động: backlight=1 quan sát=1 tấm nền=1 hook=1/1/1 widget=1 nhạc=3/3
+04:47:22.952  iOS: màn hình -> 1 (nguồn 15)
+04:47:58.942  không hiện AOD: đã tắt trong Cài đặt
+04:47:59.771  iOS: màn hình -> 4 (nguồn 3)
+04:48:02.584  iOS: màn hình -> 1 (nguồn 3)
+04:48:08.289  không hiện AOD: đã tắt trong Cài đặt
+04:48:08.585  iOS: màn hình -> 4 (nguồn 3)
+04:48:11.879  iOS: màn hình -> 1 (nguồn 3)
+04:48:16.997  không hiện AOD: đã tắt trong Cài đặt
+04:48:17.373  iOS: màn hình -> 4 (nguồn 3)
+04:48:20.572  iOS: màn hình -> 1 (nguồn 3)
+04:48:26.120  không hiện AOD: đã tắt trong Cài đặt
+04:48:26.440  iOS: màn hình -> 4 (nguồn 3)
+04:48:29.713  iOS: màn hình -> 1 (nguồn 3)
+04:48:34.940  không hiện AOD: đã tắt trong Cài đặt
+04:48:35.148  iOS: màn hình -> 4 (nguồn 3)
+04:48:38.544  iOS: màn hình -> 1 (nguồn 3)
+04:48:44.165  không hiện AOD: đã tắt trong Cài đặt
+04:48:44.626  iOS: màn hình -> 4 (nguồn 3)
+04:48:47.737  iOS: màn hình -> 1 (nguồn 3)
+04:48:52.831  không hiện AOD: đã tắt trong Cài đặt
+04:48:53.031  iOS: màn hình -> 4 (nguồn 3)
+04:48:56.440  iOS: màn hình -> 1 (nguồn 3)
+04:49:01.999  không hiện AOD: đã tắt trong Cài đặt
+04:49:02.491  iOS: màn hình -> 4 (nguồn 3)
+04:49:05.597  iOS: màn hình -> 1 (nguồn 3)
+04:49:10.847  không hiện AOD: đã tắt trong Cài đặt
+04:49:11.395  iOS: màn hình -> 4 (nguồn 3)
+04:49:14.448  iOS: màn hình -> 1 (nguồn 3)
+04:49:20.497  không hiện AOD: đã tắt trong Cài đặt
+04:49:21.420  iOS: màn hình -> 4 (nguồn 3)
+04:49:24.049  iOS: màn hình -> 1 (nguồn 3)
+04:49:29.209  không hiện AOD: đã tắt trong Cài đặt
+04:49:29.390  iOS: màn hình -> 4 (nguồn 3)
+04:49:32.785  iOS: màn hình -> 1 (nguồn 3)
+04:49:39.780  không hiện AOD: đã tắt trong Cài đặt
+04:49:40.048  iOS: màn hình -> 4 (nguồn 3)
+04:49:43.346  iOS: màn hình -> 1 (nguồn 3)
+
+Màn hình khóa lúc hiện AOD gần nhất:
+(chưa có)
