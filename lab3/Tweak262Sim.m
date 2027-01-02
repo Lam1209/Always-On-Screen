@@ -1015,6 +1015,8 @@ static void AODCardsChanged(void) {
 
 @implementation AODStage {
 	NSMapTable<UIView *, CALayer *> *_cards;    
+	__weak UIView *_darkList;                   
+	UIUserInterfaceStyle _listStyle;            
 	__weak UIWindow *_coverWindow;
 	__weak SBFLockScreenDateView *_whiteClock;  
 	UIColor *_clockColor;                       
@@ -1201,6 +1203,22 @@ static void AODCardsChanged(void) {
 		[self placeCardUnder:glass fade:fade];
 	}
 	if (names.count) AODLog(@"thẻ nhạc và thông báo: tắt %lu lớp kính: %@", (unsigned long)names.count, [names componentsJoinedByString:@", "]);
+	if (glasses.count) [self useDarkStyleIn:list];
+}
+
+
+
+- (void)useDarkStyleIn:(UIView *)list {
+	if (_darkList == list || list.traitCollection.userInterfaceStyle == UIUserInterfaceStyleDark) return;
+	[self restoreListStyle];
+	_darkList = list;
+	_listStyle = list.overrideUserInterfaceStyle;
+	list.overrideUserInterfaceStyle = UIUserInterfaceStyleDark;
+}
+
+- (void)restoreListStyle {
+	_darkList.overrideUserInterfaceStyle = _listStyle;
+	_darkList = nil;
 }
 
 - (void)placeCardUnder:(UIView *)glass fade:(CFTimeInterval)fade {
@@ -1229,6 +1247,7 @@ static void AODCardsChanged(void) {
 
 - (void)removeCardsWithFade:(CFTimeInterval)fade {
 	gRaisedStage = nil;
+	[self restoreListStyle];
 	NSArray<CALayer *> *cards = _cards.objectEnumerator.allObjects;
 	[_cards removeAllObjects];
 	if (fade <= 0.0) {
@@ -2869,7 +2888,7 @@ free(_methods);
 _searchedClass = class_getSuperclass(_searchedClass);
 }
 }
-@class CSComplicationContainerViewController; @class MTMaterialView; @class SBBacklightPlatformProvider; @class BLSHBacklightOSInterfaceProvider; @class CSActivityItemViewController; @class SBDefaultProximityBacklightPolicy; @class MRUNowPlayingViewController; @class SpringBoard; @class SBBacklightController; 
+@class BLSHBacklightOSInterfaceProvider; @class CSComplicationContainerViewController; @class SBBacklightController; @class CSActivityItemViewController; @class MRUNowPlayingViewController; @class SpringBoard; @class MTMaterialView; @class SBBacklightPlatformProvider; @class SBDefaultProximityBacklightPolicy; 
 
 
 
@@ -3059,7 +3078,7 @@ static void _logos_method$ProximityGuard$SBDefaultProximityBacklightPolicy$proxi
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_aaf5676a(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
+static __attribute__((constructor)) void _logosLocalCtor_0ce79216(int __attribute__((__unused__)) argc, char __attribute__((__unused__)) **argv, char __attribute__((__unused__)) **envp) { if (![[NSProcessInfo processInfo].processName isEqualToString:@"SpringBoard"]) return;
 	@autoreleasepool {
 		NSOperatingSystemVersion iOS15 = {15, 0, 0};
 		if (![[NSProcessInfo processInfo] isOperatingSystemAtLeastVersion:iOS15]) return;
