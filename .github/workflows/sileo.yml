@@ -1,16 +1,13 @@
-# Đưa bản phát hành mới nhất lên repo Sileo (GitHub Pages). Tách riêng khỏi phần build để không phải chờ
-# máy macOS. Cần bật một lần: Settings > Pages > Source: GitHub Actions.
-name: Cập nhật repo Sileo
+# Nguồn cũ: các tweak đã chuyển sang https://github.com/Lam1209/lam1209.github.io (nguồn Sileo https://lam1209.github.io).
+# Việc này giữ cho địa chỉ cũ luôn có cùng các gói với nguồn mới, để máy chưa đổi nguồn vẫn nhận được bản cập nhật.
+name: Cập nhật nguồn Sileo
 
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: [Build Always On Screen]
-    types: [completed]
-    branches: [main]
   push:
     branches: [main]
-    paths: ['repo/**', 'ShortDate/repo/**', 'LockRecorder/repo/**', 'CHANGELOG.md', 'ShortDate/CHANGELOG.md', 'LockRecorder/CHANGELOG.md', '.github/workflows/sileo.yml']
+  schedule:
+    - cron: '53 20 * * *'  # sau nguồn mới nửa tiếng, mỗi ngày một lần
 
 permissions:
   contents: read
@@ -23,29 +20,30 @@ concurrency:
 
 jobs:
   sileo:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - name: Lấy mã nguồn từ repo
+      - name: Lấy phần dựng trang của nguồn mới
         uses: actions/checkout@v6
+        with:
+          repository: Lam1209/lam1209.github.io
 
-      - name: Tải các file .deb của bản phát hành mới nhất
+      - name: Tải các file .deb mới nhất
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download --repo "$GITHUB_REPOSITORY" --pattern '*.deb' --dir debs
+        run: trang/tai.sh
 
-      - name: Dựng repo
-        run: python3 repo/build.py debs site "$GITHUB_REPOSITORY"
+      - name: Dựng nguồn
+        run: python3 trang/dung.py debs site https://lam1209.github.io/Always-On-Screen/ "Always On Screen"
 
       - name: Gửi trang lên GitHub Pages
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
-      - name: Đăng repo
+      - name: Đăng nguồn
         id: deploy
         uses: actions/deploy-pages@v5

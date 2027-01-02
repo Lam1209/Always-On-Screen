@@ -1,5 +1,7 @@
 # Always On Screen
 
+> **Đã chuyển nhà.** Mã nguồn và bản mới của Always On Screen, Short Date và Lock Recorder nằm ở [Lam1209/lam1209.github.io](https://github.com/Lam1209/lam1209.github.io). Nguồn Sileo mới: **https://lam1209.github.io**. Mã ở repo này dừng ở Always On Screen 2.6.0, Short Date 1.0.0 và Lock Recorder 1.0.0.
+
 Mã nguồn tweak **Always On Screen**: Always-On Display cho iPhone trên iOS 15 và 16, kể cả máy có nút Home. Có hai bản: **RootHide** và **rootless**.
 
 Tác giả: **Law**. Made with Claude.
