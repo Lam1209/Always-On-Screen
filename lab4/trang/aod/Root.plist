@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>Always On Screen</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Máy ở trên chỉ mô phỏng: thời gian tua nhanh và đồng hồ dịch rõ hơn thật cho dễ thấy.
+
+Khóa máy để hiện AOD. Bấm nút nguồn, nhấc máy hoặc chạm màn hình để về màn hình khóa. Máy có nút Home thì bấm nút Home thay cho chạm.
+
+Muốn có nút bật/tắt trong Trung tâm điều khiển: cài CCSupport, rồi vào Cài đặt → Trung tâm điều khiển và thêm Always On Screen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Bật AOD</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>id</key>
+			<string>enabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Kiểu hiển thị</string>
+			<key>footerText</key>
+			<string>Giống Apple: giữ đồng hồ và widget thật của màn hình khóa trên nền đen. Tối giản: đồng hồ mảnh, ngày và phần trăm pin.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>key</key>
+			<string>style</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>validTitles</key>
+			<array>
+				<string>Giống Apple</string>
+				<string>Tối giản</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Hiện cả thông báo và nhạc</string>
+			<key>key</key>
+			<string>notifications</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Hình nền (kiểu Giống Apple)</string>
+			<key>footerText</key>
+			<string>Chìm theo đồng hồ: lúc khóa máy, hình nền lùi nhẹ cùng đồng hồ và widget, lúc mở máy thì trở lại cỡ ban đầu cùng lúc. Nếu không bật Làm mờ thì hình nền chìm hẳn vào đen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Hình nền chìm theo đồng hồ</string>
+			<key>key</key>
+			<string>wallpaperSink</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Làm mờ hình nền</string>
+			<key>key</key>
+			<string>wallpaperBlur</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ mờ (nhẹ → nặng)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>wallpaperSoftness</string>
+			<key>default</key>
+			<real>25</real>
+			<key>min</key>
+			<real>0</real>
+			<key>max</key>
+			<real>100</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ sáng khi có hình nền (10–70%)</string>
+			<key>footerText</key>
+			<string>Khi bật Làm mờ, hình nền ở lại trong AOD và cả màn hình dùng mức sáng này thay cho Độ sáng AOD. Càng sáng càng tốn pin.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>wallpaperLight</string>
+			<key>default</key>
+			<real>35</real>
+			<key>min</key>
+			<real>10</real>
+			<key>max</key>
+			<real>70</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Kiểu giờ của Tối giản</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>key</key>
+			<string>timeFormat</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>validTitles</key>
+			<array>
+				<string>Theo máy</string>
+				<string>24 giờ</string>
+				<string>12 giờ</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ sáng AOD (1–40%)</string>
+			<key>footerText</key>
+			<string>Tính theo phần trăm độ sáng hiện tại của máy. Khi máy tự giảm sáng ban đêm, AOD vẫn giữ ở mức đủ nhìn. Máy màn hình LCD (có nút Home, XR, 11) nên để thấp cho đỡ tốn pin.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>brightness</string>
+			<key>default</key>
+			<real>12</real>
+			<key>min</key>
+			<real>1</real>
+			<key>max</key>
+			<real>40</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Thời lượng</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>label</key>
+			<string>Thời gian hiện AOD</string>
+			<key>detail</key>
+			<string>AODListItemsController</string>
+			<key>key</key>
+			<string>duration</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>validTitles</key>
+			<array>
+				<string>Luôn bật</string>
+				<string>15 giây</string>
+				<string>30 giây</string>
+				<string>1 phút</string>
+				<string>5 phút</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>15</integer>
+				<integer>30</integer>
+				<integer>60</integer>
+				<integer>300</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Tự tắt khi pin dưới 20%</string>
+			<key>key</key>
+			<string>lowBatteryOff</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Tiết kiệm pin</string>
+			<key>footerText</key>
+			<string>AOD hiện được 1 phút thì Chế độ nguồn điện thấp của iOS tự bật, mở máy hoặc cắm sạc thì trả lại như cũ. Trong lúc đó, iPhone tạm ngừng tìm nạp email và làm mới ứng dụng trong nền. “Hey Siri” có thể không nghe và đồng hồ AOD có thể tối hơn một chút.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Nguồn điện thấp khi có AOD</string>
+			<key>key</key>
+			<string>saver</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Trong khung giờ này, khóa máy thì màn hình tắt hẳn như bình thường. Hết khung giờ, AOD hiện lại từ lần khóa máy kế tiếp. Nếu chọn hai giờ giống nhau, mục này không có tác dụng.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Tắt AOD ban đêm</string>
+			<key>key</key>
+			<string>nightOff</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>label</key>
+			<string>Từ</string>
+			<key>detail</key>
+			<string>AODListItemsController</string>
+			<key>key</key>
+			<string>nightFrom</string>
+			<key>default</key>
+			<integer>23</integer>
+			<key>validTitles</key>
+			<array>
+				<string>0 giờ</string>
+				<string>1 giờ</string>
+				<string>2 giờ</string>
+				<string>3 giờ</string>
+				<string>4 giờ</string>
+				<string>5 giờ</string>
+				<string>6 giờ</string>
+				<string>7 giờ</string>
+				<string>8 giờ</string>
+				<string>9 giờ</string>
+				<string>10 giờ</string>
+				<string>11 giờ</string>
+				<string>12 giờ</string>
+				<string>13 giờ</string>
+				<string>14 giờ</string>
+				<string>15 giờ</string>
+				<string>16 giờ</string>
+				<string>17 giờ</string>
+				<string>18 giờ</string>
+				<string>19 giờ</string>
+				<string>20 giờ</string>
+				<string>21 giờ</string>
+				<string>22 giờ</string>
+				<string>23 giờ</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+				<integer>4</integer>
+				<integer>5</integer>
+				<integer>6</integer>
+				<integer>7</integer>
+				<integer>8</integer>
+				<integer>9</integer>
+				<integer>10</integer>
+				<integer>11</integer>
+				<integer>12</integer>
+				<integer>13</integer>
+				<integer>14</integer>
+				<integer>15</integer>
+				<integer>16</integer>
+				<integer>17</integer>
+				<integer>18</integer>
+				<integer>19</integer>
+				<integer>20</integer>
+				<integer>21</integer>
+				<integer>22</integer>
+				<integer>23</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>label</key>
+			<string>Đến</string>
+			<key>detail</key>
+			<string>AODListItemsController</string>
+			<key>key</key>
+			<string>nightTo</string>
+			<key>default</key>
+			<integer>6</integer>
+			<key>validTitles</key>
+			<array>
+				<string>0 giờ</string>
+				<string>1 giờ</string>
+				<string>2 giờ</string>
+				<string>3 giờ</string>
+				<string>4 giờ</string>
+				<string>5 giờ</string>
+				<string>6 giờ</string>
+				<string>7 giờ</string>
+				<string>8 giờ</string>
+				<string>9 giờ</string>
+				<string>10 giờ</string>
+				<string>11 giờ</string>
+				<string>12 giờ</string>
+				<string>13 giờ</string>
+				<string>14 giờ</string>
+				<string>15 giờ</string>
+				<string>16 giờ</string>
+				<string>17 giờ</string>
+				<string>18 giờ</string>
+				<string>19 giờ</string>
+				<string>20 giờ</string>
+				<string>21 giờ</string>
+				<string>22 giờ</string>
+				<string>23 giờ</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+				<integer>4</integer>
+				<integer>5</integer>
+				<integer>6</integer>
+				<integer>7</integer>
+				<integer>8</integer>
+				<integer>9</integer>
+				<integer>10</integer>
+				<integer>11</integer>
+				<integer>12</integer>
+				<integer>13</integer>
+				<integer>14</integer>
+				<integer>15</integer>
+				<integer>16</integer>
+				<integer>17</integer>
+				<integer>18</integer>
+				<integer>19</integer>
+				<integer>20</integer>
+				<integer>21</integer>
+				<integer>22</integer>
+				<integer>23</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Ghi lại khi AOD hiện từ 10 phút trở lên và máy không sạc. Số pin hao là của cả máy, không riêng AOD.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>cellClass</key>
+			<string>AODLastSessionCell</string>
+			<key>id</key>
+			<string>lastSession</string>
+			<key>label</key>
+			<string>AOD gần nhất</string>
+			<key>get</key>
+			<string>lastSession:</string>
+			<key>height</key>
+			<integer>60</integer>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Chống lưu ảnh (burn-in)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Dịch chuyển pixel</string>
+			<key>key</key>
+			<string>pixelShift</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>label</key>
+			<string>Dịch chuyển mỗi</string>
+			<key>detail</key>
+			<string>AODListItemsController</string>
+			<key>key</key>
+			<string>shiftInterval</string>
+			<key>default</key>
+			<integer>60</integer>
+			<key>validTitles</key>
+			<array>
+				<string>30 giây</string>
+				<string>60 giây</string>
+				<string>2 phút</string>
+				<string>5 phút</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>30</integer>
+				<integer>60</integer>
+				<integer>120</integer>
+				<integer>300</integer>
+			</array>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Khoảng dịch tối đa (2–40 pixel)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>shiftRange</string>
+			<key>default</key>
+			<real>12</real>
+			<key>min</key>
+			<real>2</real>
+			<key>max</key>
+			<real>40</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Pocket Mode</string>
+			<key>footerText</key>
+			<string>Tắt hẳn màn hình khi máy nằm trong túi quần hoặc úp mặt xuống bàn, bỏ ra thì hiện lại.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Tắt khi bị che</string>
+			<key>key</key>
+			<string>pocketMode</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.aodx.tweak</string>
+			<key>PostNotification</key>
+			<string>com.aodx.tweak/reload</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Nhật ký chỉ nằm trong RAM và mất khi Respring. Dùng khi AOD không hiện hoặc chạy sai.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+			<key>action</key>
+			<string>respring</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Xuất nhật ký chẩn đoán (.txt)</string>
+			<key>action</key>
+			<string>exportLog</string>
+		</dict>
+	</array>
+</dict>
+</plist>
