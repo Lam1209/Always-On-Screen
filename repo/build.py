@@ -24,6 +24,8 @@ TWEAKS = {
                        "web": "", "tint": "#2F5BE7", "code": ""},
     "com.law.shortdate": {"repo": HERE.parent / "ShortDate/repo", "changelog": HERE.parent / "ShortDate/CHANGELOG.md", "to": "shortdate/",
                           "icon": "icon.png", "web": "#short-date", "tint": "#2F6FC4", "code": "/tree/main/ShortDate"},
+    "com.law.lockrecorder": {"repo": HERE.parent / "LockRecorder/repo", "changelog": HERE.parent / "LockRecorder/CHANGELOG.md", "to": "lockrecorder/",
+                             "icon": "icon.png", "web": "#lock-recorder", "tint": "#E0362C", "code": "/tree/main/LockRecorder"},
 }
 entries, files, version = [], {package: {} for package in TWEAKS}, {}
 for deb in sorted(debs.glob("*.deb")):
@@ -68,7 +70,7 @@ release = [
     "Codename: ios",
     "Architectures: iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
-    "Description: Tweak cho iPhone trên iOS 15 và 16, của Law: Always On Screen, Short Date.",
+    "Description: Tweak cho iPhone trên iOS 15 và 16, của Law: Always On Screen, Short Date, Lock Recorder.",
     f"Date: {email.utils.formatdate(usegmt=True).replace('GMT', 'UTC')}",
 ]
 for title, algorithm in (("MD5Sum", hashlib.md5), ("SHA256", hashlib.sha256)):
@@ -117,12 +119,12 @@ for package, tweak in TWEAKS.items():
 
 # --- Trang giới thiệu
 content = (HERE / "index.html").read_text(encoding="utf-8")
-aod, short = "com.aodx.tweak", "com.law.shortdate"
-for key, value in {"URL": url, "SOURCE": source, "VERSION": version[aod], "CHANGES": latest[aod],
-                   "ROOTHIDE": f"debs/{files[aod]['iphoneos-arm64e']}", "ROOTLESS": f"debs/{files[aod]['iphoneos-arm64']}",
-                   "SD_VERSION": version[short],
-                   "SD_ROOTHIDE": f"debs/{files[short]['iphoneos-arm64e']}", "SD_ROOTLESS": f"debs/{files[short]['iphoneos-arm64']}"}.items():
+values = {"URL": url, "SOURCE": source, "CHANGES": latest["com.aodx.tweak"]}
+for prefix, package in (("", "com.aodx.tweak"), ("SD_", "com.law.shortdate"), ("LR_", "com.law.lockrecorder")):
+    values |= {prefix + "VERSION": version[package], prefix + "ROOTHIDE": f"debs/{files[package]['iphoneos-arm64e']}",
+               prefix + "ROOTLESS": f"debs/{files[package]['iphoneos-arm64']}"}
+for key, value in values.items():
     content = content.replace("{{" + key + "}}", value)
 (site / "index.html").write_text(content, encoding="utf-8")
 
-print(f"Đã dựng repo {url} với Always On Screen {version[aod]} và Short Date {version[short]}")
+print(f"Đã dựng repo {url}: " + ", ".join(f"{package} {v}" for package, v in version.items()))

@@ -1,4 +1,4 @@
-# Build Always On Screen và Short Date, mỗi tweak hai file .deb, trên máy chủ của GitHub, không cần máy tính:
+# Build Always On Screen, Short Date và Lock Recorder, mỗi tweak hai file .deb, trên máy chủ của GitHub, không cần máy tính:
 #   RootHide  (Dopamine RootHide)
 #   Rootless  (Dopamine, palera1n rootless)
 # Mỗi file chạy được cả trên chip A11 (arm64) lẫn A12 trở lên (arm64e). Phần arm64e của iOS 14+ chỉ
@@ -91,13 +91,15 @@ jobs:
           for scheme in roothide rootless; do
             make clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
             make -C ShortDate clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
+            make -C LockRecorder clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$scheme ARCHS="arm64 arm64e"
           done
-          ls -l packages ShortDate/packages
+          ls -l packages ShortDate/packages LockRecorder/packages
 
       - name: Kiểm tra và đặt tên gói
         run: |
           version=$(sed -n 's/^Version: *//p' control)
           short=$(sed -n 's/^Version: *//p' ShortDate/control)
+          recorder=$(sed -n 's/^Version: *//p' LockRecorder/control)
           mkdir -p out
 
           check() {  # check <thư mục của tweak> <kiến trúc gói> <thư mục gốc trong gói> <tên file> <file phải có...>; file ghi *tên là file chạy, phải đủ hai kiến trúc
@@ -127,12 +129,20 @@ jobs:
           date=('*MobileSubstrate/DynamicLibraries/ShortDate.dylib' MobileSubstrate/DynamicLibraries/ShortDate.plist
                 '*PreferenceBundles/ShortDatePrefs.bundle/ShortDatePrefs' PreferenceBundles/ShortDatePrefs.bundle/Root.plist
                 PreferenceBundles/ShortDatePrefs.bundle/icon@3x.png PreferenceLoader/Preferences/ShortDatePrefs.plist)
+          record=('*MobileSubstrate/DynamicLibraries/LockRecorder.dylib' MobileSubstrate/DynamicLibraries/LockRecorder.plist
+                  '*PreferenceBundles/LockRecorderPrefs.bundle/LockRecorderPrefs' PreferenceBundles/LockRecorderPrefs.bundle/Root.plist
+                  PreferenceBundles/LockRecorderPrefs.bundle/icon@3x.png PreferenceLoader/Preferences/LockRecorderPrefs.plist
+                  '*ControlCenter/Bundles/LRToggle.bundle/LRToggle' ControlCenter/Bundles/LRToggle.bundle/Info.plist
+                  ControlCenter/Bundles/LRToggle.bundle/SettingsIcon@3x.png)
           check .         iphoneos-arm64e ""        "Always-On-Screen_${version}_RootHide.deb" "${aod[@]}"
           check .         iphoneos-arm64  "/var/jb" "Always-On-Screen_${version}_Rootless.deb" "${aod[@]}"
           check ShortDate iphoneos-arm64e ""        "Short-Date_${short}_RootHide.deb" "${date[@]}"
           check ShortDate iphoneos-arm64  "/var/jb" "Short-Date_${short}_Rootless.deb" "${date[@]}"
+          check LockRecorder iphoneos-arm64e ""        "Lock-Recorder_${recorder}_RootHide.deb" "${record[@]}"
+          check LockRecorder iphoneos-arm64  "/var/jb" "Lock-Recorder_${recorder}_Rootless.deb" "${record[@]}"
           echo "VERSION=$version" >> "$GITHUB_ENV"
           echo "SHORT=$short" >> "$GITHUB_ENV"
+          echo "RECORDER=$recorder" >> "$GITHUB_ENV"
 
       - name: Lưu vào Artifacts
         uses: actions/upload-artifact@v7
@@ -153,7 +163,10 @@ jobs:
             "Ngày trên màn hình khóa viết ngắn (tweak riêng, chọn cùng cách):" "" \
             "- **Short-Date_${SHORT}_RootHide.deb**" \
             "- **Short-Date_${SHORT}_Rootless.deb**" "" \
-            "Always On Screen mới chạy thật trên iPhone X, iOS 16.7.16; iOS 15 mới thử trong iOS Simulator. Short Date mới thử trong iOS Simulator." > notes.md
+            "Quay màn hình không dừng khi khóa máy (tweak riêng, chọn cùng cách):" "" \
+            "- **Lock-Recorder_${RECORDER}_RootHide.deb**" \
+            "- **Lock-Recorder_${RECORDER}_Rootless.deb**" "" \
+            "Always On Screen mới chạy thật trên iPhone X, iOS 16.7.16; iOS 15 mới thử trong iOS Simulator. Short Date và Lock Recorder mới thử trong iOS Simulator." > notes.md
           gh release create "$tag" out/*.deb --target "$GITHUB_SHA" \
-            --title "Always On Screen $VERSION, Short Date $SHORT (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
+            --title "Always On Screen $VERSION, Short Date $SHORT, Lock Recorder $RECORDER (build $GITHUB_RUN_NUMBER)" --notes-file notes.md \
             || gh release upload "$tag" out/*.deb --clobber

@@ -1,0 +1,10 @@
+Package: com.law.lockrecorder
+Name: Lock Recorder
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Description: Quay màn hình không dừng khi khóa máy, quay được cả màn hình khóa và Always-On Display. Cho iOS 15 và 16. Made with Claude.
+Maintainer: Law
+Author: Law
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
