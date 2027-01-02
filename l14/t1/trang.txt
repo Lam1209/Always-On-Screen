@@ -1,0 +1,42 @@
+Preferences đã nạp
+bảng UITableView kiểu 1, view UIView, đầu trang <AODPreviewHeader: 0x7fbf1f221380; frame = (0 -64; 375 353); layer = <CALayer: 0x6000003dc4e0>>
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 0 con (
+    "<_UISlideriOSVisualElement: 0x7fbf1f2485a0; frame = (0 0; 0 0); opaque = NO; autoresize = W+H; layer = <CALayer: 0x6000003cdc40>>"
+)
+01 khoa: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -64}, {375, 353}}
+02 dang-chim: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -64}, {375, 353}}
+03 aod: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -64}, {375, 353}}
+04 aod-thong-bao: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -64}, {375, 353}}
+05 aod-mo: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, -64}, {375, 353}}
+06 chim-dang-sang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -64}, {375, 353}}
+07 chim-xong: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, -64}, {375, 353}}
+08 cuon: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, 196}, {375, 296}}
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 0 con (
+    "<_UISlideriOSVisualElement: 0x7fbf1f2485a0; frame = (0 0; 0 0); opaque = NO; autoresize = W+H; layer = <CALayer: 0x6000003cdc40>>"
+)
+kéo độ mờ 20 nấc: 56 ms
+09 mo-nang: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, 196}, {375, 296}}
+10 sang-70: Đang hiện AOD | Hình nền mờ ở lại, sáng 70%. | đầu trang {{0, 196}, {375, 296}}
+11 sang-1: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 1%. | đầu trang {{0, 196}, {375, 296}}
+12 sang-40: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 40%. | đầu trang {{0, 196}, {375, 296}}
+13 toi-gian: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 196}, {375, 296}}
+14 toi-gian-12-gio: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 196}, {375, 296}}
+15 pin-15: Màn hình tắt | Pin 15%, dưới 20% nên AOD không hiện. | đầu trang {{0, -64}, {375, 353}}
+16 pin-15-van-hien: Đang hiện AOD | Pin 15% mà AOD vẫn hiện vì mục “Tự tắt khi pin dưới 20%” đang tắt. | đầu trang {{0, -64}, {375, 353}}
+17 dem: Màn hình tắt | Đang giờ tắt ban đêm, từ 23 giờ đến 6 giờ. | đầu trang {{0, -64}, {375, 353}}
+18 het-dem: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -64}, {375, 353}}
+19 sap-che: Đang hiện AOD | Máy sắp bị che. | đầu trang {{0, -64}, {375, 353}}
+20 bi-che: Màn hình tắt | Máy đang bị che nên tắt hẳn. Bỏ che ra thì AOD hiện lại. | đầu trang {{0, -64}, {375, 353}}
+21 bo-che: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -64}, {375, 353}}
+22 con-gio: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Tắt sau 8 giây. | đầu trang {{0, -64}, {375, 353}}
+23 het-gio: Màn hình tắt | Đã hết 15 giây nên màn hình tắt hẳn. | đầu trang {{0, -64}, {375, 353}}
+24 nguon-thap: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Nguồn điện thấp đã bật. | đầu trang {{0, -64}, {375, 353}}
+25 tat-aod: Màn hình tắt | AOD đang tắt nên màn hình đen hẳn. | đầu trang {{0, -64}, {375, 353}}
+26 giua-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 836}, {375, 296}}
+27 cuoi-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 2025}, {375, 296}}
+28 nen-toi: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -64}, {375, 353}}
+29 nen-toi-cuon: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 536}, {375, 296}}
+30 keo-xuong: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -124}, {375, 353}}
+31 trang-con: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -64}, {375, 353}}
+32 tro-lai: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -64}, {375, 353}}
+xong

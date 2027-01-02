@@ -1,0 +1,25 @@
+đã biên dịch gốc
+đã biên dịch tweak
+=== tạo ip15 DD745830-8705-47E3-903F-B1466526B802
+Sat Jan  2 13:03:25 UTC 2027
+
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=2):
+Simulator device failed to install the application.
+Unhandled error domain NSPOSIXErrorDomain, code 2
+Underlying error (domain=NSPOSIXErrorDomain, code=2):
+	lstat of /tmp/Nhac.app failed: No such file or directory
+	Unhandled error domain NSPOSIXErrorDomain, code 2
+Sat Jan  2 13:08:16 UTC 2027
+In file included from lab4/trang/aod/AODRootListController.m:8:
+lab4/inc/SpringBoardServices/SBSRelaunchAction.h:1:9: fatal error: 'BaseBoard/BSAction.h' file not found
+    1 | #import <BaseBoard/BSAction.h>
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+com.apple.Preferences: 41107
+cat: /tmp/trang-aod/trang.txt: No such file or directory
+cp: /tmp/trang-aod/*.txt: No such file or directory
+cp: /tmp/trang-aod/*.jpg: No such file or directory
+Wrote screenshot to: /tmp/ketqua/l12/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip15 13:11:22
+đã gửi lên ket-qua-kinh-ip15 13:11:23
