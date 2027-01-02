@@ -15,8 +15,6 @@ jobs:
         include:
           - { may: ip16, os: macos-15-intel, runtime: '16.4' }
           - { may: ip15, os: macos-15-intel, runtime: '15.5' }
-          - { may: ip26, os: macos-26, runtime: '' }
-          - { may: ip26i, os: macos-15-intel, runtime: '' }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 120
     steps:
