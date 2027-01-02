@@ -2,6 +2,7 @@
 
 // Bảng màu xanh biển của trang Cài đặt.
 UIColor *AODSeaPage(void);    // nền trang
+UIColor *AODSeaHigh(void);    // mặt nước ở đầu trang, sau điện thoại
 UIColor *AODSeaCell(void);    // nền của từng hàng
 UIColor *AODSeaAccent(void);  // công tắc, thanh trượt, nút
 UIColor *AODSeaText(void);    // tên nhóm

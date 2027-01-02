@@ -39,9 +39,14 @@ static CFStringRef const kDomain = CFSTR("com.aodx.tweak");
 
 #pragma mark - Màu xanh biển cho cả trang
 
-static void AODPaintTable(UITableView *table) {
-	table.backgroundColor = AODSeaPage();
-	table.tintColor = AODSeaAccent();
+static void AODPaintPage(PSListController *page, UIColor *top) {
+	page.table.backgroundColor = AODSeaPage();
+	page.table.tintColor = AODSeaAccent();
+	UINavigationBarAppearance *bar = [UINavigationBarAppearance new];
+	[bar configureWithOpaqueBackground];
+	bar.backgroundColor = top;
+	bar.shadowColor = nil;
+	page.navigationItem.standardAppearance = page.navigationItem.compactAppearance = page.navigationItem.scrollEdgeAppearance = bar;
 }
 
 static void AODPaintCell(UITableViewCell *cell) {
@@ -60,7 +65,7 @@ static void AODPaintGroupText(UIView *view) {
 
 - (void)viewDidLoad {
 	[super viewDidLoad];
-	AODPaintTable(self.table);
+	AODPaintPage(self, AODSeaPage());
 }
 
 - (void)tableView:(UITableView *)table willDisplayCell:(UITableViewCell *)cell forRowAtIndexPath:(NSIndexPath *)path {
@@ -86,7 +91,7 @@ static void AODPaintGroupText(UIView *view) {
 
 - (void)viewDidLoad {
 	[super viewDidLoad];
-	AODPaintTable(self.table);
+	AODPaintPage(self, AODSeaHigh());
 	_preview = [[AODPreviewHeader alloc] initWithScreenHeight:[UIScreen mainScreen].bounds.size.height];
 	__weak AODRootListController *weakSelf = self;
 	_preview.valueForKey = ^id(NSString *key) { return [weakSelf valueForKeyInSettings:key]; };
@@ -162,6 +167,9 @@ static void AODPaintGroupText(UIView *view) {
 	if (!_sliders) _sliders = [NSMapTable weakToStrongObjectsMapTable];
 	[_sliders setObject:[self specifierAtIndexPath:path] forKey:slider];
 	slider.continuous = YES;
+	for (UIView *view in slider.subviews) {
+		if ([view isKindOfClass:[UILabel class]]) ((UILabel *)view).adjustsFontSizeToFitWidth = YES;  // số có phần lẻ dài hơn chỗ của nó
+	}
 	[slider addTarget:self action:@selector(sliderMoved:) forControlEvents:UIControlEventValueChanged];
 	[slider addTarget:self action:@selector(sliderReleased:) forControlEvents:UIControlEventTouchUpInside | UIControlEventTouchUpOutside | UIControlEventTouchCancel];
 	return cell;

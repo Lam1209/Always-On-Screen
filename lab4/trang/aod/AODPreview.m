@@ -1,5 +1,5 @@
 #import "AODPreview.h"
-#import <CoreImage/CoreImage.h>
+#import <Accelerate/Accelerate.h>
 
 #pragma mark - Màu
 
@@ -18,8 +18,11 @@ UIColor *AODSeaCell(void)    { return AODPair(0xFAFDFF, 0x12324A); }
 UIColor *AODSeaAccent(void)  { return AODPair(0x1B86C0, 0x3FA9DC); }
 UIColor *AODSeaText(void)    { return AODPair(0x0F3B57, 0xDDF1FC); }
 UIColor *AODSeaSubtext(void) { return AODPair(0x3F667E, 0x9CC3D8); }
-static UIColor *AODSeaHigh(void) { return AODPair(0xB4DFF4, 0x0C3550); }  // mặt nước sau điện thoại
-static UIColor *AODSeaMid(void)  { return AODPair(0xC8E8F7, 0x0A2B41); }  // lớp sóng lót
+UIColor *AODSeaHigh(void)    { return AODPair(0xB4DFF4, 0x0C3550); }
+static UIColor *AODSeaMid(void)  { return AODPair(0xC8E8F7, 0x0A2B41); }   // lớp sóng lót
+static UIColor *AODSeaStrong(void) { return AODPair(0x1676AD, 0x4DB3E4); }  // nút đang nổi bật
+static UIColor *AODOnStrong(void)  { return AODPair(0xFFFFFF, 0x06202F); }  // chữ trên nút đó
+static UIColor *AODSeaTile(void)   { return AODPair(0xFAFDFF, 0x1B4D70); }
 
 static UIFont *AODFont(CGFloat size, UIFontWeight weight, CGFloat maximum) {
 	return [[UIFontMetrics defaultMetrics] scaledFontForFont:[UIFont monospacedDigitSystemFontOfSize:size weight:weight] maximumPointSize:maximum];
@@ -325,6 +328,7 @@ static const CGFloat kZoom = 0.97;  // cùng mức lùi với tweak
 	UIGraphicsImageRendererFormat *format = [UIGraphicsImageRendererFormat preferredFormat];
 	format.opaque = YES;
 	format.scale = 3.0;
+	format.preferredRange = UIGraphicsImageRendererFormatRangeStandard;
 	return [[[UIGraphicsImageRenderer alloc] initWithSize:size format:format] imageWithActions:^(UIGraphicsImageRendererContext *renderer) {
 		CGContextRef context = renderer.CGContext;
 		CGFloat w = size.width, h = size.height, horizon = h * 0.60;
@@ -363,15 +367,28 @@ static const CGFloat kZoom = 0.97;  // cùng mức lùi với tweak
 - (void)renderBlur {
 	if (fabsf(_renderedSoftness - _values.softness) < 0.5f && _soft.image) return;
 	_renderedSoftness = _values.softness;
-	static CIContext *context;
-	static dispatch_once_t once;
-	dispatch_once(&once, ^{ context = [CIContext contextWithOptions:nil]; });
-	CGFloat radius = (1.2 + 11.8 * pow(_values.softness / 100.0, 1.5)) * _unit * _wallpaper.scale;
-	CIImage *source = [CIImage imageWithCGImage:_wallpaper.CGImage];
-	CIImage *result = [[source imageByClampingToExtent] imageByApplyingGaussianBlurWithSigma:radius];
-	CGImageRef image = [context createCGImage:result fromRect:source.extent];
-	if (image) _soft.image = [UIImage imageWithCGImage:image scale:_wallpaper.scale orientation:UIImageOrientationUp];
-	CGImageRelease(image);
+	CGFloat sigma = (1.2 + 11.8 * pow(_values.softness / 100.0, 1.5)) * _unit * _wallpaper.scale;
+	CGImageRef source = _wallpaper.CGImage;
+	size_t width = CGImageGetWidth(source), height = CGImageGetHeight(source);
+	CGColorSpaceRef space = CGColorSpaceCreateDeviceRGB();
+	CGContextRef context = CGBitmapContextCreate(NULL, width, height, 8, 0, space, kCGImageAlphaNoneSkipFirst | kCGBitmapByteOrder32Little);
+	CGColorSpaceRelease(space);
+	if (!context) return;
+	CGContextDrawImage(context, CGRectMake(0, 0, width, height), source);
+	vImage_Buffer picture = { CGBitmapContextGetData(context), height, width, CGBitmapContextGetBytesPerRow(context) }, spare = picture;
+	spare.data = malloc(picture.rowBytes * height);
+	if (spare.data) {
+		uint32_t box = (uint32_t)floor(sigma * 3.0 * sqrt(2.0 * M_PI) / 4.0 + 0.5) | 1;  // ba lần trung bình cộng gần bằng một lần Gauss
+		vImageBoxConvolve_ARGB8888(&picture, &spare, NULL, 0, 0, box, box, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&spare, &picture, NULL, 0, 0, box, box, NULL, kvImageEdgeExtend);
+		vImageBoxConvolve_ARGB8888(&picture, &spare, NULL, 0, 0, box, box, NULL, kvImageEdgeExtend);
+		memcpy(picture.data, spare.data, picture.rowBytes * height);
+		free(spare.data);
+		CGImageRef image = CGBitmapContextCreateImage(context);
+		_soft.image = [UIImage imageWithCGImage:image scale:_wallpaper.scale orientation:UIImageOrientationUp];
+		CGImageRelease(image);
+	}
+	CGContextRelease(context);
 }
 
 - (void)write:(NSString *)text to:(UILabel *)label {
@@ -434,7 +451,7 @@ static const CGFloat kZoom = 0.97;  // cùng mức lùi với tweak
 		self->_face.alpha = showing && !apple ? 1.0 : 0.0;
 		self->_cards.alpha = !showing || (apple && self->_values.notifications) ? 1.0 : 0.0;
 		self->_corners.alpha = showing ? 0.0 : 1.0;
-		for (UIView *card in self->_cardViews) card.backgroundColor = [UIColor colorWithWhite:1.0 alpha:showing && !stays ? 0.10 : 0.28];
+		for (UIView *card in self->_cardViews) card.backgroundColor = showing && !stays ? [UIColor colorWithWhite:1.0 alpha:0.10] : [AODHex(0x1C4560) colorWithAlphaComponent:0.62];
 	};
 	if (duration <= 0.0) [UIView performWithoutAnimation:changes];
 	else [UIView animateWithDuration:duration delay:0.0 options:UIViewAnimationOptionCurveEaseInOut | UIViewAnimationOptionBeginFromCurrentState | UIViewAnimationOptionAllowUserInteraction animations:changes completion:nil];
@@ -497,8 +514,8 @@ static const float kLowLevel = 0.15f, kUsualLevel = 0.8f;
 
 	UIButtonConfiguration *look = [UIButtonConfiguration filledButtonConfiguration];
 	look.cornerStyle = UIButtonConfigurationCornerStyleCapsule;
-	look.baseBackgroundColor = AODPair(0x1676AD, 0x4DB3E4);
-	look.baseForegroundColor = AODPair(0xFFFFFF, 0x06202F);
+	look.baseBackgroundColor = AODSeaStrong();
+	look.baseForegroundColor = AODOnStrong();
 	look.image = AODSymbol(@"power", 14, UIImageSymbolWeightSemibold);
 	look.imagePadding = 7.0;
 	look.contentInsets = NSDirectionalEdgeInsetsMake(0, 10, 0, 12);
@@ -521,8 +538,8 @@ static const float kLowLevel = 0.15f, kUsualLevel = 0.8f;
 		button.tag = i;
 		button.configurationUpdateHandler = ^(UIButton *sender) {
 			UIButtonConfiguration *current = sender.configuration;
-			current.baseBackgroundColor = sender.selected ? AODPair(0x1676AD, 0x4DB3E4) : AODSeaCell();
-			current.baseForegroundColor = sender.selected ? AODPair(0xFFFFFF, 0x06202F) : AODSeaText();
+			current.baseBackgroundColor = sender.selected ? AODSeaStrong() : AODSeaTile();
+			current.baseForegroundColor = sender.selected ? AODOnStrong() : AODSeaText();
 			sender.configuration = current;
 		};
 		[button addTarget:self action:@selector(sceneTapped:) forControlEvents:UIControlEventTouchUpInside];
@@ -847,7 +864,7 @@ static const float kLowLevel = 0.15f, kUsualLevel = 0.8f;
 	else if (_note) [parts addObject:_note];
 	else if (_v.style == 1) [parts addObject:[NSString stringWithFormat:@"Đồng hồ tối giản, sáng %.0f%%.", _v.brightness]];
 	else if (stays) [parts addObject:[NSString stringWithFormat:@"Hình nền mờ ở lại, sáng %.0f%%.", MAX(_v.brightness, _v.wallpaperLight)]];
-	else [parts addObject:[NSString stringWithFormat:@"Giữ đồng hồ và widget, sáng %.0f%%.", _v.brightness]];
+	else [parts addObject:[NSString stringWithFormat:_v.notifications ? @"Giữ đồng hồ, widget, nhạc và thông báo, sáng %.0f%%." : @"Giữ đồng hồ và widget, sáng %.0f%%.", _v.brightness]];
 	if (_v.duration > 0) {
 		NSInteger left = MAX(0, lround(_v.duration * (1.0 - (CACurrentMediaTime() - _since) / [self durationStep])));
 		[parts addObject:left < 60 ? [NSString stringWithFormat:@"Tắt sau %ld giây.", (long)left] : [NSString stringWithFormat:@"Tắt sau %ld:%02ld.", (long)left / 60, (long)left % 60]];
