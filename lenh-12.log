@@ -1,0 +1,15 @@
+đã biên dịch gốc
+đã biên dịch tweak
+In file included from lab4/trang/aod/AODRootListController.m:8:
+lab4/inc/SpringBoardServices/SBSRelaunchAction.h:1:9: fatal error: 'BaseBoard/BSAction.h' file not found
+    1 | #import <BaseBoard/BSAction.h>
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+com.apple.Preferences: 27338
+cat: /tmp/trang-aod/trang.txt: No such file or directory
+cp: /tmp/trang-aod/*.txt: No such file or directory
+cp: /tmp/trang-aod/*.jpg: No such file or directory
+Wrote screenshot to: /tmp/ketqua/l12/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip16 13:01:32
+đã gửi lên ket-qua-kinh-ip16 13:01:34

@@ -1,0 +1,228 @@
+Sat Jan  2 12:39:58 UTC 2027
+ProductName:		macOS ProductVersion:		15.8.3 BuildVersion:		24H241 x86_64
+4 15032385536 /dev/disk1s5s1   325Gi    10Gi   105Gi    10%    426k  1.1G    0%   /
+Xcode 16.4 Build version 16F6 === cài iOS 16.4
+Sat Jan  2 12:40:06 UTC 2027
+Deleting Archive
+Finished
+Sat Jan  2 12:43:30 UTC 2027
+đã gửi 12:43:36
+=== lệnh 10 (878db7601179f5bb11f5d76df3b7f31c321addb0)
+Sat Jan  2 12:43:36 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+=== tạo ip16 83D83A68-75B1-4347-94A4-AB460C4CDD08
+Sat Jan  2 12:43:48 UTC 2027
+
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=2):
+Simulator device failed to install the application.
+Unhandled error domain NSPOSIXErrorDomain, code 2
+Underlying error (domain=NSPOSIXErrorDomain, code=2):
+	lstat of /tmp/Nhac.app failed: No such file or directory
+	Unhandled error domain NSPOSIXErrorDomain, code 2
+Sat Jan  2 12:54:11 UTC 2027
+đã gửi lên ket-qua-kinh-ip16 12:54:16
+=== xong lệnh 10
+Sat Jan  2 12:54:16 UTC 2027
+=== lệnh 12 (130cfa18cc2404f4920abde2790c817f6e52ff79)
+Sat Jan  2 12:54:25 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+In file included from lab4/trang/aod/AODRootListController.m:8:
+lab4/inc/SpringBoardServices/SBSRelaunchAction.h:1:9: fatal error: 'BaseBoard/BSAction.h' file not found
+    1 | #import <BaseBoard/BSAction.h>
+      |         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+com.apple.Preferences: 27338
+cat: /tmp/trang-aod/trang.txt: No such file or directory
+cp: /tmp/trang-aod/*.txt: No such file or directory
+cp: /tmp/trang-aod/*.jpg: No such file or directory
+Wrote screenshot to: /tmp/ketqua/l12/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip16 13:01:32
+đã gửi lên ket-qua-kinh-ip16 13:01:34
+=== xong lệnh 12
+Sat Jan  2 13:01:34 UTC 2027
+=== lệnh 13 (af64f8a6c5991eb27d6e386acc922ab3adeb8df2)
+Sat Jan  2 13:06:11 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang aod
+
+com.apple.Preferences: 44058
+Preferences đã nạp
+bảng UITableView kiểu 1, view UIView, đầu trang <AODPreviewHeader: 0x7fab7eb50730; frame = (0 -88; 375 430); layer = <CALayer: 0x600003241b20>>
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 đích (
+    "sliderMoved:"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 đích (
+    "sliderMoved:"
+)
+01 khoa: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+02 dang-chim: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+03 aod: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+04 aod-thong-bao: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+05 aod-mo: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, -88}, {375, 430}}
+06 chim-dang-sang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+07 chim-xong: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, -88}, {375, 430}}
+08 cuon: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, 172}, {375, 320}}
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 đích (
+    "sliderMoved:"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 đích (
+    "sliderMoved:"
+)
+kéo độ mờ 20 nấc: 17940 ms
+09 mo-nang: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, 172}, {375, 320}}
+10 sang-70: Đang hiện AOD | Hình nền mờ ở lại, sáng 70%. | đầu trang {{0, 172}, {375, 320}}
+11 sang-1: Đang hiện AOD | Giữ đồng hồ và widget, sáng 1%. | đầu trang {{0, 172}, {375, 320}}
+12 sang-40: Đang hiện AOD | Giữ đồng hồ và widget, sáng 40%. | đầu trang {{0, 172}, {375, 320}}
+13 toi-gian: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+14 toi-gian-12-gio: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+15 pin-15: Màn hình tắt | Pin 15%, dưới 20% nên AOD không hiện. | đầu trang {{0, -88}, {375, 430}}
+16 pin-15-van-hien: Đang hiện AOD | Pin 15% mà AOD vẫn hiện vì mục “Tự tắt khi pin dưới 20%” đang tắt. | đầu trang {{0, -88}, {375, 430}}
+17 dem: Màn hình tắt | Đang giờ tắt ban đêm, từ 23 giờ đến 6 giờ. | đầu trang {{0, -88}, {375, 430}}
+18 het-dem: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+19 sap-che: Đang hiện AOD | Máy sắp bị che. | đầu trang {{0, -88}, {375, 430}}
+20 bi-che: Màn hình tắt | Máy đang bị che nên tắt hẳn. Bỏ che ra thì AOD hiện lại. | đầu trang {{0, -88}, {375, 430}}
+21 bo-che: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+22 con-gio: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. Tắt sau 9 giây. | đầu trang {{0, -88}, {375, 430}}
+23 het-gio: Màn hình tắt | Đã hết 15 giây nên màn hình tắt hẳn. | đầu trang {{0, -88}, {375, 430}}
+24 nguon-thap: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. Nguồn điện thấp đã bật. | đầu trang {{0, -88}, {375, 430}}
+25 tat-aod: Màn hình tắt | AOD đang tắt nên màn hình đen hẳn. | đầu trang {{0, -88}, {375, 430}}
+26 giua-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 812}, {375, 320}}
+27 cuoi-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 1964.333333333333}, {375, 320}}
+28 nen-toi: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+29 nen-toi-cuon: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 512}, {375, 320}}
+30 keo-xuong: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -148}, {375, 430}}
+31 trang-con: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+32 tro-lai: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+xong
+Wrote screenshot to: /tmp/ketqua/l13/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip16 13:10:15
+đã gửi lên ket-qua-kinh-ip16 13:10:18
+=== xong lệnh 13
+Sat Jan  2 13:10:18 UTC 2027
+=== lệnh 14 (1326d335c4341a91ec78990cd6324ff2f11d9f54)
+Sat Jan  2 13:11:37 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang aod
+
+com.apple.Preferences: 53218
+Preferences đã nạp
+bảng UITableView kiểu 1, view UIView, đầu trang <AODPreviewHeader: 0x7fc02eb24a10; frame = (0 -88; 375 430); layer = <CALayer: 0x600002a4f480>>
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fc02df34fb0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002a54640>>"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fc02eb7c2b0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002abd040>>"
+)
+01 khoa: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+02 dang-chim: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+03 aod: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+04 aod-thong-bao: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+05 aod-mo: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, -88}, {375, 430}}
+06 chim-dang-sang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+07 chim-xong: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, -88}, {375, 430}}
+08 cuon: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, 172}, {375, 320}}
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fc02df34fb0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002a54640>>"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fc02eb7c2b0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002abd040>>"
+)
+kéo độ mờ 20 nấc: 192 ms
+09 mo-nang: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, 172}, {375, 320}}
+10 sang-70: Đang hiện AOD | Hình nền mờ ở lại, sáng 70%. | đầu trang {{0, 172}, {375, 320}}
+11 sang-1: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 1%. | đầu trang {{0, 172}, {375, 320}}
+12 sang-40: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 40%. | đầu trang {{0, 172}, {375, 320}}
+13 toi-gian: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+14 toi-gian-12-gio: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+15 pin-15: Màn hình tắt | Pin 15%, dưới 20% nên AOD không hiện. | đầu trang {{0, -88}, {375, 430}}
+16 pin-15-van-hien: Đang hiện AOD | Pin 15% mà AOD vẫn hiện vì mục “Tự tắt khi pin dưới 20%” đang tắt. | đầu trang {{0, -88}, {375, 430}}
+17 dem: Màn hình tắt | Đang giờ tắt ban đêm, từ 23 giờ đến 6 giờ. | đầu trang {{0, -88}, {375, 430}}
+18 het-dem: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+19 sap-che: Đang hiện AOD | Máy sắp bị che. | đầu trang {{0, -88}, {375, 430}}
+20 bi-che: Màn hình tắt | Máy đang bị che nên tắt hẳn. Bỏ che ra thì AOD hiện lại. | đầu trang {{0, -88}, {375, 430}}
+21 bo-che: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+22 con-gio: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Tắt sau 9 giây. | đầu trang {{0, -88}, {375, 430}}
+23 het-gio: Màn hình tắt | Đã hết 15 giây nên màn hình tắt hẳn. | đầu trang {{0, -88}, {375, 430}}
+24 nguon-thap: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Nguồn điện thấp đã bật. | đầu trang {{0, -88}, {375, 430}}
+25 tat-aod: Màn hình tắt | AOD đang tắt nên màn hình đen hẳn. | đầu trang {{0, -88}, {375, 430}}
+26 giua-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 812}, {375, 320}}
+27 cuoi-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 1964.333333333333}, {375, 320}}
+28 nen-toi: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+29 nen-toi-cuon: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 512}, {375, 320}}
+30 keo-xuong: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -148}, {375, 430}}
+31 trang-con: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+32 tro-lai: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+xong
+Wrote screenshot to: /tmp/ketqua/l14/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip16 13:13:51
+đã gửi lên ket-qua-kinh-ip16 13:13:55
+=== xong lệnh 14
+Sat Jan  2 13:13:55 UTC 2027
+=== lệnh 15 (5402aaab9829fd38b82d58641e185c837370807f)
+Sat Jan  2 13:14:46 UTC 2027
+đã biên dịch gốc
+đã biên dịch tweak
+ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+đã biên dịch trang aod
+
+com.apple.Preferences: 58968
+Preferences đã nạp
+bảng UITableView kiểu 1, view UIView, đầu trang <AODPreviewHeader: 0x7fec45359990; frame = (0 -88; 375 430); layer = <CALayer: 0x600002558ce0>>
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fec453c08b0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002576380>>"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fec453bcac0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002575de0>>"
+)
+01 khoa: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+02 dang-chim: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+03 aod: Đang hiện AOD | Giữ đồng hồ và widget, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+04 aod-thong-bao: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+05 aod-mo: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, -88}, {375, 430}}
+06 chim-dang-sang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+07 chim-xong: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, -88}, {375, 430}}
+08 cuon: Đang hiện AOD | Hình nền lùi nhẹ cùng đồng hồ lúc tắt và bật máy. | đầu trang {{0, 172}, {375, 320}}
+  thanh trượt PSSegmentableSlider 10...70 = 35 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fec453c08b0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002576380>>"
+)
+  thanh trượt PSSegmentableSlider 0...100 = 25 liên tục 1 rộng 347 con (
+    "<_UISlideriOSVisualElement: 0x7fec453bcac0; frame = (0 0; 347 31); opaque = NO; autoresize = W+H; layer = <CALayer: 0x600002575de0>>"
+)
+kéo độ mờ 20 nấc: 237 ms
+09 mo-nang: Đang hiện AOD | Hình nền mờ ở lại, sáng 35%. | đầu trang {{0, 172}, {375, 320}}
+10 sang-70: Đang hiện AOD | Hình nền mờ ở lại, sáng 70%. | đầu trang {{0, 172}, {375, 320}}
+11 sang-1: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 1%. | đầu trang {{0, 172}, {375, 320}}
+12 sang-40: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 40%. | đầu trang {{0, 172}, {375, 320}}
+13 toi-gian: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+14 toi-gian-12-gio: Đang hiện AOD | Đồng hồ tối giản, sáng 12%. | đầu trang {{0, 172}, {375, 320}}
+15 pin-15: Màn hình tắt | Pin 15%, dưới 20% nên AOD không hiện. | đầu trang {{0, -88}, {375, 430}}
+16 pin-15-van-hien: Đang hiện AOD | Pin 15% mà AOD vẫn hiện vì mục “Tự tắt khi pin dưới 20%” đang tắt. | đầu trang {{0, -88}, {375, 430}}
+17 dem: Màn hình tắt | Đang giờ tắt ban đêm, từ 23 giờ đến 6 giờ. | đầu trang {{0, -88}, {375, 430}}
+18 het-dem: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+19 sap-che: Đang hiện AOD | Máy sắp bị che. | đầu trang {{0, -88}, {375, 430}}
+20 bi-che: Màn hình tắt | Máy đang bị che nên tắt hẳn. Bỏ che ra thì AOD hiện lại. | đầu trang {{0, -88}, {375, 430}}
+21 bo-che: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. | đầu trang {{0, -88}, {375, 430}}
+22 con-gio: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Tắt sau 9 giây. | đầu trang {{0, -88}, {375, 430}}
+23 het-gio: Màn hình tắt | Đã hết 15 giây nên màn hình tắt hẳn. | đầu trang {{0, -88}, {375, 430}}
+24 nguon-thap: Đang hiện AOD | Giữ đồng hồ, widget, nhạc và thông báo, sáng 12%. Nguồn điện thấp đã bật. | đầu trang {{0, -88}, {375, 430}}
+25 tat-aod: Màn hình tắt | AOD đang tắt nên màn hình đen hẳn. | đầu trang {{0, -88}, {375, 430}}
+26 giua-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 812}, {375, 320}}
+  số 12.0 khung {{292, 9}, {23, 15}} cần {25, 14.333333333333334} co 1
+  số 35.0 khung {{292, 9}, {23, 15}} cần {26.666666666666668, 14.333333333333334} co 1
+  số 25.0 khung {{292, 9}, {23, 15}} cần {26.333333333333332, 14.333333333333334} co 1
+27 cuoi-trang: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 1964.333333333333}, {375, 320}}
+28 nen-toi: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+29 nen-toi-cuon: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, 512}, {375, 320}}
+30 keo-xuong: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -148}, {375, 430}}
+31 trang-con: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+32 tro-lai: Màn hình khóa | Bấm nút nguồn để xem AOD với cài đặt hiện tại. | đầu trang {{0, -88}, {375, 430}}
+xong
+Wrote screenshot to: /tmp/ketqua/l15/t1/that.jpg
+đã gửi lên ket-qua-kinh-ip16 13:16:45

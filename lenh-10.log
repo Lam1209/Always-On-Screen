@@ -1,0 +1,13 @@
+đã biên dịch gốc
+đã biên dịch tweak
+=== tạo ip16 83D83A68-75B1-4347-94A4-AB460C4CDD08
+Sat Jan  2 12:43:48 UTC 2027
+
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=2):
+Simulator device failed to install the application.
+Unhandled error domain NSPOSIXErrorDomain, code 2
+Underlying error (domain=NSPOSIXErrorDomain, code=2):
+	lstat of /tmp/Nhac.app failed: No such file or directory
+	Unhandled error domain NSPOSIXErrorDomain, code 2
+Sat Jan  2 12:54:11 UTC 2027
+đã gửi lên ket-qua-kinh-ip16 12:54:16
